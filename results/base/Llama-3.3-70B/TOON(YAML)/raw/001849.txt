@@ -1,0 +1,32 @@
+game:
+  title: Galactic Odyssey
+  release_year: 2022
+  genre: RPG
+  platforms[1]:
+    - name: PC
+      release_date: 2022-03-15
+      supported_languages[3]: 
+        - English
+        - Spanish
+        - French
+  developer:
+    name: Nova Studios
+    founded: 2010
+    location:
+      city: San Francisco
+      country: USA
+  reviews[2]:
+    - reviewer: GamePro
+      score: 9.5
+      date: 2022-04-01
+      comment: Engaging storyline with impressive graphics.
+    - reviewer: IGN
+      score: 9.0
+      date: 2022-04-10
+      comment: Challenging gameplay and extensive character customization.
+  expansions[1]:
+    - title: Lost Worlds
+      release_year: 2023
+      features[2]: 
+        - New planetary systems to explore
+        - Enhanced spaceship customization options

@@ -1,0 +1,40 @@
+<recipe>
+  <title>Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate chips</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat the oven to 350°F (175°C) and line a baking sheet with parchment paper.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a bowl, mix flour, sugar, baking soda, and salt. Stir in melted butter and vanilla. Fold in chocolate chips.</description>
+      <duration_minutes>15</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>250</calories>
+    <fat_grams>12</fat_grams>
+    <protein_grams>3</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Dessert</tag>
+    <tag>Cookies</tag>
+  </tags>
+</recipe>

@@ -1,0 +1,23 @@
+artifact:
+  name: Scepter of the Sun
+  discovery_date: 1923-07-15
+  origin:
+    civilization: Eldorian
+    era: Second Golden Age
+  materials:
+    - type: Gold
+      provenance: Mines of the Eastern Plateau
+    - type: Sapphire
+      provenance: Cobalt River
+  dimensions:
+    height_cm: 45
+    width_cm: 12
+    depth_cm: 12
+  features:
+    - description: Intricate filigree work depicting celestial motifs
+      condition: Excellent, minor surface scratches
+    - description: Embedded inlay of rare gemstones
+      condition: Good, some stones slightly dislodged
+  current_location:
+    museum: Museum of Antiquities
+    display_case: Case A-3

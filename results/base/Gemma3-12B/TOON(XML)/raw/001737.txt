@@ -1,0 +1,23 @@
+recipe[1]{title,author,ingredients,instructions,nutrition}:
+  title: Chicken Alfredo
+  author:
+    name: John Smith
+    contact:
+      email: john.smith@example.com
+      phone: "+15551234567"
+  ingredients[2]{name,quantity,unit}:
+    name: Chicken Breast
+    quantity: 2
+    unit: grams
+    name: Fettuccine Pasta
+    quantity: 200
+    unit: grams
+  instructions[2]{description,duration_minutes}:
+    description: Cook pasta according to package directions.
+    duration_minutes: 8
+    description: Sauté chicken until cooked through.
+    duration_minutes: 10
+  nutrition:
+    calories: 500
+    fat_grams: 20
+    carbohydrates_grams: 40

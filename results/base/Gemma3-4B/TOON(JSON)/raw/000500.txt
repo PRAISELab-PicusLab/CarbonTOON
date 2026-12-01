@@ -1,0 +1,36 @@
+novel:
+  title: "The Obsidian Mirror"
+  author:
+    name: "Evelyn Blackwood"
+    birth_year: 1978
+    publication:
+      year: 2023
+      publisher: "Shadowhaven Press"
+  genres:
+    - "Fantasy"
+    - "Mystery"
+    - "Dark Academia"
+  characters:
+    - name: "Lysandra Thorne"
+      role: "Protagonist"
+      traits:
+        - "Intelligent"
+        - "Rebellious"
+        - "Resourceful"
+    - name: "Silas Grey"
+      role: "Antagonist"
+      traits:
+        - "Cunning"
+        - "Ruthless"
+        - "Mysterious"
+  chapters:
+    - title: "The Shattered Relic"
+      word_count: 1250
+      events:
+        - "Lysandra discovers a cryptic map leading to a lost artifact."
+        - "She encounters Silas Grey, who attempts to thwart her quest."
+    - title: "Echoes of the Past"
+      word_count: 1100
+      events:
+        - "Lysandra delves into the history of the relic, uncovering a dark secret."
+        - "Silas manipulates events to gain control of the artifact."

@@ -1,0 +1,31 @@
+recipe:
+  title: Classic Pancakes
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: +1-555-123-4567
+  ingredients[4]{name,quantity,unit}:
+    All-purpose flour,200,grams
+    Milk,300,ml
+    Egg,2,units
+    Baking powder,5,grams
+  steps[3]:
+    - instruction: In a bowl, whisk together flour, baking powder, and salt.
+      duration:
+        minutes: 5
+      tools: mixing bowl, whisk
+    - instruction: In another bowl, beat the egg and then whisk in the milk.
+      duration:
+        minutes: 3
+      tools: whisk
+    - instruction: Pour batter onto a hot griddle and cook until golden brown.
+      duration:
+        minutes: 10
+      tools: griddle, spatula
+  nutrition:
+    calories: 350
+    fat: 10
+    protein: 12
+    carbohydrates: 55
+  tags: vegan,dessert,quick

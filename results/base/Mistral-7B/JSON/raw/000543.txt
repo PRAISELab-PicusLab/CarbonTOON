@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "The Scepter of Eternal Dawn",
+    "origin": {
+      "civilization": "Ancient Sumerian",
+      "era": "Early Dynastic Period"
+    },
+    "discovery": {
+      "date": "1932-05-15",
+      "location": {
+        "latitude": 31.2001,
+        "longitude": 44.3667
+      }
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "percentage": 75.5
+      },
+      {
+        "type": "Lapis Lazuli",
+        "percentage": 24.5
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Cuneiform",
+        "translation": "By the will of Enlil, this scepter grants divine favor"
+      },
+      {
+        "language": "Akkadian",
+        "translation": "To the king who wields this, victory is assured"
+      }
+    ],
+    "condition": {
+      "status": "Partially restored",
+      "restoration": {
+        "last_date": "2020-03-20",
+        "notes": "Minor cracks in the lapis lazuli inlay repaired"
+      }
+    }
+  }
+}

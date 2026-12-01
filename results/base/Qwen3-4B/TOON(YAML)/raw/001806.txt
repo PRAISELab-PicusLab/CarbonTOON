@@ -1,0 +1,24 @@
+brewery:
+  name: "Covey's Alehouse"
+  location:
+    city: "Venice"
+    country: "United States"
+  founded_year: 1998
+  owner: "Luna M. Sorel"
+  beers[1]:
+    name: "Hearth & Yew"
+    style: "Imperial Stout"
+    abv: 7.2
+    ingredients:
+      hops: ["Fugges", "Nugget"]
+      malts: ["Pale Ale", "Marlborouge"]
+      yeast: "Wyeast 1056"
+    awards[1]:
+      title: "Best of Show 2022"
+      year: 2022
+  tours:
+    available: true
+    schedule[1]:
+      day: "Saturday"
+      start_time: "14:00"
+      duration_minutes: 60

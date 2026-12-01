@@ -1,0 +1,73 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <description>A flavorful and aromatic Thai green curry with coconut milk and fresh vegetables.</description>
+  <cuisine>Thai</cuisine>
+  <servings>4</servings>
+  <prepTime>PT20M</prepTime>
+  <cookTime>PT30M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Green Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bamboo Shoots</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>1</quantity>
+      <unit>medium</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cut the chicken into bite-sized pieces.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Heat oil in a pan and sauté the green curry paste for 2 minutes.</instruction>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Add the chicken and cook until browned.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Pour in the coconut milk and bring to a simmer.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Add the bamboo shoots and bell peppers. Cook for 10 minutes, or until vegetables are tender.</instruction>
+      <duration>PT10M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>450</calories>
+    <protein>30</protein>
+    <fat>25</fat>
+    <carbohydrates>20</carbohydrates>
+  </nutrition>
+</recipe>

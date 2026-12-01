@@ -1,0 +1,24 @@
+festival:
+  name: "SummitFest 2025"
+  location:
+    city: "Austin"
+    venue: "Austin City Hall Park"
+  dates:
+    start: "2025-07-25"
+    end: "2025-07-27"
+  lineup[2]:
+    - artist: "The Riff Raff"
+      set_time: "19:00"
+      stage: "Main Stage"
+      special_guests[2]: "Jazzman Bix", "Bassline Boogie"
+    - artist: "Electric Echoes"
+      set_time: "21:00"
+      stage: "Sonic Stage"
+      special_guests[2]: "Drum Wizard", "Guitar Wizard"
+  tickets:
+    types[2]{category,price,availability}:
+      General Admission,50,2000
+      VIP,200,500
+  sponsors:
+    main: "Music Masters Corp"
+    secondary[2]: "Dinamit Records", "SoundWave Solutions"

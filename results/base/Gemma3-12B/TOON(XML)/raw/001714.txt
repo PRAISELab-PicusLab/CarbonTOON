@@ -1,0 +1,24 @@
+planet:
+  name: Xylos
+  type: terrestrial
+  discovery:
+    year: 2242
+    method: "gravitational lensing"
+  atmosphere:
+    composition: "nitrogen, oxygen, argon"
+    pressure: 101.3
+  moons[1]:
+    - name: Luna-1
+      diameter: 3474.2
+      discovery_date: "2077-07-20"
+      features[1]:
+        - type: crater
+          description: "Large impact crater, 200km in diameter"
+    - name: Luna-2
+      diameter: 1821.6
+      discovery_date: "2100-01-01"
+      features[1]:
+        - type: ridge
+          description: "Long, winding mountain range"
+  rings[1]:
+    - radius: 75000

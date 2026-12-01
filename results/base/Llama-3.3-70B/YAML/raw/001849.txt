@@ -1,0 +1,33 @@
+game:
+  title: Eternal Realms
+  release_year: 2018
+  genre: RPG
+  platforms:
+    - name: PC
+      release_date: 2018-03-15
+      supported_languages:
+        - English
+        - French
+        - Spanish
+  developer:
+    name: Mystic Studios
+    founded: 2005
+    location:
+      city: Austin
+      country: USA
+  reviews:
+    - reviewer: GamePro
+      score: 8.5
+      date: 2018-04-01
+      comment: A deep and engaging RPG with a rich storyline.
+    - reviewer: IGN
+      score: 9.0
+      date: 2018-03-20
+      comment: Eternal Realms sets a new standard for the genre.
+  expansions:
+    - title: Lost Cities
+      release_year: 2020
+      features:
+        - New character classes
+        - Expanded storyline
+        - Improved graphics

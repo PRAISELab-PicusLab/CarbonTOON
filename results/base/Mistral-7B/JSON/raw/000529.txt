@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Zyxthar the Voidwalker",
+    "species": "Nebulon",
+    "origin": {
+      "planet": "Xypharion",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Void Teleportation",
+        "strength": 85,
+        "cooldown_seconds": 30
+      },
+      {
+        "type": "Gravity Manipulation",
+        "strength": 70,
+        "cooldown_seconds": 45
+      }
+    ],
+    "appearance": {
+      "color": "deep violet",
+      "size_meters": 2.3,
+      "features": [
+        "bioluminescent markings",
+        "six segmented limbs"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Kryll",
+        "species": "Xypharian Hound",
+        "role": "hunter"
+      },
+      {
+        "name": "Nyxara",
+        "species": "Stellar Sprite",
+        "role": "guide"
+      }
+    ]
+  }
+}

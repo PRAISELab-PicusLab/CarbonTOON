@@ -1,0 +1,37 @@
+museum:
+  name: "The Grand Historical Archive and Museum"
+  location:
+    city: "Alexandria"
+    country: "Egypt"
+  founded_year: 1882
+  director:
+    name: "Dr. Evelyn Reed"
+    tenure_years: 7
+  collections[2]:
+    - title: "Ancient Egyptian Artifacts"
+      era: "Pharaonic Period"
+      items[1]:
+        name: "Sarcophagus of Amenhotep"
+        type: "Funerary Object"
+        origin_country: "Egypt"
+        year_acquired: 1922
+        on_display: true
+    - title: "Roman Empire Relics"
+      era: "Roman Imperial"
+      items[1]:
+        name: "Bust of Emperor Hadrian"
+        type: "Sculpture"
+        origin_country: "Italy"
+        year_acquired: 1958
+        on_display: false
+    - title: "Medieval European Textiles"
+      era: "High Middle Ages"
+      items[1]:
+        name: "Tapestry of the Unicorn Hunt"
+        type: "Textile Art"
+        origin_country: "France"
+        year_acquired: 1985
+        on_display: true
+  visitor_stats:
+    annual_visitors: 750000
+    most_popular_collection: "Ancient Egyptian Artifacts"

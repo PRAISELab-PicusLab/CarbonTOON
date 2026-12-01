@@ -1,0 +1,21 @@
+planet:
+  name: "Terra-9"
+  type: terrestrial
+  atmosphere:
+    composition: nitrogen,water vapor,oxygen
+    pressure: 101.3
+    habitable: true
+  satellites[1]:
+    name: "Aurora"
+    diameter: 1234.5
+    orbit:
+      period: 24.5
+      distance: 10000000
+      eccentricity: 0.1
+  lifeforms[1]:
+    species: Humans
+    population: 1000000
+    intelligence: advanced
+  resources[1]:
+    type: water
+    quantity: 1.2e9

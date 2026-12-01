@@ -1,0 +1,24 @@
+creature:
+  name: Xylar
+  species: Kryllian
+  origin:
+    planet: Zylos
+    galaxy: Andromeda
+  appearance:
+    height_cm: 185
+    skin_color: iridescent blue
+    eye_count: 3
+  abilities[2]:
+    - type: Telepathy
+      description: Allows communication with other sentient beings.
+      energy_cost: 15
+    - type: Energy Blast
+      description: Projects a concentrated beam of energy.
+      energy_cost: 25
+  inventory[3]:
+    - item_name: Zydonian Crystal
+      quantity: 2
+    - item_name: Phase Shifter
+      quantity: 1
+    - item_name: Kryllian Medkit
+      quantity: 3

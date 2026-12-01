@@ -1,0 +1,23 @@
+creature:
+  name: "Gloomfang the Shadow Drake"
+  species: "Shadow Drake"
+  age: 547
+  habitat:
+    region: "The Obsidian Peaks"
+    climate: "Perpetually twilight, cold and damp"
+  abilities[2]:
+    ability[2]{name,powerLevel,element}:
+      - name: "Shadow Breath"
+        powerLevel: 92
+        element: "Shadow"
+      - name: "Spectral Shift"
+        powerLevel: 68
+        element: "Void"
+  appearance:
+    height: 12.7
+    color: "Obsidian Black"
+    features[2]{type,description}:
+      - type: "Horns"
+        description: "Two large, curved horns made of solidified shadow."
+      - type: "Wings"
+        description: "Massive, leathery wings that shimmer with dark energy."

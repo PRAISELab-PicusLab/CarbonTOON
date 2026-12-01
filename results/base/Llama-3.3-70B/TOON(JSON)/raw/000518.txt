@@ -1,0 +1,25 @@
+artifact:
+  name: Golden Chalice
+  period: Bronze Age
+  origin:
+    civilization: Mycenaean
+    region: Ancient Greece
+  discovery:
+    date: 2022-07-25
+    location:
+      latitude: 37.95
+      longitude: 23.73
+  materials[2]: bronze, gold
+  dimensions:
+    height_cm: 25
+    width_cm: 15
+    depth_cm: 10
+  inscriptions[2]:
+    - language: Ancient Greek
+      text: ΧΡΥΣΟΣ ΚΥΛΙΚΣ
+      translation: Golden Cup
+      condition: intact
+    - language: Linear B
+      text: KA-PA-TA-RI
+      translation: For the King
+      condition: eroded

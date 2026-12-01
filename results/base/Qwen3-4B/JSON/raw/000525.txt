@@ -1,0 +1,39 @@
+{
+  "name": "artifact_001",
+  "origin": {
+    "period": "New Kingdom",
+    "region": "Thebes, Egypt"
+  },
+  "materials": [
+    {
+      "type": "lapis lazuli",
+      "provenance": "Nile Delta"
+    },
+    {
+      "type": "bronze",
+      "provenance": "Near Eastern trade networks"
+    }
+  ],
+  "dimensions": {
+    "height_cm": 45.3,
+    "width_cm": 32.8,
+    "depth_cm": 18.7
+  },
+  "features": [
+    {
+      "description": "Detailed relief depicting royal procession",
+      "condition": "Somewhat fragmented"
+    },
+    {
+      "description": "Inscribed hieroglyphs at base",
+      "condition": "Well-preserved"
+    }
+  ],
+  "discovery": {
+    "location": {
+      "latitude": 30.05,
+      "longitude": 31.23
+    },
+    "date_found": "2026-01-09"
+  }
+}

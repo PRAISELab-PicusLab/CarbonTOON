@@ -1,0 +1,39 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Marco Rossi
+    role: chef
+  ingredients[4]:
+    - name: Spaghetti
+      quantity: 400
+      unit: grams
+    - name: Guanciale
+      quantity: 150
+      unit: grams
+    - name: Pecorino Romano
+      quantity: 50
+      unit: grams
+    - name: Eggs
+      quantity: 2
+      unit: units
+  steps[3]:
+    - instruction: Cook the spaghetti in boiling salted water until al dente.
+      duration_minutes: 10
+      tools: pot, colander
+    - instruction: In a pan, fry the guanciale until crispy.
+      duration_minutes: 5
+      tools: pan, spatula
+    - instruction: Mix the eggs and grated Pecorino Romano, then combine with the cooked spaghetti and crispy guanciale.
+      duration_minutes: 5
+      tools: bowl, whisk
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+    tags[3]: pasta, Italian, comfort food
+  nutrition:
+    calories: 550
+    macros:
+      protein: 25
+      carbohydrates: 60
+      fat: 20

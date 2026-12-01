@@ -1,0 +1,21 @@
+exhibit:
+  title: Example Exhibit
+  curator:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: "+1-555-1234"
+  artifacts[1]:
+    - id: A001
+      name: Ancient Vase
+      artist: Unknown
+      year: 500
+      medium: Ceramic
+      provenance:
+        previous_owners[2]: Collector A,Collector B
+        acquisition_date: 2020-05-15
+      on_display: true
+      dimensions:
+        height_cm: 30.5
+        width_cm: 20.0
+        depth_cm: 20.0

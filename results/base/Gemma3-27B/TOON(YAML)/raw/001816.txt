@@ -1,0 +1,25 @@
+recipe:
+  title: Spicy Shrimp Scampi with Linguine
+  author:
+    name: Isabella Rossi
+    contact:
+      email: isabella.rossi@email.com
+  ingredients[2]:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+    - name: Linguine Pasta
+      quantity: 200
+      unit: grams
+  steps[2]:
+    - description: Sauté shrimp in garlic and butter until pink.
+      duration_minutes: 8
+    - description: Cook linguine according to package directions. Combine with shrimp scampi sauce.
+      duration_minutes: 12
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags[3]: Italian,Seafood,Pasta,Spicy
+  nutrition:
+    calories: 650
+    protein_grams: 45.5

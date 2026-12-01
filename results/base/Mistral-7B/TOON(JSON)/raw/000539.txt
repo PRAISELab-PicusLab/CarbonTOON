@@ -1,0 +1,31 @@
+<s> artifact:
+  name: Rosetta Stone
+  origin:
+    civilization: Ptolemaic Egypt
+    era: Hellenistic
+  materials[2]:
+    - type: Granodiorite
+      provenance: Aswan Quarry
+    - type: Paint
+      provenance: Unknown
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  inscriptions[3]:
+    - language: Ancient Egyptian
+      translation: "Decree of Memphis"
+      position: Top
+    - language: Demotic
+      translation: "Decree of Memphis"
+      position: Middle
+    - language: Ancient Greek
+      translation: "Decree of Memphis"
+      position: Bottom
+  current_location:
+    museum: British Museum
+    display_case: Egyptian Sculpture Gallery
+  discovery:
+    date: 1799-07-15
+    discoverer: Pierre-François Bouchard
+[/s]

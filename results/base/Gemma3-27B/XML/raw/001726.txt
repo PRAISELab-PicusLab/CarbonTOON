@@ -1,0 +1,95 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Ana Garcia</name>
+    <contact>
+      <email>ana.garcia@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chili Powder</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Season chicken breast with chili powder and salt.</instruction>
+      <duration>PT5M</duration>
+      <tip>Ensure the seasoning is evenly distributed for best flavor.</tip>
+    </step>
+    <step>
+      <instruction>Cook chicken breast in a skillet over medium heat until fully cooked.</instruction>
+      <duration>PT20M</duration>
+      <tip>Use a meat thermometer to check for an internal temperature of 165°F (74°C).</tip>
+    </step>
+    <step>
+      <instruction>Dice mango and red onion. Finely chop jalapeño and cilantro.</instruction>
+      <duration>PT10M</duration>
+      <tip>Remove seeds from jalapeño for milder heat.</tip>
+    </step>
+    <step>
+      <instruction>Combine mango, red onion, jalapeño, cilantro, and lime juice in a bowl.</instruction>
+      <duration>PT5M</duration>
+      <tip>Taste and adjust lime juice or jalapeño to your preference.</tip>
+    </step>
+    <step>
+      <instruction>Top cooked chicken breast with spicy mango salsa.</instruction>
+      <duration>PT2M</duration>
+      <tip>Garnish with extra cilantro if desired.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>8</fat>
+    <protein>40</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>easy</difficulty>
+    <tags>
+      <tag>chicken</tag>
+      <tag>salsa</tag>
+      <tag>mango</tag>
+      <tag>spicy</tag>
+      <tag>healthy</tag>
+    </tags>
+  </metadata>
+</recipe>

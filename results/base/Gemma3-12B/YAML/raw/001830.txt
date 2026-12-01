@@ -1,0 +1,30 @@
+artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "Ptolemaic Period"
+  materials:
+    primary: "Granodiorite"
+    secondary:
+      - "Limestone"
+      - "Quartz"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  current_location:
+    museum: "British Museum"
+    room: "Room 4"
+    display_case: 6
+  inscriptions:
+    - language: "Ancient Greek"
+      text: "φορὰ τῆς ἐπιγραφῆς"
+      translation: "a decree of the priests"
+  provenance:
+    history:
+      - owner: "Jean-François Champollion"
+        date_acquired: "1822-07-15"
+        method_of_acquisition: "decipherment"
+      - owner: "British Museum"
+        date_acquired: "1802-07-11"
+        method_of_acquisition: "confiscation"

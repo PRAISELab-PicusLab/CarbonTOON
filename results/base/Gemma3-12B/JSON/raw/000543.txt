@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "The Obsidian Chronicle",
+    "origin": {
+      "civilization": "Zarthonian Empire",
+      "era": "The Age of Whispers"
+    },
+    "discovery": {
+      "date": "2024-10-27T14:30:00Z",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      }
+    },
+    "materials": [
+      {
+        "type": "Obsidian",
+        "percentage": 75.5
+      },
+      {
+        "type": "Gold",
+        "percentage": 24.5
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Zarthonian",
+        "translation": "The stars weep for the fallen king."
+      },
+      {
+        "language": "Ancient Draconic",
+        "translation": "Beware the shadow of the serpent."
+      }
+    ],
+    "condition": {
+      "status": "Fragmented, with significant erosion.",
+      "restoration": {
+        "last_date": "2024-11-15T09:00:00Z",
+        "notes": "Consolidation of fractured obsidian sections. Minor gold inlay repair."
+      }
+    }
+  }
+}

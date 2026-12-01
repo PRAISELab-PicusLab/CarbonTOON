@@ -1,0 +1,24 @@
+ecosystem:
+  name: "Verdant Expanse"
+  location:
+    latitude: 12.3456
+    longitude: -98.7654
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+  flora[1]:
+    - species: "Emerald Fern"
+      population_estimate: 500000
+      notable_features[2]: "tall fronds","shade provider"
+  fauna[1]:
+    - species: "Golden Eagle"
+      diet: carnivore
+      population_estimate: 120
+      conservation_status: "least concern"
+  events[2]:
+    - event_name: "Massive Flood"
+      date: "2023-07-15"
+      impact_summary: "Disrupted nesting sites and increased sedimentation."
+    - event_name: "Wildfire"
+      date: "2024-03-22"
+      impact_summary: "Burned large areas, but accelerated regeneration."

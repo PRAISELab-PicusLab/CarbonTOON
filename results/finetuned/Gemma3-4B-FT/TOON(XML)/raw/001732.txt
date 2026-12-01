@@ -1,0 +1,29 @@
+recipe:
+  title: "Spicy Thai Green Curry"
+  author:
+    name: "Pimphon Taweesiri"
+    contact:
+      email: "pimpon.taweesiri@example.com"
+      phone: "+66 81 234 5678"
+  ingredients:
+    - name: "Coconut Milk"
+      quantity: 1
+      unit: "liter"
+    - name: "Green Curry Paste"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Chicken Breast"
+      quantity: 2
+      unit: "pieces"
+    - name: "Bamboo Shoots"
+      quantity: 0.5
+      unit: "cups"
+  instructions:
+    - description: "Sauté the curry paste in coconut milk until fragrant."
+      duration: PT5M
+    - description: "Add chicken breast and bamboo shoots, continuing to cook until chicken is browned."
+      duration: PT7M
+  nutrition:
+    calories: 350
+    fat: 20
+    protein: 20

@@ -1,0 +1,45 @@
+enchantedForest:
+  name: Whispering Woods
+  location:
+    region: Heartland
+    coordinates:
+      latitude: 43.7232
+      longitude: -79.3832
+  magicLevel: 8
+  creatures[3]:
+    - species: Unicorn
+      population: 50
+      abilities[2]: 
+        - Healing
+        - Teleportation
+      leader:
+        name: Elyse Starweaver
+        age: 250
+    - species: Dragon
+      population: 20
+      abilities[3]: 
+        - Firebreathing
+        - Flight
+        - Shape-shifting
+      leader:
+        name: Tharros Blackscale
+        age: 500
+    - species: Phoenix
+      population: 10
+      abilities[2]: 
+        - Rebirth
+        - Elemental Control
+      leader:
+        name: Aria Blazeborn
+        age: 300
+  landmarks[1]:
+    - title: Ancient Oak
+      history: A tree said to hold the secrets of the forest
+      mysticalProperties[2]: 
+        - Wisdom granting
+        - Protective charms
+  seasonalEvents[2]:
+    - eventName: Luminous Bloom
+      date: 2024-06-20
+    - eventName: Starlight Festival
+      date: 2024-12-21

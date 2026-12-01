@@ -1,0 +1,22 @@
+creature:
+  name: Sylpharion
+  species: Skybound Sylph
+  age: 1234
+  habitat:
+    region: Ethereal Expanse
+    climate: Temperate
+  abilities[2]:
+    - name: Skyweave
+      powerLevel: 95
+      element: Air
+    - name: Earthshard
+      powerLevel: 78
+      element: Earth
+  appearance:
+    height: 2.45
+    color: Azure
+    features[2]:
+      - type: Luminescent Horn
+        description: Glows faintly in the dark
+      - type: Gossamer Tail
+        description: Flutters like silk

@@ -1,0 +1,22 @@
+exhibit:
+  title: Modern Visions
+  curator:
+    name: Dr. Elena García
+    contact:
+      email: elena.garcia@example.com
+      phone: +1-202-555-0173
+  artworks[1]:
+    - artist: Jane Doe
+      title: Ethereal Landscape
+      year_created: 2015
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85.0
+        depth_cm: 2.0
+      provenance[1]:
+        - owner: Smith Collection
+          acquisition_date: 2016-03-12
+  schedule:
+    opening_date: 2025-09-01
+    closing_date: 2025-12-15

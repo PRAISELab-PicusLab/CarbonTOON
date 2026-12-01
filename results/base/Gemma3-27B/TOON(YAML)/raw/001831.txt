@@ -1,0 +1,44 @@
+exhibit:
+  title: "Impressionism: Capturing the Moment"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@museum.org"
+      phone: "+1-555-123-4567"
+  schedule:
+    opening_date: "2024-09-15T10:00:00Z"
+    closing_date: "2025-01-20T17:00:00Z"
+  artworks[3]:
+    - id: "A001"
+      artist: "Claude Monet"
+      title: "Impression, soleil levant"
+      year: 1872
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 48.0
+        width_cm: 63.0
+      provenance[1]:
+        - owner: "Private Collection"
+          acquisition_date: "1985-05-10"
+    - id: "A002"
+      artist: "Pierre-Auguste Renoir"
+      title: "Bal du moulin de la Galette"
+      year: 1876
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 130.8
+        width_cm: 175.0
+      provenance[1]:
+        - owner: "The Musée d'Orsay"
+          acquisition_date: "1980-11-22"
+    - id: "A003"
+      artist: "Edgar Degas"
+      title: "L'Absinthe"
+      year: 1876
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 68.0
+        width_cm: 43.0
+      provenance[1]:
+        - owner: "The Metropolitan Museum of Art"
+          acquisition_date: "1968-03-01"

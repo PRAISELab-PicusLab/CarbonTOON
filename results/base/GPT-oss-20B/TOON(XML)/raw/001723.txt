@@ -1,0 +1,24 @@
+recipe:
+  title: Classic Pancakes
+  author:
+    name: John Doe
+    profileUrl: "https://example.com/author/john-doe"
+  ingredients[3]{name,quantity,unit}:
+    All-purpose flour,200,grams
+    Baking powder,2,teaspoons
+    Salt,0.5,teaspoons
+  steps[4]{order,instruction,durationMinutes}:
+    1,Preheat oven to 180°C,10
+    2,Mix dry ingredients,5
+    3,Add wet ingredients and stir,3
+    4,Bake for 25 minutes,25
+  nutrition:
+    calories: 350
+    fat: 10
+    protein: 8
+    carbohydrates: 55
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    servings: 4
+    created: "2023-08-15T12:00:00.000Z"

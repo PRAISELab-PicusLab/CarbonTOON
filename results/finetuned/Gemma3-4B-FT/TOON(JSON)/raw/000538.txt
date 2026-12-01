@@ -1,0 +1,16 @@
+creature:
+  name: Lumina Sylva
+  species: Solviflora Sylvana (Glowing Forest Bloom)
+  age: 78
+  traits:
+    color: iridescent emerald
+    size: small
+    abilities[2]{name,power_level}:
+      Luminescence Burst,9
+      Adaptive Camouflage,7
+  habitat:
+    region: The Whispering Glades of Eldoria
+    climate: temperate jungle with frequent rainfall
+    features[2]{type,description}:
+      River: The River Lumina courses through the glades, providing sustenance and reflecting the creature’s glow.
+      Glowstone Formations: Giant clusters of light-emitting minerals punctuate the landscape, powering Lumina’s ability to sustain her luminescence.

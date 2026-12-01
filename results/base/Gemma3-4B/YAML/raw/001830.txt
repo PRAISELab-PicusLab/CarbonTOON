@@ -1,0 +1,30 @@
+artifact:
+  name: "Ceremonial Axe Head"
+  culture: "Maya"
+  origin:
+    period: "Late Classic"
+    region: "Southern Yucatan Peninsula"
+  materials:
+    primary: "Obsidian"
+    secondary:
+      - "Jade"
+      - "Bone"
+  dimensions:
+    height_cm: 22.5
+    width_cm: 15.2
+    depth_cm: 6.8
+  inscriptions:
+    language: "Maya"
+    text: "Offering to Kukulkan"
+    translation: "Offering to Kukulkan"
+  current_location:
+    museum: "National Museum of Anthropology, Mexico City"
+    room: "7"
+    display_case: "12B"
+  history:
+    - owner: "Don Rafael Vargas"
+      date_acquired: "1928-03-15"
+      method_of_acquisition: "Excavation"
+    - owner: "Private Collection, New York"
+      date_acquired: "1975-11-01"
+      method_of_acquisition: "Purchase"

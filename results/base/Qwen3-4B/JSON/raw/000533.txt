@@ -1,0 +1,29 @@
+{
+  "name": "K2-18b",
+  "type": "terrestrial",
+  "discovery": {
+    "year": 2019,
+    "method": "transit"
+  },
+  "atmosphere": {
+    "composition": ["water vapor", "oxygen", "hydrogen"],
+    "pressure": 12.3
+  },
+  "moons": [
+    {
+      "name": "Erebus",
+      "diameter_km": 4500,
+      "orbital_period_days": 0.33,
+      "features": [
+        {
+          "type": "crater",
+          "description": "The largest known impact structure on the moon"
+        }
+      ]
+    }
+  ],
+  "surface": {
+    "temperature_c": -10.5,
+    "gravity_ms2": 0.88
+  }
+}

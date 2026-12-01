@@ -1,0 +1,30 @@
+artifact:
+  name: "The Celestial Scepter of Nebuchadnezzar"
+  origin: "Babylonian Empire"
+  discovery:
+    year: 1923
+    discoverer: "Dr. Henry Whitmore Expedition"
+  materials:
+    - "Lapis lazuli"
+    - "Gold"
+    - "Carnelian"
+  dimensions:
+    height_cm: 65.2
+    width_cm: 8.7
+    depth_cm: 4.3
+  features:
+    - type: "Religious Symbol"
+      description: "Intricate engravings depicting the zodiac and celestial deities"
+      condition: "Excellent, minor wear on the lapis lazuli inlay"
+    - type: "Royal Insignia"
+      description: "Engraved cuneiform inscription identifying it as a royal scepter"
+      condition: "Good, some oxidation on the gold base"
+  provenance:
+    previous_owners:
+      - "King Nebuchadnezzar II"
+      - "British Museum (1924-1987)"
+      - "Private Collector (1987-2010)"
+    auction_history:
+      - date: "2010-11-15"
+        price_usd: 12500000
+        auction_house: "Sotheby's"

@@ -1,0 +1,19 @@
+creature:
+  name: Zorblax
+  species: Xenthian
+  age: 237
+  origin:
+    planet: Vortan
+    galaxy: Andromeda
+  abilities[2]{type,level,description}:
+    telepathy,9,"Allows mind-to-mind communication across lightyears"
+    shapeshift,7,"Can alter physical form to mimic other beings"
+  companions[2]{name,species,bondStrength}:
+    Luma,GlowingWisp,0.85
+    Krag,StoneBeast,0.62
+  physiology:
+    height: 215.5
+    weight: 78.3
+    coloration:
+      primary: azure
+      secondary: ""

@@ -1,0 +1,31 @@
+artifact:
+  metadata:
+    name: "Ancient Vase"
+    discovery_date: "2022-01-01"
+    origin_civilization: "Egyptian"
+    current_location: "The British Museum"
+  specifications:
+    dimensions:
+      length_cm: 30
+      width_cm: 20
+      height_cm: 40
+    materials:
+      - Clay
+      - Gold
+    age_years: 3000
+  analysis:
+    hypotheses:
+      - summary: "This artifact was used in ancient rituals."
+        confidence_score: 0.8
+      - summary: "This artifact was used as a decorative piece."
+        confidence_score: 0.2
+    researchers:
+      - name: "John Doe"
+        institution: "University of Cambridge"
+        contribution: "Led the excavation team."
+      - name: "Jane Smith"
+        institution: "The British Museum"
+        contribution: "Conducted the initial analysis."
+  related_artifacts:
+    - "Golden Mask"
+    - "The Rosetta Stone"

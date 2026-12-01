@@ -1,0 +1,36 @@
+{
+  "ecosystem": {
+    "name": "Veridian Basin",
+    "location": {
+      "latitude": -34.567,
+      "longitude": 151.234
+    },
+    "climate": {
+      "type": "Temperate",
+      "average_temperature_celsius": 15.2
+    },
+    "dominant_species": "Giant Redwood",
+    "plant_species": [
+      {
+        "scientific_name": "Sequoia sempervirens",
+        "common_name": "Giant Redwood",
+        "population_estimate": 500000,
+        "type": "Tree"
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Ursus arctos australis",
+        "conservation_status": "Vulnerable",
+        "average_lifespan_years": 35,
+        "diet": "Omnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "Habitat Loss",
+        "severity": "Medium"
+      }
+    ]
+  }
+}

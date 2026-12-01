@@ -1,0 +1,26 @@
+brewery:
+  name: Riverbend Brewing Co.
+  location:
+    city: Portland
+    country: USA
+  founded_year: 2015
+  owner: Riverbend Holdings
+  beers[1]:
+    - name: Hoppy Trails IPA
+      style: IPA
+      abv: 6.4
+      awards[2]:
+        - title: Best IPA 2020
+          year: 2020
+        - title: Gold Medal at Beer Fest
+          year: 2021
+      ingredients:
+        hops[3]: Cascade,Centennial,Simcoe
+        malts[2]: Pale Ale,Caramel
+        yeast: American Ale
+  tours:
+    available: true
+    schedule[1]:
+      - day: Saturday
+        start_time: 14:00
+        duration_minutes: 90

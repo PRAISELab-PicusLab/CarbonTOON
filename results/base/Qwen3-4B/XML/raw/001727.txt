@@ -1,0 +1,42 @@
+<recipe>
+  <metadata>
+    <name>Spaghetti Bolognese</name>
+    <author>Marina Rossi</author>
+    <cuisine>Italian</cuisine>
+    <prepTime>15</prepTime>
+    <cookTime>30</cookTime>
+    <servings>4</servings>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato sauce</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil spaghetti according to package instructions.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a pan, sauté onion and garlic until fragrant.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Stir in tomato sauce and cook for 10 minutes.</description>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <protein>15</protein>
+    <fat>10</fat>
+    <carbohydrates>50</carbohydrates>
+  </nutrition>
+</recipe>

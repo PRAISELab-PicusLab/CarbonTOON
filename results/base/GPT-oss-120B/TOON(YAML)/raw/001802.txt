@@ -1,0 +1,17 @@
+name: Luminaris
+species: Aetherial Drake
+habitat:
+  region: Misty Highlands
+  climate: Temperate
+  features[3]: forest,river,cliffs
+appearance:
+  size: large
+  color: emerald
+  distinctive_marks[2]: glowing eyes,spotted fur
+history:
+  discovery_date: 2023-07-15
+  discoverer: Dr. Aria Selene
+  legend: Legends speak of its luminous gaze guiding lost travelers.
+abilities[2]{type,description,power_level}:
+  stealth,Can become invisible in moonlight,8
+  roar,Emits a thunderous roar that shakes the ground,7

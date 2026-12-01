@@ -1,0 +1,25 @@
+artifact:
+  name: "Ceramic Vase"
+  origin:
+    culture: "Minoan"
+    period: "Cycladic Period"
+  materials:
+    primary: "clay"
+    secondary: ["glaze", "frit"]
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 15.8
+  current_location:
+    museum: "National Museum of Archaeology"
+    room: "Gallager Gallery"
+    display_case: 17
+  inscriptions:
+    - language: "Linear A"
+      text: "DZA-THA-RE"
+      translation: "Royal decree"
+  provenance:
+    history:
+      - owner: "Elias F. Thatch"
+        date_acquired: "1987-04-12"
+        method_of_acquisition: "inheritance"

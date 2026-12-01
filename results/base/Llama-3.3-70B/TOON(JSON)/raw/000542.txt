@@ -1,0 +1,18 @@
+recipe:
+  title: Galactic Fusion Dish
+  cuisine: Interstellar
+  difficulty: medium
+  prep_time_minutes: 30
+  cook_time_minutes: 45
+  ingredients[2]{name,quantity,unit}:
+    Chicken Breast,500,grams
+    Quasar Quinoa,200,grams
+  steps[3]{instruction,duration_minutes,tools}:
+    Preheat the oven to 400°F,10,mixer,whisk
+    Mix the ingredients in a bowl,15,spoon,measuring cups
+    Bake for 30 minutes,30,oven mitts,baking sheet
+  nutrition:
+    calories: 1200
+    protein_grams: 60
+    carbs_grams: 100
+    fat_grams: 40

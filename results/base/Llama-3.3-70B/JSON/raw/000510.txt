@@ -1,0 +1,29 @@
+{
+  "museum": {
+    "name": "Imaginary Art Museum",
+    "location": {
+      "city": "New York",
+      "country": "United States"
+    },
+    "established_year": 1990,
+    "director": {
+      "full_name": "Jane Doe",
+      "start_date": "2010-01-01"
+    },
+    "galleries": [
+      {
+        "title": "Modern Art Gallery",
+        "theme": "20th Century Art",
+        "artworks": [
+          {
+            "title": "The Dream",
+            "artist": "John Smith",
+            "year_created": 1950,
+            "medium": "Oil on Canvas",
+            "dimensions": "120x80 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

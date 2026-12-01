@@ -1,0 +1,28 @@
+recipe:
+  title: "Spicy Mango Salsa"
+  author:
+    name: "Lena Rivera"
+    contact:
+      email: "lena.rivera@example.com"
+  ingredients:
+    - name: "Mango"
+      quantity: 2
+      unit: "pieces"
+    - name: "Red Chili"
+      quantity: 1
+      unit: "tablespoon"
+  steps:
+    - description: "Dice the mango and place in a bowl."
+      duration_minutes: 5
+    - description: "Add chopped chili, lime juice, and salt; mix well."
+      duration_minutes: 3
+  metadata:
+    cuisine: "Mexican"
+    difficulty: "easy"
+    tags:
+      - "salsa"
+      - "vegan"
+      - "gluten-free"
+  nutrition:
+    calories: 120
+    protein_grams: 2

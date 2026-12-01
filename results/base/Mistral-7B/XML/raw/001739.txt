@@ -1,0 +1,59 @@
+<recipe>
+  <title>Avocado and Quinoa Salad</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <profileUrl>https://www.foodblog.com/sarahj</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Quinoa</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>1</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cherry Tomatoes</name>
+      <quantity>10</quantity>
+      <unit>pieces</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Rinse the quinoa thoroughly under cold water.</instruction>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+      <notes>Ensure all saponins are washed away for better digestion.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Cook the quinoa in 2 cups of water for 15 minutes.</instruction>
+      <timer>
+        <seconds>900</seconds>
+      </timer>
+      <notes>Use a 1:2 ratio of quinoa to water for perfect texture.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Mediterranean</cuisine>
+    <prepTimeMinutes>20</prepTimeMinutes>
+    <tags>
+      <tag>vegetarian</tag>
+      <tag>healthy</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <protein>12</protein>
+    <carbs>45</carbs>
+    <fat>18</fat>
+  </nutrition>
+</recipe>

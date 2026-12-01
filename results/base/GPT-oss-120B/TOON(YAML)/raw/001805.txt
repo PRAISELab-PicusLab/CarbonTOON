@@ -1,0 +1,28 @@
+brewery:
+  name: Riverbend Brewing Co.
+  location:
+    city: Portland
+    country: USA
+  established_year: 2010
+  specialties[3]: Pale Ale,Stout,Barrel-Aged
+  master_brewer:
+    name: Elena Martinez
+    experience_years: 15
+    awards[2]{title,year}:
+      Best New Brewer,2015
+      Gold Medal IPA,2019
+  beers[2]:
+    - name: Cascade Pale Ale
+      style: American Pale Ale
+      abv: 5.5
+      ingredients:
+        malts[2]: 2-Row Malt,Crystal 40
+        hops[2]: Cascade,Centennial
+      release_dates[1]: 2012-06-01
+    - name: Midnight Stout
+      style: Imperial Stout
+      abv: 9.2
+      ingredients:
+        malts[3]: Roasted Barley,Chocolate Malt,Black Patent
+        hops[1]: Fuggle
+      release_dates[1]: 2014-10-15

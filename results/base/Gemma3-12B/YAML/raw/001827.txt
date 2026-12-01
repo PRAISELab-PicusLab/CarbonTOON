@@ -1,0 +1,47 @@
+expedition:
+  team:
+    name: "Ares VI Exploration Unit"
+    members:
+      - full_name: "Dr. Aris Thorne"
+        role: "Biologist"
+        skills:
+          - "Xenobotany"
+          - "Microscopy"
+          - "Data Analysis"
+        equipment:
+          - item: "Spectral Analyzer"
+            quantity: 1
+          - item: "Sample Collection Kit"
+            quantity: 3
+      - full_name: "Commander Eva Rostova"
+        role: "Pilot"
+        skills:
+          - "Astrogation"
+          - "Emergency Procedures"
+          - "Vehicle Operation"
+        equipment:
+          - item: "Navigation System"
+            quantity: 1
+          - item: "Survival Kit"
+            quantity: 1
+  destination:
+    planet: "Xylos"
+    coordinates:
+      latitude: 34.56
+      longitude: -122.34
+  objectives:
+    primary: "Search for signs of past or present microbial life."
+    secondary:
+      - "Geological survey of the equatorial region."
+      - "Atmospheric analysis and composition study."
+      - "Mapping of surface features using LiDAR."
+  timeline:
+    departure_date: "2342-10-27"
+    estimated_arrival: "2343-05-15"
+  resources:
+    supplies:
+      food_kg: 500.0
+      water_liters: 2000.0
+    vehicles:
+      - "Rover 'Pathfinder'"
+      - "Atmospheric Drone 'Skylark'"

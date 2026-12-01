@@ -1,0 +1,21 @@
+artifact:
+  name: "Xantus Tablet"
+  type: "Tablet"
+  materials[3]: "Clay","Ink","Mineral Pigments"
+  dimensions:
+    height_cm: 15.2
+    width_cm: 10.5
+    depth_cm: 2.1
+  discovery:
+    date: "1923-07-15"
+    location:
+      latitude: 35.7156
+      longitude: -86.6835
+    team[1]:
+      - member_name: "Dr. Evelyn Reed"
+        role: "Archaeologist"
+        experience_years: 12
+  hypotheses[1]:
+    - theory: "The tablet contains a record of astronomical observations and calendrical calculations used by the Xantus civilization."
+      proposed_by: "Dr. Alistair Finch"
+      evidence: "The presence of glyphs resembling constellations and numerical sequences consistent with a base-18 counting system."

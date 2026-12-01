@@ -1,0 +1,52 @@
+{
+  "species": {
+    "name": "Azure Sky Serpent",
+    "habitat": {
+      "type": "mountainous rainforest",
+      "climate": "tropical",
+      "continents": [
+        "Asia",
+        "South America"
+      ]
+    },
+    "lifespan": {
+      "average_years": 25,
+      "max_recorded": 38
+    },
+    "diet": {
+      "primary": "large insects",
+      "secondary": [
+        "small mammals",
+        "fruit",
+        "bird eggs"
+      ]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 150,
+        "weight_kg": 8
+      },
+      "coloration": {
+        "primary_colors": [
+          "azure",
+          "emerald",
+          "gold"
+        ]
+      }
+    },
+    "behavior": {
+      "migration_patterns": "Seasonal altitudinal migration following insect blooms.",
+      "social_structure": "Solitary, except during mating season."
+    },
+    "discovery": {
+      "discovery_date": "1932-07-15",
+      "discoverers": [
+        {
+          "name": "Dr. Aris Thorne",
+          "affiliation": "Royal Zoological Society",
+          "contribution": "Initial specimen collection and morphological analysis."
+        }
+      ]
+    }
+  }
+}

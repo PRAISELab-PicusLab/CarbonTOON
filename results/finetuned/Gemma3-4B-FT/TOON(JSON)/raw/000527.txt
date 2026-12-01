@@ -1,0 +1,26 @@
+ecosystem:
+  name: Whispering Fen
+  location: Southern England
+  climate:
+    type: Temperate
+    average_temperature_celsius: 12.5
+    rainfall_mm_per_year: 850
+  species[2]:
+    - common_name: Fen Frog
+      scientific_name: Rana arriculata
+      population_estimate: 12000
+      conservation_status: Least Concern
+      diet: Insects, Amphipods
+      habitat:
+        description: "Prefers shallow, still pools and the margins of peat bogs. Often found sheltering under submerged vegetation."
+        area_sq_km: 0.75
+      notable_behaviors[3]: "Unique breeding calls", "Hibernates in moss clumps", "Highly sensitive to water pollution"
+    - common_name: Peat Stalker
+      scientific_name: Vulpes palatina
+      population_estimate: 500
+      conservation_status: Near Threatened
+      diet: Small Mammals, Birds, Insects
+      habitat:
+        description: "Favors the deep, damp peat bogs, often digging setts in the peat itself. Requires a dense network of drainage channels for hunting."
+        area_sq_km: 1.5
+      notable_behaviors[2]: "Exceptional hearing", "Camouflaged coloration", "Activity primarily at dusk and dawn"

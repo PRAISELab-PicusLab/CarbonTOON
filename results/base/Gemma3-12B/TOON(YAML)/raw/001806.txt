@@ -1,0 +1,40 @@
+brewery:
+  name: "Black Bear Brewing Co."
+  founded_year: 2010
+  owner: "The Miller Family"
+  location:
+    city: "Asheville"
+    country: "USA"
+  beers[3]:
+    - name: "Bear's Best IPA"
+      style: "IPA"
+      abv: 6.8
+      ingredients:
+        hops: "Cascade, Centennial, Citra"
+        malts: "2-Row, Munich, Crystal"
+        yeast: "Wyeast 1056"
+      awards[2]:
+        - title: "Gold Medal - Asheville Beer Week"
+          year: 2022
+        - title: "Best IPA - Carolina Brews Festival"
+          year: 2021
+    - name: "Dark Hollow Stout"
+      style: "Stout"
+      abv: 5.5
+      ingredients:
+        hops: "East Kent Goldings"
+        malts: "Pale Malt, Roasted Barley, Chocolate Malt"
+        yeast: "Wyeast 1968"
+    - name: "Sunset Wheat"
+      style: "Wheat Beer"
+      abv: 5.0
+      ingredients:
+        hops: "Hallertau"
+        malts: "Wheat Malt, Pilsner Malt"
+        yeast: "White Labs WLP300"
+  tours:
+    available: true
+    schedule[1]:
+      day: "Saturday"
+      start_time: "11:00"
+      duration_minutes: 60

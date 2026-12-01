@@ -1,0 +1,23 @@
+creature:
+  name: Galactic Guardian
+  species: Cosmic Being
+  origin:
+    planet: Xylophia-IV
+    galaxy: Andromeda
+  abilities:
+    - type: Energy Projection
+      strength: 8
+    - type: Space Manipulation
+      strength: 9
+  companions:
+    - name: Nova Spire
+      species: Starlight Seraph
+      bond_level: 9
+    - name: Zara Blackwood
+      species: Shadow Weaver
+      bond_level: 7
+  artifacts:
+    - name: Starheart Crystal
+      power_level: 10
+    - name: Voidbringer Scepter
+      power_level: 8

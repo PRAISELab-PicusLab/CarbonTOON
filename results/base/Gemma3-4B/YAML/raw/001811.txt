@@ -1,0 +1,40 @@
+expedition:
+  name: "Project Nova Dawn"
+  launch_date: "2077-11-15"
+  planet: "Xylos"
+  destination:
+    moons:
+      - "Luna Prime"
+      - "Aethel"
+  crew:
+    - role: "Commander"
+      name: "Anya Sharma"
+      age: 42
+      skills:
+        - "Astrophysics"
+        - "Leadership"
+        - "Xeno-linguistics"
+    - role: "Chief Engineer"
+      name: "Ben Carter"
+      age: 35
+      skills:
+        - "Robotics"
+        - "Systems Engineering"
+        - "Materials Science"
+  cargo:
+    supplies:
+      food_kg: 5000
+      water_liters: 10000
+    equipment:
+      - type: "Scanning Drone"
+        quantity: 3
+      - type: "Geological Probe"
+        quantity: 2
+      - type: "Habitat Module"
+        quantity: 1
+  mission_objectives:
+    primary: "Analyze Xylos's atmospheric composition and search for signs of microbial life."
+    secondary:
+      - "Map Luna Prime's surface features."
+      - "Assess the feasibility of establishing a long-term research outpost."
+      - "Collect geological samples for detailed analysis."

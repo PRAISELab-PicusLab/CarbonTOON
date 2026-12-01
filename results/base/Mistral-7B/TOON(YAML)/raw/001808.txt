@@ -1,0 +1,23 @@
+creature:
+  name: "Luminara"
+  species: "Stellar Phoenix"
+  age: 150
+  habitat:
+    region: "Celestial Expanse"
+    climate: "Void-tempered"
+  abilities[2]:
+    - type: "Plasma Manipulation"
+      description: "Can generate and control intense plasma energy"
+      power_level: 8
+    - type: "Interdimensional Teleportation"
+      description: "Able to traverse between dimensions with ease"
+      power_level: 9
+  appearance:
+    color: "Iridescent gold"
+    size:
+      height_cm: 220
+      weight_kg: 180
+  behavior[3]:
+    - "Nests in cosmic nebulae"
+    - "Hunts solar flares for sustenance"
+    - "Performs celestial dances during solar eclipses"

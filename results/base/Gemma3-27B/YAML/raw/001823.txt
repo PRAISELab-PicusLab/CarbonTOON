@@ -1,0 +1,23 @@
+artifact:
+  name: "Golden Mask of Tutankhamun"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "New Kingdom, 18th Dynasty"
+  materials:
+    primary: "Gold"
+    secondary: "Lapis Lazuli, Glass, Obsidian"
+  dimensions:
+    height_cm: 54.0
+    width_cm: 39.3
+    depth_cm: 49.0
+  condition:
+    status: "Excellent"
+    notes: "Minor surface wear consistent with age."
+  exhibitions:
+    - title: "Treasures of Tutankhamun"
+      date_range:
+        start: "1972-11-17"
+        end: "1979-09-30"
+      location:
+        museum: "British Museum"
+        city: "London"

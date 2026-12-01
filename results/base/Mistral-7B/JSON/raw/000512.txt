@@ -1,0 +1,41 @@
+{
+  "puzzle": {
+    "title": "The Missing Heirloom",
+    "description": "A detective must determine who stole a valuable family heirloom from a locked room with no signs of forced entry.",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 45
+    },
+    "author": {
+      "name": "Alexandra Carter",
+      "contact": {
+        "email": "alexandra.carter@puzzlecraft.com",
+        "website": "https://www.puzzlecraft.com/author/alexandra-carter"
+      }
+    },
+    "hints": [
+      {
+        "text": "Consider the timing of the theft and who had access to the room.",
+        "relevance_score": 0.7
+      },
+      {
+        "text": "The thief left a subtle clue in the room's arrangement.",
+        "relevance_score": 0.9
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "List all individuals who had access to the room during the time of the theft.",
+        "expected_answer": "The butler, the maid, and the family lawyer."
+      },
+      {
+        "instruction": "Examine the room for any unusual disturbances or misplaced items.",
+        "expected_answer": "A small vase was moved from its original position near the window."
+      }
+    ],
+    "metadata": {
+      "tags": ["mystery", "deduction", "classic"],
+      "date_created": "2023-10-15T14:30:00Z"
+    }
+  }
+}

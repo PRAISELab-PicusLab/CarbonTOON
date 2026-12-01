@@ -1,0 +1,89 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>30</prep_time_minutes>
+    <tags>
+      <tag>pasta</tag>
+      <tag>vegetarian</tag>
+      <tag>easy</tag>
+    </tags>
+  </metadata>
+  <title>Spaghetti Aglio e Olio</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>
+      <email>giovanni.rossi@example.com</email>
+      <phone>+39 333 123 4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>300</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>4</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>100</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1/2</quantity>
+      <unit>tsp</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parsley</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Cook spaghetti according to package directions.</description>
+      <duration_minutes>12</duration_minutes>
+      <tools>Pot, strainer</tools>
+    </step>
+    <step>
+      <description>While pasta is cooking, heat olive oil in a large skillet over medium heat.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Skillet</tools>
+    </step>
+    <step>
+      <description>Add garlic and red pepper flakes to the skillet and cook until fragrant, about 1 minute.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>Skillet</tools>
+    </step>
+    <step>
+      <description>Drain spaghetti, reserving about 1/2 cup of pasta water.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Strainer</tools>
+    </step>
+    <step>
+      <description>Add spaghetti to the skillet with garlic and oil. Toss to coat.</description>
+      <duration_minutes>3</duration_minutes>
+      <tools>Skillet</tools>
+    </step>
+    <step>
+      <description>Add pasta water, a little at a time, until sauce reaches desired consistency.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Skillet</tools>
+    </step>
+    <step>
+      <description>Garnish with parsley and serve immediately.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>Serving Plate</tools>
+    </step>
+  </steps>
+</recipe>

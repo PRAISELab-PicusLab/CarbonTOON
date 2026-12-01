@@ -1,0 +1,25 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  civilization: "Aztec"
+  era: "Post-Classic"
+  materials:
+    primary: "Jade"
+    secondary: "Gold, Obsidian"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.2
+  features:
+    - description: "Intricate serpent motif carved into the jade surface."
+      type: "Engraving"
+    - description: "Small obsidian inlays forming the serpent's eyes."
+      type: "Inlay"
+  provenance:
+    previous_owners:
+      - name: "Private Collection - Moreau"
+        acquisition_year: 1923
+      - name: "The National Museum of Anthropology, Mexico City"
+        acquisition_year: 1978
+    discovery:
+      location: "Templo Mayor, Mexico City"
+      date: "1955-03-10"

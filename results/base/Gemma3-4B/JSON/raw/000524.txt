@@ -1,0 +1,55 @@
+{
+  "exhibit": {
+    "id": "E123",
+    "title": "Ancient Civilizations: Echoes of the Past",
+    "description": "A journey through the art and artifacts of ancient civilizations.",
+    "curator": {
+      "name": "Dr. Evelyn Reed",
+      "email": "evelyn.reed@museum.edu",
+      "contact": {
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "A456",
+        "name": "Terracotta Warrior Helmet",
+        "artist": "Unknown",
+        "year": -220,
+        "medium": "Terracotta",
+        "provenance": {
+          "previous_owners": [
+            "Royal Tomb of Qin Shi Huang",
+            "Private Collection, Beijing"
+          ],
+          "acquisition_date": "2023-10-26T10:00:00Z"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 30,
+          "width_cm": 20,
+          "depth_cm": 15
+        }
+      },
+      {
+        "id": "A789",
+        "name": "Fragment of a Painted Mural",
+        "artist": "Lysippos",
+        "year": -323,
+        "medium": "Pigment on Plaster",
+        "provenance": {
+          "previous_owners": [
+            "Temple of Athena, Athens"
+          ],
+          "acquisition_date": "2023-11-15T14:30:00Z"
+        },
+        "on_display": false,
+        "dimensions": {
+          "height_cm": 10,
+          "width_cm": 12,
+          "depth_cm": 2
+        }
+      }
+    ]
+  }
+}

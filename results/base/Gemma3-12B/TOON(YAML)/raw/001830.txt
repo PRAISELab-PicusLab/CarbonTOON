@@ -1,0 +1,25 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic Period
+  materials:
+    primary: Granodiorite
+    secondary: [Limestone, Quartz]
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  current_location:
+    museum: British Museum
+    room: Egyptian Sculpture Gallery
+    display_case: 4
+  inscriptions:
+    - language: Ancient Egyptian
+      text: "hieroglyphic text"
+      translation: "Decree issued at Memphis"
+  provenance:
+    history:
+      - owner: Jean-François Champollion
+        date_acquired: 1822-07-15
+        method_of_acquisition: excavation

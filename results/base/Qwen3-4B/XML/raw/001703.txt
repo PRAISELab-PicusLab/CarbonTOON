@@ -1,0 +1,55 @@
+<recipe>
+  <title>Spicy Tomato-Garlic Pasta</title>
+  <author>
+    <name>Maya Thompson</name>
+    <contact>
+      <email>mayathompson@cooking.net</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Tomatoes</name>
+      <quantity>4</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Onion</name>
+      <quantity>1</quantity>
+      <unit>large</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Chop tomatoes and garlic</instruction>
+      <minutes>5</minutes>
+      <tools>knife, cutting board</tools>
+    </step>
+    <step>
+      <instruction>Sauté garlic in olive oil</instruction>
+      <minutes>3</minutes>
+      <tools>pan, oil</tools>
+    </step>
+    <step>
+      <instruction>Boil pasta according to package instructions</instruction>
+      <minutes>10</minutes>
+      <tools>pot, water</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>250</calories>
+    <fat>10</fat>
+    <protein>12</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>quick</tag>
+    <tag>vegetarian</tag>
+  </tags>
+</recipe>

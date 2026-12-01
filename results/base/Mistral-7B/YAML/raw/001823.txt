@@ -1,0 +1,23 @@
+artifact:
+  name: "Ceremonial Scepter of King Thutmose"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "New Kingdom"
+  materials:
+    primary: "Gold"
+    secondary: "Lapis Lazuli"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 3.1
+  condition:
+    status: "Excellent"
+    notes: "Minor tarnishing on gold surface"
+  exhibitions:
+    - title: "Treasures of the Pharaohs"
+      date_range:
+        start: "2023-11-15"
+        end: "2024-03-20"
+      location:
+        museum: "Grand Egyptian Museum"
+        city: "Cairo"

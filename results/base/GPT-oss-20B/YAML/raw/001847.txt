@@ -1,0 +1,41 @@
+enchantedForest:
+  name: "Whispering Glade"
+  location:
+    region: "Eldermist Vale"
+    coordinates:
+      latitude: 45.6789
+      longitude: -123.4567
+  magicLevel: 8
+  creatures:
+    - species: "Moonlit Deer"
+      population: 120
+      abilities:
+        - "Phase-shift"
+        - "Healing Glow"
+      leader:
+        name: "Lunara the Gentle"
+        age: 312
+    - species: "Starlight Spider"
+      population: 45
+      abilities:
+        - "Web of Dreams"
+        - "Silk of Silence"
+      leader:
+        name: "Arachnis the Weaver"
+        age: 87
+  landmarks:
+    - title: "Crystal Falls"
+      history: "A waterfall formed from ancient crystal shards, said to be the tears of the sky goddess."
+      mysticalProperties:
+        - "Water that grants visions"
+        - "Echoes of forgotten songs"
+    - title: "Ancient Oak"
+      history: "A tree older than the forest, its roots intertwine with ley lines."
+      mysticalProperties:
+        - "Whispering leaves"
+        - "Time dilation"
+  seasonalEvents:
+    - eventName: "Bloom of the Moonflowers"
+      date: "2026-07-21"
+    - eventName: "Night of the Silver Fog"
+      date: "2026-11-05"

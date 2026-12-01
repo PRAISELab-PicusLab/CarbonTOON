@@ -1,0 +1,26 @@
+ecosystem:
+  name: "Valderan Rainforest"
+  location:
+    region: "South American Basin"
+    country: "Brazil"
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 26.5
+  flora:
+    - species: "Dendrobium valderanum"
+      population_estimate: 15000
+      conservation_status: "Vulnerable"
+  fauna:
+    - species: "Panthera valderana"
+      population_estimate: 250
+      diet: "carnivore"
+      notable_behaviors:
+        - "Nocturnal hunting"
+        - "Territorial marking"
+  research_projects:
+    - title: "Biodiversity Assessment of Valderan Rainforest"
+      lead_scientist: "Dr. Elena Silva"
+      start_year: 2018
+    - title: "Impact of Climate Change on Tropical Flora"
+      lead_scientist: "Dr. Marcus Rivera"
+      start_year: 2020

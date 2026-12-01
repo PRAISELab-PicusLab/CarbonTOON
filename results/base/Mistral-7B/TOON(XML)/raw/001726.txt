@@ -1,0 +1,73 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <contact>
+      <email>maria.rossi@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook the spaghetti in boiling salted water until al dente.</instruction>
+      <duration>PT15M</duration>
+      <tip>Reserve some pasta water before draining.</tip>
+    </step>
+    <step>
+      <instruction>Fry the pancetta in a pan until crispy.</instruction>
+      <duration>PT5M</duration>
+      <tip>Remove excess fat before adding to the pasta.</tip>
+    </step>
+    <step>
+      <instruction>Whisk eggs, grated Parmesan, and black pepper in a bowl.</instruction>
+      <duration>PT2M</duration>
+      <tip>Ensure the eggs are at room temperature.</tip>
+    </step>
+    <step>
+      <instruction>Combine the cooked spaghetti with the pancetta and egg mixture.</instruction>
+      <duration>PT3M</duration>
+      <tip>Add a little pasta water to adjust the consistency.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <fat>30</fat>
+    <protein>25</protein>
+    <carbohydrates>70</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <tags>
+      <tag>Pasta</tag>
+      <tag>Italian Cuisine</tag>
+      <tag>Quick Meal</tag>
+    </tags>
+  </metadata>
+</recipe>

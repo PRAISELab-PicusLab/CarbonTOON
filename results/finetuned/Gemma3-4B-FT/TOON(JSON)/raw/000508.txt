@@ -1,0 +1,24 @@
+species:
+  name: Shimmerwing Sylph
+  description: "A small, iridescent avian species known for bioluminescent wing patterns."
+  habitat:
+    type: Cloud Forest
+    climate: Temperate Maritime
+    continents[3]: Asia,North America,South America
+  lifespan: 15
+  max_recorded: 22
+  diet:
+    primary: "Nectar and Pollen"
+    secondary[3]: Fruit Pulp,Insect Larvae,Small Seeds
+  appearance:
+    size:
+      length_cm: 8
+      weight_kg: 0.05
+    coloration[3]: "Emerald Green,""Sapphire Blue,""Ruby Red"
+  behavior:
+    migration_patterns: "Migrates seasonally to warmer climates. Follows river systems."
+    social_structure: "Solitary"
+  discovery:
+    discovery_date: "2024-10-27T14:30:00Z"
+    discoverers[1]{name,affiliation,contribution}:
+      Dr. Anya Sharma,Nova Institute of Xenobiology,"Led the expedition and identified the species."

@@ -1,0 +1,20 @@
+exhibit:
+  title: Example Exhibit
+  curator:
+    name: Jane Doe
+    email: jane.doe@example.org
+  artworks[1]:
+    - artist: John Smith
+      title: Sunset Over Sea
+      year_created: 1998
+      medium: oil on canvas
+      dimensions:
+        height_cm: 120.5
+        width_cm: 80
+        depth_cm: 0
+      provenance:
+        previous_owners[2]: Collector A,Gallery B
+        acquisition_date: 2005-06-15
+      on_display: true
+      tags[3]: Impressionism,Landscape,19th Century
+  opening_date: 2025-09-01

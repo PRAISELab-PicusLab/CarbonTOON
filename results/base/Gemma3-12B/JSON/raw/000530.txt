@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Zephyra",
+    "species": "Glimmerwing Sprite",
+    "age": 112,
+    "attributes": {
+      "height": 85.5,
+      "color": "Iridescent Lavender",
+      "abilities": [
+        "Illusion Weaving",
+        "Minor Healing",
+        "Flight"
+      ]
+    },
+    "habitat": {
+      "location": "Whispering Glades of Eldoria",
+      "climate": "Temperate",
+      "resources": [
+        "Moonpetal Flowers",
+        "Glimmering Crystals",
+        "Sweetwater Springs"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Barnaby",
+        "species": "Forest Badger",
+        "bond_level": 8
+      },
+      {
+        "name": "Pip",
+        "species": "River Sprite",
+        "bond_level": 6
+      }
+    ]
+  }
+}

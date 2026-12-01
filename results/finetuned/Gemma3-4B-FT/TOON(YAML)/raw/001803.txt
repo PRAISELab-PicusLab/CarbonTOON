@@ -1,0 +1,43 @@
+museum:
+  name: National Heritage Museum
+  city: Harmonyville
+  country: USA
+  founded_year: 1923
+  location:
+    latitude: 34.0522
+    longitude: -118.2437
+  director:
+    full_name: Dr. Evelyn Hawthorne
+    tenure_years: 15
+gallery:
+  - title: Ancient Civilizations
+    floor: 2
+    artworks[3]:
+      - artist: Alexander Moreau
+        title: The Lost City
+        year_created: 1895
+        medium: Oil on Canvas
+        on_display: true
+      - artist: Isabella Rossi
+        title: Mosaic Tilework of Ephesus
+        year_created: 220
+        medium: Ceramic
+        on_display: true
+      - artist: Marcus Silva
+        title: Bronze Bust of Emperor Claudius
+        year_created: 439
+        medium: Bronze
+        on_display: true
+  - title: Modern European Art
+    floor: 3
+    artworks[2]:
+      - artist: Simone Dubois
+        title: Portrait of a Parisian Woman
+        year_created: 1935
+        medium: Oil on Canvas
+        on_display: false
+      - artist: Jean-Pierre Leclerc
+        title: Abstract Composition #7
+        year_created: 1952
+        medium: Acrylic on Wood
+        on_display: true

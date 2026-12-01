@@ -1,0 +1,38 @@
+{
+  "planet": {
+    "name": "Kepler-186f",
+    "discovery": {
+      "year": 2014,
+      "method": "transit"
+    },
+    "orbital_parameters": {
+      "semi_major_axis": 0.36,
+      "eccentricity": 0.12,
+      "inclination": 89.5
+    },
+    "atmosphere": {
+      "composition": {
+        "primary_gas": "nitrogen",
+        "trace_gases": ["oxygen", "argon", "carbon dioxide"]
+      },
+      "pressure": 1.2
+    },
+    "moons": [
+      {
+        "name": "Kepler-186f-I",
+        "diameter_km": 1200,
+        "orbit": {
+          "period_days": 4.5,
+          "distance_km": 300000
+        }
+      }
+    ],
+    "rings": [
+      {
+        "name": "Kepler-186f-R1",
+        "radius_inner_km": 50000,
+        "radius_outer_km": 100000
+      }
+    ]
+  }
+}

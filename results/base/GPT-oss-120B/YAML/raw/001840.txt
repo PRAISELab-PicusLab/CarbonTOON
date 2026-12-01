@@ -1,0 +1,37 @@
+museum:
+  name: "Arcane Arts Museum"
+  founded_year: 1998
+  location:
+    city: "Eldoria"
+    country: "Fantasia"
+  curators:
+    - name: "Dr. Lila Thorne"
+      specialty: "Renaissance Paintings"
+      years_of_experience: 12
+    - name: "Marco Silva"
+      specialty: "Modern Sculptures"
+      years_of_experience: 8
+  exhibits:
+    - title: "The Whispering Portrait"
+      artist: "Evelyn Hart"
+      year_created: 1875
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 85.5
+        width_cm: 60.2
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Lord Whitmore"
+          - "National Gallery of Eldoria"
+          - "Private Collector: Amelia Voss"
+    - title: "Celestial Spiral"
+      artist: "Jin Wu"
+      year_created: 2021
+      medium: "Mixed media installation"
+      dimensions:
+        height_cm: 200
+        width_cm: 150
+      on_display: false
+      provenance:
+        previous_owners: []

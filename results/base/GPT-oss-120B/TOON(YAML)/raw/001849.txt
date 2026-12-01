@@ -1,0 +1,29 @@
+game:
+  title: Epic Quest
+  release_year: 2021
+  genre: RPG
+  platforms[2]:
+    - name: PC
+      release_date: 2021-03-10
+      supported_languages[3]: English,Japanese,French
+    - name: Switch
+      release_date: 2021-09-20
+  developer:
+    name: Mythic Studios
+    founded: 2010
+    location:
+      city: Seattle
+      country: USA
+  reviews[2]:
+    - reviewer: GameSpot
+      score: 8.5
+      date: 2021-03-15
+      comment: A vast world with deep lore.
+    - reviewer: IGN
+      score: 9
+      date: 2021-03-18
+      comment: Stunning visuals and engaging gameplay.
+  expansions[1]:
+    - title: Dawn of Legends
+      release_year: 2022
+      features[3]: New storyline,Additional characters,Co-op multiplayer

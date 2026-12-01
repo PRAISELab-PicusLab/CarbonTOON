@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "name": "Sarcophagus of the Pharaoh",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "era": "New Kingdom (1550–1070 BCE)"
+    },
+    "materials": [
+      {
+        "type": "granite",
+        "provenance": "Egyptian quarries"
+      },
+      {
+        "type": "gold leaf",
+        "provenance": "Egyptian gold mines"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 250,
+      "width_cm": 120,
+      "depth_cm": 80
+    },
+    "inscriptions": [
+      {
+        "language": "Egyptian hieroglyphs",
+        "translation": "May the gods protect you",
+        "position": "front panel"
+      },
+      {
+        "language": "Greek",
+        "translation": "To the eternal memory",
+        "position": "back panel"
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Egyptian Antiquities Gallery"
+    },
+    "discovery": {
+      "date": "1922-11-01",
+      "discoverer": "Howard Carter"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+museum:
+  name: "Celestial Horizons Art Museum"
+  location:
+    city: "Luminara"
+    country: "Eldoria"
+  founding_year: 1998
+  director:
+    full_name: "Dr. Selene Arkwright"
+    tenure_years: 7
+  exhibits:
+    - title: "Starlight Sonata"
+      artist: "Aurelia Voss"
+      year_created: 2015
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 150.2
+        width_cm: 100.5
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Private Collection of Marcus Delaine"
+          - "Galerie Lumière"
+        acquisition_date: "2022-09-30"

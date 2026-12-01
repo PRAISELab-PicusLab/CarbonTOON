@@ -1,0 +1,40 @@
+{
+  "museum": {
+    "name": "Aurora Art & History Museum",
+    "location": {
+      "city": "Luminara",
+      "country": "Eldoria"
+    },
+    "established_year": 1894,
+    "director": {
+      "name": "Dr. Selene Marwick",
+      "tenure_years": 7
+    },
+    "departments": [
+      {
+        "name": "Fine Arts",
+        "head": "Prof. Armand Vale",
+        "collections": [
+          {
+            "title": "Starry Night Over the Seine",
+            "year_acquired": 1923,
+            "artist": "Claude Monet",
+            "medium": "Oil on canvas",
+            "on_display": true
+          },
+          {
+            "title": "The Whispering Forest",
+            "year_acquired": 2001,
+            "artist": "Lena K. Ortiz",
+            "medium": "Mixed media",
+            "on_display": false
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "9:00 AM – 6:00 PM",
+      "weekends": "10:00 AM – 5:00 PM"
+    }
+  }
+}

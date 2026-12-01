@@ -1,0 +1,40 @@
+{
+  "ecosystem": {
+    "name": "Verdant Expanse",
+    "location": {
+      "planet": "Zyra",
+      "region": "Northern Glacial Plains"
+    },
+    "climate": {
+      "average_temperature_celsius": 12,
+      "rainfall_mm_per_year": 800
+    },
+    "flora": [
+      {
+        "species": "Zyra Fern",
+        "population_estimate": 500000,
+        "conservation_status": "least concern"
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Glacial Lynx",
+        "average_weight_kg": 35,
+        "diet_type": "carnivore",
+        "conservation_status": "endangered"
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Elena Voss",
+        "specialization": "Botany",
+        "years_active": 12
+      },
+      {
+        "name": "Dr. Marcus Li",
+        "specialization": "Zoology",
+        "years_active": 9
+      }
+    ]
+  }
+}

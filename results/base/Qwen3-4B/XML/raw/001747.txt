@@ -1,0 +1,46 @@
+<exoplanet>
+  <name>TOI-1234b</name>
+  <type>terrestrial</type>
+  <discovery>
+    <date>2023-04-15</date>
+    <method>transit</method>
+    <telescope>James Webb Space Telescope</telescope>
+  </discovery>
+  <orbit>
+    <period>345.2</period>
+    <eccentricity>0.12</eccentricity>
+    <semi_major_axis>0.87</semi_major_axis>
+  </orbit>
+  <atmosphere>
+    <composition>CO2, N2, O2</composition>
+    <pressure>5.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Phobos</name>
+      <diameter>21</diameter>
+      <discovery>
+        <year>1989</year>
+      </discovery>
+      <composition>iron-nickel</composition>
+    </moon>
+    <moon>
+      <name>Deimos</name>
+      <diameter>12</diameter>
+      <discovery>
+        <year>1979</year>
+      </discovery>
+      <composition>water-ice</composition>
+    </moon>
+  </moons>
+  <rings>
+    <present>true</present>
+    <count>12</count>
+    <details>
+      <ring>
+        <material>ice</material>
+        <width>150000</width>
+      </ring>
+    </details>
+  </rings>
+</exoplanet>

@@ -1,0 +1,40 @@
+<recipe>
+  <name>Spicy Venetian Stuffed Shells</name>
+  <author>Marina Bellini</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT20M</prepTime>
+  <cookTime>PT45M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Shells</name>
+      <quantity>12</quantity>
+      <unit>count</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil shells according to package instructions</description>
+      <duration>PT15M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Season spaghetti with salt, pepper, and olive oil</description>
+      <duration>PT10M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>320</calories>
+    <fat>12</fat>
+    <protein>15</protein>
+    <carbohydrates>55</carbohydrates>
+  </nutrition>
+</recipe>

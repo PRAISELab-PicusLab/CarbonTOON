@@ -1,0 +1,50 @@
+museum:
+  name: "The Metropolitan Museum of Art"
+  location:
+    city: "New York City"
+    country: "USA"
+  founded_year: 1870
+  director:
+    name: "Max Hollein"
+    tenure_years: 7
+  exhibits:
+    - title: "Washington Crossing the Delaware"
+      artist: "Emanuel Leutze"
+      year: 1851
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 124.0
+        width_cm: 208.0
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "The Leutze Family"
+          - "The National Gallery of Art"
+        acquisition_date: "1950-01-01"
+    - title: "Self-Portrait with Straw Hat"
+      artist: "Vincent van Gogh"
+      year: 1887
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 46.0
+        width_cm: 38.0
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Theo van Gogh"
+          - "Johanna van Gogh-Bonger"
+        acquisition_date: "1963-05-15"
+    - title: "The Starry Night"
+      artist: "Vincent van Gogh"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Vincent van Gogh"
+          - "Theo van Gogh"
+          - "Johanna van Gogh-Bonger"
+        acquisition_date: "1941-05-22"

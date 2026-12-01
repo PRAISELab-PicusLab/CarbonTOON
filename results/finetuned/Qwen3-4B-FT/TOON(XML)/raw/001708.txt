@@ -1,0 +1,23 @@
+creature:
+  name: Zorblax
+  species: Starborn Serpentoid
+  age: 372
+  origin:
+    planet: Xyren-7
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      level: 8
+      description: "Fires a plasma beam from its tail."
+    - type: Gravitic Pull
+      level: 6
+      description: "Manipulates local gravity fields."
+  companions[2]{name,species,bondStrength}:
+    - Zirra,Pulsar Midge,0.95
+    - Krrak,Chronovore,0.75
+  physiology:
+    height: 2.5
+    weight: 1500
+    coloration:
+      primary: Deep Indigo
+      secondary: Glowing Blue

@@ -1,0 +1,23 @@
+creature:
+  name: Xylar'thos the Radiant
+  species: Kryllian Luminary
+  origin:
+    planet: Kryll
+    galaxy: Andromeda-Theta
+  abilities[2]:
+    - type: Bio-luminescence Manipulation
+      strength: 8
+    - type: Temporal Distortion Field
+      strength: 5
+  companions[2]:
+    - name: Zylara
+      species: Cygnus Weaver
+      bond_level: 9
+    - name: K'tharr
+      species: Andromedan Sentinel
+      bond_level: 7
+  artifacts[2]:
+    - name: The Chronosphere Shard
+      power_level: 12
+    - name: The Echo Prism
+      power_level: 7

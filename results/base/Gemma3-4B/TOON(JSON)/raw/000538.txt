@@ -1,0 +1,29 @@
+creature {
+  name: "Gloomfang"
+  species: "Shadow Stalker"
+  age: 157
+  traits {
+    color: "Obsidian"
+    size: "Large"
+    abilities[1]{
+      name: "Shadow Blend"
+      power_level: 8
+    }
+    abilities[2]{
+      name: "Venomous Bite"
+      power_level: 9
+    }
+  }
+  habitat {
+    region: "Murkwood Forest"
+    climate: "Temperate"
+    features[1]{
+      type: "Ancient Ruins"
+      description: "Overgrown with moss and vines, these ruins are said to be the remnants of a forgotten civilization."
+    }
+    features[2]{
+      type: "Swamp"
+      description: "A murky swamp filled with poisonous flora and lurking predators."
+    }
+  }
+}

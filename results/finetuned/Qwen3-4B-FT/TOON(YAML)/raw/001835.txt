@@ -1,0 +1,24 @@
+exhibit:
+  title: "Modern Visionaries: A Curated Collection"
+  curator:
+    name: Dr. Eleanor Hartman
+    contact_email: curator@artexhibit.org
+  artworks[1]:
+    - artist: Pablo Picasso
+      title: "Les Demoiselles d'Avignon"
+      year_created: 1907
+      medium: Oil paint on canvas
+      dimensions:
+        height_cm: 320
+        width_cm: 280
+      provenance:
+        previous_owners[2]: Henry Moth, The Louvre
+        acquisition_date: "2005-11-15T00:00:00Z"
+      awards[2]:
+        - name: "Pulitzer Prize for Arts"
+          year: 2010
+        - name: "National Arts Awards"
+          year: 2015
+  schedule:
+    opening_date: "2025-03-15T10:00:00Z"
+    closing_date: "2025-06-30T17:00:00Z"

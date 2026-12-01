@@ -1,0 +1,24 @@
+planet:
+  name: "Tyrion-7"
+  type: "gas giant"
+  discovery:
+    year: 2023
+    method: "telescope"
+    observer: "Aurora Team"
+  moons[2]:
+    moon[0]:
+      name: "Lunea"
+      diameter: 1200.5
+      orbit_period: 14.3
+    moon[1]:
+      name: "Zyphor"
+      diameter: 850.2
+      orbit_period: 22.7
+  atmosphere:
+    composition: "nitrogen, oxygen, argon"
+    pressure: 65000
+    temperature: -120
+  rings[1]:
+    ring[0]:
+      width: 150000
+      composition: "ice and rock"

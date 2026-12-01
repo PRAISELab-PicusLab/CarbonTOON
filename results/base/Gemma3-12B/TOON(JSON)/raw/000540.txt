@@ -1,0 +1,40 @@
+museum:
+  name: The Grand Historical Archive
+  location:
+    city: Alexandria
+    country: Egypt
+  established_year: 1882
+  director:
+    full_name: Dr. Evelyn Reed
+    tenure_years: 7
+  collections[3]:
+    title: Ancient Egyptian Artifacts
+    category: Archaeology
+    items_count: 12500
+    curator: Omar Hassan
+    highlighted_items[1]:
+      name: Rosetta Stone Replica
+      origin: Egypt
+      year: 196 BC
+      description: A detailed replica of the famed Rosetta Stone.
+    title: Roman Pottery
+    category: Ceramics
+    items_count: 870
+    curator: Isabella Rossi
+    highlighted_items[1]:
+      name: Amphora with Floral Design
+      origin: Rome
+      year: 1st Century AD
+      description: A well-preserved amphora showcasing intricate floral patterns.
+    title: Medieval Manuscripts
+    category: Literature
+    items_count: 540
+    curator: Jean-Luc Dubois
+    highlighted_items[1]:
+      name: Book of Hours
+      origin: France
+      year: 14th Century
+      description: A beautifully illuminated Book of Hours.
+  visitor_statistics:
+    annual_visitors: 785000
+    last_updated: "2024-01-26"

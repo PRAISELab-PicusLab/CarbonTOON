@@ -1,0 +1,27 @@
+creature:
+  species: Glimmerwyrm
+  habitat:
+    region: Auric Tundra
+    climate: temperate
+  appearance:
+    color: iridescent blue and gold
+    size: 2.5 meters
+  abilities:
+    primary: bioluminescent trail
+    secondary: adaptive camouflage
+  diet:
+    type: omnivore
+    frequency: bi-daily
+  behavior:
+    social_structure: solitary
+    active_hours: nocturnal
+  offspring:
+    count: 2
+    - name: Lumina
+      age: 3
+      traits:
+        - inheriting bioluminescence
+        - shiny scales
+  discovery:
+    year: 2026
+    discoverer: Auroravore Expedition Team

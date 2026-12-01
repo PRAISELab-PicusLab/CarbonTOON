@@ -1,0 +1,51 @@
+museum:
+  name: The Grand Museum of Historical Wonders
+  location:
+    city: New Alexandria
+    country: Avalon
+  founded_year: 1888
+curators[2]:
+  - curator_name: Elara Vance
+    expertise: Ancient Civilizations
+    experience_years: 15
+  - curator_name: Silas Blackwood
+    expertise: Renaissance Art
+    experience_years: 22
+exhibits[3]:
+  - title: The Pharaoh's Treasures
+    artist: Unknown
+    year_created: 1472
+    medium: Gold, lapis lazuli, ivory
+    dimensions:
+      height_cm: 150
+      width_cm: 100
+    provenance:
+      - Museum of Alexandria (1000)
+      - Royal Collection of Avalon (1300)
+      - The Grand Museum of Historical Wonders (1888)
+    on_display: true
+    previous_owners[2]: "King Alaric I","Queen Lyra"
+  - title: The Renaissance Masterpieces
+    artist: Leonardo da Vinci
+    year_created: 1504
+    medium: Oil on canvas
+    dimensions:
+      height_cm: 200
+      width_cm: 150
+    provenance:
+      - Royal Collection of Avalon (1300)
+      - The Grand Museum of Historical Wonders (1888)
+    on_display: false
+    previous_owners[2]: "Duke Ferdinand","Baron Von Hess"
+  - title: Lost Civilizations
+    artist: An Anonymous Craftsman
+    year_created: 2345
+    medium: Composite Polymers
+    dimensions:
+      height_cm: 50
+      width_cm: 75
+    provenance:
+      - Research Consortium of Avalon (1987)
+      - The Grand Museum of Historical Wonders (1888)
+    on_display: true
+    previous_owners[4]: "Professor Eldridge","Dr. Ramirez","Ms. Chen","The Avalon Historical Society"

@@ -1,0 +1,29 @@
+creature:
+  name: "Zephyr"
+  species: "Sylvani"
+  age: 127
+  habitat:
+    type: "forest"
+    location: "Whispering Woods"
+    features:
+      - "Ancient trees"
+      - "Luminous flora"
+      - "Hidden streams"
+  abilities:
+    - name: "Photosynthesis"
+      description: "Converts sunlight into energy, sustaining the creature."
+      power_level: 8
+    - name: "Camouflage"
+      description: "Blends seamlessly with the surrounding foliage."
+      power_level: 6
+  diet:
+    primary_food: "Sunlight"
+    secondary_foods:
+      - "Forest berries"
+      - "Nectar"
+    feeding_times:
+      - "06:00"
+      - "18:00"
+  social_behavior:
+    group_size: 15
+    hierarchy: "egalitarian"

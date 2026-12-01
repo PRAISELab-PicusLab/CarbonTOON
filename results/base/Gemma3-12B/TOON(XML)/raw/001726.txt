@@ -1,0 +1,35 @@
+recipe[1]{title,author,ingredients,steps,nutrition,metadata}:
+  title: "Spicy Shrimp Scampi"
+  author:
+    name: "Giuseppe Rossi"
+    contact:
+      email: "giuseppe.rossi@example.com"
+  ingredients[4]{name,quantity,unit}:
+    shrimp: 1
+    lb: 0.5
+    garlic: 4
+    cloves: 0.25
+    butter: 1/2
+    stick: 0.5
+    white_wine: 1/4
+    cup: 0.25
+    red_pepper_flakes: 1
+    tsp: 0.05
+  steps[3]{instruction,duration,tip}:
+    "Sauté garlic in butter until fragrant."
+    PT2M: ""
+    "Add shrimp and cook until pink."
+    PT3M: "Don't overcook the shrimp!"
+    "Deglaze with white wine and add red pepper flakes."
+    PT1M: ""
+  nutrition:
+    calories: 450
+    fat: 25
+    protein: 35
+    carbohydrates: 10
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    tags[2]:
+      spicy
+      seafood

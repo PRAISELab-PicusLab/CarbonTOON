@@ -1,0 +1,62 @@
+<recipe>
+  <title>Spicy Mango Salsa</title>
+  <author>
+    <name>Aisha Khan</name>
+    <contact>
+      <email>aisha.khan@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Dice the mango, red onion, and jalapeño into small, even pieces.</description>
+      <duration>PT15M</duration>
+    </step>
+    <step>
+      <description>Chop the cilantro finely.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <description>Combine all ingredients in a bowl and mix well.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <description>Let the salsa sit for at least 10 minutes to allow the flavors to meld.</description>
+      <duration>PT10M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>150</calories>
+    <fat>0.5</fat>
+    <protein>1</protein>
+    <carbohydrates>30</carbohydrates>
+    <fiber>5</fiber>
+  </nutrition>
+</recipe>

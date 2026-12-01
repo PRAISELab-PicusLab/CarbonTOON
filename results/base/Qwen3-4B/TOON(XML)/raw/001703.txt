@@ -1,0 +1,29 @@
+recipe:
+  title: "Spicy Tofu Buddha Bowl"
+  author:
+    name: "Liam Chen"
+    contact:
+      email: "liam.chen@example.com"
+      phone: "+1-555-123-4567"
+  ingredients[3]{name,quantity,unit}:
+    "Cauliflower",2,1.5
+    "Tofu",1,150g
+    "Ginger",0.1,gram
+  steps[3]{instruction,duration,tools}:
+    - instruction: "Roast cauliflower at 400°F for 20 minutes"
+      duration: 20
+      tools: "Oven, tongs"
+    - instruction: "Sauté tofu in a non-stick pan for 5 minutes"
+      duration: 5
+      tools: "Non-stick pan, whisk"
+    - instruction: "Whisk ginger in a small bowl for 1 minute"
+      duration: 1
+      tools: "Whisk, bowl"
+  nutrition:
+    calories: 250
+    fat: 10
+    protein: 15
+    carbohydrates: 10
+  tags[2]:
+    "Vegetarian"
+    "Quick"

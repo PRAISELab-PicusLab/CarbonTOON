@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Ceremonial Bronze Dagger",
+    "origin": {
+      "culture": "Minoan",
+      "period": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "bronze",
+        "quantity_grams": 150.7
+      },
+      {
+        "type": "gold",
+        "quantity_grams": 12.3
+      }
+    ],
+    "dimensions": {
+      "height_cm": 22.5,
+      "width_cm": 5.1,
+      "depth_cm": 1.8
+    },
+    "features": [
+      {
+        "description": "Elaborate engravings depicting marine life.",
+        "estimated_age_years": 3500
+      },
+      {
+        "description": "Handle inlaid with gold leaf and lapis lazuli.",
+        "estimated_age_years": 3500
+      }
+    ],
+    "current_location": {
+      "museum": "Heraklion Archaeological Museum",
+      "room": "Room 12 - Minoan Weaponry",
+      "display_case": "DC-42"
+    }
+  }
+}

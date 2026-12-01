@@ -1,0 +1,74 @@
+galaxy:
+  name: Andromeda
+  discoveryYear: 1923
+  type: spiral
+  stars[3]:
+    - name: Solara
+      spectralClass: G2V
+      ageMillionYears: 4600
+      massSolar: 1.0
+      planets[2]:
+        - name: Aerilon
+          hasLife: true
+          orbitalPeriod: 1.0
+          massEarths: 1.0
+          atmosphere:
+            composition: nitrogen,oxygen,argon
+            pressureAtm: 1.0
+          moons[1]:
+            - name: Luna-A
+              diameterKm: 3475
+              discoveryDate: 1969-07-20
+            - name: Luna-B
+              diameterKm: 2700
+              discoveryDate: 1972-04-06
+        - name: Xylos
+          hasLife: false
+          orbitalPeriod: 0.62
+          massEarths: 0.85
+          atmosphere:
+            composition: carbon_dioxide,nitrogen
+            pressureAtm: 0.7
+          moons[0]:
+        - name: Veridia
+          hasLife: true
+          orbitalPeriod: 3.2
+          massEarths: 1.5
+          atmosphere:
+            composition: hydrogen,helium
+            pressureAtm: 2.5
+          moons[0]:
+    - name: Kryll
+      spectralClass: K5V
+      ageMillionYears: 6000
+      massSolar: 0.7
+      planets[1]:
+        - name: Elysia
+          hasLife: true
+          orbitalPeriod: 2.1
+          massEarths: 1.2
+          atmosphere:
+            composition: oxygen,nitrogen,methane
+            pressureAtm: 1.2
+          moons[0]:
+        - name: Ignis
+          hasLife: false
+          orbitalPeriod: 0.8
+          massEarths: 0.9
+          atmosphere:
+            composition: sulfur_dioxide,carbon_dioxide
+            pressureAtm: 1.5
+          moons[0]:
+    - name: Zargoth
+      spectralClass: M1V
+      ageMillionYears: 8000
+      massSolar: 0.4
+      planets[0]:
+        - name: Nocturne
+          hasLife: false
+          orbitalPeriod: 0.45
+          massEarths: 0.6
+          atmosphere:
+            composition: helium,hydrogen
+            pressureAtm: 0.5
+          moons[0]:

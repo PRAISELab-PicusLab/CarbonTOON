@@ -1,0 +1,22 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  author:
+    name: "Maria Rossi"
+    contact: "maria.rossi@example.com"
+  metadata:
+    cuisine: "Italian"
+    difficulty: "Medium"
+    lastUpdated: "2023-10-15T14:30:00Z"
+  ingredients[3]{name,quantity,unit}:
+    Eggs,2,units
+    Guanciale,100,grams
+    Pecorino Romano,50,grams
+  steps[3]{description,duration,tools}:
+    "Boil the spaghetti in salted water until al dente.",10,"pot,colander"
+    "In a pan, fry the guanciale until crispy.",8,"pan,spatula"
+    "Mix the eggs, grated Pecorino, and black pepper. Toss with the cooked spaghetti and guanciale.",5,"bowl,whisk"
+  nutrition:
+    calories: 650
+    fat: 45
+    protein: 30
+    carbohydrates: 40

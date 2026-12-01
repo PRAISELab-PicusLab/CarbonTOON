@@ -1,0 +1,20 @@
+artifact:
+  name: UnknownArtifact
+  origin:
+    civilization: UnknownCivilization
+    estimated_age: 0
+  materials:
+    primary: stone
+    secondary: null
+    composition_percentage: 100
+  dimensions:
+    height_cm: 0
+    width_cm: 0
+    depth_cm: 0
+  features[2]:
+    - type: engraving
+      description: "Decorative pattern on surface"
+      preservation_state: intact
+    - type: damage
+      description: "Crack on the base"
+      preservation_state: worn

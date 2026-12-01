@@ -1,0 +1,20 @@
+artifact:
+  name: SampleArtifactsArtifact-123
+  origin:
+    period: Neolithic
+    region: Anatolia
+  materials[2]{type,provenance}:
+    Terracotta,Volcanic
+    Bronze,MineSiteA
+  dimensions:
+    height_cm: 15.5
+    width_cm: 10.2
+    depth_cm: 3
+  features[2]{description,condition}:
+    "Smooth surface with incised symbols",well-preserved
+    "Cracked base with visible wear",partial
+  discovery:
+    location:
+      latitude: 38.7749
+      longitude: 33.7749
+    date_found: "2024-01-25T10:30:00Z"

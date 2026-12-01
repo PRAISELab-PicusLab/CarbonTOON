@@ -1,0 +1,68 @@
+{
+  "museum": "The Grand Art Gallery",
+  "location": {
+    "city": "Paris",
+    "country": "France"
+  },
+  "established_year": 1872,
+  "director": {
+    "name": "Isabelle Dubois",
+    "tenure_years": 8
+  },
+  "exhibits": [
+    {
+      "title": "Impression, soleil levant",
+      "artist": "Claude Monet",
+      "year_created": 1872,
+      "medium": "Oil on canvas",
+      "dimensions": {
+        "height_cm": 48.0,
+        "width_cm": 63.0
+      },
+      "on_display": true,
+      "provenance": {
+        "previous_owners": [
+          "Gustave Caillebotte",
+          "Étienne Moreau-Nelaton"
+        ],
+        "acquisition_date": "1985-03-15"
+      }
+    },
+    {
+      "title": "Starry Night",
+      "artist": "Vincent van Gogh",
+      "year_created": 1889,
+      "medium": "Oil on canvas",
+      "dimensions": {
+        "height_cm": 73.7,
+        "width_cm": 92.1
+      },
+      "on_display": true,
+      "provenance": {
+        "previous_owners": [
+          "Theo van Gogh",
+          "Johanna van Gogh-Bonger"
+        ],
+        "acquisition_date": "1941-05-22"
+      }
+    },
+    {
+      "title": "Guernica",
+      "artist": "Pablo Picasso",
+      "year_created": 1937,
+      "medium": "Oil on canvas",
+      "dimensions": {
+        "height_cm": 349.3,
+        "width_cm": 776.6
+      },
+      "on_display": false,
+      "provenance": {
+        "previous_owners": [
+          "The Spanish Republic",
+          "Museum of Modern Art, New York"
+        ],
+        "acquisition_date": "1981-11-01"
+      }
+    }
+  ]
+}

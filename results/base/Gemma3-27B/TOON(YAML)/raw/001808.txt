@@ -1,0 +1,23 @@
+creature:
+  name: Sylvani
+  species: Lumiflora
+  age: 217
+  habitat:
+    region: Whisperwood Forest
+    climate: Temperate, humid
+  abilities[2]:
+    - type: Bioluminescence
+      description: Emits a soft, pulsating glow from its petals, used for communication and attracting prey.
+      power_level: 7
+    - type: Root Manipulation
+      description: Can control the growth and movement of roots and vines within a 10-meter radius.
+      power_level: 5
+  appearance:
+    color: Emerald Green
+    size:
+      height_cm: 150
+      weight_kg: 85
+  behavior[3]:
+    - Nocturnal foraging
+    - Symbiotic relationship with glow-bugs
+    - Territorial defense through root entanglement

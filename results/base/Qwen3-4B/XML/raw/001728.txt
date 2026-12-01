@@ -1,0 +1,52 @@
+<recipe>
+  <title>Spicy Italian Lasagna</title>
+  <author>
+    <name>Francesca Moretti</name>
+    <role>Master Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>lasagna sheets</name>
+      <quantity>12</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>ground beef</name>
+      <quantity>1.5</quantity>
+      <unit>kilograms</unit>
+    </ingredient>
+    <ingredient>
+      <name>marinara sauce</name>
+      <quantity>4</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 180°C (350°F) and spread lasagna sheets in a 24-inch sheet pan.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>oven, sheet pan</tools>
+    </step>
+    <step>
+      <instruction>Layer 1/2 of the lasagna sheets with 1/2 of the ground beef, 1/2 of the sauce, and 1/2 of the cheese.</instruction>
+      <duration_minutes>15</duration_minutes>
+      <tools>spatula, cheese grater</tools>
+    </step>
+    <step>
+      <instruction>Repeat the layering process for the remaining ingredients, then top with a final layer of lasagna sheets.</instruction>
+      <duration_minutes>20</duration_minutes>
+      <tools>oven, tongs</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <protein_grams>20</protein_grams>
+    <fat_grams>10</fat_grams>
+    <carbohydrates_grams>45</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Intermediate</difficulty>
+    <published_date>2026-01-10</published_date>
+  </metadata>
+</recipe>

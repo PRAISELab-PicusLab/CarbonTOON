@@ -1,0 +1,51 @@
+<creature>
+  <name>Xylar'thos Prime</name>
+  <species>Silvanus</species>
+  <origin>
+    <planet>Aethel</planet>
+    <galaxy>Andromeda-7</galaxy>
+  </origin>
+  <abilities>
+    <item>
+      <type>Telekinesis</type>
+      <description>Ability to manipulate objects with the mind.</description>
+      <level>8</level>
+    </item>
+    <item>
+      <type>Camouflage</type>
+      <description>Ability to blend seamlessly with surroundings.</description>
+      <level>6</level>
+    </item>
+    <item>
+      <type>Energy Projection</type>
+      <description>Capable of projecting focused beams of energy.</description>
+      <level>9</level>
+    </item>
+  </abilities>
+  <physical_traits>
+    <height>210</height>
+    <weight>150</weight>
+    <eye_color>Emerald Green</eye_color>
+    <limbs>
+      <count>6</count>
+      <type>Multi-Jointed</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <event>
+      <title>Emergence</title>
+      <year>1245</year>
+      <impact>First recorded emergence of Silvanus species on Aethel.</impact>
+    </event>
+    <event>
+      <title>Great Migration</title>
+      <year>1488</year>
+      <impact>Massive migration of Silvanus to Andromeda-7.</impact>
+    </event>
+    <event>
+      <title>Technological Awakening</title>
+      <year>1792</year>
+      <impact>Development of rudimentary telekinetic technology.</impact>
+    </event>
+  </history>
+</creature>

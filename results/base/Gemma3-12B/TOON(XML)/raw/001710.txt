@@ -1,0 +1,33 @@
+planet:
+  name: Xylos
+  mass: 2.5
+  orbital_period: 420.7
+  distance_from_star: 1.8
+  atmosphere:
+    composition: Nitrogen, Oxygen, Argon
+    pressure: 1.2
+    layers[2]:
+      - name: Troposphere
+        altitude_range: '0-12'
+        temperature: 25
+      - name: Stratosphere
+        altitude_range: '12-50'
+        temperature: -15
+  moons[3]:
+    - name: Luna-1
+      diameter: 1500
+      discovered_by: Dr. Aris Thorne
+      discovery_date: "2077-03-15"
+    - name: Selene-B
+      diameter: 800
+      discovered_by: JAXA Team 7
+      discovery_date: "2082-11-02"
+    - name: Nyx Prime
+      diameter: 3000
+      discovered_by: ESA Pathfinder Mission
+      discovery_date: "2090-06-28"
+  rings[2]:
+    - composition: Ice particles, dust
+      radius: 50000
+    - composition: Metallic debris
+      radius: 65000

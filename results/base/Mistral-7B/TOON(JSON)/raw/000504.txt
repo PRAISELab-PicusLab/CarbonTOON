@@ -1,0 +1,35 @@
+<s> creature:
+  species: "Luminara Sylph"
+  habitat:
+    region: "Cloud Forests of the Andes"
+    climate: "temperate"
+    features[2]:
+      - "Mist-covered canopies"
+      - "Bioluminescent flora"
+  appearance:
+    size: 1.8
+    color:
+      primary: "iridescent silver"
+      secondary: "violet"
+  abilities[3]:
+    - name: "Aerial Glide"
+      power_level: 7
+      cooldown_seconds: 30
+    - name: "Sonic Pulse"
+      power_level: 5
+      cooldown_seconds: 60
+    - name: "Light Manipulation"
+      power_level: 8
+      cooldown_seconds: 120
+  behavior:
+    diet:
+      type: "herbivore"
+      favorite_foods[2]:
+        - "Glowcap mushrooms"
+        - "Nectar from moonflowers"
+    social:
+      is_social: true
+      group_size: 5
+  discovery:
+    discovery_date: "2023-11-15"
+    discoverer: "Dr. Elara Voss and her team"

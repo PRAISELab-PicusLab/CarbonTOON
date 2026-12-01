@@ -1,0 +1,19 @@
+<s> expedition:
+  mission_name: "Deep Horizon"
+  launch_date: "2024-11-15"
+  duration_days: 90
+  crew[2]:
+    - name: "Dr. Elena Vasquez"
+      role: "Marine Biologist"
+      age: 38
+      skills[3]: "Deep-sea ecology","Submersible piloting","Data analysis"
+    - name: "Captain Marcus Reynolds"
+      role: "Expedition Leader"
+      age: 45
+      skills[2]: "Navigation","Emergency protocols"
+  cargo:
+    manifest_id: "DH-2024-001"
+    items[1]:
+      - item_name: "Hydrothermal vent sampler"
+        quantity: 3
+        weight_kg: 45.2

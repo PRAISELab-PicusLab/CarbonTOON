@@ -1,0 +1,62 @@
+<recipe>
+  <title>Spicy Thai Coconut Curry</title>
+  <author>
+    <name>Aisha Patel</name>
+    <contact>
+      <email>aisha.patel@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Curry Paste</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mixed Vegetables</name>
+      <quantity>300</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Basil</name>
+      <quantity>10</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Heat the coconut milk in a pot over medium heat until it begins to simmer.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add the red curry paste and stir for 2 minutes, then add the mixed vegetables and cook until tender.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>Garnish with fresh basil leaves and serve hot over steamed rice.</instruction>
+      <duration_minutes>3</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Vegan</tag>
+      <tag>Gluten-Free</tag>
+      <tag>Spicy</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>12.5</fat_grams>
+    <protein_grams>8.0</protein_grams>
+    <carbs_grams>45.0</carbs_grams>
+  </nutrition>
+</recipe>

@@ -1,0 +1,44 @@
+<creature>
+  <name>Xel'ara Prime</name>
+  <species>Celestian Arthropod</species>
+  <origin>
+    <planet>Vorthex-9</planet>
+    <galaxy>Andromeda Spiral</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>agility</type>
+      <description>Can maneuver through asteroid fields at high speed.</description>
+      <rarity>rare</rarity>
+    </trait>
+    <trait>
+      <type>camouflage</type>
+      <description>Skin refracts starlight, rendering it nearly invisible.</description>
+      <rarity>uncommon</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Quantum Pulse</name>
+      <level>5</level>
+      <cooldown>12.5</cooldown>
+    </ability>
+    <ability>
+      <name>Graviton Surge</name>
+      <level>3</level>
+      <cooldown>30.0</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>215.7</height>
+    <color>iridescent violet</color>
+    <appendages>
+      <count>8</count>
+      <type>tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2147-04-22T14:30:00Z</date>
+    <discovered_by>Dr. Lira Kestrel of the Galactic Survey Corps</discovered_by>
+  </discovery>
+</creature>

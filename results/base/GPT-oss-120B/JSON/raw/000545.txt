@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disk",
+    "origin": {
+      "civilization": "Minoan",
+      "epoch": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "provenance": "Cyprus mines"
+      },
+      {
+        "type": "Lapis Lazuli",
+        "provenance": "Afghanistan Badakhshan"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 12.5,
+      "depth_cm": 2.0
+    },
+    "features": [
+      {
+        "description": "Radiating sun rays engraved on the surface",
+        "estimated_age_years": 3400
+      },
+      {
+        "description": "Central perforation for mounting on a pole",
+        "estimated_age_years": 3400
+      }
+    ],
+    "inscriptions": {
+      "language": "Linear A",
+      "text": "𐘀𐘁𐘂𐘃",
+      "translation": "Unknown ceremonial phrase"
+    }
+  }
+}

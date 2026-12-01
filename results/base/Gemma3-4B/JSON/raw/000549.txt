@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Viking Brooch",
+    "origin": {
+      "culture": "Viking",
+      "period": "Viking Age"
+    },
+    "materials": [
+      {
+        "type": "bronze",
+        "quantity_grams": 187
+      },
+      {
+        "type": "silver",
+        "quantity_grams": 35
+      }
+    ],
+    "dimensions": {
+      "height_cm": 7.2,
+      "width_cm": 4.8,
+      "depth_cm": 1.5
+    },
+    "features": [
+      {
+        "description": "Intricate animal-head design",
+        "estimated_age_years": 900
+      },
+      {
+        "description": "Evidence of wear consistent with frequent use",
+        "estimated_age_years": 920
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of Denmark",
+      "room": "Viking Age",
+      "display_case": "VC-2023-04"
+    }
+  }
+}

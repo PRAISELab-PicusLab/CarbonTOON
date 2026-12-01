@@ -1,0 +1,43 @@
+{
+  "museum": {
+    "name": "Venice Art Institute",
+    "location": {
+      "address": "123 Main Street",
+      "city": "Venice",
+      "country": "Italy"
+    },
+    "established_year": 1947,
+    "director": {
+      "name": "Lina Conti",
+      "tenure_years": 15
+    },
+    "galleries": [
+      {
+        "title": "Impressionist Masterpieces",
+        "theme": "19th-century light and color",
+        "artworks": [
+          {
+            "title": "Starry Night",
+            "artist": "Vincent van Gogh",
+            "year_created": 1889,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 76.2,
+              "width_cm": 95.3
+            }
+          },
+          {
+            "title": "The Scream",
+            "artist": "Edvard Munch",
+            "year_created": 1889,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 73.7,
+              "width_cm": 92.1
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

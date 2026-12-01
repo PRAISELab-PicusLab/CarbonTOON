@@ -1,0 +1,19 @@
+name: Classic Lasagna
+author: Maria Rossi
+cuisine: Italian
+prepTime: 30
+cookTime: 60
+servings: 8
+ingredients[3]{name,quantity,unit}:
+  Lasagna noodles,12,pcs
+  Ground beef,500,grams
+  Tomato sauce,2,cups
+instructions[3]{order,description}:
+  1,Boil the lasagna noodles according to package instructions.
+  2,"In a pan, brown the ground beef and add tomato sauce."
+  3,"Layer noodles, meat sauce, and cheese in a baking dish, then bake at 375°F for 45 minutes."
+nutrition:
+  calories: 650
+  protein: 35.5
+  fat: 28
+  carbohydrates: 60

@@ -1,0 +1,54 @@
+<planetarySystem>
+  <planet>
+    <name>Xypharion</name>
+    <type>terrestrial</type>
+    <orbitalPeriod>365.25</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Carbon Dioxide</composition>
+      <pressure>1.0</pressure>
+      <temperature>288</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luminara</name>
+        <diameter>3474</diameter>
+        <hasWater>true</hasWater>
+        <discovery year="2055" method="telescopic observation"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Xyphari</species>
+        <population>2500000</population>
+        <intelligenceLevel>sentient</intelligenceLevel>
+        <firstObserved date="2058-03-15"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Veldros</name>
+    <type>gas giant</type>
+    <orbitalPeriod>11.86</orbitalPeriod>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Methane</composition>
+      <pressure>200.0</pressure>
+      <temperature>130</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Eclipsa</name>
+        <diameter>1565</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="2062" method="space probe"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Veldrion</species>
+        <population>500000</population>
+        <intelligenceLevel>non-sentient</intelligenceLevel>
+        <firstObserved date="2065-11-20"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</planetarySystem>

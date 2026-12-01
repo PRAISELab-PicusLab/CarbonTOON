@@ -1,0 +1,54 @@
+ecosystem:
+  name: "Whispering Pines Forest"
+  location:
+    region: "Temperate Deciduous Forest"
+    coordinates:
+      latitude: 45.52
+      longitude: -122.67
+  climate:
+    type: "Temperate"
+    average_temperature_celsius: 10.5
+    rainfall_mm_per_year: 850
+  species:
+    - common_name: "Red-tailed Hawk"
+      scientific_name: "Buteo jamaicensis"
+      population_estimate: 500
+      conservation_status: "Least Concern"
+      diet:
+        primary_foods:
+          - "Small Mammals"
+          - "Birds"
+      habitat:
+        description: "Prefers open woodlands and forests with scattered trees."
+        area_sq_km: 150
+      notable_behaviors:
+          - "Soaring high above the forest canopy."
+          - "Excellent eyesight for spotting prey."
+    - common_name: "Douglas Squirrel"
+      scientific_name: "Tamiasciurus douglasii"
+      population_estimate: 2000
+      conservation_status: "Least Concern"
+      diet:
+        primary_foods:
+          - "Conifer Seeds"
+          - "Nuts"
+          - "Berries"
+      habitat:
+        description: "Lives in coniferous forests, building nests in tree cavities."
+        area_sq_km: 300
+      notable_behaviors:
+          - "Caching food for winter."
+          - "Active during daylight hours."
+    - common_name: "Pacific Chorus Frog"
+      scientific_name: "Pseudakysis tremulo"
+      population_estimate: 100
+      conservation_status: "Vulnerable"
+      diet:
+        primary_foods:
+          - "Small Insects"
+      habitat:
+        description: "Found in moist meadows and wetlands near streams."
+        area_sq_km: 50
+      notable_behaviors:
+          - "Produces a distinctive chorus of calls."
+          - "Highly sensitive to habitat disturbance."

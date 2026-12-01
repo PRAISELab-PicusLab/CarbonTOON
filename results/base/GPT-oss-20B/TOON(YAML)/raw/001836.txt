@@ -1,0 +1,23 @@
+artifact:
+  name: Sarcophagus of the Forgotten King
+  origin: Egypt
+  discovery:
+    year: 1923
+    discoverer: Dr. Amelia Hart
+  materials[3]: stone,gold,lapis lazuli
+  dimensions:
+    height_cm: 120.5
+    width_cm: 45
+    depth_cm: 30
+  features[2]:
+    - type: Sarcophagus
+      description: A stone coffin with intricate carvings
+      condition: Excellent
+    - type: Inscriptions
+      description: "Hieroglyphic text detailing the king's reign"
+  provenance:
+    previous_owners[3]: Royal Family of Egypt,Private Collector John Doe,Museum of Antiquities
+    auction_history[1]:
+      - date: 2021-06-15
+        price_usd: 2500000
+        auction_house: "Sotheby's"

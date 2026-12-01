@@ -1,0 +1,39 @@
+{
+  "creature": {
+    "name": "Lumina",
+    "species": "Glowspore Symbiote",
+    "age": 120,
+    "habitat": {
+      "region": "Auroran Tundras",
+      "climate": "Polar Bitter"
+    },
+    "abilities": [
+      {
+        "type": "Lightweave",
+        "power_level": 8
+      },
+      {
+        "type": "Thorned Symbiosis",
+        "power_level": 6
+      }
+    ],
+    "appearance": {
+      "size": "medium",
+      "color_pattern": "iridescent"
+    },
+    "diet": {
+      "primary_foods": [
+        "bioluminescent algae",
+        "frostfire insects"
+      ],
+      "hunting_methods": [
+        "symbiotic lures",
+        "ambush predation"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 15,
+      "hierarchy_level": "alpha"
+    }
+  }
+}

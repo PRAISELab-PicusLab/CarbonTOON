@@ -1,0 +1,61 @@
+recipe:
+  title: "Chocolate Decadence Cake"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+  ingredients:
+    - name: "Flour"
+      quantity: 2
+      unit: "cups"
+    - name: "Sugar"
+      quantity: 1.5
+      unit: "cups"
+    - name: "Cocoa Powder"
+      quantity: 0.75
+      unit: "cups"
+    - name: "Eggs"
+      quantity: 3
+      unit: ""
+    - name: "Butter"
+      quantity: 1
+      unit: "cup"
+    - name: "Milk"
+      quantity: 0.5
+      unit: "cup"
+    - name: "Vanilla Extract"
+      quantity: 1
+      unit: "tsp"
+    - name: "Baking Soda"
+      quantity: 1
+      unit: "tsp"
+    - name: "Salt"
+      quantity: 0.5
+      unit: "tsp"
+  steps:
+    - order: 1
+      instruction: "Preheat oven to 350°F (175°C)."
+      minutes: 0
+    - order: 2
+      instruction: "In a large bowl, whisk together flour, sugar, cocoa powder, baking soda, and salt."
+      minutes: 5
+    - order: 3
+      instruction: "Add eggs, butter, milk, and vanilla extract to the dry ingredients. Beat until smooth."
+      minutes: 10
+    - order: 4
+      instruction: "Pour batter into a greased and floured 9-inch cake pan."
+      minutes: 2
+    - order: 5
+      instruction: "Bake for 30-35 minutes, or until a toothpick inserted into the center comes out clean."
+      minutes: 35
+  nutrition:
+    calories: 300
+    fat: 15
+    protein: 5
+    carbohydrates: 40
+  tags:
+    - "dessert"
+    - "chocolate"
+    - "cake"
+  metadata:
+    created_at: "2024-01-27T10:00:00.000Z"

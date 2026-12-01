@@ -1,0 +1,19 @@
+artifact:
+  name: "The Sunstone Tablet"
+  type: "Tablet"
+  discovery_date: "2023-10-27"
+  origin:
+    civilization: "Solarian Empire"
+    era: "Golden Age"
+    location:
+      latitude: 34.567
+      longitude: -118.234
+  materials[2]{name,percentage}:
+    Granite,75
+    Gold,25
+  dimensions:
+    height_cm: 25.3
+    width_cm: 18.7
+  features[2]{name,significance}:
+    - Inscription Panel, "Contains prophecies of the empire's future."
+    - Solar Motif, "Represents the empire's reverence for the sun god."

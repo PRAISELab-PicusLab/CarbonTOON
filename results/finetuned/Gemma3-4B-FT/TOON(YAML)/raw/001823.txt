@@ -1,0 +1,26 @@
+artifact:
+  name: "Xantus Seal - Fragment a."
+  culture: The Serpent Cults of Volkov
+  period: Late Bronze Age
+  primary: Volkov Jade
+  secondary: Serpent Scales
+  dimensions:
+    height_cm: 8.2
+    width_cm: 5.9
+    depth_cm: 2.1
+  condition:
+    status: Restored
+    notes: "Significant damage to lower edge; scale pattern damaged.  Stabilization pending."
+  exhibitions[2]:
+    - title: Volkov: Echoes of the Serpent
+      date_range:
+        start: "2022-07-15T00:00:00Z"
+        end: "2023-01-27T00:00:00Z"
+      museum: National Museum of Volkov
+      city: Volkov
+    - title: The Serpent's Legacy
+      date_range:
+        start: "2023-10-01T00:00:00Z"
+        end: null
+      museum: Ancient Wonders Museum
+      city: Asteria

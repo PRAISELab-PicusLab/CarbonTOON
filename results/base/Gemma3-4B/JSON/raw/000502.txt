@@ -1,0 +1,29 @@
+{
+  "artifact": {
+    "name": "Serpent's Eye Amulet",
+    "civilization": "Azmaran",
+    "estimated_age": 2345,
+    "materials": {
+      "primary": "Obsidian",
+      "secondary": null,
+      "composition_percentage": 98
+    },
+    "dimensions": {
+      "height_cm": 7.2,
+      "width_cm": 4.5,
+      "depth_cm": 2.1
+    },
+    "features": [
+      {
+        "type": "Engraving",
+        "description": "Intricate serpent motif surrounding a central eye.",
+        "preservation_state": "Intact"
+      },
+      {
+        "type": "Inlay",
+        "description": "Small chips of turquoise inlaid within the serpent's scales.",
+        "preservation_state": "Worn"
+      }
+    ]
+  }
+}

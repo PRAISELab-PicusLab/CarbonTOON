@@ -1,0 +1,24 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ptolemaic Egypt
+    period: Hellenistic
+    discovery_date: 1799-07-15
+  materials:
+    primary: stone
+    secondary: null
+  dimensions:
+    height_cm: 114.4
+    width_cm: 72.3
+    depth_cm: 28.0
+  features[2]:
+    - description: Trilingual inscription
+      estimated_age_years: 2220
+      condition: intact
+    - description: Bas-relief carving
+      estimated_age_years: 2220
+      condition: partially worn
+  exhibition_history[1]:
+    - location: British Museum
+      start_date: 1802-01-01
+      end_date: 9999-12-31

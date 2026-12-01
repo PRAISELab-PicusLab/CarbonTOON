@@ -1,0 +1,24 @@
+recipe:
+  title: Classic Italian Risotto
+  description: A creamy white rice dish flavored with stock and Arborio rice.
+  cuisine: Italian
+  servings: 4
+  prepTime: PT10M
+  cookTime: PT25M
+  ingredients[1]:
+    - name: Risotto Rice (Arborio)
+      quantity: 2
+      unit: cups
+      optional: false
+  steps[2]:
+    - order: 1
+      instruction: Sauté onions and garlic in olive oil.
+      duration: PT2M
+    - order: 2
+      instruction: Gradually add broth while stirring continuously.
+      duration: PT20M
+  nutrition:
+    calories: 450
+    protein: 10.5
+    fat: 20.8
+    carbohydrates: 70

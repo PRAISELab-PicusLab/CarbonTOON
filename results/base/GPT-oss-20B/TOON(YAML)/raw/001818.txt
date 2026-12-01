@@ -1,0 +1,21 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: Maria Rossi
+    profile_url: "https://example.com/authors/maria-rossi"
+  ingredients[1]{name,quantity,unit,optional}: Flour,200,grams,false
+  steps[1]:
+    - instruction: Preheat the oven to 180°C and grease the baking pan.
+      duration_minutes: 5
+      tools[3]: spoon,spatula,whisk
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    servings: 4
+    tags[3]: dessert,quick,vegetarian
+  nutritional_info:
+    calories: 350
+    macros:
+      protein: 8
+      fat: 12
+      carbohydrates: 45

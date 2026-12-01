@@ -1,0 +1,25 @@
+artifact:
+  name: "Celestial Scepter of Amun"
+  origin:
+    civilization: "Ancient Nubian Kingdom"
+    estimated_age: 3400
+  materials:
+    - type: "gold"
+      provenance: "Nubian gold mines of the Wadi Halfa region"
+    - type: "lapis lazuli"
+      provenance: "Afghanistan Badakhshan mines"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 12.5
+  inscriptions:
+    - language: "Meroitic"
+      text: "𐦀𐦁𐦂𐦃 – May the heavens bless the ruler."
+    - language: "Ancient Egyptian"
+      text: "𓂀𓂁𓂂 – Eternal light to the pharaoh."
+  current_location:
+    museum: "National Museum of Antiquities, Cairo"
+    display_case: "Case A3 - Ancient Near East Gallery"
+  discovery:
+    date: "1923-07-14"
+    location: "Near the ruins of Kerma, Sudan"

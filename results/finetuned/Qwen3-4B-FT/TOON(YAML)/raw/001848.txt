@@ -1,0 +1,31 @@
+museum:
+  name: The Grand Artium
+  location:
+    city: Paris
+    country: France
+  founded_year: 1892
+  director:
+    name: Dr. Henri Leclerc
+    tenure_years: 35
+  exhibitions[2]:
+    - title: "Impressionist Revival"
+      year: 2023
+      artworks[2]:
+        - title: "Sunflowers"
+          artist: Vincent van Gogh
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 76.2
+            width_cm: 57.1
+          on_loan: false
+        - title: "The Starry Night"
+          artist: Vincent van Gogh
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 76.2
+            width_cm: 57.1
+          on_loan: true
+    - title: "Modern Abstract Expressionism"
+      year: 2024
+  visitor_statistics:
+    annual_visitors: 150000

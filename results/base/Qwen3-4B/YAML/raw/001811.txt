@@ -1,0 +1,34 @@
+expedition:
+    name: "Stellar Horizon Expansion Mission"
+    launch_date: "2026-03-15"
+    destination:
+      planet: "Vega-7"
+      moons:
+        - "Luna Prime"
+        - "Thalassa"
+    crew:
+      - role: "Commander"
+        name: "Captain Elena Voss"
+        age: 42
+        skills:
+          - "command"
+          - "navigation"
+          - "first aid"
+      - name: "Dr. Raj Patel"
+        skills:
+          - "astronomy"
+          - "engineering"
+          - "data analysis"
+    cargo:
+      supplies:
+        food_kg: 5000
+        water_liters: 2000
+      equipment:
+        - type: "life support systems"
+          quantity: 10
+    mission_objectives:
+      primary: "collect samples and study the planet's atmosphere"
+      secondary:
+        - "test new communication tech"
+        - "map the moons"
+        - "search for microbial life"

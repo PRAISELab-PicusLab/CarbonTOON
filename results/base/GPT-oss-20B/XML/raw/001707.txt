@@ -1,0 +1,31 @@
+<creature>
+  <name>Arcanis the Skyfire Dragon</name>
+  <species>Dragon</species>
+  <age>1024</age>
+  <habitat>
+    <region>Mountains of the Eternal Flame</region>
+    <climate>Arid, high-altitude</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Flame Breath</name>
+      <powerLevel>95</powerLevel>
+      <field>fire</field>
+    </ability>
+    <ability>
+      <name>Wind Glide</name>
+      <powerLevel>80</powerLevel>
+      <field>air</field>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>12.5</height>
+    <color>Crimson</color>
+    <features>
+      <feature>
+        <type>wing</type>
+        <description>Large, feathered wings that span 30 meters.</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

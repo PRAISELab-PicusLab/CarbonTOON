@@ -1,0 +1,35 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Emily Wilson</name>
+    <contact>
+      <email>emily.wilson@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>500</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti according to the package instructions until al dente.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a large skillet, heat the tomato sauce over medium heat and stir in heavy cream. Let it simmer for a few minutes until the sauce thickens.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTime>PT30M</prepTime>
+  </metadata>
+</recipe>

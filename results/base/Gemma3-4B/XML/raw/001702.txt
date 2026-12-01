@@ -1,0 +1,88 @@
+<recipe>
+  <title>Spicy Mango Salsa with Grilled Shrimp</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>alice.johnson@email.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>lb</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit/>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1/2</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>1/4</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Prepare the shrimp: Rinse and pat dry. Season with salt and pepper.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Grill</tools>
+    </step>
+    <step>
+      <description>Dice the mango, red onion, and jalapeño.</description>
+      <duration_minutes>3</duration_minutes>
+      <tools>Knife</tools>
+    </step>
+    <step>
+      <description>Chop the cilantro.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Knife</tools>
+    </step>
+    <step>
+      <description>Combine all ingredients in a bowl. Stir in lime juice.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Bowl, Spoon</tools>
+    </step>
+    <step>
+      <description>Grill the shrimp until pink and cooked through.</description>
+      <duration_minutes>8</duration_minutes>
+      <tools>Grill</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <prep_time>PT15M</prep_time>
+    <cook_time>PT20M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>250</calories>
+    <fat>8g</fat>
+    <protein>20g</protein>
+  </nutrition>
+</recipe>

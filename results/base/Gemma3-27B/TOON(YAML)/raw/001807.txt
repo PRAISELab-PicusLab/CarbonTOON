@@ -1,0 +1,36 @@
+creature:
+  name: Xylar
+  species: Crystalline Sentient
+  origin:
+    planet: Ky'than
+    galaxy: Andromeda
+  abilities:
+    - type: Energy Manipulation
+      description: Xylar can absorb, redirect, and emit various forms of energy, including light, heat, and kinetic energy.
+      power_level: 8
+    - type: Telepathic Communication
+      description: Capable of direct mind-to-mind communication over vast distances.
+      power_level: 6
+  physical_traits:
+    height_cm: 250
+    coloration: Iridescent blue and silver, shifting with light.
+    limbs:
+      count: 6
+      types:
+        - arm
+        - arm
+        - leg
+        - leg
+        - manipulator_tendril
+        - stabilizer_tendril
+  history:
+    first_sighting:
+      date: 1967-03-20
+      location: Rendlesham Forest, UK
+    known_encounters:
+      - date: 2001-09-11
+        description: Brief energy signature detected near the World Trade Center, dismissed as atmospheric interference.
+      - date: 2015-12-18
+        description: Xylar communicated a warning about impending solar flares to a remote observatory in Chile.
+      - date: 2023-07-04
+        description: Observed performing complex aerial maneuvers over the Mojave Desert by multiple witnesses.

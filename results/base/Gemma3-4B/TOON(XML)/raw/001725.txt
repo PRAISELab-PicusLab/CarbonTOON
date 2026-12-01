@@ -1,0 +1,48 @@
+galaxy:
+  name: "Andromeda X"
+  discoveryYear: 2142
+  type: "Spiral"
+  stars:
+    - name: "Solara"
+      spectralClass: "G2"
+      ageMillionYears: 4.5
+      massSolar: 1.2
+      planets:
+        - name: "Terra Nova"
+          hasLife: true
+          orbitalPeriod: 1.15
+        - name: "Glacia"
+          hasLife: false
+          orbitalPeriod: 3.2
+        - name: "Aethel"
+          hasLife: true
+          orbitalPeriod: 0.8
+        atmosphere:
+          composition: "Nitrogen,Oxygen,Argon"
+          pressureAtm: 1.05
+    - name: "Vega Prime"
+      spectralClass: "A0"
+      ageMillionYears: 1.8
+      massSolar: 2.5
+      planets:
+        - name: "Lyra"
+          hasLife: true
+          orbitalPeriod: 0.5
+          massEarths: 1.5
+        - name: "Kael"
+          hasLife: false
+          orbitalPeriod: 2.0
+          massEarths: 0.8
+        atmosphere:
+          composition: "Carbon Dioxide,Methane"
+          pressureAtm: 0.01
+  moons:
+    - name: "Luna Prime"
+      diameterKm: 3474
+      discoveryDate: "2023-10-27"
+    - name: "Titan II"
+      diameterKm: 5149
+      discoveryDate: "2024-03-15"
+    - name: "Europa Minor"
+      diameterKm: 3122
+      discoveryDate: "2025-01-01"

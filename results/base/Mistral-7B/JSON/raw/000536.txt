@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Veridian Rainforest",
+    "location": {
+      "latitude": -12.34,
+      "longitude": 45.67
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 28.5
+    },
+    "dominant_species": "Giant Veridian Tree",
+    "plant_species": [
+      {
+        "scientific_name": "Dendroveridius maximus",
+        "common_name": "Giant Veridian Tree",
+        "population_estimate": 15000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Panthera veridiana",
+        "conservation_status": "endangered",
+        "average_lifespan_years": 12,
+        "diet": "carnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "deforestation",
+        "severity": "high"
+      }
+    ]
+  }
+}

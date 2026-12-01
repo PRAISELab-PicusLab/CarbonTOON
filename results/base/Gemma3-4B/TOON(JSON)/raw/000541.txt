@@ -1,0 +1,52 @@
+museum {
+  name: "The Grand Metropolitan Museum of Art"
+  city: "New York"
+  country: "USA"
+  established_year: 1870
+  director: "Dr. Eleanor Vance"
+  exhibits[3]{
+    title: "Ancient Egyptian Treasures"
+    artist: "Various"
+    year_created: -2500
+    medium: "Stone, Gold, Hieroglyphics"
+    height_cm: 200
+    width_cm: 150
+    on_display: true
+    owner: "The Metropolitan Museum of Art"
+    acquisition_date: "2023-11-15T00:00:00.000Z"
+  }
+  exhibits[3]{
+    title: "Renaissance Masterpieces"
+    artist: "Leonardo da Vinci"
+    year_created: 1503
+    medium: "Oil on Canvas"
+    height_cm: 300
+    width_cm: 400
+    on_display: true
+    owner: "The Metropolitan Museum of Art"
+    acquisition_date: "1902-05-20T00:00:00.000Z"
+  }
+  exhibits[3]{
+    title: "Impressionist Visions"
+    artist: "Claude Monet"
+    year_created: 1872
+    medium: "Oil on Canvas"
+    height_cm: 180
+    width_cm: 240
+    on_display: false
+    owner: "The Metropolitan Museum of Art"
+    acquisition_date: "1928-08-10T00:00:00.000Z"
+  }
+  location {
+    city: "New York"
+    country: "USA"
+  }
+  opening_hours {
+    weekdays: "10:00 - 18:00"
+    weekends: "10:00 - 20:00"
+  }
+  provenance[1]{
+    owner: "The Metropolitan Museum of Art"
+    acquisition_date: "1902-05-20T00:00:00.000Z"
+  }
+}

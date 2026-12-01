@@ -1,0 +1,36 @@
+enchantedForest:
+  name: Whispering Glade
+  location:
+    region: Elderglen Province
+    coordinates:
+      latitude: 45.6789
+      longitude: -123.4567
+  magicLevel: 8
+  creatures[3]:
+    - species: Moonlit Unicorn
+      population: 12
+      abilities[2]: Moonlight Healing,Starry Hoof
+      leader:
+        name: Lunara the Silver
+        age: 102
+    - species: Forest Sprite
+      population: 200
+      abilities[2]: Invisibility,Plant Growth
+      leader:
+        name: Sylvan Greenleaf
+        age: 45
+    - species: Ancient Treant
+      population: 5
+      abilities[2]: Root Shield,Earthquake
+      leader:
+        name: Gorath the Rooted
+        age: 300
+  landmarks[1]:
+    - title: Crystal Falls
+      history: A waterfall that formed from a fallen star.
+      mysticalProperties[2]: Water that grants visions,Shimmering stones
+  seasonalEvents[2]:
+    - eventName: Blooming Moon Festival
+      date: 2025-04-21
+    - eventName: Harvest of Light
+      date: 2025-09-15

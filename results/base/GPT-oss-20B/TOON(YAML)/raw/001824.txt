@@ -1,0 +1,21 @@
+artifact:
+  name: Golden Scepter of Amun
+  origin:
+    civilization: Ancient Egypt
+    estimated_age: 3500
+  materials[2]{type,provenance}:
+    bronze,Egyptian mines
+    glass,Mesopotamia
+  dimensions:
+    height_cm: 120
+    width_cm: 30
+    depth_cm: 15
+  inscriptions[2]{language,text}:
+    Egyptian Hieroglyphs,𓂋𓏏𓊪
+    Latin,Vivat Imperium
+  current_location:
+    museum: British Museum
+    display_case: Room 12, Case 3
+  discovery:
+    date: 1923-05-14
+    location: Valley of the Kings, Luxor

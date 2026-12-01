@@ -1,0 +1,28 @@
+<planet type="terrestrial">
+  <name>Veridian</name>
+  <atmosphere habitable="true">
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <satellites>
+    <satellite diameter="3474">
+      <name>Luna</name>
+      <orbit eccentricity="0.0549">
+        <period>27.3</period>
+        <distance>384400</distance>
+      </orbit>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform intelligence="sentient">
+      <species>Aurelia</species>
+      <population>1000000</population>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>Water</type>
+      <quantity>5000 km^3</quantity>
+    </resource>
+  </resources>
+</planet>

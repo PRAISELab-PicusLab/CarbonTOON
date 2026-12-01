@@ -1,0 +1,60 @@
+{
+  "museum": {
+    "name": "The Grand Alexandria Museum of Antiquities",
+    "location": {
+      "city": "Alexandria",
+      "country": "Egypt"
+    },
+    "established_year": 1881,
+    "director": {
+      "name": "Dr. Evelyn Reed",
+      "tenure_years": 7
+    },
+    "departments": [
+      {
+        "name": "Egyptian Art",
+        "head": "Professor Omar Hassan",
+        "collections": [
+          {
+            "title": "Sarcophagus of Amenhotep III",
+            "year_acquired": 1902,
+            "artist": "Unknown",
+            "medium": "Wood, Gold, Lapis Lazuli",
+            "on_display": true
+          },
+          {
+            "title": "Bust of Nefertiti",
+            "year_acquired": 1922,
+            "artist": "Thutmose",
+            "medium": "Limestone, Plaster, Paint",
+            "on_display": true
+          },
+          {
+            "title": "Papyrus of Ani",
+            "year_acquired": 1898,
+            "artist": "Unknown",
+            "medium": "Papyrus, Ink",
+            "on_display": false
+          }
+        ]
+      },
+      {
+        "name": "Greek Sculpture",
+        "head": "Dr. Sophia Dimitriou",
+        "collections": [
+          {
+            "title": "Venus de Milo (Replica)",
+            "year_acquired": 1955,
+            "artist": "Unknown",
+            "medium": "Marble",
+            "on_display": true
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "10:00 AM - 6:00 PM",
+      "weekends": "11:00 AM - 7:00 PM"
+    }
+  }
+}

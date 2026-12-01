@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <description>A classic Italian pasta dish with eggs, cheese, pancetta, and black pepper.</description>
+  <cuisine>Italian</cuisine>
+  <servings>4</servings>
+  <prepTime>PT5M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>350.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cook spaghetti according to package directions.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>While pasta is cooking, dice the pancetta.</instruction>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>In a bowl, whisk together the eggs, Parmesan cheese, and black pepper.</instruction>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Drain the spaghetti, reserving about 1/2 cup of pasta water.</instruction>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Add the pancetta to the spaghetti and toss to combine.</instruction>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Remove the spaghetti from the heat and immediately pour the egg mixture over it, tossing quickly to create a creamy sauce. Add pasta water if needed to adjust the consistency.</instruction>
+      <duration>PT3M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>500</calories>
+    <protein>25.0</protein>
+    <fat>30.0</fat>
+    <carbohydrates>50.0</carbohydrates>
+  </nutrition>
+</recipe>

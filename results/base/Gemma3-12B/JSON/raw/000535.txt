@@ -1,0 +1,37 @@
+{
+  "artifact": {
+    "name": "Xantus Shard 7",
+    "type": "ornament",
+    "discovery": {
+      "date": "2024-03-15",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "team": [
+        {
+          "member_name": "Dr. Aris Thorne",
+          "role": "archaeologist",
+          "experience_years": 15
+        }
+      ]
+    },
+    "materials": [
+      "obsidian",
+      "gold",
+      "turquoise"
+    ],
+    "dimensions": {
+      "height_cm": 7.2,
+      "width_cm": 4.8,
+      "depth_cm": 1.9
+    },
+    "hypotheses": [
+      {
+        "theory": "Ritualistic offering to a solar deity.",
+        "proposed_by": "Professor Evelyn Reed",
+        "evidence": "Presence of gold and turquoise, known symbols of the sun in Xantian culture, alongside depictions of solar imagery on nearby tablets."
+      }
+    ]
+  }
+}

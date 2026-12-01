@@ -1,0 +1,45 @@
+<creatureProfile>
+  <creature>
+    <name>Ignis Rex</name>
+    <species>Dragon</species>
+    <age>542</age>
+    <habitat>
+      <region>Volcanic Peaks of Eldoria</region>
+      <climate>Harsh, volcanic, arid</climate>
+    </habitat>
+    <abilities>
+      <ability>
+        <name>Fire Breath</name>
+        <powerLevel>95</powerLevel>
+        <element>Fire</element>
+      </ability>
+      <ability>
+        <name>Shadow Manipulation</name>
+        <powerLevel>78</powerLevel>
+        <element>Darkness</element>
+      </ability>
+    </abilities>
+    <appearance>
+      <height>12.5</height>
+      <color>Crimson</color>
+      <features>
+        <feature>
+          <type>Horn</type>
+          <description>Large, spiraling horns made of obsidian.</description>
+        </feature>
+        <feature>
+          <type>Wing</type>
+          <description>Massive, leathery wings with a wingspan of 20 meters.</description>
+        </feature>
+        <feature>
+          <type>Scale</type>
+          <description>Impenetrable, crimson scales that shimmer in the light.</description>
+        </feature>
+        <feature>
+          <type>Tail</type>
+          <description>A long, powerful tail ending in a spiked club.</description>
+        </feature>
+      </features>
+    </appearance>
+  </creature>
+</creatureProfile>

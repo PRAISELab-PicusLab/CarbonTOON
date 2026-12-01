@@ -1,0 +1,24 @@
+artifact:
+  name: "Ceremonial Bowl - Liru-127"
+  origin: "Central Andes Region of Argentina"
+  discovery:
+    year: 2018
+    discoverer: "Elena Vasquez & Team (National Archaeological Institute)"
+  materials[2]: Terracotta,Incisor-shaped etchings
+  dimensions:
+    height_cm: 38.2
+    width_cm: 26.5
+    depth_cm: 12.7
+  features[2]:
+    - type: Ceremonial vessel
+      description: "Ceremonial water container used in ancient Andean rituals. Features alternating concentric lines and geometric patterns."
+      condition: "Good, minor weathering"
+    - type: "Iconographic Decoration"
+      description: "Features a central zoomorphic motif resembling a jaguar, with radiating lines symbolizing cosmic energy."
+      condition: "Excellent, original pigments preserved"
+  provenance:
+    previous_owners[2]: "Local Andean Tribes (1990s)",National Archaeological Institute
+    auction_history[1]:
+      date: "2022-12-15T14:30:00Z"
+      price_usd: 125000.0
+      auction_house: "Antiquity Auction House, London"

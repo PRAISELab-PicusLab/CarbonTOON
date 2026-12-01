@@ -1,0 +1,25 @@
+artifact:
+  name: Rosetta Stone
+  type: stele
+  discovery_date: "1799-07-15"
+  origin:
+    civilization: Ptolemaic Egypt
+    era: Hellenistic Period
+    location:
+      latitude: 31.69
+      longitude: 30.30
+  materials[2]:
+    - name: Granodiorite
+      percentage: 97
+    - name: Quartz
+      percentage: 3
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+  features[3]:
+    - description: Hieroglyphic text
+      significance: Provided key to deciphering Egyptian hieroglyphs
+    - description: Demotic script
+      significance: Common Egyptian script used at the time
+    - description: Ancient Greek translation
+      significance: Allowed comparison and translation of the other scripts

@@ -1,0 +1,21 @@
+artifact:
+  name: Ancient Temple Chalice
+  origin:
+    civilization: Ancient Egyptian
+    estimated_age: 2500
+  materials[2]{type,provenance}:
+    bronze,Egyptian Nile Region
+    clay,Mesopotamian Valley
+  dimensions:
+    height_cm: 20.5
+    width_cm: 15.2
+    depth_cm: 8.1
+  inscriptions[2]{language,text}:
+    Ancient Egyptian,"Blessings of the Gods"
+    Latin,"Gift of the Emperor"
+  current_location:
+    museum: The British Museum
+    display_case: Gallery 4, Case 12
+  discovery:
+    date: 1850-01-01
+    location: Thebes, Egypt

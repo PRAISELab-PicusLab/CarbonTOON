@@ -1,0 +1,17 @@
+creature:
+  name: Xylophor
+  type: Arthropodoid
+  origin:
+    planet: Zeta-9
+    galaxy: Andromeda
+  abilities[2]{name,power_level}:
+    Camouflage,85
+    "Sonic Pulse",120
+  habitat:
+    environment: Swamp
+    temperature_range: "-20C to 35C"
+    resources[2]: algae,peat
+  appearance:
+    color: emerald
+    size: "2 meters"
+    distinctive_feature: "bioluminescent frills"

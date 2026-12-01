@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Exhibit Title",
+    "curator": {
+      "name": "Jane Doe",
+      "email": "jane.doe@example.com"
+    },
+    "opening_date": "2023-05-01",
+    "artworks": [
+      {
+        "artist": "Artist Name",
+        "title": "Artwork Title",
+        "year_created": 1998,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 100.0,
+          "width_cm": 80.0,
+          "depth_cm": 0.0
+        },
+        "provenance": {
+          "previous_owners": [
+            "Owner One",
+            "Owner Two"
+          ],
+          "acquisition_date": "2020-09-15"
+        },
+        "on_display": true,
+        "tags": [
+          "Impressionism",
+          "Landscape"
+        ]
+      }
+    ]
+  }
+}

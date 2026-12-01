@@ -1,0 +1,19 @@
+planet:
+  name: Zephyria
+  type: gas giant
+  orbitalPeriod: 365.25
+  discovery:
+    year: 2045
+    method: transit
+    discoverer: "Dr. Lian Zhao"
+  atmosphere:
+    composition: "Hydrogen, Helium, Methane"
+    pressure: 1.2
+  moons:
+    moon[2]{name,diameter,hasSubsurfaceOcean}:
+      Alpha,1200,true
+      Beta,800,false
+  rings:
+    hasRings: true
+    ring[1]{width,composition}:
+      500,"Silicate dust"

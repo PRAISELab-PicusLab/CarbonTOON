@@ -1,0 +1,35 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "Lina Marini"
+    profileUrl: "https://www.veniceai.com/author/linamarini"
+  ingredients[3]:
+    name: "Spaghetti"
+    quantity: 400
+    unit: "grams"
+    name: "Bolognese sauce"
+    quantity: 500
+    unit: "grams"
+    name: "Parmesan"
+    quantity: 50
+    unit: "grams"
+  steps[3]:
+    order: 1
+    instruction: "Boil spaghetti in salted water for 10 minutes"
+    durationMinutes: 10
+    order: 2
+    instruction: "Sauté onion, garlic, and mushrooms in olive oil"
+    durationMinutes: 5
+    order: 3
+    instruction: "Add bolognese sauce and cook for 20 minutes"
+    durationMinutes: 20
+  nutrition:
+    calories: 450
+    fat: 20
+    protein: 25
+    carbohydrates: 60
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    servings: 4
+    created: "2026-01-10T00:00:00Z"

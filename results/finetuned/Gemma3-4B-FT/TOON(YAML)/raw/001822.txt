@@ -1,0 +1,24 @@
+creature:
+  name: Xylos Prime
+  species: Crystalline Sentient
+  origin:
+    planet: Aethel
+    galaxy: Andromeda
+  abilities[2]{type,description,energy_cost}:
+    Temporal Shift,Can briefly accelerate or decelerate localized time,50
+    Phase Shift,Allows partial intangibility,35
+  appearance:
+    height_cm: 280
+    skin_color: Iridescent Quartz
+    eye_count: 3
+  culture:
+    social_structure: Hive Mind - Individual roles defined by crystalline composition.
+    communication: Bio-luminescent patterns.
+    technology: Primarily bio-engineered crystalline constructs.
+  inventory[3]{item_name,quantity}:
+    Focus Crystal,1
+    Resonance Dampener,1
+    Phase Shifter (Personal),1
+  diet:
+    primary: Geothermal Energy
+    secondary: Mineral Compounds

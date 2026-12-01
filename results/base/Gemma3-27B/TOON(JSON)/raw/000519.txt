@@ -1,0 +1,24 @@
+creature:
+  name: Xylar
+  species: Crystalline Sentient
+  origin:
+    planet: Ky'than
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Manipulation
+      description: Can absorb and redirect various forms of energy.
+      power_level: 85
+    - type: Telepathic Communication
+      description: Communicates directly through thoughts, bypassing language barriers.
+      power_level: 60
+  appearance:
+    height_cm: 250
+    skin_color: Amethyst
+    eye_count: 4
+  history:
+    first_sighting: 2342-07-15
+    known_encounters[2]:
+      - location: Sector 7G, Ky'than
+        date: 2342-07-15
+      - location: Research Outpost 4, Earth
+        date: 2345-03-20

@@ -1,0 +1,26 @@
+ecosystem:
+  name: "Veridian Rainforest"
+  location:
+    latitude: -3.1416
+    longitude: 56.7890
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 28.5
+  flora:
+    - species: "Gigantospira arborea"
+      population_estimate: 120000
+      notable_features:
+        - "Towering canopy trees reaching 120 meters"
+        - "Bioluminescent leaves at night"
+  fauna:
+    - species: "Luminisapiens volans"
+      diet: "herbivore"
+      population_estimate: 4500
+      conservation_status: "vulnerable"
+  events:
+    - event_name: "Great Canopy Fire"
+      date: "2015-08-12"
+      impact_summary: "Destroyed 15% of the primary forest, displaced numerous species"
+    - event_name: "Discovery of Ancient Fossils"
+      date: "2003-05-21"
+      impact_summary: "Revealed prehistoric megafauna, reshaped understanding of ecosystem history"

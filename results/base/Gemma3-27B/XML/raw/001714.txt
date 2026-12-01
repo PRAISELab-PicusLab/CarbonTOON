@@ -1,0 +1,57 @@
+<planet>
+  <name>Xylos</name>
+  <type>Gas Giant</type>
+  <mass>1.898e27</mass>
+  <diameter>142984</diameter>
+  <orbital_period>4333</orbital_period>
+  <rotational_period>9.9</rotational_period>
+  <surface_temperature>-140</surface_temperature>
+  <discovery>
+    <year>2242</year>
+    <method>Transit Photometry</method>
+    <discoverer>Dr. Aris Thorne</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane</composition>
+    <pressure>250</pressure>
+    <wind_speed>1200</wind_speed>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna-7</name>
+      <diameter>3475</diameter>
+      <orbital_radius>500000</orbital_radius>
+      <discovery_date>2245-03-15</discovery_date>
+      <features>
+        <feature>
+          <type>Crater</type>
+          <description>Large impact crater with central peak.</description>
+        </feature>
+        <feature>
+          <type>Ridge</type>
+          <description>Extensive system of tectonic ridges.</description>
+        </feature>
+      </features>
+    </moon>
+    <moon>
+      <name>Aethel</name>
+      <diameter>1800</diameter>
+      <orbital_radius>300000</orbital_radius>
+      <discovery_date>2247-11-01</discovery_date>
+      <features/>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>80000</radius>
+      <particle_size>0.1-10</particle_size>
+      <density>0.5</density>
+    </ring>
+    <ring>
+      <radius>120000</radius>
+      <particle_size>1-100</particle_size>
+      <density>1.0</density>
+    </ring>
+  </rings>
+  <magnetic_field_strength>1000</magnetic_field_strength>
+</planet>

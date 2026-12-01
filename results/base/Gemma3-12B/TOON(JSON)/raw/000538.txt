@@ -1,0 +1,20 @@
+creature:
+  name: Zephyr
+  species: Sylvani
+  age: 127
+  traits:
+    color: azure
+    size: medium
+    abilities[2]:
+      - name: Shadowmeld
+        power_level: 8
+      - name: Windwhisper
+        power_level: 6
+  habitat:
+    region: Whisperwind Peaks
+    climate: temperate
+    features[2]:
+      - type: Crystal Caves
+        description: "Glimmering caverns filled with rare crystals."
+      - type: Ancient Grove
+        description: "A secluded forest of towering, ancient trees."

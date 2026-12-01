@@ -1,0 +1,25 @@
+{
+  "exhibit.title": "Ephemeral Echoes",
+  "exhibit.curator.name": "Dr. Anya Sharma",
+  "exhibit.curator.contact.email": "anya.sharma@artinstitute.org",
+  "exhibit.curator.contact.phone": "+1-555-123-4567",
+  "exhibit.artworks": [
+    {
+      "artist": "Isabelle Moreau",
+      "title": "Crimson Bloom",
+      "year_created": 1968,
+      "medium": "Oil on Canvas",
+      "dimensions.height_cm": 75.0,
+      "dimensions.width_cm": 60.0,
+      "dimensions.depth_cm": 3.0,
+      "provenance": [
+        {
+          "owner": "Jean-Luc Dubois",
+          "acquisition_date": "1970-05-15"
+        }
+      ]
+    }
+  ],
+  "exhibit.schedule.opening_date": "2024-03-10",
+  "exhibit.schedule.closing_date": "2024-06-20"
+}

@@ -1,0 +1,30 @@
+artifact:
+  name: "Crescent of Tlaloc"
+  origin: "Highland Valley, Mesoamerica"
+  discovery:
+    year: 1972
+    discoverer: "Dr. L. M. Cerrano and Team"
+  materials:
+    - "azurite"
+    - "quintana"
+    - "lapis lazuli"
+  dimensions:
+    height_cm: 23.4
+    width_cm: 17.2
+    depth_cm: 5.8
+  features:
+    - type: "ritual orrery"
+      description: "Sculpted with 12 constellations of the Tlaloc cycle"
+      condition: "82% intact, with 12% surface erosion"
+    - type: "ceremonial chalice"
+      description: "Inlaid with 142 sapphires and 32 carnelian"
+      condition: "95% preserved, with 5% fragmentary"
+  provenance:
+    previous_owners:
+      - "Mesoamerican Heritage Fund (1985-1990)"
+      - "Columbus Collection (1991-2002)"
+      - "Museum of Pre-Columbian Art (2003-2015)"
+    auction_history:
+      - date: "2017-04-15"
+        price_usd: 1240000.0
+        auction_house: "Sotheby's, New York"

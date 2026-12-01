@@ -1,0 +1,35 @@
+species:
+  name: Azure Skyray
+  habitat:
+    type: Coastal Waters
+    climate: Tropical
+    continents:
+      - Australia
+      - Asia
+      - Africa
+  lifespan:
+    average_years: 25
+    max_recorded: 32
+  diet:
+    primary: Plankton
+    secondary:
+      - Small Fish
+      - Krill
+  appearance:
+    size:
+      length_cm: 150
+      weight_kg: 80
+    coloration:
+      primary_colors:
+        - Blue
+        - Silver
+        - White
+  behavior:
+    migration_patterns: Annual migration along coral reefs
+    social_structure: Schools of 10-30 individuals
+  discovery:
+    discovery_date: 1985-07-15
+    discoverers:
+      - name: Dr. Aris Thorne
+        affiliation: Oceanic Research Institute
+        contribution: Initial observation and documentation of the species during a deep-sea expedition.

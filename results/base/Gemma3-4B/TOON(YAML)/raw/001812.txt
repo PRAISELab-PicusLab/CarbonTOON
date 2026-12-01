@@ -1,0 +1,21 @@
+brewery:
+  name: "Stonehaven Brewing Co."
+  location:
+    city: "Portsmouth"
+    country: "United States"
+  founded_year: 2018
+  owner: "Eleanor Vance"
+  beers[3]{name,style,abv}:
+    Stonehaven Pale Ale:IPA:5.2
+    Midnight Stout:Stout:4.8
+    Citrus Wheat:Wheat:6.0
+  awards[3]{title,year,organization}:
+    Gold Medal:2022:Brewers Association
+    Silver Medal:2021:Great American Beer Festival
+    Best Small Brewery:2020:Regional Beer Awards
+  tours:
+    available: true
+    schedule:
+      days[2]: ["Monday", "Wednesday"]
+      times[2]: ["10:00", "14:00"]
+    languages_supported[2]: ["English", "Spanish"]

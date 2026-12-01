@@ -1,0 +1,38 @@
+recipe:
+  title: Classic Chicken Parmesan
+  author:
+    name: Sarah Johnson
+    profileUrl: https://example.com/sarahjohnson
+  ingredients[5]{name,quantity,unit}:
+    Chicken Breast,2,kg
+    Parmesan Cheese,500,g
+    breadcrumbs,100,g
+    Olive Oil,10,mL
+    Garlic,Powder,5,g
+  instructions[4]{stepNumber,description,timer}:
+    - 1,Preheat oven to 200°C. Season chicken with garlic powder and salt.
+      {
+        durationMinutes: 10
+        optional: false
+      }
+    - 2,Mix breadcrumbs and Parmesan cheese. Press mixture over chicken.
+      {
+        durationMinutes: 5
+        optional: true
+      }
+    - 3,Fry chicken in olive oil until golden. Season with salt.
+      {
+        durationMinutes: 15
+        optional: false
+      }
+    - 4,Bake at 200°C for 20-25 minutes until golden.
+      {
+        durationMinutes: 25
+        optional: true
+      }
+  nutrition:
+    calories: 1500
+    fat: 65
+    carbohydrates: 100
+    protein: 80
+  tags[3]: Italian,chicken,breakfast

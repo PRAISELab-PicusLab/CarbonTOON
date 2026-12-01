@@ -1,0 +1,37 @@
+recipe[1]{title,author,ingredients,steps,nutrition,metadata}:
+  title: Chicken Alfredo
+  author:
+    name: John Smith
+    contact: john.smith@email.com
+  ingredients[4]:
+    - name: Chicken Breast
+      quantity: 2
+      unit: lbs
+    - name: Fettuccine Pasta
+      quantity: 1
+      unit: lb
+    - name: Heavy Cream
+      quantity: 1
+      unit: pint
+    - name: Parmesan Cheese
+      quantity: 1
+      unit: cup
+  steps[3]:
+    - description: Cook pasta according to package directions.
+      duration: 8
+      tools: pot, strainer
+    - description: Grill chicken until cooked through.
+      duration: 12
+      tools: grill, tongs
+    - description: Combine cream, cheese, and cooked pasta. Add chicken.
+      duration: 5
+      tools: saucepan, spoon
+  nutrition:
+    calories: 800
+    fat: 50
+    protein: 40
+    carbohydrates: 50
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    lastUpdated: "2024-01-26T12:00:00Z"

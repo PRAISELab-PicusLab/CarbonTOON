@@ -1,0 +1,40 @@
+museum:
+  name: Museum of Art and History
+  location:
+    city: New York
+    country: USA
+  established_year: 1920
+  director:
+    full_name: Dr. Maria Rodriguez
+    tenure_years: 10
+  collections[3]:
+    - title: Ancient Civilizations
+      category: Archaeology
+      items_count: 500
+      curator: Dr. John Smith
+      highlighted_items[1]:
+        - name: Golden Mask
+          origin: Egypt
+          year: 1350 BCE
+          description: A golden funeral mask from the tomb of a pharaoh
+    - title: Modern Art
+      category: Painting
+      items_count: 200
+      curator: Ms. Jane Doe
+      highlighted_items[1]:
+        - name: Starry Night
+          origin: Netherlands
+          year: 1889
+          description: A post-impressionist painting by Vincent van Gogh
+    - title: Natural History
+      category: Biology
+      items_count: 1000
+      curator: Dr. Bob Johnson
+      highlighted_items[1]:
+        - name: T-Rex Skeleton
+          origin: North America
+          year: 68 million years ago
+          description: A nearly complete skeleton of a Tyrannosaurus Rex
+  visitor_statistics:
+    annual_visitors: 500000
+    last_updated: 2022-01-01T00:00:00.000Z

@@ -1,0 +1,13 @@
+artifact:
+  name: Serpent's Eye Amulet
+  civilization: Olmec
+  materials:
+    primary: Jade
+    composition_percentage: 85
+  dimensions:
+    height_cm: 15
+    width_cm: 8
+    depth_cm: 5
+  features[2]{type,description,preservation_state}:
+    - engraving,Serpent's face clearly engraved,intact
+    - inlay,Detailed feather inlay around the eye,worn

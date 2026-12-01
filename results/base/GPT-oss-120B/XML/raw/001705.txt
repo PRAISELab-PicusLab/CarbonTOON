@@ -1,0 +1,67 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Giulia Rossi</name>
+    <contact>giulia.rossi@example.com</contact>
+  </author>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2023-11-15</lastUpdated>
+  </metadata>
+  <nutrition>
+    <calories>680</calories>
+    <fat>22</fat>
+    <protein>30</protein>
+    <carbohydrates>85</carbohydrates>
+  </nutrition>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Egg Yolks</name>
+      <quantity>4</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Boil a large pot of salted water and cook the spaghetti until al dente.</description>
+      <duration>10</duration>
+      <tools>pot, stove, colander</tools>
+    </step>
+    <step>
+      <description>While the pasta cooks, sauté the pancetta in a skillet until crisp.</description>
+      <duration>8</duration>
+      <tools>skillet, stove, spatula</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk together egg yolks, grated Parmesan, and black pepper.</description>
+      <duration>5</duration>
+      <tools>mixing bowl, whisk</tools>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserve some cooking water, then combine with pancetta and remove from heat. Quickly stir in the egg mixture, adding reserved water as needed to create a creamy sauce.</description>
+      <duration>4</duration>
+      <tools>colander, skillet, wooden spoon</tools>
+    </step>
+  </steps>
+</recipe>

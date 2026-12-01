@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "The Sumerian Tablet of Gilgamesh",
+    "origin": {
+      "civilization": "Sumerian",
+      "epoch": "Early Dynastic Period"
+    },
+    "materials": [
+      {
+        "type": "clay",
+        "provenance": "local river clay deposits"
+      },
+      {
+        "type": "ink",
+        "provenance": "organic pigments from regional flora"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 15.2,
+      "width_cm": 20.5,
+      "depth_cm": 3.1
+    },
+    "features": [
+      {
+        "description": "Cuneiform script detailing the Epic of Gilgamesh",
+        "estimated_age_years": 4500
+      },
+      {
+        "description": "Edge wear indicating frequent handling",
+        "estimated_age_years": 4500
+      }
+    ],
+    "inscriptions": {
+      "language": "Akkadian",
+      "text": "𒄑𒈨𒂵𒈨𒊒𒄠𒋫",
+      "translation": "He who saw the deep"
+    }
+  }
+}

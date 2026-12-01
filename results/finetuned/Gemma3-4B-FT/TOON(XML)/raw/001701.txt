@@ -1,0 +1,18 @@
+planet:
+  name: Xylos Prime
+  type: terrestrial
+  discovery:
+    year: 2385
+    method: space probe
+    observer: Stellar Cartography Initiative
+  atmosphere:
+    composition: Helium,Neon,Trace Krypton
+    pressure: 10000
+    temperature: -30
+  moons[3]{name,diameter,orbit_period}:
+    Europa Minor,4000,250
+    Io Nova,7500,400
+    Ganymede Major,8000,500
+  rings[1]:
+    - width: 5000
+      composition: Ice,Dust

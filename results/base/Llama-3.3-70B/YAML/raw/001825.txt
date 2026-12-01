@@ -1,0 +1,29 @@
+creature:
+  species: "Luminaris Luxurians"
+  habitat:
+    region: "Tropical Islands"
+    climate: "Temperate with occasional rain showers"
+  appearance:
+    color: "Iridescent Blue"
+    size: 50 centimeters
+  abilities:
+    primary: "Bioluminescence"
+    secondary: "Enhanced low-light vision"
+  diet:
+    type: "Omnivore"
+    frequency: "Daily, with a preference for twilight hours"
+  behavior:
+    social_structure: "Colony"
+    active_hours: "Nocturnal, with peak activity at dusk"
+  offspring:
+    count: 3
+    list:
+      - name: "Lux"
+        age: 6 months
+        traits:
+          - "Advanced bioluminescent capabilities"
+          - "Increased agility"
+          - "Curiosity-driven behavior"
+  discovery:
+    year: 2022
+    discoverer: "Dr. Maria Rodriguez and Team"

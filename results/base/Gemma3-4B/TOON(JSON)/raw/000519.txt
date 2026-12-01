@@ -1,0 +1,34 @@
+creature {
+  name: "Xylar-7"
+  species: "Silicate Sentinel"
+  origin {
+    planet: "Kryll Prime"
+    galaxy: "Andromeda-Theta"
+  }
+  abilities[1]{
+    type: "Energy Projection"
+    description: "Xylar-7 can emit concentrated beams of photonic energy."
+    power_level: 85
+  }
+  abilities[2]{
+    type: "Adaptive Camouflage"
+    description: "The creature can seamlessly blend into its surroundings."
+    power_level: 70
+  }
+  appearance {
+    height_cm: 2.10
+    skin_color: "Obsidian"
+    eye_count: 4
+  }
+  history {
+    first_sighting: "2077-03-15T14:32:00.000Z"
+    known_encounters[1]{
+      date: "2077-03-15T14:32:00.000Z"
+      location: "Research Outpost Gamma"
+    }
+    known_encounters[2]{
+      date: "2077-03-16T08:17:00.000Z"
+      location: "Abandoned Mining Facility"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: "Golden Scepter of Nefertari"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "New Kingdom (13th Century BCE)"
+  materials:
+    primary: "Gold"
+    secondary: "Sapphire, lapis lazuli"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 3.8
+  condition:
+    status: "Restored"
+    notes: "Minor surface scratches repaired with gold leaf."
+  exhibitions:
+    - title: "Treasures of the Pharaohs"
+      date_range:
+        start: "2023-04-01"
+        end: "2023-09-30"
+      location:
+        museum: "The British Museum"
+        city: "London"

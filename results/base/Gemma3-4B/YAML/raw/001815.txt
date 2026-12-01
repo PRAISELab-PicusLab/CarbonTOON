@@ -1,0 +1,36 @@
+museum:
+  name: "The Grand Antiquity Museum"
+  city: "Veridia"
+  country: "Aethelgard"
+  established_year: 1888
+  director:
+    name: "Evelyn Reed"
+    tenure_years: 15
+  galleries:
+  - title: "Ancient Civilizations"
+    theme: "The rise and fall of ancient empires"
+    artworks:
+    - title: "The Serpent's Eye"
+      artist: "Lysandra Moreau"
+      year_created: 1642
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 85
+        width_cm: 120
+    - title: "Fragment of the Sunstone"
+      artist: "Kaelen Vance"
+      year_created: 1923
+      medium: "Bronze"
+      dimensions:
+        height_cm: 40
+        width_cm: 60
+  - title: "Renaissance Masters"
+    theme: "Iconic works from the Italian Renaissance"
+    artworks:
+    - title: "Portrait of Isabella"
+      artist: "Leonardo Bellini"
+      year_created: 1503
+      medium: "Oil on Wood"
+      dimensions:
+        height_cm: 70
+        width_cm: 50

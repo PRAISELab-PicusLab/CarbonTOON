@@ -1,0 +1,40 @@
+ecosystem:
+  name: "The Azure Basin"
+  location:
+    planet: "Xylos"
+    region: "Equatorial Lowlands"
+  climate:
+    average_temperature_c: 28.5
+    seasonal_patterns:
+      - "Prolonged Wet Season (6 months)"
+      - "Short Dry Season (3 months)"
+      - "Mild Transition Period (3 months)"
+  flora:
+    - species: "Lumiflora Arboria"
+      population_estimate: 125000
+      dominant_color: "Azure"
+    - species: "Crimson Vine"
+      population_estimate: 870000
+      dominant_color: "Crimson"
+    - species: "Shadow Moss"
+      population_estimate: 5000000
+      dominant_color: "Deep Green"
+  fauna:
+    - species: "Sky Serpent"
+      population_estimate: 500
+      diet_type: "Carnivore"
+      notable_behavior: "Gliding between Lumiflora trees"
+    - species: "Glow Beetle"
+      population_estimate: 2500000
+      diet_type: "Herbivore"
+      notable_behavior: "Bioluminescent swarms at night"
+    - species: "Rock Hopper"
+      population_estimate: 75000
+      diet_type: "Omnivore"
+      notable_behavior: "Uses sonic clicks for navigation"
+  human_impact:
+    pollution_level: 4.2
+    conservation_status: "Vulnerable"
+    projects:
+      - project_name: "Operation Azure Bloom"
+        start_year: 2347

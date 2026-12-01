@@ -1,0 +1,22 @@
+creature:
+  name: Zephyra
+  species: Skywhale
+  age: 27
+  habitat:
+    type: mountain
+    location: "High Peaks of Auroria"
+    features[3]: cliffs,clouds,"glacial lakes"
+  abilities[2]:
+    - name: Wind Surge
+      description: Generates a powerful gust that can lift objects and disorient foes.
+      power_level: 8
+    - name: Echo Roar
+      description: Emits a resonant call that coordinates the herd and scares predators.
+      power_level: 6
+  diet:
+    primary_food: "Alpine moss"
+    secondary_foods[2]: "rock lichen","snow algae"
+    feeding_times[3]: 06:00,12:00,18:00
+  social_behavior:
+    group_size: 12
+    hierarchy: alpha-led

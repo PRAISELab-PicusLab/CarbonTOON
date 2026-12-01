@@ -1,0 +1,25 @@
+artifact:
+  name: The Great Ziggurat Disk
+  origin:
+    civilization: Sumerian Empire
+    estimated_age: 3000
+  materials[2]:
+    - type: bronze
+      provenance: Susa, Iran
+    - type: lapis lazuli
+      provenance: Afghanistan
+  dimensions:
+    height_cm: 35.2
+    width_cm: 28.7
+    depth_cm: 15.5
+  inscriptions[2]:
+    - language: Akkadian
+      text: "Ritual inscription invoking the god Enlil"
+    - language: Elamite
+      text: "Symbolizing the sun's triumph over darkness"
+  current_location:
+    museum: The British Museum
+    display_case: "Case 1278-ELA"
+  discovery:
+    date: "2019-11-15"
+    location: Tell Brak, Syria

@@ -1,0 +1,56 @@
+expedition:
+  team:
+    name: "Project Nova"
+    members[3]:
+      - full_name: "Dr. Aris Thorne"
+        role: "Biologist"
+        skills[4]: Xenobotany, Genetic Sequencing, Field Analysis, Sample Preservation
+        equipment[2]:
+          - item: "Scanning Device"
+            quantity: 2
+          - item: "Sample Containers"
+            quantity: 50
+      - full_name: "Commander Eva Rostova"
+        role: "Pilot"
+        skills[3]: Astrogation, Spacecraft Operation, Emergency Procedures, Navigation
+        equipment[2]:
+          - item: "Navigation System"
+            quantity: 1
+          - item: "Survival Kit"
+            quantity: 1
+      - full_name: "Jax Meridian"
+        role: "Engineer"
+        skills[3]: Robotics, Systems Repair, Power Management, Fabrication
+        equipment[2]:
+          - item: "Repair Drone"
+            quantity: 1
+          - item: "Tool Kit"
+            quantity: 1
+      - full_name: "Lena Hanson"
+        role: "Geologist"
+        skills[3]: Mineralogy, Seismic Analysis, Terrain Mapping, Data Interpretation
+        equipment[2]:
+          - item: "Geological Hammer"
+            quantity: 1
+          - item: "Rock Sample Bags"
+            quantity: 20
+  destination:
+    planet: "Xylos"
+    coordinates:
+      latitude: 34.567
+      longitude: -122.345
+  objectives:
+    primary: "Search for signs of past or present microbial life."
+    secondary[2]:
+      - "Map the geological features of Xylos."
+      - "Analyze the atmospheric composition."
+  timeline:
+    departure_date: "2024-03-15"
+    estimated_arrival: "2025-06-20"
+  resources:
+    supplies:
+      food_kg: 1500
+      water_liters: 3000
+    vehicles[2]:
+      - "Rover"
+      - "Drone"

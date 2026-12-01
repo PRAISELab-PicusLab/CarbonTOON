@@ -1,0 +1,33 @@
+profiles[1]:
+  creature:
+    name: "Serpentis Lumina"
+    species: "Celestial Serpent"
+    age: 520
+    habitat:
+      region: "Ethereal Peaks"
+      climate: "Slightly Frigid, Misty"
+      resources: "Starlit dew, luminous fungi"
+    abilities[3]:
+      type: "Prismatic Light Projection"
+      level: 8
+      description: "Project beams of light with various colors, capable of causing illusions or stunning foes."
+      type: "Flight"
+      level: 9
+      description: "Soars through the clouds and sky effortlessly, unharmed by wind."
+      type: "Shadow Manipulation"
+      level: 6
+      description: "Creates illusions or physical barriers of shadow."
+    appearance:
+      color: "Gleaming Silver with Emerald-Embedded Scale Patterns"
+      size: 30.0
+      distinctiveMarkings: "A single glowing gemstone on its forehead that pulses with celestial energy"
+    history:
+      origin: "Born from the First Light and the Echoes of Time"
+      legend: "Serpentis Lumina is said to have once guided lost souls through the Evernight, its light revealing the way forward."
+    relationships[2]:
+      relatedTo: "Elythion, the Storm Titan"
+      relationshipType: "Symbiotic Bond"
+      duration: " Millennia"
+      relatedTo: "The Moonlit Siren"
+      relationshipType: "Rivalry"
+      duration: " Centuries"

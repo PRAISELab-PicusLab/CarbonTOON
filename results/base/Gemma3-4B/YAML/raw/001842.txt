@@ -1,0 +1,48 @@
+museum:
+  name: "The Lumina Art Museum"
+  location:
+    city: "Veridia"
+    country: "Aethelgard"
+  founding_year: 1928
+  director:
+    full_name: "Seraphina Blackwood"
+    tenure_years: 15
+  exhibits:
+    - title: "Echoes of the Deep"
+      artist: "Silas Thorne"
+      year_created: 1888
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 120
+        width_cm: 180
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Lord Ashworth"
+          - "The Royal Collection"
+        acquisition_date: "1952-03-10"
+    - title: "Chromatic Dreams"
+      artist: "Lyra Vance"
+      year_created: 2010
+      medium: "Digital Sculpture"
+      dimensions:
+        height_cm: 90
+        width_cm: 60
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Vance Family Estate"
+        acquisition_date: "2011-11-22"
+    - title: "Stone Whispers"
+      artist: "Kaelen Stone"
+      year_created: 1905
+      medium: "Marble Sculpture"
+      dimensions:
+        height_cm: 150
+        width_cm: 75
+      on_display: false
+      provenance:
+        previous_owners:
+          - "The Stone Family"
+          - "Private Collector"
+        acquisition_date: "1930-07-04"

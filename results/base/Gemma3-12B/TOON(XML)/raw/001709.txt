@@ -1,0 +1,27 @@
+creature: Xylosian
+  anatomy:
+    limbs[4]:
+      count: 6
+      type: tentacles
+    senses[2]:
+      - name: echolocation
+        range: 150
+      - name: vibration_sense
+        range: 10
+  behavior:
+    diet: carnivore
+    activity_cycle: nocturnal
+    social_structure: groups
+  abilities[2]:
+    - name: bioluminescence
+      description: Emits a soft, pulsating light for communication and attracting prey.
+      rarity: rare
+    - name: camouflage
+      description: Can alter skin pigmentation to blend with surroundings.
+      rarity: common
+  habitat:
+    region: Azure Reef
+    climate: tropical, humid
+    features: coral, kelp forests, underwater caves
+  discovery:
+    discovery_date: "2077-03-15"

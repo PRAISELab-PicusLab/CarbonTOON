@@ -1,0 +1,18 @@
+museum:
+  name: "The Galleria di Venere"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1982
+  director:
+    full_name: "Ludovico Conti"
+    start_date: "2005-01-01"
+  galleries:
+    - title: "Era of the Luminous"
+      theme: "19th-century European Realism"
+      artworks:
+        - title: "The Dying Sun"
+          artist: "Elio Rinaldi"
+          year_created: 1998
+          medium: "oil on canvas"
+          dimensions: "120x80 cm"

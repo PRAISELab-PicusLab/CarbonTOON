@@ -1,0 +1,41 @@
+garden:
+  name: "Eden Botanical Garden"
+  size_sq_meters: 12000
+  established_year: 1985
+  location:
+    city: "Springfield"
+    country: "USA"
+  sections:
+    - section_name: "Tropical Conservatory"
+      plants:
+        - species: "Heliconia rostrata"
+          age_years: 5
+          height_cm: 150
+          is_perennial: true
+          flowering_months:
+            - "June"
+            - "July"
+            - "August"
+          care:
+            last_watered: "2025-12-01"
+            fertilizer_type: "Organic compost"
+        - species: "Orchidaceae sp."
+          age_years: 2
+          height_cm: 30
+          is_perennial: false
+          flowering_months:
+            - "April"
+            - "May"
+          care:
+            last_watered: "2025-11-28"
+            fertilizer_type: "Balanced NPK"
+    - section_name: "Desert Succulents"
+      plants:
+        - species: "Aloe vera"
+          age_years: 8
+          height_cm: 60
+          is_perennial: true
+          flowering_months: []
+          care:
+            last_watered: "2025-10-15"
+            fertilizer_type: "Cactus mix"

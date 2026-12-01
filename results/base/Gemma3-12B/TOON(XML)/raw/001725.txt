@@ -1,0 +1,76 @@
+galaxy:
+  name: Andromeda
+  discoveryYear: 1930
+  type: spiral
+  stars[3]:
+    - name: Sol
+      spectralClass: G
+      ageMillionYears: 4600
+      massSolar: 1.0
+      planets[3]:
+        - name: Earth
+          hasLife: true
+          orbitalPeriod: 1.0
+          massEarths: 1.0
+          moons[3]:
+            - name: Moon
+              diameterKm: 3475
+              discoveryDate: 1959-07-20
+            - name: Mars
+              diameterKm: 2100
+              discoveryDate: 1977-08-25
+            - name: Europa
+              diameterKm: 3122
+              discoveryDate: 1610-01-01
+          atmosphere:
+            composition: nitrogen,oxygen,argon
+            pressureAtm: 1.0
+        - name: Venus
+          hasLife: false
+          orbitalPeriod: 0.62
+          massEarths: 0.82
+          moons[0]:
+            - name: Aphrodite
+              diameterKm: 100
+              discoveryDate: 2023-10-27
+          atmosphere:
+            composition: carbon dioxide,nitrogen
+            pressureAtm: 90.0
+        - name: Mars
+          hasLife: false
+          orbitalPeriod: 1.88
+          massEarths: 0.11
+          moons[2]:
+            - name: Phobos
+              diameterKm: 22
+              discoveryDate: 1877-08-11
+            - name: Deimos
+              diameterKm: 15
+              discoveryDate: 1877-08-11
+          atmosphere:
+            composition: carbon dioxide,nitrogen,argon
+            pressureAtm: 0.01
+    - name: Sirius
+      spectralClass: A
+      ageMillionYears: 200
+      massSolar: 2.0
+      planets[1]:
+        - name: Sirius B
+          hasLife: false
+          orbitalPeriod: 0.06
+          massEarths: 10.0
+          atmosphere:
+            composition: helium
+            pressureAtm: 10000.0
+    - name: Proxima Centauri
+      spectralClass: M
+      ageMillionYears: 4500
+      massSolar: 0.12
+      planets[1]:
+        - name: Proxima b
+          hasLife: false
+          orbitalPeriod: 11.2
+          massEarths: 1.3
+          atmosphere:
+            composition: hydrogen,helium
+            pressureAtm: 0.1

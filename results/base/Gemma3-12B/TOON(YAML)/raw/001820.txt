@@ -1,0 +1,47 @@
+ecosystem:
+  name: Verdant Expanse
+  location:
+    region: Amazon Basin
+    latitude: -3.155
+    longitude: -60.028
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+    rainfall_mm_per_year: 2500
+  species[4]:
+    - common_name: Scarlet Macaw
+      scientific_name: Ara macao
+      population_estimate: 5000
+      conservation_status: least concern
+      diet: fruits, nuts, seeds
+      notable_adaptations: [strong beak, vibrant plumage, zygodactyl feet]
+      sightings[1]:
+        date: "2024-03-15"
+        location_description: canopy near riverbank
+    - common_name: Jaguar
+      scientific_name: Panthera onca
+      population_estimate: 250
+      conservation_status: near threatened
+      diet: mammals, reptiles, fish
+      notable_adaptations: [powerful jaws, spotted coat, nocturnal behavior]
+      sightings[1]:
+        date: "2024-02-28"
+        location_description: dense undergrowth
+    - common_name: Giant River Otter
+      scientific_name: Pteronura brasiliensis
+      population_estimate: 100
+      conservation_status: endangered
+      diet: fish, crustaceans
+      notable_adaptations: [streamlined body, webbed feet, social behavior]
+      sightings[1]:
+        date: "2024-04-01"
+        location_description: along main river channel
+    - common_name: Poison Dart Frog
+      scientific_name: Dendrobates tinctorius
+      population_estimate: 10000
+      conservation_status: least concern
+      diet: insects
+      notable_adaptations: [bright coloration, toxic skin secretions, small size]
+      sightings[1]:
+        date: "2024-03-20"
+        location_description: leaf litter near stream

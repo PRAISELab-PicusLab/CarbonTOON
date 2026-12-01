@@ -1,0 +1,29 @@
+ecosystem:
+    name: "Coraline Tundra Ecosystem"
+    location:
+      region: "Arctic Circle"
+      country: "Greenland"
+    climate:
+      type: "Polar"
+      average_temperature_celsius: -4.2
+    flora:
+      - species: "Cassipourea arctica"
+        population_estimate: 850000
+        conservation_status: "Vulnerable"
+      - species: "Ligustilium arcticum"
+        population_estimate: 210000
+        conservation_status: "Least Concern"
+    fauna:
+      - species: "Arctoindus arctoindus"
+        population_estimate: 12000
+        diet: "Omnivore"
+        notable_behaviors:
+          - "ice-hunting"
+          - "nose-ramming"
+    research_projects:
+      - title: "Polar Biodiversity Indexing"
+        lead_scientist: "Dr. Elara M. Voss"
+        start_year: 2021
+      - title: "Arctoindus Social Dynamics"
+        lead_scientist: "Dr. Thaddeus R. Harkness"
+        start_year: 2023

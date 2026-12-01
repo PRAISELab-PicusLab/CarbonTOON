@@ -1,0 +1,24 @@
+planet:
+  name: Xylos
+  mass: 7.89e25
+  orbit:
+    distance: 1.73
+    period: 412
+  atmosphere:
+    composition: Nitrogen, Oxygen, Argon
+    pressure: 101.3
+  moons:
+    moon[2]:
+      - name: Luna-1
+        radius: 1234.5
+        discovered_by: Dr. Aris Thorne
+        discovery_date: 2242-05-15
+      - name: Selene-B
+        radius: 567.8
+        discovered_by: Anya Sharma
+        discovery_date: 2310-11-29
+  rings:
+    ring[3]:
+      - inner_radius: 50000
+        outer_radius: 75000
+        composition: Ice particles, dust

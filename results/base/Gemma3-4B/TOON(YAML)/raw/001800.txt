@@ -1,0 +1,21 @@
+creature: Lumina
+species: Sylvani
+habitat:
+  type: forest
+  region: Whisperwood
+  climate: temperate
+abilities:
+  - name: Bioluminescence
+    description: Emits a soft, pulsating light to attract prey and deter predators.
+    cooldown_seconds: 15
+  - name: Camouflage
+    description: Blends seamlessly with the surrounding foliage.
+    cooldown_seconds: 60
+stats:
+  size_meters: 1.2
+  weight_kg: 35
+  lifespan_years: 150
+  diet: herbivore
+discovery:
+  discovered_by: The Eldrin Expedition
+  discovery_date: 2023-10-27

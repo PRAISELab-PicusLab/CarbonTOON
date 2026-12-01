@@ -1,0 +1,55 @@
+exhibit:
+  title: "Echoes of the Past: A Retrospective of Modern Sculpture"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-30"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@museum.org"
+      phone: "+1-555-123-4567"
+  artworks:
+    - id: "ART001"
+      artist: "Constantin Brâncuși"
+      title: "Bird in Space"
+      year: 1923
+      medium: "Bronze"
+      dimensions:
+        height_cm: 54.6
+        width_cm: 19.1
+      provenance:
+        - owner: "Paul Guillaume"
+          acquisition_date: "1926-01-01"
+    - id: "ART002"
+      artist: "Naum Gabo"
+      title: "Linear Construction No. 1"
+      year: 1937
+      medium: "Steel"
+      dimensions:
+        height_cm: 76.2
+        width_cm: 63.5
+      provenance:
+        - owner: "Katherine Dreier"
+          acquisition_date: "1938-05-10"
+    - id: "ART003"
+      artist: "Barbara Hepworth"
+      title: "Pelagos"
+      year: 1956
+      medium: "Bronze"
+      dimensions:
+        height_cm: 86.4
+        width_cm: 45.7
+      provenance:
+        - owner: "Tate Gallery"
+          acquisition_date: "1957-11-20"
+    - id: "ART004"
+      artist: "Henry Moore"
+      title: "Reclining Figure: Festival"
+      year: 1951
+      medium: "Bronze"
+      dimensions:
+        height_cm: 152.4
+        width_cm: 243.8
+      provenance:
+        - owner: "City of London Corporation"
+          acquisition_date: "1952-06-01"

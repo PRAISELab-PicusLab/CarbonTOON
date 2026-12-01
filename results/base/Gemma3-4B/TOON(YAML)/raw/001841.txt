@@ -1,0 +1,23 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  type: "amulet"
+  discovery_date: "1923-07-15"
+  origin:
+    civilization: "Aztec"
+    era: "Post-Classic"
+    location:
+      latitude: 19.4324
+      longitude: -99.1332
+  materials:
+    - name: "Jade"
+      percentage: 75
+    - name: "Gold"
+      percentage: 25
+  dimensions:
+    height_cm: 5.2
+    width_cm: 3.1
+  features:
+    - description: "Intricately carved serpent motif."
+      significance: "Represents the god Quetzalcoatl."
+    - description: "Contains a small obsidian mirror."
+      significance: "Believed to be used for divination."

@@ -1,0 +1,32 @@
+creature:
+  name: Zorblax-9
+  species: Arctonid
+  origin:
+    planet: Xylophia-7
+    galaxy: Andromeda Proper
+  traits[3]:
+    - type: agility
+      description: Exceptional spatial perception
+      rarity: rare
+    - type: camouflage
+      description: Adaptive chromatophore system
+      rarity: common
+    - type: bioluminescence
+      description: Produces complex light pulses
+      rarity: uncommon
+  abilities[2]:
+    - name: gravitational tether
+      level: 5
+      cooldown: 120.5
+    - name: energy burst
+      level: 3
+      cooldown: 60.0
+  appearance:
+    height: 1850
+    color: iridescent
+    appendages:
+      count: 4
+      type[3]: tentacle,wing,spore pod
+  discovery:
+    date: "2025-11-18T00:00:00Z"
+    discovered_by: Interstellar Research Vessel Starfield Voyager

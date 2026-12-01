@@ -1,0 +1,35 @@
+<recipe>
+  <title>Sunset Tofu Stir-Fry</title>
+  <author>
+    <name>Mia Chen</name>
+    <contact>
+      <email>mia.chen@foodie.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Firm tofu</name>
+      <quantity>300</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell peppers</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Press and drain the tofu, then cut into cubes. Heat oil in a pan and stir-fry the tofu until golden brown.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Add sliced bell peppers and stir-fry for 3-4 minutes until slightly softened. Season with soy sauce and garlic.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Asian Fusion</cuisine>
+    <prepTime>PT20M</prepTime>
+  </metadata>
+</recipe>

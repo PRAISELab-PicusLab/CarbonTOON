@@ -1,0 +1,37 @@
+expedition:
+  name: "Project Nova Horizon"
+  launch_date: "2077-03-15"
+  destination:
+    planet: "Proxima Centauri b"
+    moons:
+      - "Aethel"
+      - "Lyra"
+      - "Corvus"
+  crew:
+    - name: "Dr. Aris Thorne"
+      role: "Commander"
+      age: 45
+      skills:
+        - "Astrophysics"
+        - "Piloting"
+        - "Xenolinguistics"
+    - name: "Jia Lin"
+      skills:
+        - "Mechanical Engineering"
+        - "Robotics"
+        - "Systems Integration"
+  cargo:
+    supplies:
+      food_kg: 500.0
+      water_liters: 1200.0
+    equipment:
+      - type: "Atmospheric Probe"
+        quantity: 3
+      - type: "Geological Drill"
+        quantity: 1
+  mission_objectives:
+    primary: "Search for evidence of past or present life."
+    secondary:
+      - "Analyze the planet's atmospheric composition."
+      - "Map the surface geology."
+      - "Assess the potential for future colonization."

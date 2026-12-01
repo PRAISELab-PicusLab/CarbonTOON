@@ -1,0 +1,28 @@
+creature:
+  name: Xel'karn
+  species: Xel'karnian
+  origin:
+    planet: Vespera
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Telepathy
+      description: Reads and influences thoughts of nearby beings.
+      power_level: 8
+    - type: Phase Shift
+      description: Passes through solid matter undetected.
+      power_level: 7
+  physical_traits:
+    height_cm: 210
+    coloration: iridescent blue-green scales
+    limbs:
+      count: 4
+      types: arm, tentacle
+  history:
+    first_sighting:
+      date: 2023-07-12
+      location: Sector 7G, Orion Nebula
+    known_encounters[2]:
+      - date: 2024-01-05
+        description: Encountered by a research vessel; the creature communicated via bioluminescence.
+      - date: 2025-03-22
+        description: Observed during a meteor shower; it vanished after a burst of light.

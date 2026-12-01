@@ -1,0 +1,46 @@
+{
+  "planet": {
+    "name": "Kepler-186f",
+    "type": "terrestrial",
+    "discovery": {
+      "year": 2014,
+      "method": "transit"
+    },
+    "atmosphere": {
+      "composition": [
+        "Nitrogen",
+        "Carbon Dioxide",
+        "Methane"
+      ],
+      "pressure": 120.5
+    },
+    "moons": [
+      {
+        "name": "Luna-186f",
+        "diameter_km": 500.2,
+        "orbital_period_days": 10.3,
+        "features": [
+          {
+            "type": "crater",
+            "description": "Large impact crater with a diameter of 200 km."
+          }
+        ]
+      },
+      {
+        "name": "Luna-2",
+        "diameter_km": 200.1,
+        "orbital_period_days": 5.2,
+        "features": [
+          {
+            "type": "volcano",
+            "description": "Inactive shield volcano with a caldera 50 km wide."
+          }
+        ]
+      }
+    ],
+    "surface": {
+      "temperature_c": -55.3,
+      "gravity_ms2": 9.8
+    }
+  }
+}

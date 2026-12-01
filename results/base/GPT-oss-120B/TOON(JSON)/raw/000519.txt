@@ -1,0 +1,17 @@
+name: Xorblax
+species: Zorbian
+origin:
+  planet: Xyloph
+  galaxy: Andromeda
+abilities[2]{type,description,power_level}:
+  telepathy,mind reading,85
+  plasma burst,shoots plasma,70
+appearance:
+  height_cm: 210.5
+  skin_color: emerald
+  eye_count: 3
+history:
+  first_sighting: 3025-04-12T08:30:00Z
+  known_encounters[2]{location,date}:
+    Nebula Station,3025-04-13T10:00:00Z
+    Orbiting Moon Base,3025-05-01T14:45:00Z

@@ -1,0 +1,115 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <role>chef</role>
+  </author>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>chicken</tag>
+      <tag>salsa</tag>
+      <tag>spicy</tag>
+      <tag>summer</tag>
+    </tags>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit/>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>1/4</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 375°F (190°C).</instruction>
+      <duration_minutes>20</duration_minutes>
+      <tools>Oven</tools>
+    </step>
+    <step>
+      <instruction>Season chicken breasts with salt and pepper.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>None</tools>
+    </step>
+    <step>
+      <instruction>Heat olive oil in an oven-safe skillet.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>Skillet, Oven</tools>
+    </step>
+    <step>
+      <instruction>Sear chicken breasts for 3-4 minutes per side.</instruction>
+      <duration_minutes>6</duration_minutes>
+      <tools>Skillet</tools>
+    </step>
+    <step>
+      <instruction>Remove skillet from oven and let chicken rest for 5 minutes.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>None</tools>
+    </step>
+    <step>
+      <instruction>Dice mango, red onion, and jalapeño.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>Knife</tools>
+    </step>
+    <step>
+      <instruction>Combine diced mango, red onion, jalapeño, cilantro, and lime juice in a bowl.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>Bowl, Knife</tools>
+    </step>
+    <step>
+      <instruction>Slice chicken breasts and serve with mango salsa.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>Knife</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <macros>
+      <protein>30</protein>
+      <carbohydrates>25</carbohydrates>
+      <fat>15</fat>
+    </macros>
+  </nutrition>
+</recipe>

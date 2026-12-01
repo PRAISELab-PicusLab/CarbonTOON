@@ -1,0 +1,62 @@
+museum {
+  name: "The Grand Historical Museum"
+  location {
+    city: "London"
+    country: "United Kingdom"
+  }
+  founded_year: 1888
+  director {
+    full_name: "Eleanor Vance"
+    tenure_years: 15
+  }
+  galleries[2]{
+    title: "Ancient Civilizations"
+    floor: "Ground"
+    artworks[3]{
+      artist: "Homer"
+      title: "The Odyssey"
+      year_created: -800
+      medium: "Stone Relief"
+      on_display: true
+    }
+    artworks[3]{
+      artist: "Pharaoh Ramses II"
+      title: "Statue of Ramses"
+      year_created: 1279
+      medium: "Granite"
+      on_display: true
+    }
+    artworks[3]{
+      artist: "Imhotep"
+      title: "The Book of the Dead"
+      year_created: 2667
+      medium: "Papyrus"
+      on_display: false
+    }
+  }
+  galleries[2]{
+    title: "Renaissance Masters"
+    floor: "First"
+    artworks[3]{
+      artist: "Leonardo da Vinci"
+      title: "Mona Lisa"
+      year_created: 1503
+      medium: "Oil on Wood"
+      on_display: true
+    }
+    artworks[3]{
+      artist: "Michelangelo"
+      title: "David"
+      year_created: 1504
+      medium: "Marble"
+      on_display: true
+    }
+    artworks[3]{
+      artist: "Raphael"
+      title: "School of Athens"
+      year_created: 1509
+      medium: "Fresco"
+      on_display: true
+    }
+  }
+}

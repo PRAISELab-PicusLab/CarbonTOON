@@ -1,0 +1,44 @@
+{
+  "museum.name": "The Grand Antiquarian",
+  "museum.location.city": "New Alexandria",
+  "museum.location.country": "Eldoria",
+  "museum.established_year": 1888,
+  "museum.director.name": "Dr. Evelyn Reed",
+  "museum.director.tenure_years": 12,
+  "museum.departments": [
+    {
+      "name": "Ancient Civilizations",
+      "head": "Professor Alistair Finch",
+      "collections": [
+        {
+          "title": "The Sunstone Tablet",
+          "year_acquired": 1923,
+          "artist": "Unknown",
+          "medium": "Stone",
+          "on_display": true
+        },
+        {
+          "title": "Ceremonial Mask of Xylos",
+          "year_acquired": 1955,
+          "artist": "Xylossian Artisans",
+          "medium": "Gold and Jade",
+          "on_display": false
+        },
+        {
+          "title": "Fragment of the Obsidian Mirror",
+          "year_acquired": 2001,
+          "artist": "Aztec Priests",
+          "medium": "Obsidian",
+          "on_display": true
+        }
+      ]
+    },
+    {
+      "name": "Renaissance Art",
+      "head": "Isabella Rossi",
+      "collections": []
+    }
+  ],
+  "museum.opening_hours.weekdays": "10:00 AM - 5:00 PM",
+  "museum.opening_hours.weekends": "11:00 AM - 6:00 PM"
+}

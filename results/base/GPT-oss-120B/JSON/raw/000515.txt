@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disk",
+    "origin": {
+      "civilization": "Minoan",
+      "era": "Late Bronze Age"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Electrum, lapis lazuli"
+    },
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 12.5,
+      "depth_cm": 2.0
+    },
+    "features": [
+      {
+        "type": "inscription",
+        "description": "Spiral script encircling the rim, possibly a dedication.",
+        "preservation_state": "Well-preserved, legible in 80% of the characters"
+      },
+      {
+        "type": "ornamentation",
+        "description": "Inlaid lapis lazuli star pattern at the center.",
+        "preservation_state": "Partial loss of inlay, some fragments missing"
+      }
+    ],
+    "discovery": {
+      "date_found": "1923-07-15",
+      "location": {
+        "country": "Greece",
+        "coordinates": {
+          "latitude": 35.2406,
+          "longitude": 24.8855
+        }
+      }
+    }
+  }
+}

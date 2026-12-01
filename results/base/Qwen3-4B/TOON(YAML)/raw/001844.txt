@@ -1,0 +1,25 @@
+creature:
+  name: Zyphorion
+  species: Xylothorax
+  age: 123000
+  origin:
+    planet: Vortan-7
+    galaxy: Orion's Wing
+  abilities:
+    - type: energy manipulation
+      power_level: 95
+    - type: bioluminescent communication
+      power_level: 88
+  appearance:
+    color: violet
+    size: colossus
+    limbs:
+      count: 6
+      types: trident, tendril, luminescent, wing, sacral, tentacle
+  companions:
+    - name: Kryon
+      species: Biomechanic
+      role: symbiotic
+    - name: Nexa
+      species: Auroran
+      role: celestial navigator

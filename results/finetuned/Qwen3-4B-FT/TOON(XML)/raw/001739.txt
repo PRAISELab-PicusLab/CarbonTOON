@@ -1,0 +1,31 @@
+recipe:
+  title: "Spicy Tuna Risotto"
+  author:
+    name: "Maria Johnson"
+    profileUrl: "https://www.mariajones.com"
+  ingredients[2]:
+    - name: "Tuna" 
+      quantity: 4
+      unit: "cups"
+      optional: false
+    - name: "Risotto rice"
+      quantity: 1
+      unit: "cup"
+      optional: true
+  steps[2]:
+    - order: 1
+      instruction: "Cook rice, add tuna, simmer until tender."
+      timer:
+        seconds: 0
+      notes: "Add fish stock gradually."
+    - order: 2
+      instruction: "Garnish with parsley and lemon zest."
+      timer:
+        seconds: 60
+      notes: "Serve immediately."
+  metadata:
+    cuisine: Italian
+    prepTimeMinutes: 30
+    tags[2]: seafood,vegetarian
+  nutrition:
+    calories: 300

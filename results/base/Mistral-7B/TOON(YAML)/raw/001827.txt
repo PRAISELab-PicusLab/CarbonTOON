@@ -1,0 +1,28 @@
+<s> expedition:
+  team:
+    name: "Stellar Pioneers"
+    members[1]:
+      - full_name: "Dr. Elara Voss"
+        role: "Mission Commander"
+        skills[3]: "Leadership, Astrobiology, Emergency Medicine"
+        equipment[2]:
+          - item: "Oxygen Regulator"
+            quantity: 1
+          - item: "Geological Scanner"
+            quantity: 1
+  destination:
+    planet: "Mars"
+    coordinates:
+      latitude: 18.65
+      longitude: 77.80
+  objectives:
+    primary: "Search for microbial life in Martian soil samples"
+    secondary[2]: "Establish communication protocols with Earth, Conduct atmospheric studies"
+  timeline:
+    departure_date: "2025-03-15"
+    estimated_arrival: "2025-06-20"
+  resources:
+    supplies:
+      food_kg: 1200
+      water_liters: 2400
+    vehicles[2]: "Mars Rover, Supply Transport"

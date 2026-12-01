@@ -1,0 +1,49 @@
+{
+  "name": "Moments in Time: A Journey Through Impressionism",
+  "curator": "Dr. Eleanor Vance",
+  "opening_date": "2024-03-15T09:00:00Z",
+  "rooms": [
+    {
+      "title": "Early Landscapes",
+      "galleries": [
+        {
+          "artwork": {
+            "title": "Impression, Sunrise",
+            "artist": "Claude Monet",
+            "year": 1872,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 60,
+              "width_cm": 90,
+              "depth_cm": null
+            },
+            "provenance": "Initially owned by Monet himself, then by several private collectors before being acquired by the museum.",
+            "on_loan": false,
+            "lender": null
+          }
+        }
+      ]
+    },
+    {
+      "title": "Water Lilies",
+      "galleries": [
+        {
+          "artwork": {
+            "title": "Water Lilies in the Japanese Pavilion. II",
+            "artist": "Claude Monet",
+            "year": 1915,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 90,
+              "width_cm": 140,
+              "depth_cm": null
+            },
+            "provenance": "Gifted to the museum by the Monet Estate.",
+            "on_loan": true,
+            "lender": "Musée Marmottan Monet"
+          }
+        }
+      ]
+    }
+  ]
+}

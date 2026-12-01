@@ -1,0 +1,32 @@
+<planet>
+  <name>Zephyria</name>
+  <type>gas giant</type>
+  <orbitalPeriod>432.5</orbitalPeriod>
+  <discovery year="2047">
+    <method>transit</method>
+    <discoverer>Dr. L. K. Armitage</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane, Ammonia</composition>
+    <pressure>0.8</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Calypso</name>
+      <diameter>1200</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Orpheus</name>
+      <diameter>950</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <width>5000</width>
+      <composition>Ice particles, silicate dust</composition>
+    </ring>
+  </rings>
+</planet>

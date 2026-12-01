@@ -1,0 +1,24 @@
+recipe:
+  name: Spicy Tomato Pasta
+  author: John Smith
+  cuisine: Italian
+  prepTime: 15
+  cookTime: 25
+  servings: 4
+  ingredients[4]{name,quantity,unit}:
+    Pasta,200,grams
+    Tomato Sauce,400,grams
+    Onion,1,medium
+    Garlic,2,cloves
+    Basil,1,tablespoon
+  instructions[5]{order,description}:
+    1,Boil pasta according to package directions.
+    2,Sauté chopped onion and garlic in olive oil until softened.
+    3,Add tomato sauce and simmer for 10 minutes.
+    4,Stir in chopped basil.
+    5,Combine sauce and pasta, serve hot.
+  nutrition:
+    calories: 450
+    protein: 15.5
+    fat: 12.2
+    carbohydrates: 65.3

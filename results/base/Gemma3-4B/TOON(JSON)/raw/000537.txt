@@ -1,0 +1,31 @@
+creatureProfile:
+  name: "Sylvanius, the Shadow Weaver"
+  species: "Umbral Sylph"
+  age: 347
+  habitat:
+    region: "The Murkwood Forest"
+    climate: "Temperate, perpetually twilight"
+    features:
+      - type: "Cave System"
+        description: "A network of interconnected caves beneath the forest floor, rich in phosphorescent fungi."
+  abilities:
+    - name: "Shadow Meld"
+      level: 8
+      cooldownSeconds: 15
+    - name: "Night Vision"
+      level: 9
+      cooldownSeconds: 5
+    - name: "Ethereal Step"
+      level: 6
+      cooldownSeconds: 30
+  appearance:
+    color: "Deep Indigo"
+    size: "Medium"
+    distinctiveMarks:
+      - location: "Shoulder"
+        markType: "Shadow Mark"
+  diet:
+    primaryFood: "Moonpetal Nectar"
+    secondaryFoods:
+      - "Giant Glowworms"
+      - "Shadow Lichen"

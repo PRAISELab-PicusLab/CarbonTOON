@@ -1,0 +1,30 @@
+<planet>
+  <name>Thalassia-7</name>
+  <type>gas giant</type>
+  <discovery>
+    <year>2023</year>
+    <method>radial velocity</method>
+  </discovery>
+  <atmosphere>
+    <composition>helium, hydrogen, methane, neon</composition>
+    <pressure>75.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Orin</name>
+      <diameter>1200.5</diameter>
+      <discovery_date>2021-04-15</discovery_date>
+      <features>
+        <feature>
+          <type>crater</type>
+          <description>Contains a 100-km-diameter impact structure</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>110000.0</radius>
+    </ring>
+  </rings>
+</planet>

@@ -1,0 +1,39 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+  ingredients[2]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+      optional: false
+    - name: Canned Tomatoes
+      quantity: 400
+      unit: grams
+      optional: false
+  instructions[3]:
+    - description: Boil the pasta according to package instructions
+      duration_minutes: 10
+      tools[1]:
+        - name: Large Pot
+          required: true
+    - description: Heat the olive oil in a pan
+      duration_minutes: 2
+      tools[1]:
+        - name: Frying Pan
+          required: true
+    - description: Combine the cooked pasta and tomato sauce
+      duration_minutes: 5
+      tools[1]:
+        - name: Colander
+          required: true
+  nutrition:
+    calories: 550
+    fat_grams: 20.5
+    protein_grams: 35.2
+  tags[3]: 
+    - Italian
+    - Pasta
+    - Vegetarian

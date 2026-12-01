@@ -1,0 +1,20 @@
+museum:
+  name: "Venerable Artisan's Hall"
+  location:
+    city: "Venice"
+    country: "Venetia"
+  established_year: 1423
+  director:
+    name: "Ludovico de' Medici"
+    tenure_years: 178
+  galleries:
+    - title: "Eternal Tides"
+      theme: "Marine life and celestial navigation"
+      artworks:
+        - title: "St. Mark's Lament"
+          artist: "Aurelio Farnese"
+          year_created: 1641
+          medium: "Lacquered gondola with gilded inlaid"
+          dimensions:
+            height_cm: 2.3
+            width_cm: 1.8

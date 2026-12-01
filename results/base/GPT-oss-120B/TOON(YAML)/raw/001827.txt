@@ -1,0 +1,28 @@
+expedition:
+  team:
+    name: "Mars Exploration Unit"
+    members[1]:
+      - full_name: "Ada Lovelace"
+        role: pilot
+        skills[3]: programming, navigation, engineering
+        equipment[2]:
+          - item: "Laser Cutter"
+            quantity: 1
+          - item: "Space Suit"
+            quantity: 1
+  destination:
+    planet: Mars
+    coordinates:
+      latitude: 4.5
+      longitude: 137.4
+  objectives:
+    primary: "Search for past microbial life"
+    secondary[2]: "Collect soil samples", "Map terrain"
+  timeline:
+    departure_date: "2035-07-01"
+    estimated_arrival: "2035-12-15"
+  resources:
+    supplies:
+      food_kg: 1200
+      water_liters: 3000
+    vehicles[2]: rover, shuttle

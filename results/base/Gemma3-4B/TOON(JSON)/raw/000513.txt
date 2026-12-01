@@ -1,0 +1,37 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  discovery_date: "2023-10-27T10:30:00Z"
+  civilization: "Aztec"
+  origin {
+    location: "Teotihuacan, Mexico"
+  }
+  materials[1]{
+    type: "Jade"
+    purity: 92
+  }
+  materials[1]{
+    type: "Gold"
+    purity: 75
+  }
+  dimensions {
+    height_cm: 8.5
+    width_cm: 5.2
+    depth_cm: 3.1
+  }
+  features[1]{
+    description: "Intricate serpent motif carved into the amulet's surface."
+    estimated_age_years: 800
+  }
+  features[1]{
+    description: "Embedded with obsidian inlays representing the eyes of the serpent."
+    estimated_age_years: 800
+  }
+  current_location {
+    museum: "National Museum of Anthropology, Mexico City"
+    display_case: "Case 32B"
+  }
+  historical_significance {
+    summary: "Believed to have been worn by a high-ranking priest during religious ceremonies, symbolizing power and connection to the underworld."
+    references[1]: "Smith, J. (2018). *Aztec Ritual and Symbolism*. University Press."
+  }
+}

@@ -1,0 +1,27 @@
+<s> artifact:
+  name: "Rosetta Stone"
+  origin:
+    civilization: "Ptolemaic Egypt"
+    era: "Hellenistic Period"
+  materials:
+    primary: "Granodiorite"
+    secondary: "Paint"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[2]:
+    - type: "inscription"
+      description: "Contains texts in three scripts: Ancient Egyptian hieroglyphs, Demotic script, and Ancient Greek."
+      preservation_state: "Good, with some wear on the edges"
+    - type: "ornamentation"
+      description: "Decorated with a relief of Ptolemy V Epiphanes and the goddess Isis."
+      preservation_state: "Excellent, with minimal erosion"
+  discovery:
+    date_found: "1799-07-15"
+    location:
+      country: "Egypt"
+      coordinates:
+        latitude: 31.12
+        longitude: 29.87
+[/s]

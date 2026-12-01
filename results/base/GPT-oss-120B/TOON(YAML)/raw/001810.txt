@@ -1,0 +1,15 @@
+exhibit:
+  title: Modern Horizons
+  curator:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: +1-555-123-4567
+  opening_date: 2025-06-01
+  closing_date: 2025-09-30
+  rooms[1]:
+    - name: Gallery One
+      theme: Abstract Expressionism
+      artworks[2]{artist,title,year,medium,height_cm,width_cm,provenance}:
+        Jackson Pollock,Number 5,1948,Oil on canvas,243.8,121.9,"Acquired from the Museum of Modern Art"
+        Mark Rothko,"Orange, Red, Blue",1961,Oil on canvas,210,180,"Private collection"

@@ -1,0 +1,23 @@
+recipe:
+  title: Chocolate Chip Cookies
+  author:
+    name: Jane Doe
+    contact: jane.doe@example.com
+  ingredients[3]{name,quantity,unit}:
+    Flour,2,cups
+    Sugar,1,cup
+    "Chocolate Chips",1.5,cup
+  steps[3]{description,duration_minutes,tools}:
+    "Preheat oven to 350°F",10,oven
+    "Mix dry ingredients",5,"bowl,spoon"
+    "Fold in chocolate chips and bake",12,"oven,tray"
+  metadata:
+    cuisine: American
+    difficulty: Easy
+    servings: 24
+    prep_time: PT15M
+    cook_time: PT12M
+  nutrition:
+    calories: 150
+    fat: 7
+    protein: 2

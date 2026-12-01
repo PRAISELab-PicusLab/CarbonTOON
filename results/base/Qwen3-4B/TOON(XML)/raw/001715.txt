@@ -1,0 +1,32 @@
+creature:
+  name: Xyloth-7
+  species: Vortigal
+  origin:
+    planet: Zepharon-3
+    galaxy: Trisystem-21
+  abilities[3]:
+    - type: bioluminescent
+      description: emits light to communicate and disorient predators
+      level: 8
+    - type: telepathic
+      description: can read and project thoughts across short distances
+      level: 6
+    - type: regenerative
+      description: self-heals from 70% of non-lethal injuries
+      level: 9
+  physical_traits:
+    height: 2.1
+    weight: 145
+    eye_color: indigo
+    limbs:
+      count: 4
+      type: bioluminescent tentacles
+  history:
+    birth_date: 2025-01-10T00:00:00Z
+    events[2]:
+      - title: "First Interstellar Contact"
+        year: 2132
+        impact: "Initiated peaceful trade agreements with Trisystem-21"
+      - title: "Marsian Hostile Incursion"
+        year: 2145
+        impact: "Defended Zepharon-3 from a rogue asteroid cluster"

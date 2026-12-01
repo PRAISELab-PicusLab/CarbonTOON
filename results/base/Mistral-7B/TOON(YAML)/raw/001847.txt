@@ -1,0 +1,17 @@
+enchantedForest:
+  name: "Eldermere"
+  location:
+    region: "The Whispering Vale"
+    coordinates:
+      latitude: 47.2345
+      longitude: -121.8765
+  magicLevel: 8
+  creatures[3]{species,population,abilities,leader}:
+    Unicorn,12,can heal wounds,can purify water,can communicate with plants,leader: {name: "Luminara", age: 245}
+    Phoenix,3,can rise from ashes,can control fire,can see the future,leader: {name: "Ignis", age: 150}
+    Dryad,50,can control plant growth,can speak to trees,can blend with foliage,leader: {name: "Verdantia", age: 312}
+  landmarks[1]{name,history,mysticalProperties}:
+    The Crystal Grove,legend says it was created by the first forest spirits,can reveal hidden truths,can amplify spells,can show visions of the past,can heal the land
+  seasonalEvents[2]{eventName,date}:
+    The Moonlit Revel,2025-06-21
+    The Autumn Equinox,2025-09-22

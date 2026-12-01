@@ -1,0 +1,22 @@
+creature:
+  name: "Silvanus Shadeclaw"
+  species: "Umbral Lynx"
+  creature.habitat:
+    type: "forest"
+    region: "Whisperwood Glade"
+    climate: "Temperate, perpetually twilight"
+  creature.abilities:
+    - name: "Shadowmeld"
+      description: "Allows the creature to blend seamlessly into shadows, becoming nearly invisible."
+      cooldown_seconds: 15
+    - name: "Nightstrike"
+      description: "A burst of speed and enhanced claws, delivering a devastating attack."
+      cooldown_seconds: 45
+  creature.stats:
+    size_meters: 1.8
+    weight_kg: 120
+    lifespan_years: 80
+    diet: "Carnivore"
+  creature.discovery:
+    discovered_by: "Professor Armitage Blackwood"
+    discovery_date: "2023-10-27"

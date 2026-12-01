@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Priya Sharma</name>
+    <contact>priya.sharma@email.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Green Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bamboo Shoots</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Thai Basil</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Cut chicken into bite-sized pieces.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>Knife, Cutting Board</tools>
+    </step>
+    <step>
+      <description>Sauté green curry paste in a pan for 2 minutes.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Pan, Spatula</tools>
+    </step>
+    <step>
+      <description>Add chicken and cook until browned.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Pan, Spatula</tools>
+    </step>
+    <step>
+      <description>Pour in coconut milk and bring to a simmer.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Pan</tools>
+    </step>
+    <step>
+      <description>Add bamboo shoots and cook for 5 minutes.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Pan</tools>
+    </step>
+    <step>
+      <description>Stir in Thai basil and serve with rice.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Pan</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <prep_time>PT15M</prep_time>
+    <cook_time>PT30M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+    <fat>25</fat>
+    <protein>30</protein>
+  </nutrition>
+</recipe>

@@ -1,0 +1,52 @@
+exhibit:
+  title: "Echoes of the Past"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact_email: "evelyn.reed@artgallery.com"
+  opening_date: "2024-11-15"
+  closing_date: "2025-02-29"
+  artworks:
+    - artist: "Jean-Luc Dubois"
+      title: "Crimson Reflections"
+      year_created: 1938
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 120
+        width_cm: 90
+      provenance:
+        previous_owners:
+          - "The Beaumont Family"
+          - "Mr. Silas Blackwood"
+        acquisition_date: "1972-05-20"
+      on_loan: false
+      gallery_location:
+        room_number: "201"
+    - artist: "Anya Sharma"
+      title: "Fractured Landscapes"
+      year_created: 2010
+      medium: "Digital Print"
+      dimensions:
+        height_cm: 60
+        width_cm: 80
+      provenance:
+        previous_owners:
+          - "Private Collection - London"
+        acquisition_date: "2012-11-01"
+      on_loan: true
+      gallery_location:
+        room_number: "203"
+    - artist: "Kenji Tanaka"
+      title: "Silent Bloom"
+      year_created: 1965
+      medium: "Ceramic Sculpture"
+      dimensions:
+        height_cm: 75
+        width_cm: 40
+        depth_cm: 30
+      provenance:
+        previous_owners:
+          - "Tanaka Family Estate"
+        acquisition_date: "1988-03-10"
+      on_loan: true
+      gallery_location:
+        room_number: "202"

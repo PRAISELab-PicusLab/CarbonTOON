@@ -1,0 +1,50 @@
+creature {
+  name: "Xylar-7"
+  species: "Silicoid Sentient"
+  origin {
+    planet: "Kryll Prime"
+    galaxy: "Andromeda-Theta"
+  }
+  traits[3]{
+    type: "agility"
+    description: "Enhanced reflexes and movement speed."
+    rarity: "rare"
+  }
+  traits[3]{
+    type: "camouflage"
+    description: "Ability to blend seamlessly with crystalline environments."
+    rarity: "common"
+  }
+  traits[3]{
+    type: "energy_manipulation"
+    description: "Can generate and project focused energy beams."
+    rarity: "unique"
+  }
+  abilities[3]{
+    name: "Sonic Burst"
+    level: 8
+    cooldown: 5.2
+  }
+  abilities[3]{
+    name: "Crystalline Shield"
+    level: 6
+    cooldown: 12.8
+  }
+  abilities[3]{
+    name: "Phase Shift"
+    level: 4
+    cooldown: 30.0
+  }
+  appearance {
+    height: 250
+    color: "azure"
+    appendages[3]{
+      type: "tentacle"
+      count: 6
+    }
+  }
+  discovery {
+    date: "2347-08-15T14:32:00.000Z"
+    discovered_by: "Dr. Aris Thorne"
+  }
+}

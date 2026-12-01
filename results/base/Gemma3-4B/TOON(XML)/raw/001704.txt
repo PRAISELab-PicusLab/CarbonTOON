@@ -1,0 +1,48 @@
+recipe:
+  title: "Spicy Shrimp Tacos"
+  author:
+    name: "Jane Doe"
+    email: "jane.doe@example.com"
+  contact:
+    email: "jane.doe@example.com"
+  ingredients[3]:
+    - name: "Shrimp"
+      quantity: 1
+      unit: "lb"
+      optional: false
+    - name: "Corn Tortillas"
+      quantity: 12
+      unit: "each"
+      optional: false
+    - name: "Shredded Cabbage"
+      quantity: 2
+      unit: "cups"
+      optional: false
+    - name: "Lime"
+      quantity: 2
+      unit: "each"
+      optional: false
+    - name: "Salsa"
+      quantity: 1
+      unit: "cup"
+      optional: true
+  instructions[3]:
+    - description: "Cook the shrimp. Season with salt, pepper, and chili powder."
+      duration_minutes: 10
+    - description: "Warm the tortillas."
+      duration_minutes: 5
+    - description: "Assemble the tacos with shrimp, cabbage, salsa, and a squeeze of lime."
+      duration_minutes: 5
+  tools[2]:
+    - name: "Skillet"
+      required: true
+    - name: "Cutting Board"
+      required: true
+  nutrition:
+    calories: 350
+    fat_grams: 15
+    protein_grams: 25
+  tags[3]:
+    - "Mexican"
+    - "Shrimp"
+    - "Tacos"

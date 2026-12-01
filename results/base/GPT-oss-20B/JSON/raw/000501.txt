@@ -1,0 +1,43 @@
+{
+  "museum": {
+    "name": "Luminous Arts Museum",
+    "established_year": 1985,
+    "director": {
+      "name": "Elena Martinez",
+      "tenure_years": 7
+    },
+    "location": {
+      "address": "1234 Gallery Lane",
+      "city": "Veridian",
+      "country": "Freedonia"
+    },
+    "galleries": [
+      {
+        "title": "Modernist Horizons",
+        "theme": "Exploration of form and color in the 20th century",
+        "artworks": [
+          {
+            "title": "Chromatic Spiral",
+            "artist": "Liam O'Connor",
+            "year_created": 1992,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 120.5,
+              "width_cm": 90.0
+            }
+          },
+          {
+            "title": "Urban Echoes",
+            "artist": "Maya Patel",
+            "year_created": 2001,
+            "medium": "Mixed media",
+            "dimensions": {
+              "height_cm": 75.0,
+              "width_cm": 100.0
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

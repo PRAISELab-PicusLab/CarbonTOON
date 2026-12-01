@@ -1,0 +1,36 @@
+<creature>
+  <name>Zyphorion</name>
+  <species>Stellarmorph</species>
+  <age>123</age>
+  <origin>
+    <planet>Trisolaris-9</planet>
+    <galaxy>Orion</galaxy>
+  </origin>
+  <abilities>
+    <item>
+      <type>quantum telepathy</type>
+      <level>8</level>
+      <description>projects thoughts across light-years</description>
+    </item>
+    <item>
+      <type>bioluminescent mimicry</type>
+      <level>7</level>
+      <description>sheds color to blend with surroundings</description>
+    </item>
+  </abilities>
+  <companions>
+    <member>
+      <name>Thalass</name>
+      <species>Neptunian</species>
+      <bondStrength>0.92</bondStrength>
+    </member>
+  </companions>
+  <physiology>
+    <height>2.1</height>
+    <weight>145.3</weight>
+    <coloration>
+      <primary>violet</primary>
+      <secondary></secondary>
+    </coloration>
+  </physiology>
+</creature>

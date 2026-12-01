@@ -1,0 +1,65 @@
+<planet>
+  <name>Xylos</name>
+  <mass>7.89e25</mass>
+  <radius>6200</radius>
+  <gravity>9.5</gravity>
+  <orbit>
+    <distance>1.87</distance>
+    <period>685</period>
+    <eccentricity>0.05</eccentricity>
+    <inclination>2.1</inclination>
+  </orbit>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon, Trace Methane</composition>
+    <pressure>101.3</pressure>
+    <temperature>
+      <average>-15</average>
+      <minimum>-80</minimum>
+      <maximum>35</maximum>
+    </temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Prime</name>
+      <radius>1500</radius>
+      <orbital_period>27.3</orbital_period>
+      <discovered_by>Dr. Aris Thorne</discovered_by>
+      <discovery_date>2242-05-12</discovery_date>
+    </moon>
+    <moon>
+      <name>Luna Secundus</name>
+      <radius>800</radius>
+      <orbital_period>14.8</orbital_period>
+      <discovered_by>Commander Eva Rostova</discovered_by>
+      <discovery_date>2245-11-03</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <name>Aether Ring</name>
+      <inner_radius>150000</inner_radius>
+      <outer_radius>200000</outer_radius>
+      <composition>Ice particles, Dust, Silicates</composition>
+      <brightness>0.7</brightness>
+    </ring>
+    <ring>
+      <name>Boreas Ring</name>
+      <inner_radius>250000</inner_radius>
+      <outer_radius>300000</outer_radius>
+      <composition>Metallic debris, Carbonaceous material</composition>
+      <brightness>0.4</brightness>
+    </ring>
+  </rings>
+  <surface_features>
+    <feature>
+      <type>Canyon</type>
+      <name>The Great Rift</name>
+      <length>5000</length>
+    </feature>
+    <feature>
+      <type>Volcano</type>
+      <name>Mount Cinder</name>
+      <height>3000</height>
+    </feature>
+  </surface_features>
+</planet>

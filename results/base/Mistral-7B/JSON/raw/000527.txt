@@ -1,0 +1,41 @@
+{
+  "ecosystem": {
+    "name": "Verdantia Rainforest",
+    "location": {
+      "region": "Neotropical",
+      "coordinates": {
+        "latitude": -2.5,
+        "longitude": -55.0
+      }
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5,
+      "rainfall_mm_per_year": 2500
+    },
+    "species": [
+      {
+        "common_name": "Emerald Glider",
+        "scientific_name": "Chloropterus volans",
+        "population_estimate": 12000,
+        "conservation_status": "Vulnerable",
+        "diet": {
+          "primary_foods": [
+            "nectar",
+            "insects",
+            "small fruits"
+          ]
+        },
+        "habitat": {
+          "description": "Upper canopy of primary rainforest",
+          "area_sq_km": 120
+        },
+        "notable_behaviors": [
+          "bioluminescent communication",
+          "seasonal migration patterns",
+          "complex social structures"
+        ]
+      }
+    ]
+  }
+}

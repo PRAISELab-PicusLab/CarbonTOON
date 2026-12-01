@@ -1,0 +1,19 @@
+artifact:
+  name: "Sun Disk"
+  period: Bronze Age
+  origin:
+    civilization: Sumerian
+    region: Southern Mesopotamia
+  discovery:
+    date: 2022-05-10
+    location:
+      latitude: 31.5
+      longitude: 44.2
+  materials[2]: bronze,stone
+  dimensions:
+    height_cm: 12.3
+    width_cm: 12.3
+    depth_cm: 2.5
+  inscriptions[2]{language,text,translation,condition}:
+    Sumerian,𒀭𒈹𒈠,"Lord of the heavens",intact
+    Akkadian,𒈗𒁺𒈾,"To the king, peace",eroded

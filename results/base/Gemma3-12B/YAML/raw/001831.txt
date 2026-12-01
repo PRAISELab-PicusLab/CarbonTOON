@@ -1,0 +1,44 @@
+exhibit:
+  title: "Echoes of the Past: A Retrospective"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@artinstitute.edu"
+      phone: "+1-555-123-4567"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-30"
+  artworks:
+    - id: "ART001"
+      artist: "Claude Monet"
+      title: "Impression, soleil levant"
+      year: 1872
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 48.5
+        width_cm: 63
+      provenance:
+        - owner: "Musée Marmottan Monet"
+          acquisition_date: "1966-01-01"
+    - id: "ART002"
+      artist: "Vincent van Gogh"
+      title: "The Starry Night"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      provenance:
+        - owner: "Museum of Modern Art"
+          acquisition_date: "1941-03-17"
+    - id: "ART003"
+      artist: "Pablo Picasso"
+      title: "Guernica"
+      year: 1937
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 349.3
+        width_cm: 776.6
+      provenance:
+        - owner: "Museo Reina Sofía"
+          acquisition_date: "1981-07-04"

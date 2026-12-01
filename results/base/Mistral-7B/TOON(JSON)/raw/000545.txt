@@ -1,0 +1,23 @@
+artifact:
+  name: "The Phoenix Scepter"
+  origin:
+    civilization: "Minoan"
+    epoch: "Late Minoan"
+  materials[2]:
+    - type: "Gold"
+      provenance: "Local mines in Crete"
+    - type: "Lapis Lazuli"
+      provenance: "Imported from Afghanistan"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 3.1
+  features[2]:
+    - description: "Intricate phoenix motif with outstretched wings"
+      estimated_age_years: 3500
+    - description: "Engraved symbols along the handle"
+      estimated_age_years: 3500
+  inscriptions:
+    language: "Linear A"
+    text: "𐀀𐀒𐀕𐀀𐀄"
+    translation: "To the Great Goddess, for protection and prosperity"

@@ -1,0 +1,53 @@
+<planet>
+  <name>Xylos</name>
+  <mass>1.5</mass>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.3</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>20</temperature>
+      </layer>
+      <layer>
+        <name>Stratosphere</name>
+        <altitude_range>12-50</altitude_range>
+        <temperature>10</temperature>
+      </layer>
+      <layer>
+        <name>Mesosphere</name>
+        <altitude_range>50-85</altitude_range>
+        <temperature>-60</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Xylos</name>
+      <diameter>1000</diameter>
+      <discovered_by>Dr. Aris Thorne</discovered_by>
+      <discovery_date>2023-10-27</discovery_date>
+      <orbital_period>60</orbital_period>
+    </moon>
+    <moon>
+      <name>Selene Xylos</name>
+      <diameter>800</diameter>
+      <discovered_by>Professor Lyra Vance</discovered_by>
+      <discovery_date>2024-03-15</discovery_date>
+      <orbital_period>90</orbital_period>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <composition>Ice and Dust</composition>
+      <radius>5000</radius>
+    </ring>
+    <ring>
+      <composition>Rock and Metal</composition>
+      <radius>10000</radius>
+    </ring>
+  </rings>
+  <orbital_period>365.25</orbital_period>
+  <distance_from_star>1.2</distance_from_star>
+</planet>

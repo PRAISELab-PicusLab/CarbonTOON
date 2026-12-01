@@ -1,0 +1,16 @@
+creature:
+  name: Zephyrion
+  species: Skywyrm
+  age: 127
+  traits:
+    color: azure
+    size: large
+    abilities[2]{name,power_level}:
+      Gale Breath,8
+      Storm Surge,9
+  habitat:
+    region: Celestial Peaks
+    climate: temperate
+    features[2]{type,description}:
+      mountain,"Snow‑capped peaks with hidden crystal caves"
+      lake,"A luminous lake that reflects the aurora"

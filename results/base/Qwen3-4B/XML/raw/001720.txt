@@ -1,0 +1,43 @@
+<book>
+  <title>Whispers of the Azure Expanse</title>
+  <author>
+    <name>Elara Voss</name>
+    <birthYear>1988</birthYear>
+  </author>
+  <publication>
+    <year>2025</year>
+    <publisher>Stellar Press</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Science Fiction</name>
+      <popularity>75</popularity>
+    </genre>
+    <genre>
+      <name>Fantasy</name>
+      <popularity>40</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>The Shifting Horizon</title>
+      <pages>120</pages>
+    </chapter>
+    <chapter>
+      <title>The Core of the Void</title>
+      <pages>150</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Alice M.</reviewer>
+      <rating>4</rating>
+      <date>2025-01-10</date>
+    </review>
+    <review>
+      <reviewer>Bob R.</reviewer>
+      <rating>3</rating>
+      <date>2025-01-15</date>
+    </review>
+  </reviews>
+</book>

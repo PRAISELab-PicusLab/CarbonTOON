@@ -1,0 +1,27 @@
+game:
+  title: "Eldritch Legends"
+  release_year: 2023
+  genre: "RPG"
+  platforms[1]:
+    - name: "PC"
+      release_date: "2023-10-15"
+      supported_languages[3]: "English","French","German"
+  developer:
+    name: "Cosmic Forge Studios"
+    founded: 2015
+    location:
+      city: "Seattle"
+      country: "USA"
+  reviews[2]:
+    - reviewer: "GameMaster"
+      score: 9.5
+      date: "2023-10-20"
+      comment: "A masterpiece of modern RPG design."
+    - reviewer: "Pixel Review"
+      score: 8.7
+      date: "2023-10-22"
+      comment: "Great story, but some mechanics feel unfinished."
+  expansions[1]:
+    - title: "Shadows of the Abyss"
+      release_year: 2024
+      features[3]: "New dungeons","Additional characters","Expanded lore"

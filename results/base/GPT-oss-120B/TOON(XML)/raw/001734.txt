@@ -1,0 +1,21 @@
+creature:
+  name: Xenomorphus
+  species: Stellaris
+  origin:
+    planet: Nebulon-5
+    galaxy: Andromeda
+  traits[2]{type,description,rarity}:
+    agility,"high speed movement",common
+    camouflage,"blends with surroundings",rare
+  abilities[2]{name,level,cooldown}:
+    "Phase Shift",5,12.5
+    "Quantum Roar",3,30
+  appearance:
+    height: 250
+    color: iridescent
+    appendages:
+      count: 4
+      type: tentacle
+  discovery:
+    date: "3025-07-14T00:00:00Z"
+    discovered_by: "Dr. Zorblax"

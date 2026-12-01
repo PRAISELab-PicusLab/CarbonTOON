@@ -1,0 +1,48 @@
+{
+  "museum": {
+    "name": "Luminara Art Museum",
+    "location": {
+      "address": "123 Aurora Lane",
+      "city": "Eldoria",
+      "country": "Fantasia"
+    },
+    "established_year": 1998,
+    "director": {
+      "name": "Dr. Selene Arkwright",
+      "tenure_years": 12
+    },
+    "galleries": [
+      {
+        "title": "Impressionist Horizons",
+        "theme": "19th‑century light and color",
+        "artworks": [
+          {
+            "title": "Morning Mist",
+            "artist": "Claude Monet",
+            "year_created": 1872,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 81.0,
+              "width_cm": 92.0
+            }
+          },
+          {
+            "title": "Sunset Over the Seine",
+            "artist": "Camille Pissarro",
+            "year_created": 1885,
+            "medium": "Oil on canvas",
+            "dimensions": {
+              "height_cm": 73.5,
+              "width_cm": 101.0
+            }
+          }
+        ]
+      },
+      {
+        "title": "Modern Abstracts",
+        "theme": "Post‑war experimentation",
+        "artworks": []
+      }
+    ]
+  }
+}

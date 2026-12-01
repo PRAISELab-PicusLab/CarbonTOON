@@ -1,0 +1,27 @@
+species[1]{name,habitat,lifespan,diet,appearance,behavior,discovery}:
+  - name: Azure-Winged Gryphon
+    habitat:
+      type: Mountainous Forest
+      climate: Temperate
+      continents: Alpine, Eurasia
+    lifespan:
+      average_years: 25
+      max_recorded: 42
+    diet:
+      primary: Carnivore
+      secondary: Berries, Roots
+    appearance:
+      size:
+        length_cm: 180
+        weight_kg: 80
+      coloration:
+        primary_colors: Azure, Gold, White
+    behavior:
+      migration_patterns: None
+      social_structure: Solitary
+    discovery:
+      discovery_date: "2023-10-27"
+      discoverers[1]{name,affiliation,contribution}:
+        - name: Dr. Aris Thorne
+          affiliation: Royal Zoological Society
+          contribution: Initial observation and documentation

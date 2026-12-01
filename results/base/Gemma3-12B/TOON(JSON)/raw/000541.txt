@@ -1,0 +1,44 @@
+museum:
+  name: The Grand Art Gallery
+  established_year: 1888
+  director: Eleanor Vance
+  location:
+    city: New York
+    country: USA
+  opening_hours:
+    weekdays: "Monday to Friday: 10:00 AM - 6:00 PM"
+    weekends: "Saturday & Sunday: 11:00 AM - 5:00 PM"
+  exhibits[3]:
+    - title: "Starry Night Over the Rhône"
+      artist: Vincent van Gogh
+      year_created: 1888
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 72.5
+        width_cm: 92
+      on_display: true
+      provenance[1]:
+        owner: Julian Moreau
+        acquisition_date: "1920-05-15"
+    - title: "Water Lilies"
+      artist: Claude Monet
+      year_created: 1915
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 81
+        width_cm: 100
+      on_display: false
+      provenance[1]:
+        owner: Alice Dupont
+        acquisition_date: "1935-11-22"
+    - title: "The Persistence of Memory"
+      artist: Salvador Dalí
+      year_created: 1931
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 24
+        width_cm: 33
+      on_display: true
+      provenance[1]:
+        owner: Robert Sterling
+        acquisition_date: "1947-03-08"

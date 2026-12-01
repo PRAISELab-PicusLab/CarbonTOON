@@ -1,0 +1,63 @@
+{
+  "ecosystem": {
+    "name": "The Lumiflora Rainforest",
+    "location": {
+      "region": "Amazon Basin",
+      "coordinates": {
+        "latitude": -3.4,
+        "longitude": -62.2
+      }
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 28.5,
+      "rainfall_mm_per_year": 2500
+    },
+    "species": [
+      {
+        "common_name": "Glowback Monkey",
+        "scientific_name": "Simia luminescens",
+        "population_estimate": 4500,
+        "conservation_status": "Vulnerable",
+        "diet": {
+          "primary_foods": [
+            "Lumiflora nectar",
+            "Rainforest fruits",
+            "Insect larvae"
+          ]
+        },
+        "habitat": {
+          "description": "Canopy of old-growth trees, particularly those supporting Lumiflora blooms.",
+          "area_sq_km": 850
+        },
+        "notable_behaviors": [
+          "Nocturnal foraging",
+          "Bioluminescent displays during mating season",
+          "Complex vocalizations for communication"
+        ]
+      },
+      {
+        "common_name": "Crystalwing Beetle",
+        "scientific_name": "Chrysalis gemma",
+        "population_estimate": 120000,
+        "conservation_status": "Least Concern",
+        "diet": {
+          "primary_foods": [
+            "Decaying wood",
+            "Fungi",
+            "Plant sap"
+          ]
+        },
+        "habitat": {
+          "description": "Forest floor and lower branches, often found near mineral deposits.",
+          "area_sq_km": 600
+        },
+        "notable_behaviors": [
+          "Formation of large swarms during breeding",
+          "Exhibition of iridescence on wings",
+          "Larval tunneling through decaying logs"
+        ]
+      }
+    ]
+  }
+}

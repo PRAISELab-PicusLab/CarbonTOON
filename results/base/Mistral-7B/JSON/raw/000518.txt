@@ -1,0 +1,37 @@
+{
+  "artifact": {
+    "name": "The Sumerian Tablet of Gilgamesh",
+    "period": "Early Dynastic Period, 2600-2500 BCE",
+    "origin": {
+      "civilization": "Sumerian",
+      "region": "Mesopotamia"
+    },
+    "discovery": {
+      "date": "1902-12-15",
+      "location": {
+        "latitude": 31.2001,
+        "longitude": 44.3667
+      }
+    },
+    "materials": ["clay", "cuneiform script"],
+    "dimensions": {
+      "height_cm": 10.5,
+      "width_cm": 15.2,
+      "depth_cm": 3.1
+    },
+    "inscriptions": [
+      {
+        "language": "Akkadian (Cuneiform)",
+        "text": "𒀭𒂗𒄄𒋾 𒀭𒂗𒄄𒋾𒈠𒀀𒀀",
+        "translation": "Gilgamesh, king of Uruk, who built the walls of Uruk",
+        "condition": "intact"
+      },
+      {
+        "language": "Sumerian (Cuneiform)",
+        "text": "𒀭𒂗𒄄𒋾 𒀀𒉈𒆠𒂵",
+        "translation": "Gilgamesh, the mighty king",
+        "condition": "partially eroded"
+      }
+    ]
+  }
+}

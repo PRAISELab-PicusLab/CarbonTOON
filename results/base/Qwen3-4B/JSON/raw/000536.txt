@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Fjordic Tundra Ecosystem",
+    "location": {
+      "latitude": 60.0,
+      "longitude": -100.0
+    },
+    "climate": {
+      "type": "polar",
+      "average_temperature_celsius": -5.0
+    },
+    "dominant_species": "Arctic Tern",
+    "plant_species": [
+      {
+        "scientific_name": "Picea abies",
+        "common_name": "Spruce",
+        "population_estimate": 1000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Ondina",
+        "conservation_status": "vulnerable",
+        "average_lifespan_years": 25,
+        "diet": "carnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "Habitat loss",
+        "severity": "high"
+      }
+    ]
+  }
+}

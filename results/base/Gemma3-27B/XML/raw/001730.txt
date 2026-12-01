@@ -1,0 +1,75 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Maria Rodriguez</name>
+    <role>chef</role>
+  </author>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>chicken</tag>
+      <tag>salsa</tag>
+      <tag>spicy</tag>
+      <tag>mango</tag>
+    </tags>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeno</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Dice the mango, red onion, and jalapeno.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>knife, cutting board</tools>
+    </step>
+    <step>
+      <instruction>Combine mango, red onion, jalapeno, and lime juice in a bowl.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>bowl, spoon</tools>
+    </step>
+    <step>
+      <instruction>Season chicken breasts with salt and pepper. Grill or bake until cooked through.</instruction>
+      <duration_minutes>25</duration_minutes>
+      <tools>grill, oven, salt, pepper</tools>
+    </step>
+    <step>
+      <instruction>Top chicken with mango salsa and serve.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>plate</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <macros>
+      <protein>30</protein>
+      <carbohydrates>25</carbohydrates>
+      <fat>10</fat>
+    </macros>
+  </nutrition>
+</recipe>

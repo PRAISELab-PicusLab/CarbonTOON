@@ -1,0 +1,44 @@
+ecosystem:
+  name: "Coral Reefs of the Great Barrier Reef"
+  location:
+    region: "Pacific Ocean"
+    latitude: 18.412345
+    longitude: 142.212345
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 2500
+  species:
+    - common_name: "Humpback Sea Turtle"
+      scientific_name: "Caretta caretta"
+      population_estimate: 120000
+      conservation_status: "least concern"
+      diet: "plankton and small fish"
+      notable_adaptations:
+        - "Thick, leathery skin for protection"
+        - "Long, streamlined flippers for efficient swimming"
+      sightings:
+        - date: "2026-01-10"
+          location_description: "Reef crevices near the south coast"
+    - common_name: "Coral Brite"
+      scientific_name: "Scleractinia"
+      population_estimate: 3500000
+      conservation_status: "vulnerable"
+      diet: "calcium-rich sediments"
+      notable_adaptations:
+        - "Symbiotic relationship with zooxanthellae"
+        - "Coral polyps for rapid growth"
+      sightings:
+        - date: "2026-01-12"
+          location_description: "Shallow lagoons"
+    - common_name: "Sapphire Grouper"
+      scientific_name: "Epinephelus italica"
+      population_estimate: 45000
+      conservation_status: "endangered"
+      diet: "invertebrates and small fish"
+      notable_adaptations:
+        - "Lipid-rich body for deep-sea survival"
+        - "Retractable spines for defense"
+      sightings:
+        - date: "2026-01-09"
+          location_description: "Coral-reef canyons"

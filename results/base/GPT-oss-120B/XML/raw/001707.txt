@@ -1,0 +1,31 @@
+<creature>
+  <name>Azurael the Sky Serpent</name>
+  <species>Celestial Serpent</species>
+  <age>1275</age>
+  <habitat>
+    <region>Floating Isles of Zephyria</region>
+    <climate>Temperate windswept</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Tempest Breath</name>
+      <powerLevel>92</powerLevel>
+      <field>air</field>
+    </ability>
+    <ability>
+      <name>Lightning Surge</name>
+      <powerLevel>78</powerLevel>
+      <field>electric</field>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>23.5</height>
+    <color>emerald green</color>
+    <features>
+      <feature>
+        <type>wing</type>
+        <description>Massive translucent wings that shimmer with aurora patterns</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

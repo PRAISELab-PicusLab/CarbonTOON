@@ -1,0 +1,48 @@
+{
+  "museum": {
+    "name": "The Grand Antiquity Museum",
+    "location": {
+      "city": "Florence",
+      "country": "Italy"
+    },
+    "established_year": 1869,
+    "director": {
+      "full_name": "Isabella Rossi",
+      "start_date": "2015-07-15"
+    },
+    "galleries": [
+      {
+        "title": "Renaissance Masters",
+        "theme": "Paintings and sculptures from the Italian Renaissance",
+        "artworks": [
+          {
+            "title": "The Annunciation",
+            "artist": "Leonardo da Vinci",
+            "year_created": 1472,
+            "medium": "Oil on wood",
+            "dimensions": "98x84 cm"
+          },
+          {
+            "title": "David",
+            "artist": "Michelangelo",
+            "year_created": 1501,
+            "medium": "Marble",
+            "dimensions": "517x199 cm"
+          }
+        ]
+      },
+      {
+        "title": "Ancient Roman Artifacts",
+        "theme": "Sculptures, pottery, and mosaics from Ancient Rome",
+        "artworks": []
+      }
+    ],
+    "total_artworks": 500
+  },
+  "visitor_capacity": 2000,
+  "admission_fee": {
+    "adult": 15,
+    "child": 8,
+    "senior": 10
+  }
+}

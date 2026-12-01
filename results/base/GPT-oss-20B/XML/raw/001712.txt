@@ -1,0 +1,32 @@
+<creature>
+  <name>Vorath the Starbound</name>
+  <species>Quintarian</species>
+  <origin>
+    <planet>Zephyria</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <stats>
+    <height>245</height>
+    <weight>180.5</weight>
+    <age>134</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Quantum Telepathy</name>
+      <power_level>92</power_level>
+      <type>telepathy</type>
+    </ability>
+    <ability>
+      <name>Gravity Manipulation</name>
+      <power_level>78</power_level>
+      <type>strength</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Lira the Lightwing</name>
+      <species>Solarwing</species>
+      <role>Guardian</role>
+    </companion>
+  </companions>
+</creature>

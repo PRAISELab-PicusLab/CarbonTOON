@@ -1,0 +1,25 @@
+book:
+  title: The Wandering Stars
+  author:
+    name: Elara Vance
+    birthYear: 1985
+  publication:
+    year: 2023
+    publisher: Stellar Books
+  genres[2]:
+    - name: Science Fiction
+      popularity: 85
+    - name: Space Opera
+      popularity: 92
+  chapters[2]:
+    - title: Echoes of the Void
+      pages: 32
+    - title: The Crimson Nebula
+      pages: 45
+  reviews[2]:
+    - reviewer: Anya Petrova
+      rating: 4
+      date: "2023-11-15T12:00:00Z"
+    - reviewer: Ben Carter
+      rating: 5
+      date: "2023-12-01T18:30:00Z"

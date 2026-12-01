@@ -1,0 +1,32 @@
+creature:
+  name: Xylar-7
+  species: Lumiflora
+  origin:
+    planet: Kepler-186f
+    galaxy: Cygnus
+  traits[3]:
+    type: bioluminescence
+    description: Emits a soft, pulsating glow.
+    rarity: common
+    type: camouflage
+    description: Can blend seamlessly with its surroundings.
+    rarity: rare
+    type: regeneration
+    description: Rapidly heals from injuries.
+    rarity: uncommon
+  abilities[2]:
+    name: Energy Blast
+    level: 7
+    cooldown: 5.2
+    name: Teleportation
+    level: 9
+    cooldown: 12.8
+  appearance:
+    height: 185.5
+    color: azure
+    appendages:
+      count: 4
+      type: tentacle
+  discovery:
+    date: "2077-11-15T14:30:00Z"
+    discovered_by: Dr. Aris Thorne

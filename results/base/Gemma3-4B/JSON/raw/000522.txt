@@ -1,0 +1,58 @@
+{
+  "expedition": {
+    "mission_name": "Project Chimera",
+    "leader": {
+      "name": "Dr. Evelyn Reed",
+      "rank": "Expedition Commander",
+      "contact": {
+        "email": "evelyn.reed@stellarcommand.org",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "crew": [
+      {
+        "name": "Jax Stone",
+        "role": "Chief Engineer",
+        "skills": [
+          "Robotics",
+          "Mechanical Engineering",
+          "Systems Diagnostics"
+        ]
+      },
+      {
+        "name": "Lena Petrova",
+        "role": "Xenobiologist",
+        "skills": [
+          "Biology",
+          "Exotic Lifeforms",
+          "Sample Analysis"
+        ]
+      }
+    ],
+    "destination": {
+      "planet": "Xylos",
+      "coordinates": {
+        "latitude": -34.5678,
+        "longitude": 112.9876
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Fusion Cells",
+        "quantity": 100
+      },
+      {
+        "item": "Medkits",
+        "quantity": 50
+      },
+      {
+        "item": "Communication Array",
+        "quantity": 1
+      },
+      {
+        "item": "Environmental Suits",
+        "quantity": 20
+      }
+    ]
+  }
+}

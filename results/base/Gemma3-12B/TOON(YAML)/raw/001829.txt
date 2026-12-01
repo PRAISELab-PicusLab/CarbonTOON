@@ -1,0 +1,20 @@
+exhibit:
+  name: "Echoes of the Past"
+  curator: "Dr. Eleanor Vance"
+  opening_date: "2024-03-15"
+  rooms[1]{title}:
+    - title: "Early Influences"
+      artworks[1]{artist,title,year,medium,dimensions,provenance,on_loan,loan_details}:
+        - artist: "Claude Monet"
+          title: "Impression, soleil levant"
+          year: 1872
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 48
+            width_cm: 63
+            depth_cm: null
+          provenance: "Private collection, Paris"
+          on_loan: true
+          loan_details:
+            lender: "Musée Marmottan Monet"
+            return_date: "2025-03-15"

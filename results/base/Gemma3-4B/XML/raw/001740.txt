@@ -1,0 +1,45 @@
+<creature>
+  <name>Zephyr</name>
+  <species>Sylvani</species>
+  <age>147</age>
+  <habitat>
+    <type>Forest</type>
+    <location>Whisperwood Glade</location>
+    <temperature>18</temperature>
+  </habitat>
+  <abilities>
+    <name>Camouflage</name>
+    <level>8</level>
+    <cooldown>60</cooldown>
+    <name>Vine Whip</name>
+    <level>6</level>
+    <cooldown>120</cooldown>
+    <name>Echo Location</name>
+    <level>9</level>
+    <cooldown>180</cooldown>
+  </abilities>
+  <appearance>
+    <height>180</height>
+    <color>Emerald Green</color>
+    <markings>Bark-like patterns</markings>
+  </appearance>
+  <history>
+    <origin>Ancient Grove Ritual</origin>
+    <majorEvents>
+      <eventName>First Bloom</eventName>
+      <year>322</year>
+      <eventName>Shadow Blight</eventName>
+      <year>489</year>
+      <eventName>Harmony Pact</eventName>
+      <year>611</year>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationType>Friend</relationType>
+    <individual>Elder Rowan</individual>
+    <relationType>Rival</relationType>
+    <individual>Grimfang</individual>
+    <relationType>Offspring</relationType>
+    <individual>Lumina</individual>
+  </relationships>
+</creature>

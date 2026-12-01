@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Zephyr",
+    "species": "Sylvani",
+    "age": 150,
+    "attributes": {
+      "height": 180,
+      "color": "Emerald Green",
+      "abilities": [
+        "Camouflage",
+        "Nature Manipulation",
+        "Healing Touch"
+      ]
+    },
+    "habitat": {
+      "location": "Whispering Woods",
+      "climate": "Temperate",
+      "resources": [
+        "Ancient Trees",
+        "Rare Herbs",
+        "Crystal Springs"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Pip",
+        "species": "Fae Squirrel",
+        "bond_level": 8
+      },
+      {
+        "name": "Rune",
+        "species": "Stone Golem",
+        "bond_level": 6
+      }
+    ]
+  }
+}

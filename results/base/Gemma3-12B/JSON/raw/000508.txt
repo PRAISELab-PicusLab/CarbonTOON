@@ -1,0 +1,50 @@
+{
+  "species": {
+    "name": "Azure Glider",
+    "habitat": {
+      "type": "Cloud Forest",
+      "climate": "Tropical Humid",
+      "continents": [
+        "South America",
+        "Africa"
+      ]
+    },
+    "lifespan": {
+      "average_years": 12,
+      "max_recorded": 18
+    },
+    "diet": {
+      "primary": "Nectar",
+      "secondary": [
+        "Insects",
+        "Fruit"
+      ]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 25,
+        "weight_kg": 0.3
+      },
+      "coloration": {
+        "primary_colors": [
+          "Azure Blue",
+          "Silver"
+        ]
+      }
+    },
+    "behavior": {
+      "migration_patterns": null,
+      "social_structure": "Solitary"
+    },
+    "discovery": {
+      "discovery_date": "2023-10-27",
+      "discoverers": [
+        {
+          "name": "Dr. Aris Thorne",
+          "affiliation": "Global Institute of Xenobiology",
+          "contribution": "Initial observation and classification"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "expedition": {
+    "mission_name": "Aurora Deep Space Survey 2075",
+    "leader": {
+      "name": "Dr. Elena Ramirez",
+      "rank": "Chief Astrophysicist",
+      "contact": {
+        "email": "elena.ramirez@spaceagency.org",
+        "phone": "+1-555-0198"
+      }
+    },
+    "crew": [
+      {
+        "name": "Lt. Marco Chen",
+        "role": "Navigation Officer",
+        "skills": [
+          "Stellar Cartography",
+          "Quantum Computing",
+          "Piloting"
+        ]
+      },
+      {
+        "name": "Specialist Aisha Patel",
+        "role": "Exobiology Researcher",
+        "skills": [
+          "Microbial Analysis",
+          "Terraforming Protocols",
+          "Robotics"
+        ]
+      }
+    ],
+    "destination": {
+      "planet": "Kepler-452b",
+      "coordinates": {
+        "latitude": 12.3456,
+        "longitude": -98.7654
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Oxygen Tanks",
+        "quantity": 120
+      },
+      {
+        "item": "Hydroponic Food Packs",
+        "quantity": 250
+      },
+      {
+        "item": "Medical Kits",
+        "quantity": 45
+      }
+    ]
+  }
+}

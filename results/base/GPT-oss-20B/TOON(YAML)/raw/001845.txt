@@ -1,0 +1,30 @@
+ecosystem:
+  name: Verdant Expanse
+  location:
+    planet: Zyra
+    region: Northern Glades
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns[3]: dry,wet,monsoon
+  flora[2]:
+    - species: Luminaria arborea
+      population_estimate: 120000
+      dominant_color: emerald
+    - species: Cyanus rootis
+      population_estimate: 85000
+      dominant_color: azure
+  fauna[2]:
+    - species: Aquila nocturna
+      population_estimate: 3000
+      diet_type: carnivore
+      notable_behavior: nocturnal hunting
+    - species: Boreal salamander
+      population_estimate: 15000
+      diet_type: omnivore
+      notable_behavior: camouflaged skin
+  human_impact:
+    pollution_level: 3.7
+    conservation_status: Protected
+    projects[1]:
+      - project_name: Green Horizon Initiative
+        start_year: 2025

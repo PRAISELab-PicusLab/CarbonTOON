@@ -1,0 +1,49 @@
+{
+  "museum_name": "The Grand Art Museum",
+  "location": {
+    "city": "New York",
+    "country": "USA"
+  },
+  "established_year": 1928,
+  "director": {
+    "name": "Eleanor Vance",
+    "tenure_years": 15
+  },
+  "exhibits": [
+    {
+      "title": "Impressionist Landscapes",
+      "artist": "Claude Monet",
+      "year_created": 1872,
+      "medium": "Oil on Canvas",
+      "dimensions": {
+        "height_cm": 80,
+        "width_cm": 120
+      },
+      "on_display": true,
+      "provenance": {
+        "previous_owners": [
+          "The Dubois Family",
+          "Lord Ashworth"
+        ],
+        "acquisition_date": "1935-05-10T00:00:00Z"
+      }
+    },
+    {
+      "title": "Abstract Expressionism",
+      "artist": "Jackson Pollock",
+      "year_created": 1949,
+      "medium": "Acrylic on Canvas",
+      "dimensions": {
+        "height_cm": 150,
+        "width_cm": 200
+      },
+      "on_display": false,
+      "provenance": {
+        "previous_owners": [
+          "Private Collection - Zurich"
+        ],
+        "acquisition_date": "1952-11-22T00:00:00Z"
+      }
+    }
+  ]
+}

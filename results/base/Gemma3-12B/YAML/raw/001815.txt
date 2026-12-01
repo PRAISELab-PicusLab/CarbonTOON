@@ -1,0 +1,29 @@
+museum:
+  name: "The Grand Art Museum of Eldoria"
+  established_year: 1888
+  location:
+    city: "Silverhaven"
+    country: "Eldoria"
+  director:
+    name: "Professor Eleanor Ainsworth"
+    tenure_years: 15
+  galleries:
+    - title: "Hall of Ancient Civilizations"
+      theme: "Art and artifacts from lost empires"
+      artworks:
+        - title: "The Sunstone Tablet"
+          artist: "Unknown"
+          year_created: 1200
+          medium: "Carved Stone"
+          dimensions:
+            height_cm: 35.2
+            width_cm: 50.8
+        - title: "Fragment of a Royal Decree"
+          artist: "Scribe Theron"
+          year_created: 850
+          medium: "Papyrus"
+          dimensions:
+            height_cm: 20.3
+            width_cm: 30.5
+    - title: "Modern Masters Exhibition"
+      theme: "20th and 21st Century Art"

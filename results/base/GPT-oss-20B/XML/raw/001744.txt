@@ -1,0 +1,43 @@
+<planet>
+  <name>Zyphera</name>
+  <orbitalPeriod>365.25</orbitalPeriod>
+  <discovery year="2024">
+    <method>Transit photometry</method>
+    <telescope>Kepler-2</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen</composition>
+    <composition>Helium</composition>
+    <composition>Methane</composition>
+    <pressure>101.3</pressure>
+    <temperature>288</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunara</name>
+      <diameter>3000</diameter>
+      <orbitalPeriod>1.5</orbitalPeriod>
+      <discoveredBy>Dr. A. Smith</discoveredBy>
+      <discoveryDate>2024-07-15</discoveryDate>
+    </moon>
+    <moon>
+      <name>Gale</name>
+      <diameter>1200</diameter>
+      <orbitalPeriod>3.2</orbitalPeriod>
+      <discoveredBy>Dr. B. Jones</discoveredBy>
+      <discoveryDate>2025-03-22</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>crater</type>
+        <coordinates>lat 12.34, lon 56.78</coordinates>
+      </feature>
+      <feature>
+        <type>mountain</type>
+        <coordinates>lat -23.45, lon 101.23</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

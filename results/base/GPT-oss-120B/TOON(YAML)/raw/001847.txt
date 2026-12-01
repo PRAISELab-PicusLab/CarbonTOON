@@ -1,0 +1,28 @@
+enchantedForest:
+  name: Elderglow Woods
+  location:
+    region: Northern Realms
+    coordinates:
+      latitude: 45.1234
+      longitude: -122.5678
+  magicLevel: 8
+  creatures[2]:
+    - species: Sylph
+      population: 120
+      abilities[3]: wind,levitation,healing
+      leader:
+        name: Zephyrine Windwhisper
+        age: 342
+    - species: Nymph
+      population: 85
+      abilities[2]: watercontrol,plantcommunication
+      leader:
+        name: Lirael Brookshade
+        age: 210
+  landmarks[1]:
+    - title: Crystal Glade
+      history: Ancient site where the first moonstone fell, imbuing the forest with lasting enchantments.
+      mysticalProperties[3]: lightrefraction,spellamplification,time dilation
+  seasonalEvents[2]{eventName,date}:
+    Spring Bloom,2026-04-21
+    Harvest Moon,2026-09-15

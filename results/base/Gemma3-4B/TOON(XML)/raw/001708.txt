@@ -1,0 +1,40 @@
+creature {
+  name: "Zylar-7"
+  species: "Xylarion"
+  age: 27
+  origin {
+    planet: "Ky'than"
+    galaxy: "Andromeda"
+  }
+  abilities[3]{
+    type: "Telekinesis"
+    level: 8
+    description: "Manipulates objects with the mind."
+  }
+  abilities[3]{
+    type: "Energy Projection"
+    level: 6
+    description: "Emits focused beams of energy."
+  }
+  abilities[3]{
+    type: "Camouflage"
+    level: 9
+    description: "Blends seamlessly with surroundings."
+  }
+  companions[2]{
+    name: "Rix"
+    species: "Groknar"
+    bondStrength: 0.95
+  }
+  companions[2]{
+    name: "Lira"
+    species: "Sylvani"
+    bondStrength: 0.88
+  }
+  physiology {
+    height: 210
+    weight: 120
+    coloration: "Cerulean with Silver Stripes"
+    secondary: ""
+  }
+}

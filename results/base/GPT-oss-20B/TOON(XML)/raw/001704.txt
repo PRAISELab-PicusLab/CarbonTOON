@@ -1,0 +1,19 @@
+recipe:
+  title: "Chocolate Cake"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+  ingredients[1]{name,quantity,unit,optional}:
+    Flour,200,grams,true
+  instructions[1]:
+    - description: "Preheat the oven to 180°C and line the pan."
+      duration_minutes: 10
+      tools[1]:
+        - name: Oven
+          required: true
+  nutrition:
+    calories: 500
+    fat_grams: 20
+    protein_grams: 6
+  tags[1]: Dessert

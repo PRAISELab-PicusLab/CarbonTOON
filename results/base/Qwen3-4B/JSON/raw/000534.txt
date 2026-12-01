@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "Ceramic Vase",
+    "origin": {
+      "culture": "Minoan civilization",
+      "estimated_period": "Late Bronze Age"
+    },
+    "materials": [
+      "clay",
+      "glaze"
+    ],
+    "dimensions": {
+      "height_cm": 30.5,
+      "width_cm": 20.3,
+      "depth_cm": 15.2
+    },
+    "provenance": {
+      "previous_owners": [
+        {
+          "name": "John Smith",
+          "acquisition_year": 1920
+        },
+        {
+          "name": "Museum of Antiquities",
+          "acquisition_year": 1985
+        }
+      ]
+    },
+    "restoration_history": [
+      {
+        "date": "2001-03-15",
+        "description": "restored broken handle",
+        "restorer": "Antique Restoration Co."
+      }
+    ],
+    "exhibition_records": [
+      {
+        "venue": "Museum of Fine Arts"
+      },
+      {
+        "venue": "National Museum of History"
+      }
+    ]
+  }
+}

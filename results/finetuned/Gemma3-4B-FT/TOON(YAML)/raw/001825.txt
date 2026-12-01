@@ -1,0 +1,24 @@
+creature:
+  species: Lumina Noctis
+  habitat:
+    region: The Obsidian Peaks, Kythera
+    climate: Temperate with high humidity, frequent mists
+  appearance:
+    color: Deep indigo with bioluminescent patterns
+    size: 75 cm long, 25 cm tall
+  abilities:
+    primary: Bioluminescence for communication and hunting
+    secondary: Limited camouflage through shifting patterns
+  diet:
+    type: Herbivore
+    frequency: Daily grazing on specialized fungi
+  behavior:
+    social_structure: Solitary, but occasionally gather near nutrient-rich fungal clusters
+  active_hours: Nocturnal
+  offspring:
+    - name: Nebula-1
+      age: 6 months
+      traits[4]: Highly sensitive to changes in humidity, Distinctive iridescent eye patches, Enhanced bioluminescent pulse rate, Possesses a 'memory' for identified feeding sites.
+  discovery:
+    year: 2247
+    discoverer: Dr. Aris Thorne & Expedition Kythera

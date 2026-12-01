@@ -1,0 +1,43 @@
+recipe:
+  name: "Spaghetti Carbonara"
+  author: "Chef Mario"
+  cuisine: "Italian"
+  prepTime: "PT15M"
+  cookTime: "PT20M"
+  servings: 4
+  ingredients:
+    - name: "Spaghetti"
+      quantity: 300
+      unit: "grams"
+    - name: "Guanciale"
+      quantity: 150
+      unit: "grams"
+    - name: "Egg Yolks"
+      quantity: 4
+      unit: ""
+    - name: "Pecorino Romano Cheese"
+      quantity: 50
+      unit: "grams"
+    - name: "Black Pepper"
+      quantity: 1
+      unit: "tsp"
+  instructions:
+    - order: 1
+      description: "Cook spaghetti in boiling salted water until al dente."
+      duration: "PT10M"
+    - order: 2
+      description: "Crisp guanciale in a pan until golden and crispy."
+      duration: "PT5M"
+    - order: 3
+      description: "Whisk egg yolks, pecorino romano cheese, and black pepper in a bowl."
+      duration: "PT2M"
+    - order: 4
+      description: "Drain spaghetti, reserving some pasta water. Add spaghetti to the pan with guanciale."
+      duration: "PT1M"
+    - order: 5
+      description: "Remove from heat. Pour egg mixture over spaghetti and toss quickly, adding pasta water as needed to create a creamy sauce."
+      duration: "PT2M"
+  nutrition:
+    calories: 600
+    protein: 25
+    fat: 30

@@ -1,0 +1,21 @@
+artifact:
+  id: ARC-2024-07-15-001
+  name: "Ceremonial Axe Head - Site Alpha"
+  type: weapon
+  materials[3]: Obsidian,Bone,Stone
+  dimensions:
+    height_cm: 28.5
+    width_cm: 14.2
+    depth_cm: 7.1
+  discovery:
+    date: "2024-07-15T10:30:00Z"
+    location:
+      latitude: 45.5236
+      longitude: 9.0000
+    team[3]{member_name,role,experience_years}:
+      Dr. Anya Sharma,Archaeologist,12
+      Ben Carter,Geologist,8
+      Grace Lee,Conservationist,5
+  hypotheses[2]{theory,proposed_by,evidence}:
+    Likely used in ritual sacrifice,Unknown Team,Presence of blood stains and associated burial goods.
+    Potentially a symbol of power,Team Alpha,Similar axe heads have been found in ceremonial burials.

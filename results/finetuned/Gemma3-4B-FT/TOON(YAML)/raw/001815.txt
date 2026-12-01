@@ -1,0 +1,44 @@
+museum:
+  name: The Aethelred Museum of Mythical Art
+  location:
+    city: Avalon
+    country: Elysia
+  established_year: 1888
+  director:
+    name: Elara Blackwood
+    tenure_years: 15
+  galleries[2]:
+    - title: Echoes of the First Age
+      theme: Prehistoric Art and Artifacts
+      artworks[2]:
+        - title: Serpent's Coil
+          artist: Vorlag the Wise
+          year_created: 1342
+          medium: Bronze and Jade
+          dimensions:
+            height_cm: 150.5
+            width_cm: 102.2
+        - title: Cave Paintings of Eldoria
+          artist: Lyra Stonehand
+          year_created: 600
+          medium: Pigment and Charcoal on Stone
+          dimensions:
+            height_cm: 45.8
+            width_cm: 35.1
+    - title: Visions of the Astral Realm
+      theme: Surrealist Landscapes and Celestial Art
+      artworks[2]:
+        - title: The Obsidian Bloom
+          artist: Silas Nightshade
+          year_created: 1925
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 200
+            width_cm: 160
+        - title: The Sunken Gardens
+          artist: Corvus Blackwood
+          year_created: 1890
+          medium: Watercolor and Ink
+          dimensions:
+            height_cm: 95.7
+            width_cm: 110

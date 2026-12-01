@@ -1,0 +1,44 @@
+<creature>
+  <species>Zephyrwing</species>
+  <habitat>
+    <region>Verdant Expanse of Liora</region>
+    <climate>Temperate, misty mornings</climate>
+    <features>High cliffs, crystal waterfalls, bioluminescent flora</features>
+  </habitat>
+  <anatomy>
+    <limbs>
+      <count>4</count>
+      <type>wings</type>
+    </limbs>
+    <senses>
+      <sense>
+        <name>vision</name>
+        <range>2000 meters</range>
+      </sense>
+      <sense>
+        <name>echolocation</name>
+        <range>500 meters</range>
+      </sense>
+    </senses>
+  </anatomy>
+  <behavior>
+    <diet>herbivore</diet>
+    <activity_cycle>crepuscular</activity_cycle>
+    <social_structure>groups</social_structure>
+  </behavior>
+  <abilities>
+    <ability>
+      <name>Wind Manipulation</name>
+      <description>Can generate gusts of wind to propel itself or disorient predators.</description>
+      <rarity>rare</rarity>
+    </ability>
+    <ability>
+      <name>Camouflage</name>
+      <description>Blends skin with surroundings, becoming nearly invisible.</description>
+      <rarity>common</rarity>
+    </ability>
+  </abilities>
+  <discovery>
+    <discovery_date>2023-07-15</discovery_date>
+  </discovery>
+</creature>

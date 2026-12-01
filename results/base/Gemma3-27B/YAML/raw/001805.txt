@@ -1,0 +1,57 @@
+brewery:
+  name: "Starlight Brewing Co."
+  location:
+    city: "Asheville"
+    state: "North Carolina"
+    country: "USA"
+  established_year: 2015
+  specialties:
+    - "IPA"
+    - "Stout"
+    - "Saison"
+  master_brewer:
+    name: "Eleanor Vance"
+    experience_years: 18
+    awards:
+      - title: "National Homebrewer of the Year"
+        year: 2010
+      - title: "Brewery of the Year - Regional"
+        year: 2022
+  beers:
+    - name: "Cosmic Dust IPA"
+      style: "West Coast IPA"
+      abv: 7.2
+      ingredients:
+        malts:
+          - "Pale Malt"
+          - "Caramel Malt"
+        hops:
+          - "Citra"
+          - "Mosaic"
+      release_dates:
+        - "2018-03-15"
+        - "2020-06-01"
+    - name: "Midnight Bloom Stout"
+      style: "Russian Imperial Stout"
+      abv: 10.5
+      ingredients:
+        malts:
+          - "Roasted Barley"
+          - "Chocolate Malt"
+          - "Black Patent Malt"
+        hops:
+          - "East Kent Goldings"
+      release_dates:
+        - "2019-11-01"
+    - name: "Solar Wind Saison"
+      style: "Belgian Saison"
+      abv: 6.8
+      ingredients:
+        malts:
+          - "Pilsner Malt"
+          - "Wheat Malt"
+        hops:
+          - "Hallertau"
+          - "Saaz"
+      release_dates:
+        - "2021-05-20"

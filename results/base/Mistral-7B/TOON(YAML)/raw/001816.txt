@@ -1,0 +1,19 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    Eggs,2,units
+    Pancetta,100,grams
+  steps[2]{description,duration_minutes}:
+    Cook spaghetti in boiling salted water until al dente.,10
+    In a separate pan, fry pancetta until crispy.,5
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags[3]: pasta,Italian,comfort food
+  nutrition:
+    calories: 650
+    protein_grams: 25

@@ -1,0 +1,62 @@
+{
+  "museum": {
+    "name": "The Grand Art Museum",
+    "city": "New York",
+    "country": "USA",
+    "established_year": 1888,
+    "director": "Dr. Eleanor Vance",
+    "exhibits": [
+      {
+        "title": "Impressionist Landscapes",
+        "artist": "Claude Monet",
+        "year_created": 1872,
+        "medium": "Oil on Canvas",
+        "height_cm": 80,
+        "width_cm": 120,
+        "on_display": true,
+        "owner": "The Metropolitan Foundation",
+        "acquisition_date": "1925-03-15T00:00:00Z"
+      },
+      {
+        "title": "Ancient Egyptian Treasures",
+        "artist": "Unknown",
+        "year_created": -2500,
+        "medium": "Stone, Gold, Lapis Lazuli",
+        "height_cm": 150,
+        "width_cm": 90,
+        "on_display": true,
+        "owner": "The Royal Collection",
+        "acquisition_date": "1958-11-22T00:00:00Z"
+      },
+      {
+        "title": "Modern Sculpture",
+        "artist": "Barbara Hepworth",
+        "year_created": 1936,
+        "medium": "Bronze, Marble",
+        "height_cm": 100,
+        "width_cm": 60,
+        "on_display": false,
+        "owner": "Private Collector",
+        "acquisition_date": "2001-07-08T00:00:00Z"
+      }
+    ],
+    "provenance": [
+      {
+        "owner": "The Metropolitan Foundation",
+        "acquisition_date": "1925-03-15T00:00:00Z"
+      },
+      {
+        "owner": "The Royal Collection",
+        "acquisition_date": "1958-11-22T00:00:00Z"
+      },
+      {
+        "owner": "Private Collector",
+        "acquisition_date": "2001-07-08T00:00:00Z"
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "10:00 - 18:00",
+      "weekends": "10:00 - 20:00"
+    }
+  }
+}

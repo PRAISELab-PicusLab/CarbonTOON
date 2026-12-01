@@ -1,0 +1,22 @@
+planet:
+  name: "Xypharion"
+  mass: 5.23e26
+  orbit:
+    distance: 3.45
+    period: 1245
+  atmosphere:
+    composition: "nitrogen, oxygen, argon, carbon dioxide"
+    pressure: 101.3
+  moons[2]:
+    - name: "Lysara"
+      radius: 1870
+      discovered_by: "Dr. Elara Voss"
+      discovery_date: "2042-07-15"
+    - name: "Veythos"
+      radius: 1230
+      discovered_by: "Dr. Kael Renner"
+      discovery_date: "2045-03-22"
+  rings[1]:
+    - inner_radius: 50000
+      outer_radius: 120000
+      composition: "ice and dust particles"

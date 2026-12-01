@@ -1,0 +1,35 @@
+<recipe>
+  <title>Spiced Apple Crumble</title>
+  <author>
+    <name>Eleanor Vance</name>
+    <contact>
+      <email>eleanor.vance@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Apples</name>
+      <quantity>6</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat oven to 180°C.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Peel and core the apples, then slice thinly.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>British</cuisine>
+    <prepTime>PT20M</prepTime>
+  </metadata>
+</recipe>

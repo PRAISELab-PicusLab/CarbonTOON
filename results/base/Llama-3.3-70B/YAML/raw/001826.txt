@@ -1,0 +1,34 @@
+creature:
+  name: Zorvathian Sentinel
+  species: Xhk'kht
+  origin:
+    planet: Xeridia-IV
+    galaxy: Andromeda
+  abilities:
+    - ability_name: Energy Projection
+      power_level: 80
+      cooldown_seconds: 30
+    - ability_name: Telepathy
+      power_level: 40
+      cooldown_seconds: 10
+    - ability_name: Enhanced Strength
+      power_level: 90
+      cooldown_seconds: 60
+  appearance:
+    height_cm: 250
+    skin_color: Iridescent Blue
+    eye_count: 4
+  inventory:
+    - item_name: Quantum Blade
+      quantity: 1
+      rarity: legendary
+    - item_name: Gravity Boots
+      quantity: 1
+      rarity: rare
+  allies:
+    - name: Arkeia
+      relationship: friend
+    - name: Thorvath
+      relationship: mentor
+    - name: Xarath
+      relationship: rival

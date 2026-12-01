@@ -1,0 +1,29 @@
+creature:
+  name: "Glimmerwing"
+  species: "Luminoth"
+  age: 112
+  habitat:
+    type: "Crystal Caves"
+    location: "Mount Cinderheart, Eldoria"
+    features:
+      - "Giant amethyst formations"
+      - "Underground bioluminescent rivers"
+      - "Stable geothermal vents"
+  abilities:
+    - name: "Light Manipulation"
+      description: "Can bend and focus ambient light, creating illusions or concentrated beams."
+      power_level: 8
+    - name: "Echo Location"
+      description: "Navigates and perceives surroundings using highly refined sound waves."
+      power_level: 6
+  diet:
+    primary_food: "Glowshrooms"
+    secondary_foods:
+      - "Crystal moss"
+      - "Cave insects"
+    feeding_times:
+      - "06:00"
+      - "18:00"
+  social_behavior:
+    group_size: 15
+    hierarchy: "Alpha-led matriarchy"

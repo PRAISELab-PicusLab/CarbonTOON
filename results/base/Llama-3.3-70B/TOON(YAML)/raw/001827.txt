@@ -1,0 +1,32 @@
+expedition:
+  team:
+    name: Interplanetary Expedition Team Alpha
+    members[1]:
+      - full_name: John Doe
+        role: pilot
+        skills[2]: 
+          - navigation
+          - mechanics
+        equipment[1]:
+          - item: Oxygen Tank
+            quantity: 2
+  destination:
+    planet: Mars
+    coordinates:
+      latitude: 34.2342
+      longitude: 12.4567
+  objectives:
+    primary: Search for signs of life
+    secondary[2]: 
+      - Geological sampling
+      - Atmospheric analysis
+  timeline:
+    departure_date: 2025-01-01T00:00:00.000Z
+    estimated_arrival: 2025-02-01T00:00:00.000Z
+  resources:
+    supplies:
+      food_kg: 500.0
+      water_liters: 2000.0
+    vehicles[2]: 
+      - Mars Lander
+      - Rover

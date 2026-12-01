@@ -1,0 +1,26 @@
+creature:
+  name: Xylar of the Crimson Nebula
+  species: Kryllian
+  origin:
+    planet: Xylos
+    galaxy: Andromeda
+  abilities[2]:
+    type: Energy Manipulation
+    strength: 95
+    type: Telepathic Communication
+    strength: 78
+  companions[3]:
+    - name: Zorgon
+      species: Grolak
+      bond_level: 8
+    - name: Lyra
+      species: Sylvani
+      bond_level: 6
+    - name: Kael
+      species: Human
+      bond_level: 9
+  artifacts[2]:
+    - name: Orb of Zantus
+      power_level: 120
+    - name: Amulet of Shadows
+      power_level: 85

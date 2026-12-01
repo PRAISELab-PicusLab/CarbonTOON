@@ -1,0 +1,27 @@
+species:
+  name: Glimmerstag
+  habitat:
+    type: Forest
+    climate: Temperate
+    continents[2]: North America,South America
+  lifespan:
+    average_years: 25
+    max_recorded: 40
+  diet:
+    primary: Berries
+    secondary[2]: Insects,Small Mammals
+  appearance:
+    size:
+      length_cm: 150
+      weight_kg: 50
+    coloration:
+      primary_colors[3]: Golden,Red,White
+  behavior:
+    migration_patterns: null
+    social_structure: Solitary
+  discovery:
+    discovery_date: "2023-11-01"
+    discoverers[1]:
+      name: Dr. Clara Mendez
+      affiliation: National Geographic Society
+      contribution: Documented and identified the species in the Amazon rainforest.

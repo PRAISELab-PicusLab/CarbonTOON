@@ -1,0 +1,26 @@
+ecosystem:
+  name: Ecosystem Name
+  location:
+    latitude: 12.3456
+    longitude: -78.9012
+  climate:
+    type: tropical
+    average_temperature_celsius: 25.0
+  flora[1]:
+    - species: Plantia speciesia
+      population_estimate: 10000
+      is_endangered: false
+  fauna[1]:
+    - species: Animalia animalia
+      population_estimate: 5000
+      is_nocturnal: true
+  researchers[2]:
+    - name: Dr. Jane Smith
+      field_of_study: Botany
+      years_active: 10
+    - name: Dr. John Doe
+      field_of_study: Zoology
+      years_active: 15
+  historical_events[1]:
+    - year: 2000
+      description: A significant event occurred in the ecosystem.

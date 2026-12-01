@@ -1,0 +1,36 @@
+museum:
+  name: "The Grand Lumina Museum of Art"
+  location:
+    city: "Aetheria"
+    country: "Eldoria"
+  established_year: 1888
+  director:
+    full_name: "Eleanor Vance"
+    start_date: "2020-03-15"
+  galleries[2]:
+    - name: "Renaissance Masters"
+      theme: "European art from the 14th to 16th centuries"
+      artworks[4]:
+        - title: "The Azure Portrait"
+          artist: "Leonardo Bellini"
+          year_created: 1492
+          medium: "Oil on canvas"
+          dimensions: "150x100 cm"
+        - title: "The Merchant's Dream"
+          artist: "Giovanni Rossi"
+          year_created: 1510
+          medium: "Tempera on wood"
+          dimensions: "75x50 cm"
+    - name: "Modern Visions"
+      theme: "20th and 21st century abstract and contemporary art"
+      artworks[3]:
+        - title: "Chromatic Cascade"
+          artist: "Seraphina Moreau"
+          year_created: 2015
+          medium: "Acrylic on metal"
+          dimensions: "200x150 cm"
+        - title: "Urban Echoes"
+          artist: "Kenji Tanaka"
+          year_created: 2022
+          medium: "Mixed media sculpture"
+          dimensions: "100x80x60 cm"

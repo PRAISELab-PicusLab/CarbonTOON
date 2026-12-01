@@ -1,0 +1,21 @@
+recipe:
+  name: "Spaghetti Carbonara"
+  author: "Ada Lovelace"
+  cuisine: Italian
+  prepTime: "PT10M"
+  cookTime: "PT20M"
+  servings: 4
+  ingredients[1]{name,quantity,unit,optional}:
+    - name: flour
+      quantity: 100
+      unit: grams
+      optional: false
+  instructions[1]{order,description,duration}:
+    - order: 1
+      description: "Cook spaghetti according to package directions."
+      duration: "PT8M"
+  nutrition:
+    calories: 500
+    fat: 20
+    protein: 20
+    carbohydrates: 60

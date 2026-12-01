@@ -1,0 +1,37 @@
+<book>
+  <title>The Obsidian Mirror</title>
+  <author>
+    <name>Evelyn Blackwood</name>
+    <birthYear>1978</birthYear>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Grimstone Publishing</publisher>
+  </publication>
+  <genres>
+    <genre>Fantasy</genre>
+    <genre>Mystery</genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>The Shadowed Gate</title>
+      <pages>256</pages>
+    </chapter>
+    <chapter>
+      <title>Whispers in the Dark</title>
+      <pages>304</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Arthur Finch</reviewer>
+      <rating>4</rating>
+      <date>2023-10-26</date>
+    </review>
+    <review>
+      <reviewer>Seraphina Grey</reviewer>
+      <rating>5</rating>
+      <date>2023-11-15</date>
+    </review>
+  </reviews>
+</book>

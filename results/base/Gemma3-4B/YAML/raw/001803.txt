@@ -1,0 +1,49 @@
+museum:
+  name: "The Grand Antiquity Museum"
+  location:
+    city: "Veridia"
+    country: "Aethelgard"
+  founded_year: 1888
+  director:
+    full_name: "Evelyn Reed"
+    tenure_years: 15
+  galleries:
+    - title: "Ancient Civilizations"
+      floor: "2"
+      artworks:
+        - artist: "Marcus Valerius"
+          title: "The Bronze Legionary"
+          year_created: 123
+          medium: "Bronze, Marble"
+          on_display: true
+        - artist: "Livia Sulla"
+          title: "The Scroll of Prophecies"
+          year_created: 87
+          medium: "Papyrus, Ink"
+          on_display: false
+    - title: "Renaissance Masters"
+      floor: "3"
+      artworks:
+        - artist: "Leonardo da Vinci"
+          title: "The Mona Lisa (Replica)"
+          year_created: 1503
+          medium: "Oil on Canvas"
+          on_display: true
+        - artist: "Raphael Sanzio"
+          title: "School of Athens"
+          year_created: 1509
+          medium: "Fresco"
+          on_display: true
+    - title: "Modern Expressions"
+      floor: "1"
+      artworks:
+        - artist: "Jean-Michel Basquiat"
+          title: "Untitled (Skull)"
+          year_created: 1982
+          medium: "Acrylic on Canvas"
+          on_display: true
+        - artist: "Yayoi Kusama"
+          title: "Infinity Mirror Room"
+          year_created: 2010
+          medium: "Mirror, Acrylic"
+          on_display: true

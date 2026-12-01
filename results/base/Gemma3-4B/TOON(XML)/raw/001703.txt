@@ -1,0 +1,52 @@
+recipe:
+  title: "Spicy Mango Salsa with Grilled Chicken"
+  author:
+    name: "Elena Rodriguez"
+    contact:
+      email: "elena.rodriguez@example.com"
+      phone: "+1-555-123-4567"
+  ingredients[3]:
+    - name: "Chicken Breast"
+      quantity: 2
+      unit: "lbs"
+    - name: "Mangoes"
+      quantity: 2
+      unit: "medium"
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "medium"
+    - name: "Jalapeño"
+      quantity: 1
+      unit: "small"
+    - name: "Cilantro"
+      quantity: 1/2
+      unit: "cup"
+    - name: "Lime Juice"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Olive Oil"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Salt"
+      quantity: 0.5
+      unit: "teaspoon"
+    - name: "Pepper"
+      quantity: 0.25
+      unit: "teaspoon"
+  steps[4]{instruction,minutes}:
+    - instruction: "Preheat grill to medium-high heat."
+      minutes: 5
+    - instruction: "Season chicken breasts with salt and pepper."
+      minutes: 2
+    - instruction: "Grill chicken for 6-8 minutes per side, or until cooked through."
+      minutes: 8
+    - instruction: "While chicken is grilling, dice mangoes, red onion, and jalapeño."
+      minutes: 3
+    - instruction: "Chop cilantro and mix with diced mangoes, red onion, jalapeño, lime juice, olive oil, salt, and pepper."
+      minutes: 5
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 30
+    carbohydrates: 30
+  tags[3]: vegan,summer,mexican

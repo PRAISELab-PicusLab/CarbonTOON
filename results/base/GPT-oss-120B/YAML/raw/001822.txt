@@ -1,0 +1,34 @@
+creature:
+  name: "Xel'ara"
+  species: "Luminaris Hexapod"
+  origin:
+    planet: "Virellia"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Bioluminescent Camouflage"
+      description: "Emits adaptive light patterns to blend into surroundings, rendering the creature invisible to visual sensors."
+      energy_cost: 12.5
+    - type: "Neuro-Resonance Pulse"
+      description: "Sends a low-frequency pulse that temporarily disrupts neural activity of nearby organisms, causing disorientation."
+      energy_cost: 25
+  appearance:
+    height_cm: 210
+    skin_color: "iridescent teal"
+    eye_count: 6
+  culture:
+    social_structure: "Hive-mind clusters"
+    language: "phosphorescent glyphs"
+    rituals:
+      - "Lumen Sync"
+      - "Pulse Harvest"
+  practical_details:
+    diet: "photosynthetic algae and mineral-rich dust"
+    lifespan_years: 340
+    preferred_habitat: "dense crystal forests"
+  inventory:
+    - item_name: "Crystal Resonator"
+      quantity: 3
+    - item_name: "Nutrient Gel Pack"
+      quantity: 12
+    - item_name: "Energy Cell"
+      quantity: 5

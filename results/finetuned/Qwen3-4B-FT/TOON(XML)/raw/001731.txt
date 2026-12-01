@@ -1,0 +1,29 @@
+recipe:
+  title: "Savory Tomato Pasta Primavera"
+  author:
+    name: "Lila Hartman"
+    contact:
+      email: "lila.hartman@example.com"
+      phone: "+1-555-123-4567"
+  ingredients[4]{name,quantity,unit}:
+    Fresh Tomatoes,2,kg
+    Fresh Basil,0.1,kgs
+    Garlic Cloves,5,cloves
+    Extra Virgin Olive Oil,0.1,L
+  steps[3]:
+    - instruction: Sauté garlic in olive oil until fragrant.
+      duration_minutes: 2
+    - instruction: Add tomatoes and cook for 10-12 minutes.
+      duration_minutes: 12
+    - instruction: Stir in basil and toss with pasta.
+      duration_minutes: 3
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 2
+    tags[2]: Healthy,Quick
+  nutrition:
+    calories: 250
+    fat_grams: 15
+    protein_grams: 10
+    carbs_grams: 40

@@ -1,0 +1,19 @@
+museum:
+  name: The Grand Aurora Museum
+  location:
+    city: Aurora City
+    country: Auroristan
+  established_year: 1923
+  director:
+    name: Dr. Elena Voss
+    tenure_years: 5
+  departments[1]:
+    - name: Art & History
+      head: Prof. Marcus L. Finch
+      collections[3]{title,year_acquired,artist,medium,on_display}:
+        Starry Night,1945,Vincent van Gogh,Oil on canvas,true
+        The Thinker,1950,Auguste Rodin,Bronze sculpture,false
+        Ancient Vase,1930,Unknown,Ceramic,true
+  opening_hours:
+    weekdays: "9:00 AM - 5:00 PM"
+    weekends: "10:00 AM - 6:00 PM"

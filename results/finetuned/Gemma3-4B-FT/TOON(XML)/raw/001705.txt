@@ -1,0 +1,86 @@
+{
+  "recipe": {
+    "metadata": {
+      "title": "Spaghetti Carbonara",
+      "author": {
+        "name": "Maria Rossi",
+        "contact": "maria.rossi@example.com"
+      },
+      "cuisine": "Italian",
+      "difficulty": "Easy",
+      "tags[3]: pasta,italian,comfortfood",
+      "lastUpdated": "2024-02-29T10:30:00Z"
+    },
+    "nutrition": {
+      "calories": 650,
+      "fat": 35,
+      "protein": 30,
+      "carbohydrates": 60
+    },
+    "ingredients": [
+      {
+        "name": "Spaghetti",
+        "quantity": 0.35,
+        "unit": "kg"
+      },
+      {
+        "name": "Guanciale",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Eggs",
+        "quantity": 6,
+        "unit": "each"
+      },
+      {
+        "name": "Pecorino Romano Cheese",
+        "quantity": 0.1,
+        "unit": "kg"
+      },
+      {
+        "name": "Black Pepper",
+        "quantity": 1,
+        "unit": "tsp"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Bring a large pot of salted water to a boil.",
+        "duration": 10
+      },
+      {
+        "description": "Add the spaghetti and cook according to package directions until al dente.",
+        "duration": 15
+      },
+      {
+        "description": "While pasta is cooking, dice the guanciale.",
+        "duration": 5
+      },
+      {
+        "description": "Render the guanciale in a pan over medium heat until crispy.",
+        "duration": 8
+      },
+      {
+        "description": "Whisk together the eggs, grated Pecorino Romano cheese, and black pepper.",
+        "duration": 2
+      },
+      {
+        "description": "Reserve about 1/2 cup of pasta water before draining pasta.",
+        "duration": 1
+      },
+      {
+        "description": "Add drained pasta to pan with guanciale.  Pour egg mixture over pasta.  Toss rapidly to create a creamy sauce.",
+        "duration": 4
+      },
+      {
+        "description": "Add pasta water to adjust sauce to desired consistency.",
+        "duration": 2
+      },
+      {
+        "description": "Serve immediately, garnished with more Pecorino Romano cheese and freshly ground black pepper.",
+        "duration": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+<creature>
+  <name>Zephyr the Stormweaver</name>
+  <species>Aeravani</species>
+  <age>347</age>
+  <habitat>
+    <region>The Tempest Peaks</region>
+    <climate>Subarctic, perpetually stormy</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Lightning Bolt</name>
+      <powerLevel>85</powerLevel>
+      <elementField>Lightning</elementField>
+    </ability>
+    <ability>
+      <name>Wind Shield</name>
+      <powerLevel>70</powerLevel>
+      <elementField>Air</elementField>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>2.5</height>
+    <color>Azure</color>
+    <features>
+      <feature>
+        <type>Wings</type>
+        <description>Large, iridescent wings capable of generating powerful gusts of wind.</description>
+      </feature>
+      <feature>
+        <type>Horn</type>
+        <description>A spiraling horn that crackles with electrical energy.</description>
+      </feature>
+      <feature>
+        <type>Tail</type>
+        <description>A long, flowing tail that resembles a storm cloud.</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

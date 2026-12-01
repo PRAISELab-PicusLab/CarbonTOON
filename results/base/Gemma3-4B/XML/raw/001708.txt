@@ -1,0 +1,41 @@
+<creature>
+  <name>Zylar</name>
+  <species>Xylarion</species>
+  <age>27</age>
+  <origin>
+    <planet>Ky'than</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <item>
+      <type>Telekinesis</type>
+      <level>8</level>
+      <description>Can manipulate objects with the mind.</description>
+    </item>
+    <item>
+      <type>Energy Blast</type>
+      <level>6</level>
+      <description>Fires a concentrated beam of energy.</description>
+    </item>
+  </abilities>
+  <companions>
+    <member>
+      <name>Rix</name>
+      <species>Grolak</species>
+      <bondStrength>0.95</bondStrength>
+    </member>
+    <member>
+      <name>Lyra</name>
+      <species>Sylvani</species>
+      <bondStrength>0.88</bondStrength>
+    </member>
+  </companions>
+  <physiology>
+    <height>210</height>
+    <weight>120</weight>
+    <coloration>
+      <primary>Azure</primary>
+      <secondary>Silver</secondary>
+    </coloration>
+  </physiology>
+</creature>

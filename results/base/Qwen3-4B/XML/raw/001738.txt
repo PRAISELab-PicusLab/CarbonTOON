@@ -1,0 +1,29 @@
+<planet name="Virellion" type="terrestrial">
+  <atmosphere>
+    <composition>nitrogen, oxygen, argon, carbon dioxide</composition>
+    <pressure>60</pressure>
+    <habitable>true</habitable>
+  </atmosphere>
+  <satellites>
+    <satellite name="Lunara" diameter="1200">
+      <orbit>
+        <period>28.5</period>
+        <distance>1.1e6</distance>
+        <eccentricity>0.07</eccentricity>
+      </orbit>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform>
+      <species>Verdant Symbiote</species>
+      <population>3.2e9</population>
+      <intelligence>non-sentient</intelligence>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>crystalline biolumen</type>
+      <quantity>4.7e12</quantity>
+    </resource>
+  </resources>
+</planet>

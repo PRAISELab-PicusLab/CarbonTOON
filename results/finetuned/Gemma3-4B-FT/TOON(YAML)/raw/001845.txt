@@ -1,0 +1,39 @@
+ecosystem:
+  name: Xylos Prime
+  planet: Xylos Prime
+  region: The Azure Coast
+  climate:
+    average_temperature_c: 18.5
+    seasonal_patterns[3]: Wet Season (3 months), Dry Season (4 months), Transitional Period (1 month)
+  flora:
+    name: Lumina Vine
+    population_estimate: 1200000
+    dominant_color: Azure
+    description: Bioluminescent vine growing along coastal cliffs.
+    name: Crystal Bloom
+    population_estimate: 500000
+    dominant_color: Teal
+    description: Succulent flower with iridescent petals.
+    name: Obsidian Moss
+    population_estimate: 800000
+    dominant_color: Black
+    description: Dense, absorbent moss covering volcanic rock.
+  fauna:
+    name: Sky Serpent
+    population_estimate: 50000
+    diet_type: Carnivore
+    notable_behavior: Migrate vertically, leveraging thermal updrafts.
+    name: Rock Hopper
+    population_estimate: 2000000
+    diet_type: Herbivore
+    notable_behavior: Burrowing for protection from predators.
+    name: Shadowclaw
+    population_estimate: 100000
+    diet_type: Carnivore
+    notable_behavior: Nocturnal hunter, utilizing camouflage.
+  human_impact:
+    pollution_level: 3.2
+    conservation_status: Endangered
+    projects[2]{project_name,start_year}:
+      Coastal Restoration Initiative,2242
+      Xylos Prime Biodiversity Protocol,2251

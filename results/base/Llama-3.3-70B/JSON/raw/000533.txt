@@ -1,0 +1,31 @@
+{
+  "planet": {
+    "name": "Kepler-62f",
+    "type": "terrestrial",
+    "discovery": {
+      "year": 2013,
+      "method": "transit"
+    },
+    "atmosphere": {
+      "composition": ["nitrogen", "oxygen", "argon"],
+      "pressure": 101.3
+    },
+    "moons": [
+      {
+        "name": "Moon1",
+        "diameter_km": 1234.5,
+        "orbital_period_days": 27.3,
+        "features": [
+          {
+            "type": "crater",
+            "description": "Large impact crater on the moon's southern hemisphere"
+          }
+        ]
+      }
+    ],
+    "surface": {
+      "temperature_c": 15.6,
+      "gravity_ms2": 9.8
+    }
+  }
+}

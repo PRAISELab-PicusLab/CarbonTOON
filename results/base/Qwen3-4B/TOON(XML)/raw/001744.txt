@@ -1,0 +1,23 @@
+planet:
+  name: Xyphorion
+  orbitalPeriod: 412.7
+  discovery:
+    year: 2145
+    method: radialVelocity
+    telescope: Hubble Space Telescope
+  atmosphere:
+    composition: nitrogen, oxygen, argon, carbon dioxide
+    pressure: 62.3
+    temperature: 288.4
+  moons:
+    moon[0]:
+      name: Lycoris
+      diameter: 1230
+      orbitalPeriod: 14.2
+      discoveredBy: Dr. Elara Voss
+      discoveryDate: "2145-03-15"
+  surface:
+    features:
+      feature[0]:
+        type: volcanic plateau
+        coordinates: "123.45°N, 67.89°E"

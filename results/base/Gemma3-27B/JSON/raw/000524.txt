@@ -1,0 +1,34 @@
+{
+  "exhibit": {
+    "title": "Ancient Egyptian Treasures",
+    "curator": {
+      "name": "Dr. Amelia Stone",
+      "contact": {
+        "email": "amelia.stone@museum.edu",
+        "phone": "+15551234567"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "AE-1024",
+        "name": "Sarcophagus of Amenhotep",
+        "artist": "Unknown",
+        "year": 1350,
+        "medium": "Painted Wood",
+        "provenance": {
+          "previous_owners": [
+            "Howard Carter",
+            "Lord Carnarvon"
+          ],
+          "acquisition_date": "1922-11-26"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 220.0,
+          "width_cm": 80.0,
+          "depth_cm": 90.0
+        }
+      }
+    ]
+  }
+}

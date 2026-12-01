@@ -1,0 +1,31 @@
+museum:
+  name: "Vivace Art & History Foundation"
+  location:
+    city: "Venice"
+    country: "Italy"
+  founded_year: 1987
+  director:
+    full_name: "Dr. Lucio Vessani"
+    tenure_years: 14
+  galleries[2]:
+    - title: "Gothic Revival"
+      floor: "2nd"
+      artworks[1]:
+        - artist: "Ermes Cipriani"
+          title: "Lavatera of the Docks"
+          year_created: 1963
+          medium: "acrylic on canvas"
+          on_display: true
+    - title: "Contemporary Visions"
+      floor: "3rd"
+      artworks[2]:
+        - artist: "Federica Malfatti"
+          title: "Nereid's Dilemma"
+          year_created: 2018
+          medium: "mixed media"
+          on_display: false
+        - artist: "Alessio Rinaldi"
+          title: "Sirens' Lament"
+          year_created: 2020
+          medium: "oil and gold leaf"
+          on_display: true

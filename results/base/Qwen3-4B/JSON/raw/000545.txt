@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Lion-Hunting Relief",
+    "origin": {
+      "civilization": "Mycenaean",
+      "epoch": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "limestone",
+        "provenance": "Crete"
+      },
+      {
+        "type": "porcelain",
+        "provenance": "Minoan trade network"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 72.5,
+      "width_cm": 45.3,
+      "depth_cm": 18.7
+    },
+    "features": [
+      {
+        "description": "Polished surface with incised lines",
+        "estimated_age_years": 1500
+      },
+      {
+        "description": "Human-like figure with lion features",
+        "estimated_age_years": 1450
+      }
+    ],
+    "inscriptions": {
+      "language": "Linear B",
+      "text": "drg-wn-rg",
+      "translation": "Royal decree"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+ecosystem:
+  name: Luminara Tundra
+  location:
+    planet: Virellion
+    region: Aurora Expanse
+  climate:
+    average_temperature_celsius: -25
+    rainfall_mm_per_year: 150
+  flora:
+    - species: Cryopod
+      population_estimate: 1200
+      conservation_status: vulnerable
+  fauna:
+    - species: Froststalker
+      average_weight_kg: 180
+      diet_type: carnivore
+      conservation_status: endangered
+  researchers:
+    - name: Dr. Elara Morn
+      specialization: extremophiles
+      years_active: 15
+    - name: Dr. Kaelen Vire
+      specialization: bioluminescent organisms
+      years_active: 12

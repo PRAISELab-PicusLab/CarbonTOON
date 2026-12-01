@@ -1,0 +1,25 @@
+creature:
+  name: "Silverscale Wyrm"
+  species: "Luminis Draco"
+  age: 7
+  habitat:
+    region: "Crystal Caves of Xylos"
+    climate: "Subterranean, humid, bioluminescent"
+  abilities:
+    - type: "Bioluminescence"
+      power_level: 8
+    - type: "Sonic Resonance"
+      power_level: 6
+  appearance:
+    size: "medium"
+    color_pattern: "Iridescent silver with sapphire markings"
+  diet:
+    primary_foods:
+      - "Crystal fungi"
+      - "Cave insects"
+    hunting_methods:
+      - "Ambush predation"
+      - "Echolocation"
+  social_behavior:
+    group_size: 2
+    hierarchy_level: "alpha"

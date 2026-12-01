@@ -1,0 +1,26 @@
+recipe:
+  title: "Pasta with Tomato Sauce"
+  author:
+    name: "John Doe"
+    id: 123
+  ingredients[2]:
+    - name: "Tomato"
+      quantity: 2
+      unit: "kg"
+      optional: true
+    - name: "Pasta"
+      quantity: 0.5
+      unit: "kg"
+      optional: false
+  instructions[2]:
+    - description: "Boil water, add pasta, and cook for 10 minutes."
+      duration_minutes: 10
+    - description: "Stir in the sauce and let it simmer for 15 minutes."
+      duration_minutes: 15
+  nutrition:
+    calories: 200
+    fat_grams: 10
+    protein_grams: 15
+  tags[2]:
+    - "Italian"
+    - "Spicy"

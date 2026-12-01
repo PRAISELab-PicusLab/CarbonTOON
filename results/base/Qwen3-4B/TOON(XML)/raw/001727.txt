@@ -1,0 +1,19 @@
+recipe:
+  name: "Spaghetti Bolognese"
+  author: "Graham"
+  cuisine: "Italian"
+  prepTime: 20
+  cookTime: 45
+  servings: 4
+  ingredients[1]:
+    name: "Spaghetti"
+    quantity: 400
+    unit: "grams"
+  instructions[1]:
+    order: 1
+    description: "Cook the spaghetti in salted boiling water until al dente, then drain."
+  nutrition:
+    calories: 400
+    protein: 25
+    fat: 15
+    carbohydrates: 70

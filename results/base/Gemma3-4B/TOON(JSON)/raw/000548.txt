@@ -1,0 +1,37 @@
+artifact {
+  name: "Terracotta Army Warrior"
+  origin {
+    culture: "Qin Dynasty"
+    period: "Warring States Period"
+    discovery_date: "2008-03-29"
+  }
+  materials {
+    primary: "Terracotta"
+    secondary: null
+  }
+  dimensions {
+    height_cm: 180
+    width_cm: 60
+    depth_cm: 40
+  }
+  features[3]{
+    description: "Life-sized depiction of a soldier"
+    estimated_age_years: 2200
+    condition: "Intact"
+  }
+  features[2]{
+    description: "Detailed armor and weaponry"
+    estimated_age_years: 2200
+    condition: "Intact"
+  }
+  features[1]{
+    description: "Expressive facial features"
+    estimated_age_years: 2200
+    condition: "Intact"
+  }
+  exhibition_history[1]{
+    location: "The British Museum"
+    start_date: "1971-07-15"
+    end_date: "2023-12-31"
+  }
+}

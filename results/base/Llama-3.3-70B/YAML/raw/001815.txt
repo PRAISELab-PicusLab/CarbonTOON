@@ -1,0 +1,30 @@
+museum:
+  name: National Art Museum
+  location:
+    city: New York
+    country: USA
+  established_year: 1950
+  director:
+    name: Dr. Maria Rodriguez
+    tenure_years: 10
+  galleries:
+    - title: Modern Art Gallery
+      theme: Contemporary Painting
+      artworks:
+        - title: Sunset on the Beach
+          artist: John Smith
+          year_created: 2010
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 120.5
+            width_cm: 90.2
+    - title: Sculpture Gallery
+      theme: Abstract Sculpture
+      artworks:
+        - title: Metal Cube
+          artist: Jane Doe
+          year_created: 2015
+          medium: Stainless Steel
+          dimensions:
+            height_cm: 50.8
+            width_cm: 40.6

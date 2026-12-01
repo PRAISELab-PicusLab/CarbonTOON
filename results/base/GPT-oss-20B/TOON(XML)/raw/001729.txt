@@ -1,0 +1,18 @@
+creature:
+  name: Xel'Naga
+  species: Xel'Naga
+  origin:
+    planet: Xel'Naga Prime
+    galaxy: Andromeda
+  physiology:
+    height: 250
+    weight: 120.5
+    limbs: 8
+  abilities[1]{name,powerLevel,type,cooldownSeconds}:
+    Xel'Naga Burst,85,psychic,12.5
+  equipment[1]:
+    - itemName: Stellar Blade
+      rarity: legendary
+      acquiredFrom: Nebula Forge
+      enchantments[1]:
+        - effect: Grants photon blade

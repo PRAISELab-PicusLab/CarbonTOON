@@ -1,0 +1,53 @@
+{
+  "novel": {
+    "title": "The Obsidian Mirror",
+    "author": {
+      "name": "Eleanor Vance",
+      "birth_year": 1978
+    },
+    "publication": {
+      "year": 2023,
+      "publisher": "Aetherium Press"
+    },
+    "genres": [
+      "Fantasy",
+      "Mystery",
+      "Romance"
+    ],
+    "characters": [
+      {
+        "name": "Anya Volkov",
+        "role": "protagonist",
+        "traits": [
+          "resourceful",
+          "independent",
+          "curious"
+        ]
+      },
+      {
+        "name": "Kaelen Rhys",
+        "role": "antagonist",
+        "traits": [
+          "ambitious",
+          "ruthless",
+          "enigmatic"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "title": "The Whispering Gate",
+        "word_count": 3200,
+        "events": [
+          "Anya discovers a hidden portal.",
+          "Introduction of the Obsidian Mirror.",
+          "First encounter with a mysterious figure."
+        ]
+      },
+      {
+        "title": "Shadows of the Past",
+        "word_count": 2850
+      }
+    ]
+  }
+}

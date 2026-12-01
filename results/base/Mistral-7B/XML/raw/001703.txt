@@ -1,0 +1,74 @@
+<recipe>
+  <title>Chocolate Avocado Mousse</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>
+      <email>sarah.johnson@example.com</email>
+      <phone>+1 555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Ripe avocados</name>
+      <quantity>2</quantity>
+      <unit>whole</unit>
+    </ingredient>
+    <ingredient>
+      <name>Dark chocolate</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Maple syrup</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Vanilla extract</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Peel and pit the avocados, then scoop the flesh into a food processor.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>peeler, knife, food processor</tools>
+    </step>
+    <step>
+      <instruction>Add the chopped dark chocolate, maple syrup, and vanilla extract to the food processor.</instruction>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+      <tools>food processor, measuring spoons</tools>
+    </step>
+    <step>
+      <instruction>Blend until smooth and creamy, scraping down the sides as needed.</instruction>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+      <tools>food processor, spatula</tools>
+    </step>
+    <step>
+      <instruction>Divide the mousse into serving dishes and refrigerate for at least 1 hour before serving.</instruction>
+      <duration>
+        <minutes>60</minutes>
+      </duration>
+      <tools>spoons, serving dishes, refrigerator</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>280</calories>
+    <fat>18</fat>
+    <protein>3</protein>
+    <carbohydrates>25</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>vegan</tag>
+    <tag>dessert</tag>
+    <tag>healthy</tag>
+    <tag>quick</tag>
+  </tags>
+</recipe>

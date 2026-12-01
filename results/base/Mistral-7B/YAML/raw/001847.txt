@@ -1,0 +1,36 @@
+enchantedForest:
+  name: "The Whispering Glade"
+  region: "Northern Mystara"
+  location:
+    coordinates:
+      latitude: 52.345
+      longitude: -10.123
+  magicLevel: 8
+  creatures:
+    - species: "Luminous Sprites"
+      population: 1200
+      abilities:
+        - "bioluminescence"
+        - "telepathic communication"
+      leader:
+        name: "Eldora Moonwhisper"
+        age: 147
+    - species: "Ancient Treants"
+      population: 42
+      abilities:
+        - "tree manipulation"
+        - "weather control"
+      leader:
+        name: "Barkthorn the Wise"
+        age: 850
+  landmarks:
+    - name: "The Eternal Fountain"
+      history: "Created by the first forest nymphs to sustain all life"
+      mysticalProperties:
+        - "water grants eternal youth"
+        - "reflects future visions"
+  seasonalEvents:
+    - eventName: "The Moonlit Revel"
+      date: "06-21"
+    - eventName: "The Autumn Equinox Gathering"
+      date: "09-22"

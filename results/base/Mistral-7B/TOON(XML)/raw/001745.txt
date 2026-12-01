@@ -1,0 +1,45 @@
+recipe:
+  title: Classic Chocolate Chip Cookies
+  author:
+    name: Sarah Johnson
+    profileUrl: https://www.example.com/sarahj
+  ingredients[3]:
+    - name: All-purpose flour
+      quantity: 2.5
+      unit: cups
+    - name: Granulated sugar
+      quantity: 1
+      unit: cup
+    - name: Chocolate chips
+      quantity: 2
+      unit: cups
+  instructions[4]:
+    - stepNumber: 1
+      description: Preheat the oven to 375°F (190°C)
+      timer:
+        durationMinutes: 10
+        optional: false
+    - stepNumber: 2
+      description: In a large bowl, mix the dry ingredients
+      timer:
+        durationMinutes: 5
+        optional: true
+    - stepNumber: 3
+      description: Add the wet ingredients and mix until combined
+      timer:
+        durationMinutes: 3
+        optional: false
+    - stepNumber: 4
+      description: Drop spoonfuls of dough onto a baking sheet and bake for 10-12 minutes
+      timer:
+        durationMinutes: 12
+        optional: false
+  nutrition:
+    calories: 150
+    fat: 7
+    carbohydrates: 20
+    protein: 2
+  tags[3]:
+    - dessert
+    - baking
+    - easy

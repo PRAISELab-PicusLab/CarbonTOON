@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Golden Chalice of Tutankhamun",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "epoch": "New Kingdom"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "provenance": "Nubian gold mines"
+      },
+      {
+        "type": "Lapis Lazuli",
+        "provenance": "Afghanistan"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 15.2,
+      "depth_cm": 10.8
+    },
+    "features": [
+      {
+        "description": "Intricate hieroglyphic patterns",
+        "estimated_age_years": 3320
+      },
+      {
+        "description": "Depiction of Anubis",
+        "estimated_age_years": 3320
+      }
+    ],
+    "inscriptions": {
+      "language": "Egyptian hieroglyphs",
+      "text": "",
+      "translation": "May the gods protect the pharaoh"
+    }
+  }
+}

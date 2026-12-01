@@ -1,0 +1,22 @@
+game:
+  title: "Aethelgard: Echoes of the Fallen"
+  release_year: 2024
+  developer:
+    name: Northwood Studios
+    founded: 2018
+  platforms[2]{name,release_date,is_multiplayer_supported}:
+    PC,2024-03-15,true
+    PlayStation 5,2024-04-26,false
+  genres[3]: Action RPG,Open World,Fantasy
+  ratings:
+    ESRB: M
+    PEGI: 18
+  awards[3]{name,year}:
+    Game of the Year – 2024
+    Best Story – 2024
+    Technical Achievement – 2024
+  main_characters[2]:
+    - name: Lyra Blackwood
+      role: Protagonist
+    - name: Malakor the Shadowed
+      role: Antagonist

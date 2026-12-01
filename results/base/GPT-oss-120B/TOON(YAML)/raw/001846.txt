@@ -1,0 +1,24 @@
+artifact:
+  name: "Golden Sun Disk"
+  origin:
+    civilization: Minoan
+    era: "Bronze Age"
+  materials:
+    primary: bronze
+    secondary: gold
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2
+  features[2]:
+    - description: "Intricate spiral engraving on the surface"
+      type: engraving
+    - description: "Central raised sun motif with movable arms"
+      type: mechanism
+  provenance:
+    previous_owners[1]:
+      - name: "National Museum of Athens"
+        acquisition_year: 1923
+    discovery:
+      location: "Knossos Palace Ruins"
+      date: 1900-04-15

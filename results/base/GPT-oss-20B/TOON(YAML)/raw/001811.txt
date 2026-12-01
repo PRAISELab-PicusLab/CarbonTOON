@@ -1,0 +1,25 @@
+expedition:
+  name: "Mars Exploration Mission"
+  launch_date: 2025-07-15
+  destination:
+    planet: Mars
+    moons[2]: Phobos,Deimos
+  crew[2]:
+    - role: Commander
+      name: "John Doe"
+      age: 42
+      skills[3]: Pilot,Engineer,Scientist
+    - name: "Alice Smith"
+      skills[2]: Biologist,Geologist
+  cargo:
+    supplies:
+      food_kg: 5000
+      water_liters: 20000
+    equipment[2]:
+      - type: Rover
+        quantity: 2
+      - type: Life Support
+        quantity: 1
+  mission_objectives:
+    primary: "Explore Martian surface geology"
+    secondary[3]: "Collect soil samples","Map subsurface ice","Test autonomous navigation"

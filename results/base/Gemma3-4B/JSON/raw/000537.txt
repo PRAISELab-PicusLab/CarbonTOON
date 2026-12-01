@@ -1,0 +1,55 @@
+{
+  "creatureProfile": {
+    "name": "Umbra Nocturne",
+    "species": "Shadow Weaver",
+    "age": 347,
+    "habitat": {
+      "region": "The Obsidian Peaks",
+      "climate": "Arctic",
+      "features": [
+        {
+          "type": "cave",
+          "description": "Deep, interconnected caves lined with phosphorescent fungi."
+        },
+        {
+          "type": "river",
+          "description": "A frigid river flowing with mineral-rich water."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Shadow Meld",
+        "level": 8,
+        "cooldownSeconds": 15
+      },
+      {
+        "name": "Night Vision",
+        "level": 6,
+        "cooldownSeconds": 5
+      },
+      {
+        "name": "Ethereal Step",
+        "level": 5,
+        "cooldownSeconds": 30
+      }
+    ],
+    "appearance": {
+      "color": "Deep Indigo",
+      "size": "Large",
+      "distinctiveMarks": [
+        {
+          "location": "Shoulder",
+          "markType": "Scar"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "Moonstone Crystals",
+      "secondaryFoods": [
+        "Frozen Berries",
+        "Cave Lichen"
+      ]
+    }
+  }
+}

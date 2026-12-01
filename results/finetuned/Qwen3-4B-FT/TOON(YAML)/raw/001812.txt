@@ -1,0 +1,23 @@
+brewery:
+  name: The Crafty Hop
+  location:
+    city: Somewhere
+    country: United States
+  founded_year: 1995
+  owner: John Doe
+  beers[2]{name,style,abv}:
+    "IPA","American IPA",6.5
+    "Stout","Oatmeal Stout",5.0
+  awards[2]:
+  - title: "Best IPA"
+    year: 2021
+    organization: Craft Beer Magazine
+  - title: "Golden Medal"
+    year: 2023
+    organization: World Beer Awards
+  tours:
+    available: true
+    schedule:
+      days["Monday","Wednesday","Friday"]
+      times[14:00,17:00]
+    languages_supported[English,French,German]

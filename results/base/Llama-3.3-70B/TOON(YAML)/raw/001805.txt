@@ -1,0 +1,53 @@
+brewery:
+  name: Hoppy Days Brewery
+  location:
+    city: Portland
+    country: USA
+  established_year: 2010
+  specialties:
+    - IPA
+    - Stout
+    - Sour
+  master_brewer:
+    name: Emily J. Brewer
+    experience_years: 15
+    awards[1]:
+      - title: Master Brewer of the Year
+        year: 2018
+  beers[3]:
+    - name: Hoppy Delight
+      style: IPA
+      abv: 6.5
+      ingredients:
+        malts:
+          - Pilsner Malt
+          - Wheat Malt
+        hops:
+          - Cascade
+          - Chinook
+      release_dates[1]:
+        - 2020-03-01
+    - name: Dark Night
+      style: Stout
+      abv: 8.0
+      ingredients:
+        malts:
+          - Roasted Barley
+          - Chocolate Malt
+        hops:
+          - Fuggles
+          - Golding
+      release_dates[1]:
+        - 2019-11-15
+    - name: Sour Sensation
+      style: Sour
+      abv: 5.0
+      ingredients:
+        malts:
+          - Pilsner Malt
+          - Acidulated Malt
+        hops:
+          - Hallertau
+          - Saaz
+      release_dates[1]:
+        - 2021-06-20

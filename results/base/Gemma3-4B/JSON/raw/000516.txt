@@ -1,0 +1,60 @@
+{
+  "exhibit": {
+    "name": "Impressionist Visions",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "contact": {
+        "email": "eleanor.vance@artgallery.com",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Claude Monet",
+        "title": "Impression, soleil levant",
+        "year_created": 1872,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 72,
+          "width_cm": 92,
+          "depth_cm": 4
+        },
+        "provenance": [
+          {
+            "owner": "Private Collection, Paris",
+            "acquisition_date": "1874-05-10"
+          },
+          {
+            "owner": "Musée Marmottan Monet, Paris",
+            "acquisition_date": "1925-03-15"
+          }
+        ]
+      },
+      {
+        "artist": "Vincent van Gogh",
+        "title": "The Starry Night",
+        "year_created": 1889,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 73.7,
+          "width_cm": 92.1,
+          "depth_cm": 1.5
+        },
+        "provenance": [
+          {
+            "owner": "Estate of Vincent van Gogh",
+            "acquisition_date": "1900-11-06"
+          },
+          {
+            "owner": "Peggy Guggenheim Collection, Venice",
+            "acquisition_date": "1955-09-28"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2024-03-15",
+      "closing_date": "2024-06-30"
+    }
+  }
+}

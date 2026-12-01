@@ -1,0 +1,23 @@
+artifact:
+  name: "Oxus River Codex"
+  origin:
+    culture: "Sogdian Civilisation"
+    estimated_period: "Late Bronze Age"
+  materials[3]: wool,bamboo,bronze
+  dimensions:
+    height_cm: 125
+    width_cm: 88
+    depth_cm: 25
+  provenance:
+    previous_owners[2]:
+      - name: "Royal Sogdian Court"
+        acquisition_year: 1045
+      - name: "E. B. S. Smith, Archaeologist"
+        acquisition_year: 1922
+  restoration_history[1]:
+    - date: "2015-04-17T14:30:00Z"
+      description: "Repaired brittle parchment edges and restored ink."
+      restorer: "L. M. D. Conservation Lab"
+  exhibition_records[2]:
+    - venue: "British Museum, London"
+    - venue: "Smithsonian National Museum of Asian Art, Washington D.C."

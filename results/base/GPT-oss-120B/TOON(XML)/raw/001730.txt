@@ -1,0 +1,27 @@
+recipe:
+  title: Spicy Thai Coconut Curry
+  author:
+    name: Maya Patel
+    role: chef
+  metadata:
+    cuisine: Thai
+    difficulty: medium
+    servings: 4
+    tags[3]: vegan,gluten-free,spicy
+  ingredients[5]{name,quantity,unit}:
+    Chicken,500,grams
+    "Coconut Milk",400,ml
+    "Red Curry Paste",2,tbsp
+    "Lime Juice",2,tbsp
+    "Basil Leaves",10,grams
+  steps[4]{instruction,duration_minutes,tools}:
+    "Saute chicken until browned",5,pan
+    "Add curry paste and stir for 2 minutes",2,spoon
+    "Pour coconut milk and simmer",15,pot
+    "Finish with lime juice and basil",3,bowl
+  nutrition:
+    calories: 350
+    macros:
+      protein: 25
+      carbohydrates: 12
+      fat: 22

@@ -1,0 +1,26 @@
+artifact:
+  name: "Crescent Rite Vase"
+  origin:
+    civilization: "Kassite"
+    era: "Late Bronze Age"
+  materials:
+    primary: "Ceramic"
+    secondary: "Lapis Lazuli inglis"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 11.8
+  features:
+    - type: "inscription"
+      description: "Cuneiform text detailing a ritual for the Moon God Nabu"
+      preservation_state: "Partly eroded"
+    - type: "ornamentation"
+      description: "Circumferential carvings of the solar disc and three interlaced serpents"
+      preservation_state: "Partly eroded"
+  discovery:
+    date_found: "2023-04-05T08:15:00Z"
+    location:
+      country: "Iraq"
+      coordinates:
+        latitude: 33.6844
+        longitude: 43.5841

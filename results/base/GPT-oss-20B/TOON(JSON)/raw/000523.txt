@@ -1,0 +1,16 @@
+name: Zorg
+type: Xenomorph
+origin:
+  planet: "Xel'Naga"
+  galaxy: Andromeda
+abilities[2]{name,power_level}:
+  Phase Shift,8.5
+  Acidic Blood,7.2
+habitat:
+  environment: Cavernous
+  temperature_range: -50C to 30C
+  resources[2]: Silicate crystals,Hydrocarbon deposits
+appearance:
+  color: Midnight Blue
+  size: 2 meters
+  distinctive_feature: Luminescent dorsal fins

@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disc",
+    "origin": {
+      "civilization": "Minoan",
+      "era": "Bronze Age"
+    },
+    "description": "A circular disc of hammered gold with intricate sunburst motifs, believed to have been used in ceremonial rites.",
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 35.2406,
+        "longitude": 25.1445
+      },
+      "team": [
+        {
+          "member_name": "Dr. Elena Papadopoulos",
+          "role": "Lead Archaeologist"
+        },
+        {
+          "member_name": "Markus Stein",
+          "role": "Conservator"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "percentage": 92.5
+      },
+      {
+        "type": "copper alloy",
+        "percentage": 7.5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 2.3,
+      "width_cm": 30.0,
+      "depth_cm": 30.0
+    }
+  }
+}

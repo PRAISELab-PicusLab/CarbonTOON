@@ -1,0 +1,44 @@
+<creature>
+  <species>Silvaris Draconis</species>
+  <habitat>
+    <region>Emerald Highlands</region>
+    <climate>Temperate misty</climate>
+    <features>Crystal caves, floating lagoons, bioluminescent flora</features>
+  </habitat>
+  <anatomy>
+    <limbs>
+      <count>4</count>
+      <type>winged legs</type>
+    </limbs>
+    <senses>
+      <sense>
+        <name>vision</name>
+        <range>200 meters</range>
+      </sense>
+      <sense>
+        <name>echolocation</name>
+        <range>150 meters</range>
+      </sense>
+    </senses>
+  </anatomy>
+  <behavior>
+    <diet>omnivore</diet>
+    <activity_cycle>crepuscular</activity_cycle>
+    <social_structure>small packs</social_structure>
+  </behavior>
+  <abilities>
+    <ability>
+      <name>Arcane Breath</name>
+      <description>Emits a concentrated plume of luminous plasma that can stun prey and illuminate dark caverns.</description>
+      <rarity>rare</rarity>
+    </ability>
+    <ability>
+      <name>Camouflage Shimmer</name>
+      <description>Skin refracts surrounding light, rendering the creature nearly invisible when stationary.</description>
+      <rarity>common</rarity>
+    </ability>
+  </abilities>
+  <discovery>
+    <discovery_date>2023-07-14</discovery_date>
+  </discovery>
+</creature>

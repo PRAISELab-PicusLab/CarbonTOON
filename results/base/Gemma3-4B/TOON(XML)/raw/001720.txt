@@ -1,0 +1,31 @@
+book {
+  title: "The Obsidian Mirror"
+  author {
+    name: "Evelyn Blackwood"
+    birthYear: 1978
+  }
+  publication {
+    year: 2023
+    publisher: "Shadow Weaver Publishing"
+  }
+  genres {
+    name: "Fantasy"
+    popularity: 92
+    name: "Mystery"
+    popularity: 85
+  }
+  chapters {
+    title: "The Forgotten Prophecy"
+    pages: 256
+    title: "Shadows of the Past"
+    pages: 320
+  }
+  reviews {
+    reviewer: "Arthur Finch"
+    rating: 4
+    date: "2023-11-15T10:00:00.000Z"
+    reviewer: "Seraphina Grey"
+    rating: 5
+    date: "2023-11-20T14:30:00.000Z"
+  }
+}

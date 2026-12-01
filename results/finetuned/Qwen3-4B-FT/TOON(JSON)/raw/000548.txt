@@ -1,0 +1,27 @@
+artifact:
+  name: "Crown of Pharaoh Ramses II"
+  origin:
+    culture: Ancient Egyptian Civilization
+    period: New Kingdom
+    discovery_date: "2018-10-25T00:00:00Z"
+  materials:
+    primary: Gold
+    secondary: "Copper, Silver"
+  dimensions:
+    height_cm: 35.4
+    width_cm: 22.8
+    depth_cm: 17.6
+  features[3]:
+    - description: "Exquisite filigree detailing mythological creatures and celestial symbols"
+      estimated_age_years: 2450
+      condition: "Intact, minor surface wear"
+    - description: "Circular design with a central bezel for a diadem"
+      estimated_age_years: 2390
+      condition: "Partially intact, some edge degradation"
+    - description: "Inlaid with lapis lazuli and carnelian"
+      estimated_age_years: 2350
+      condition: "Excellent, minimal wear"
+  exhibition_history[1]:
+    - location: British Museum, London
+      start_date: "2020-11-15T00:00:00Z"
+      end_date: "2025-10-15T00:00:00Z"

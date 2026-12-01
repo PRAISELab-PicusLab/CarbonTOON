@@ -1,0 +1,23 @@
+artifact:
+  name: "Lion Seated Statuette"
+  origin:
+    culture: "Minoan"
+    period: "Cretan Bronze Age"
+  materials[2]:
+    - type: "bronze"
+      quantity_grams: 3450
+    - type: "gesso"
+      quantity_grams: 120
+  dimensions:
+    height_cm: 42.3
+    width_cm: 27.5
+    depth_cm: 15.8
+  features[2]:
+    - description: "Antlered head with stylized fur"
+      estimated_age_years: 1650
+    - description: "Lion's paws in dynamic pose"
+      estimated_age_years: 1650
+  current_location:
+    museum: "Acropolis Museum, Athens"
+    room: "Cretan Art and Culture"
+    display_case: "D-12"

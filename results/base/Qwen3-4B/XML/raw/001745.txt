@@ -1,0 +1,53 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <author>
+    <name>John Doe</name>
+    <profileUrl>https://www.example.com/author/johndoe</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>tomato sauce</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>onion</name>
+      <quantity>1</quantity>
+      <unit>medium</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <instruction>
+      <stepNumber>1</stepNumber>
+      <description>Boil spaghetti according to package instructions.</description>
+      <timer>
+        <durationMinutes>10</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>2</stepNumber>
+      <description>Chop onion and sauté until soft.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </instruction>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat>10</fat>
+    <carbohydrates>45</carbohydrates>
+    <protein>12</protein>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>One-pot</tag>
+    <tag>Quick</tag>
+  </tags>
+</recipe>

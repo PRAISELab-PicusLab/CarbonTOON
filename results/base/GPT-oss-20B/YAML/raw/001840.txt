@@ -1,0 +1,23 @@
+museum:
+  name: "Aurora Art Museum"
+  location:
+    city: "Luminara"
+    country: "Eldoria"
+  founded_year: 1923
+  curators:
+    - name: "Dr. Elara Voss"
+      specialty: "Modernist Sculpture"
+      years_of_experience: 15
+  exhibits:
+    - title: "Celestial Spiral"
+      artist: "Mira Kestrel"
+      year_created: 2010
+      medium: "Mixed Media (Glass, Resin, LED)"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 80.0
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Private Collector: Jonathan Hale"
+          - "Gallery: The Glass House"

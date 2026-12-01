@@ -1,0 +1,35 @@
+museum:
+  name: "Luminous Canvas Art Museum"
+  location:
+    city: "Verdantia"
+    country: "Aurelia"
+  founding_year: 1923
+  director:
+    full_name: "Elara Voss"
+    tenure_years: 8
+  exhibits:
+    - title: "Whispers of the Cosmos"
+      artist: "Cassiopeia Morn"
+      year_created: 1987
+      medium: "Acrylic on canvas"
+      dimensions:
+        height_cm: 180
+        width_cm: 120
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Private Collection of the Dusk Family"
+          - "Aurelia National Gallery"
+        acquisition_date: "2015-03-14"
+    - title: "Echoes in Stone"
+      artist: "Orion Frost"
+      year_created: 1956
+      medium: "Bronze sculpture"
+      dimensions:
+        height_cm: 210
+        width_cm: 90
+      on_display: false
+      provenance:
+        previous_owners:
+          - "Frost Family Estate"
+        acquisition_date: "2002-11-07"

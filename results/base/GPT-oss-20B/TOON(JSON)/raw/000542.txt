@@ -1,0 +1,24 @@
+title: Spicy Coconut Curry
+cuisine: Thai
+difficulty: medium
+prep_time_minutes: 20
+cook_time_minutes: 30
+ingredients[2]:
+  - name: Coconut Milk
+    quantity: 400
+    unit: ml
+  - name: Chicken Breast
+    quantity: 300
+    unit: grams
+steps[2]:
+  - instruction: Heat the pan and sauté onions until translucent.
+    duration_minutes: 5
+    tools[2]: pan,spatula
+  - instruction: Add chicken and cook until browned, then stir in curry paste and coconut milk.
+    duration_minutes: 15
+    tools[2]: pan,spatula
+nutrition:
+  calories: 650
+  protein_grams: 35.5
+  carbs_grams: 45
+  fat_grams: 30

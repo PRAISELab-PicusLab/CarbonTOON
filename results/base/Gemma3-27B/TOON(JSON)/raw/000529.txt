@@ -1,0 +1,26 @@
+creature:
+  name: Xylar
+  species: Crystalline Sentient
+  origin:
+    planet: Ky'than
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      strength: 85
+      cooldown_seconds: 10
+    - type: Telepathic Communication
+      strength: 60
+      cooldown_seconds: 5
+  appearance:
+    color: Amethyst
+    size_meters: 2.5
+    features[2]:
+      - Bioluminescent patterns
+      - Shard-like protrusions
+  companions[2]:
+    - name: Zephyr
+      species: Aeravine
+      role: Scout
+    - name: Grok
+      species: Stonehide Beetle
+      role: Guardian

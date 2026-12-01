@@ -1,0 +1,24 @@
+creature:
+  name: Mystic Shadowbeast
+  species: Umbralis Nocturnis
+  stats:
+    height_cm: 250
+    weight_kg: 180
+    lifespan_years: 120
+  habitat:
+    type: forest
+    location: Whispering Vale
+    climate: temperate
+  abilities[2]:
+    - name: Shadowmeld
+      description: The creature can blend into darkness, becoming nearly invisible in low light conditions.
+      power_level: 8
+    - name: Ethereal Howl
+      description: Emits a haunting howl that disrupts the senses of nearby creatures.
+      power_level: 6
+  diet:
+    primary_foods[3]: deer, rabbits, small mammals
+    is_carnivorous: true
+  social_behavior:
+    group_size: 5
+    hierarchy: pack

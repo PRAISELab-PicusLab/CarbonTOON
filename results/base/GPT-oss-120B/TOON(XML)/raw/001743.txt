@@ -1,0 +1,22 @@
+creature:
+  name: Aetherion Skywyrm
+  species: Draconic Wyvern
+  habitat:
+    region: Celestial Peaks
+    climate: Temperate high-altitude
+  traits[2]{traitName,severity,description}:
+    Luminescent Scales,high,Emits bright light
+    Echoing Roar,7,Disorients foes
+  abilities[2]{abilityName,cooldownSeconds,effect}:
+    Storm Breath,120,Summons lightning
+    Temporal Shift,300,Briefly slows time
+  appearance:
+    color:
+      primary: azure
+      secondary: silver
+    size:
+      heightCm: 2500
+      weightKg: 1800
+  discovery:
+    dateDiscovered: 2023-07-15
+    discoveredBy: Arcane Research Institute

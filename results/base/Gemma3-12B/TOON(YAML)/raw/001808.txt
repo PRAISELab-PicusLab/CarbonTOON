@@ -1,0 +1,23 @@
+creature:
+  name: Zephyr
+  species: Lumiflora
+  age: 78
+  habitat:
+    region: Whispering Glades
+    climate: Temperate rainforest
+  abilities[2]:
+    - type: Bioluminescence
+      description: Emits a soft, pulsating light.
+      power_level: 7
+    - type: Camouflage
+      description: Blends seamlessly with surrounding foliage.
+      power_level: 9
+  appearance:
+    color: Azure
+    size:
+      height_cm: 150
+      weight_kg: 35
+  behavior[3]:
+    - Solitary wanderer
+    - Nocturnal forager
+    - Territorial displays

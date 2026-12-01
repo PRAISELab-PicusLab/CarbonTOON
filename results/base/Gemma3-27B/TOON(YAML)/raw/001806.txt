@@ -1,0 +1,31 @@
+brewery:
+  name: "Starlight Brewing Co."
+  location:
+    city: "Asheville"
+    country: "USA"
+  founded_year: 2018
+  owner: "Evelyn Reed"
+  beers[1]:
+    - name: "Cosmic IPA"
+      style: "IPA"
+      abv: 6.5
+      ingredients:
+        hops:
+          - "Citra"
+          - "Mosaic"
+          - "Simcoe"
+        malts:
+          - "Pale Malt"
+          - "Caramel Malt"
+        yeast: "US-05"
+      awards[2]:
+        - title: "Golden Tap Award"
+          year: 2022
+        - title: "Best IPA - Local Brews"
+          year: 2023
+  tours:
+    available: true
+    schedule[1]:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 60

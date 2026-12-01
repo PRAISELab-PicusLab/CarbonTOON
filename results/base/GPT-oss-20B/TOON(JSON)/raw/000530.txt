@@ -1,0 +1,19 @@
+creature:
+  name: Eldrin
+  species: Dragon
+  age: 120
+  attributes:
+    height: 250
+    color: crimson
+    abilities[3]: flight,invisibility,fire-breath
+  habitat:
+    location: Elderglen
+    climate: temperate
+    resources[2]: crystal,moonstone
+  companions[2]:
+    - name: Sylph
+      species: Sylph
+      bond_level: 7
+    - name: Ember
+      species: Phoenix
+      bond_level: 9

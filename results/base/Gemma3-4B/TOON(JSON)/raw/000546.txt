@@ -1,0 +1,57 @@
+ecosystem {
+  name: "Amazon Rainforest"
+  location {
+    latitude: -3.4611
+    longitude: -62.2336
+  }
+  climate {
+    type: "Tropical"
+    average_temperature_celsius: 28
+  }
+  flora {
+    - {
+      species: "Dipteryx odorata"
+      population_estimate: 150000000
+      is_endangered: false
+    }
+    - {
+      species: "Heliconia psittacorum"
+      population_estimate: 5000000
+      is_endangered: true
+    }
+  }
+  fauna {
+    - {
+      species: "Tapirus terrestris"
+      population_estimate: 300000
+      is_nocturnal: false
+    }
+    - {
+      species: "Harpyia harpyja"
+      population_estimate: 10000
+      is_nocturnal: true
+    }
+  }
+  researchers {
+    - {
+      name: "Dr. Evelyn Reed"
+      field_of_study: "Botany"
+      years_active: 15
+    }
+    - {
+      name: "Dr. Marcus Chen"
+      field_of_study: "Zoology"
+      years_active: 20
+    }
+  }
+  historical_events {
+    - {
+      year: 1600
+      description: "Initial European exploration and logging begin."
+    }
+    - {
+      year: 1960
+      description: "Increased deforestation due to cattle ranching and agriculture."
+    }
+  }
+}

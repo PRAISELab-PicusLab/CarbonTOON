@@ -1,0 +1,31 @@
+{
+  "name": "Xylothryx-7",
+  "type": "Xenobiotic Mammalian-Exoarchaebacter",
+  "origin": {
+    "planet": "Vulcathra",
+    "galaxy": "Trilithan"
+  },
+  "abilities": [
+    {
+      "name": "Luminexon Shuddering",
+      "power_level": 9.2
+    },
+    {
+      "name": "Thermokinesis",
+      "power_level": 7.8
+    }
+  ],
+  "habitat": {
+    "environment": "Subnictal Tundras",
+    "temperature_range": "-120C to 180C",
+    "resources": [
+      "Nebulithic Nectar",
+      "Plasmonic Pheromones"
+    ]
+  },
+  "appearance": {
+    "color": "Bioluminescent iridescence",
+    "size": "3.4 meters",
+    "distinctive_feature": "Gelatinous, fractal-hued exoskeleton"
+  }
+}

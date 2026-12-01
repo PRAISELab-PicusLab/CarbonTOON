@@ -1,0 +1,20 @@
+creature:
+  name: Silvanus Umbrageous
+  species: Shadow Weaver
+  age: 278
+  habitat:
+    region: Whispering Woods of Eldoria
+    climate: Temperate; frequently shrouded in mist
+  appearance:
+    color: Charcoal Grey
+    size:
+      height_cm: 2.5
+      weight_kg: 85
+  abilities[2]:
+    - type: Shadow Manipulation
+      description: The ability to weave shadows into solid forms and manipulate existing shadows to create illusions or obfuscate movement.
+      power_level: 8
+    - type: Echolocation
+      description: An acute sense of hearing, enabling them to navigate in darkness and precisely locate prey by interpreting echoes.
+      power_level: 7
+  behavior[3]: Nocturnal Activity,"Solitary Existence","Protective of Young"

@@ -1,0 +1,35 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <profileUrl>https://example.com/maria-rossi</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil water in a large pot and add salt.</instruction>
+      <timer>
+        <seconds>600</seconds>
+      </timer>
+      <notes>Ensure the water is well-salted for flavor.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTimeMinutes>15</prepTimeMinutes>
+    <tags>
+      <tag>quick</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>650</calories>
+  </nutrition>
+</recipe>

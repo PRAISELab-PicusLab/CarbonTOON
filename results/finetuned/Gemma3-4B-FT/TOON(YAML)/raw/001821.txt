@@ -1,0 +1,23 @@
+expedition:
+  mission_name: HADES-VII: Abyssal Mapping & Novel Anomaly Investigation
+  launch_date: "2024-03-15T08:00:00Z"
+  duration_days: 14
+  details: "Primary objective: Map and analyze a newly discovered hydrothermal vent field exhibiting unusual biological activity. Secondary objective: Investigate a persistent electromagnetic anomaly detected in the area."
+  crew[2]:
+    - name: Dr. Evelyn Reed
+      role: Lead Marine Biologist
+      age: 42
+      skills[4]: Marine Ecology,Hydrothermal Vent Systems,Deep-Sea Photography,Genetic Sequencing
+    - name: Jian Li
+      role: Research Geophysicist
+      age: 35
+      skills[3]: Magnetometry,Seismic Data Analysis,Fault Line Mapping
+  cargo:
+    manifest_id: MH-V7-001
+    items[2]:
+      - item_name: High-Resolution Sonar System
+        quantity: 1
+        weight_kg: 85.2
+      - item_name: Deep-Sea Mining Probe
+        quantity: 2
+        weight_kg: 34.7

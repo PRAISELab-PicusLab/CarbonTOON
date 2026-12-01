@@ -1,0 +1,20 @@
+exhibit:
+  title: The Starry Night Collection
+  curator:
+    name: Jane Smith
+    email: jane.smith@museum.org
+  opening_date: 2023-09-01
+  artworks[1]:
+    - artist: Vincent van Gogh
+      title: Starry Night
+      year_created: 1889
+      medium: oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+        depth_cm: 0
+      provenance:
+        previous_owners[2]: Alice Smith,Bob Johnson
+        acquisition_date: 2020-05-15
+      on_display: true
+      tags[2]: Impressionism,Post-Impressionism

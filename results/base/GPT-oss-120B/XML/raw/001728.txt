@@ -1,0 +1,102 @@
+<recipe>
+  <title>Sunset Citrus Quinoa Salad</title>
+  <author>
+    <name>Aurora Delgado</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Quinoa</name>
+      <quantity>180.0</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh orange segments</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red bell pepper, diced</name>
+      <quantity>0.75</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh mint leaves, chopped</name>
+      <quantity>2.0</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>3.0</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon juice</name>
+      <quantity>1.0</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Honey</name>
+      <quantity>0.5</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.25</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>0.125</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Rinse quinoa under cold water, then combine with 360 ml water in a saucepan.</instruction>
+      <duration_minutes>15</duration_minutes>
+      <tools>saucepan, fine-mesh sieve</tools>
+    </step>
+    <step>
+      <instruction>Bring to a boil, reduce heat, cover, and simmer until water is absorbed and quinoa is fluffy.</instruction>
+      <duration_minutes>12</duration_minutes>
+      <tools>saucepan, lid</tools>
+    </step>
+    <step>
+      <instruction>Transfer cooked quinoa to a large bowl and let it cool to room temperature.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>large bowl</tools>
+    </step>
+    <step>
+      <instruction>In a small bowl, whisk together olive oil, lemon juice, honey, salt, and black pepper to create the dressing.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>whisk, small bowl</tools>
+    </step>
+    <step>
+      <instruction>Fold the orange segments, diced red bell pepper, and chopped mint into the cooled quinoa.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>spoon, large bowl</tools>
+    </step>
+    <step>
+      <instruction>Drizzle the dressing over the salad, toss gently to combine, and adjust seasoning if needed.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>spoon</tools>
+    </step>
+    <step>
+      <instruction>Serve immediately or chill for 30 minutes for enhanced flavor.</instruction>
+      <duration_minutes>30</duration_minutes>
+      <tools>refrigerator</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>320</calories>
+    <protein_grams>9</protein_grams>
+    <fat_grams>12</fat_grams>
+    <carbohydrates_grams>45</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Mediterranean</cuisine>
+    <difficulty>Easy</difficulty>
+    <published_date>2024-09-21</published_date>
+  </metadata>
+</recipe>

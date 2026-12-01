@@ -1,0 +1,30 @@
+artifact:
+  name: "Sunstone Diadem of Quetzal"
+  origin: "Teotihuacan, Mexico"
+  materials:
+    - "Jade"
+    - "Obsidian"
+    - "Gold"
+    - "Quetzal Feathers (reconstructed)"
+  discovery:
+    year: 1987
+    discoverer: "Dr. Isabella Ramirez and team"
+  dimensions:
+    height_cm: 15.2
+    width_cm: 18.5
+    depth_cm: 7.8
+  features:
+    - type: "Central Sunstone"
+      description: "A large, circular sunstone carved from green jade, depicting the face of the sun god. Exhibits detailed calendrical markings."
+      condition: "Excellent, minor polishing wear"
+    - type: "Obsidian Spikes"
+      description: "Twelve obsidian spikes radiate outwards from the sunstone, likely representing the hours of the night. Sharp edges remain intact."
+      condition: "Good, some chipping on edges"
+  provenance:
+    previous_owners:
+      - "Ricardo Morales (private collection, Mexico City)"
+      - "Theodore Ainsworth (London antiquities dealer)"
+    auction_history:
+      - date: "2005-07-12"
+        price_usd: 785000
+        auction_house: "Sotheby's, London"

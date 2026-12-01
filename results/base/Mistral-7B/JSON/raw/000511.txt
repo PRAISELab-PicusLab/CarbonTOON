@@ -1,0 +1,29 @@
+{
+  "exhibit": {
+    "title": "Modern Masters: A Century of Innovation",
+    "curator": {
+      "name": "Dr. Emily Carter",
+      "email": "emily.carter@museum.org"
+    },
+    "artworks": [
+      {
+        "artist": "Pablo Picasso",
+        "title": "Les Demoiselles d'Avignon",
+        "year_created": 1907,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 243.9,
+          "width_cm": 233.7,
+          "depth_cm": 0
+        },
+        "provenance": {
+          "previous_owners": ["Leo Stein", "Jacques Doucet", "Paul Rosenberg"],
+          "acquisition_date": "1939-06-24"
+        },
+        "on_display": true,
+        "tags": ["Cubism", "Modern Art", "Avant-Garde"]
+      }
+    ],
+    "opening_date": "2023-11-15"
+  }
+}

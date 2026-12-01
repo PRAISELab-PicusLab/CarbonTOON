@@ -1,0 +1,44 @@
+<creature>
+  <name>Vortax-Prime</name>
+  <species>Cephalopodiform</species>
+  <origin>
+    <planet>Kepler-442b</planet>
+    <galaxy>Alpha Centauri</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>agility</type>
+      <description>Can twist its body in midair to avoid predators.</description>
+      <rarity>rare</rarity>
+    </trait>
+    <trait>
+      <type>camouflage</type>
+      <description>Changes skin pigmentation to match surroundings.</description>
+      <rarity>common</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Quantum Pulse</name>
+      <level>5</level>
+      <cooldown>12.5</cooldown>
+    </ability>
+    <ability>
+      <name>Phase Shift</name>
+      <level>3</level>
+      <cooldown>8.0</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>240</height>
+    <color>emerald green</color>
+    <appendages>
+      <count>8</count>
+      <type>tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2025-07-14T09:30:00Z</date>
+    <discovered_by>Dr. Lian K. Zhao</discovered_by>
+  </discovery>
+</creature>

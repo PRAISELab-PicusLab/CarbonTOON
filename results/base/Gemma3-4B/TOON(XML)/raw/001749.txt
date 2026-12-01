@@ -1,0 +1,35 @@
+planet{
+  name: "Xylos"
+  type: "Terrestrial"
+  orbitalPeriod: 420.5
+  planet{
+    discovery{
+      year: 2342
+      method: "Transit"
+      discoverer: "Dr. Aris Thorne"
+    }
+    atmosphere{
+      composition: "Nitrogen, Oxygen, Argon"
+      pressure: 1.2
+    }
+    moons{
+      moon{
+        name: "Luna Xylos"
+        diameter: 1079
+        hasSubsurfaceOcean: true
+      }
+      moon{
+        name: "Silvanus"
+        diameter: 680
+        hasSubsurfaceOcean: false
+      }
+    }
+    rings{
+      hasRings: true
+      ring{
+        width: 5000
+        composition: "Ice, Dust"
+      }
+    }
+  }
+}

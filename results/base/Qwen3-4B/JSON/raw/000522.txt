@@ -1,0 +1,54 @@
+{
+"expedition": {
+  "mission_name": "Voyage to Eos-7",
+  "leader": {
+    "name": "Commander Dr. Elara M. Voss",
+    "rank": "Senior Chief Officer",
+    "contact": {
+      "email": "leader@expedition.com",
+      "phone": "+1-801-555-0192"
+    }
+  },
+  "crew": [
+    {
+      "name": "Alden R. Kowalski",
+      "role": "Astronomer-Engineer",
+      "skills": [
+        "exoplanet analysis",
+        "data processing",
+        "astrophysics"
+      ]
+    },
+    {
+      "name": "Zara T. Sato",
+      "role": "Medical Officer",
+      "skills": [
+        "surgical procedures",
+        "field medic",
+        "first aid"
+      ]
+    }
+  ],
+  "destination": {
+    "planet": "Eos-7",
+    "coordinates": {
+      "latitude": 45.5,
+      "longitude": -123.2
+    }
+  },
+  "supply_list": [
+    {
+      "item": "oxygen tanks",
+      "quantity": 100
+    },
+    {
+      "item": "food rations",
+      "quantity": 50
+    },
+    {
+      "item": "rebreather units",
+      "quantity": 20
+    }
+  ]
+}
+}

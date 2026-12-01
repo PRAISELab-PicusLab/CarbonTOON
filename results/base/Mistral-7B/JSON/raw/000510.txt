@@ -1,0 +1,29 @@
+{
+  "museum": {
+    "name": "The Celestial Canvas Museum",
+    "location": {
+      "city": "Luminara",
+      "country": "Aetheria"
+    },
+    "established_year": 1923,
+    "director": {
+      "full_name": "Dr. Elara Voss",
+      "start_date": "2018-05-15"
+    },
+    "galleries": [
+      {
+        "title": "Ethereal Abstractions",
+        "theme": "Modern Abstract Art",
+        "artworks": [
+          {
+            "title": "Whispers of the Cosmos",
+            "artist": "Nyx Vael",
+            "year_created": 2015,
+            "medium": "Acrylic on Canvas",
+            "dimensions": "180x120 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

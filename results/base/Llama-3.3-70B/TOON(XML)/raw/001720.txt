@@ -1,0 +1,17 @@
+book:
+  title: A Fictional Book
+  author:
+    name: John Doe
+    birthYear: 1980
+  publication:
+    year: 2020
+    publisher: Example Publisher
+  genres[2]{name,popularity}:
+    Fiction,80
+    Non-Fiction,20
+  chapters[2]{title,pages}:
+    Introduction,10
+    Conclusion,5
+  reviews[2]{reviewer,rating,date}:
+    Alice,4,2022-01-01
+    Bob,5,2022-01-15

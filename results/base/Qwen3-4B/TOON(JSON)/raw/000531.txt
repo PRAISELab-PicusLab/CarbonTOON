@@ -1,0 +1,30 @@
+creature:
+  name: Luminara
+  habitat:
+    region: Shardspire Mountains
+    climate: eternal twilight
+    terrain: crystalline spires
+  appearance:
+    color: iridescent blue and silver
+    size: 2-3 meters tall
+    distinctive_features:
+      - bioluminescent patterns
+      - translucent wings
+      - shifting skin patterns
+  abilities:
+    primary: telepathic resonance
+    secondary: elemental manipulation
+    limitations: overexertion causes temporary blindness
+  behavior:
+    patterns: nocturnal, migratory
+    social_structure: matriarchal clans
+  diet:
+    type: omnivore
+    favorite_foods:
+      - crystallized moonlight
+      - sundered starlight
+  lore:
+    origin_story: Born from the first spark of the Celestial Forge, the Luminara are said to be the guardians of primordial energy, shaped by the cosmic fires that once burned in the void.
+    legends:
+      - title: The Singing Spire
+        summary: Ancient Luminara warriors once used their resonant voices to shatter the obsidian spires of the Starbound Realm, freeing the trapped stars that now fuel their bioluminescence.

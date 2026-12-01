@@ -1,0 +1,42 @@
+exhibit:
+  name: "Echoes of the Renaissance"
+  curator: "Dr. Isabella Marquez"
+  opening_date: "2026-04-15"
+  rooms:
+    - title: "Hall of Masters"
+      artworks:
+        - artist: "Leonardo da Vinci"
+          title: "Portrait of a Lady"
+          year: 1503
+          medium: "Oil on poplar panel"
+          dimensions:
+            height_cm: 77.0
+            width_cm: 53.0
+            depth_cm: null
+          provenance: "Acquired from the private collection of the Medici family in 1921."
+          on_loan: true
+          loan_details:
+            lender: "Uffizi Gallery, Florence"
+            return_date: "2026-12-31"
+        - artist: "Michelangelo"
+          title: "The Creation of Adam"
+          year: 1512
+          medium: "Fresco"
+          dimensions:
+            height_cm: 280.0
+            width_cm: 570.0
+            depth_cm: null
+          provenance: "Original work in the Sistine Chapel."
+          on_loan: false
+    - title: "Sculpture Gallery"
+      artworks:
+        - artist: "Donatello"
+          title: "David"
+          year: 1440
+          medium: "Bronze"
+          dimensions:
+            height_cm: 158.0
+            width_cm: 45.0
+            depth_cm: 30.0
+          provenance: "Donated by the Accademia di Belle Arti in 1905."
+          on_loan: false

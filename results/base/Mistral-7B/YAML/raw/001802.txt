@@ -1,0 +1,27 @@
+creature:
+  name: "Luminara"
+  species: "Aetherwisp"
+  habitat:
+    region: "The Shimmering Expanse"
+    climate: "Temperate with bioluminescent storms"
+    features:
+      - "Floating crystalline formations"
+      - "Glowing flora that pulses at night"
+      - "Magnetic anomalies"
+  abilities:
+    - type: "Photokinesis"
+      description: "Can manipulate and emit light in various spectrums"
+      power_level: 8
+    - type: "Gravity Distortion"
+      description: "Alters local gravitational fields to levitate objects"
+      power_level: 6
+  appearance:
+    size: "medium"
+    color: "iridescent violet"
+    distinctive_marks:
+      - "Fractal-like patterns on wings"
+      - "Glowing veins along limbs"
+  history:
+    discovery_date: "2047-05-12"
+    discoverer: "Dr. Elara Voss and the Celestial Cartography Team"
+    legend: "Ancient texts describe Luminaras as celestial messengers that guide lost souls to safe harbors"

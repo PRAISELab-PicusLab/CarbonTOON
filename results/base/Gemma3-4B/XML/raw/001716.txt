@@ -1,0 +1,59 @@
+<recipe>
+  <title>Spicy Shrimp Tacos with Mango Salsa</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <name>Shrimp</name>
+    <quantity>1</quantity>
+    <unit>lb</unit>
+    <name>Corn Tortillas</name>
+    <quantity>8</quantity>
+    <unit>count</unit>
+    <name>Mango</name>
+    <quantity>2</quantity>
+    <unit>medium</unit>
+    <name>Red Onion</name>
+    <quantity>1/4</quantity>
+    <unit>cup</unit>
+    <name>Cilantro</name>
+    <quantity>1/4</quantity>
+    <unit>cup</unit>
+    <name>Lime Juice</name>
+    <quantity>2</quantity>
+    <unit>tbsp</unit>
+    <name>Jalapeno</name>
+    <quantity>1</quantity>
+    <unit>small</unit>
+  </ingredients>
+  <instructions>
+    <stepNumber>1</stepNumber>
+    <description>Season shrimp with salt, pepper, and chili powder.</description>
+    <stepNumber>2</stepNumber>
+    <description>Cook shrimp in a skillet until pink and opaque.</description>
+    <stepNumber>3</stepNumber>
+    <description>Dice mango, red onion, and cilantro. Mix with lime juice and jalapeno.</description>
+    <stepNumber>4</stepNumber>
+    <description>Warm tortillas.</description>
+    <stepNumber>5</stepNumber>
+    <description>Fill tortillas with shrimp and mango salsa.</description>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15g</fat>
+    <protein>25g</protein>
+  </nutrition>
+  <tags>
+    <label>Mexican</label>
+    <label>Spicy</label>
+    <label>Seafood</label>
+    <label>Tacos</label>
+  </tags>
+  <metadata>
+    <createdDate>2023-10-27</createdDate>
+  </metadata>
+</recipe>

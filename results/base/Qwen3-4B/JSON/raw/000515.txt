@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Circeion Cup",
+    "origin": {
+      "civilization": "Mycenaean",
+      "era": "Late Bronze Age"
+    },
+    "materials": {
+      "primary": "gold",
+      "secondary": "silver, lapis lazuli"
+    },
+    "dimensions": {
+      "height_cm": 25.3,
+      "width_cm": 18.7,
+      "depth_cm": 10.2
+    },
+    "features": [
+      {
+        "type": "inscription",
+        "description": "Oxidized Greek script detailing a mythological scene",
+        "preservation_state": "partially preserved"
+      },
+      {
+        "type": "ornamentation",
+        "description": "Cretan style concentric ring design",
+        "preservation_state": "fully intact"
+      }
+    ],
+    "discovery": {
+      "date_found": "1985-03-15",
+      "location": {
+        "country": "Greece",
+        "coordinates": {
+          "latitude": 37.9754,
+          "longitude": 23.7338
+        }
+      }
+    }
+  }
+}

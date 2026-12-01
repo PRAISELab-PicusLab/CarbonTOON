@@ -1,0 +1,26 @@
+artifact:
+  name: "Crescent of Tlaloc"
+  origin:
+    civilization: "Aztec"
+    era: "Classic Period (c. 650–850 CE)"
+  materials:
+    primary: "obsidian"
+    secondary: "cinnabar"
+  dimensions:
+    height_cm: 14.2
+    width_cm: 7.8
+    depth_cm: 3.1
+  features:
+    - type: "engraving"
+      description: "zigzag pattern with serpentine motifs"
+    - type: "inlay"
+      description: "red cinnabar used to highlight key areas"
+  provenance:
+    previous_owners:
+      - name: "Museum of Ancient Art, London"
+        acquisition_year: 1987
+      - name: "Smithsonian Institute"
+        acquisition_year: 2003
+    discovery:
+      location: "Sant'Elia, Veracruz, Mexico"
+      date: "2023-01-01"

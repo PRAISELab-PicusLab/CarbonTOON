@@ -1,0 +1,31 @@
+creature:
+  name: "Xel'ra"
+  species: "Aetherian Silicate"
+  origin:
+    planet: "Nebulon-9"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Graviton Manipulation"
+      description: "Can alter local gravity fields to levitate objects and create pressure waves."
+      power_level: 9
+    - type: "Photonic Camouflage"
+      description: "Bends light around its body to become invisible to the naked eye."
+      power_level: 7
+  physical_traits:
+    height_cm: 250
+    coloration: "Iridescent teal with silver speckles"
+    limbs:
+      count: 6
+      types:
+        - "tentacle"
+        - "claw"
+        - "wing"
+  history:
+    first_sighting:
+      date: "2145-03-12"
+      location: "Orbiting Nebulon-9 research station"
+    known_encounters:
+      - date: "2146-07-08"
+        description: "Observed hovering over the station, emitting low-frequency hums."
+      - date: "2150-11-22"
+        description: "Engaged in a brief exchange of energy pulses with a probe, leaving a luminous imprint."

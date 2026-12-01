@@ -1,0 +1,24 @@
+creature:
+  name: Shadowfang Gryphon
+  species: Avian-Feline Hybrid
+  stats:
+    height_cm: 180
+    weight_kg: 150
+    lifespan_years: 80
+  habitat:
+    type: Mountainous
+    location: Dragon's Peak Range
+    climate: Temperate
+  abilities[2]:
+    - name: Shadowmeld
+      description: Allows the Gryphon to blend seamlessly into shadows, becoming nearly invisible.
+      power_level: 8
+    - name: Sonic Shriek
+      description: Emits a high-frequency shriek that can disorient and stun opponents.
+      power_level: 6
+  diet:
+    primary_foods[2]: mountain goat, snow hare, wildfowl
+    is_carnivorous: true
+  social_behavior:
+    group_size: 5
+    hierarchy: pack

@@ -1,0 +1,17 @@
+title: Chocolate Cake
+author:
+  name: Jane Doe
+  contact:
+    email: jane.doe@example.com
+    phone: +1-555-123-4567
+ingredients[3]{name,quantity,unit}:
+  Flour,200,grams
+  Sugar,100,grams
+  Cocoa,50,grams
+instructions[2]{description,duration_minutes}:
+  Preheat the oven to 180°C,10
+  Mix all dry ingredients,5
+nutrition:
+  calories: 500
+  fat_grams: 20
+  carbohydrates_grams: 70

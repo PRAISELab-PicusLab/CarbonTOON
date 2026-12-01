@@ -1,0 +1,33 @@
+creature:
+  name: "Eldertusk Dragon"
+  species: Mythical Serpentine Being
+  habitat:
+    region: "Eldertree Forest"
+    climate: "Cold, dense, mist-laden"
+  traits[3]:
+    - traitName: "Crystalized Scale"
+      severity: 8.5
+      description: Scales are composed of crystalline minerals.
+    - traitName: "Night Vision"
+      severity: 6.2
+      description: Capable of seeing clearly in near-total darkness.
+    - traitName: "Resilience"
+      severity: 9.8
+      description: Highly resistant to physical and magical damage.
+  abilities[2]:
+    - abilityName: "Eldertusk Surge"
+      cooldownSeconds: 120
+      effect: "Emits a powerful shockwave that shatters nearby matter."
+    - abilityName: "Thorned Breath"
+      cooldownSeconds: 30
+      effect: "Shoots a deadly, spiky projectile from the mouth."
+  appearance:
+    color:
+      primary: "Deep Indigo"
+      secondary: "Glowing Amber" 
+    size:
+      heightCm: 250
+      weightKg: 150
+  discovery:
+    dateDiscovered: "2025-04-15T14:30:00Z"
+    discoveredBy: "The Arcane Survey Expedition"

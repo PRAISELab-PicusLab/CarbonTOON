@@ -1,0 +1,21 @@
+mission_name: DeepSeaQuest-2024
+launch_date: "2024-10-25T09:00:00Z"
+duration_days: 7
+crew[2]:
+  - name: Dr. Elara M. Voss
+    role: Lead Scientist
+    age: 42
+    skills[4]: advanced deep sea robotics, oceanography, marine biology, pressure suit operation
+  - name: Commander Ravi K. Patel
+    role: Captain & Mission Director
+    age: 38
+    skills[4]: submarine navigation, deep sea diving, crisis management, emergency protocols
+cargo:
+  manifest_id: DQS2024-M001
+  items[2]:
+    - item_name: Tidemarker Drones
+      quantity: 12
+      weight_kg: 450.7
+    - item_name: Deep-Sea Water Sample Containers
+      quantity: 30
+      weight_kg: 225.3

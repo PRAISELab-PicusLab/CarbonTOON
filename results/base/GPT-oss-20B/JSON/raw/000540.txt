@@ -1,0 +1,48 @@
+{
+  "museum": {
+    "name": "The Aurora Art & History Museum",
+    "location": {
+      "city": "Luminara",
+      "country": "Eldoria"
+    },
+    "established_year": 1894,
+    "director": {
+      "full_name": "Dr. Selene Marwick",
+      "tenure_years": 7
+    },
+    "collections": [
+      {
+        "title": "Celestial Sculptures",
+        "category": "Sculpture",
+        "items_count": 152,
+        "curator": "Prof. Arin Kestrel",
+        "highlighted_items": [
+          {
+            "name": "Nebula's Embrace",
+            "origin": "Galactic Artisans Guild",
+            "year": 2078,
+            "description": "A bronze sculpture depicting swirling nebulae, crafted with interstellar alloys."
+          }
+        ]
+      },
+      {
+        "title": "Chronicles of the Old Kingdom",
+        "category": "Historical Documents",
+        "items_count": 987,
+        "curator": "Ms. Liora Vance",
+        "highlighted_items": [
+          {
+            "name": "The Royal Charter of 1342",
+            "origin": "Old Kingdom Archives",
+            "year": 1342,
+            "description": "An illuminated parchment detailing the founding of the Old Kingdom."
+          }
+        ]
+      }
+    ],
+    "visitor_statistics": {
+      "annual_visitors": 345678,
+      "last_updated": "2025-08-15"
+    }
+  }
+}

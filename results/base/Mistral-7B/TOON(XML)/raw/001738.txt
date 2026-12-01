@@ -1,0 +1,23 @@
+planet:
+  name: "Zorvath"
+  type: "terrestrial"
+  atmosphere:
+    composition: "nitrogen, oxygen, carbon dioxide"
+    pressure: 101.3
+    habitable: true
+  satellites[1]:
+    - name: "Lunara"
+      orbit:
+        period: 27.3
+        distance: 384400
+        eccentricity: 0.001
+      diameter: 3474
+  lifeforms[1]:
+    - species: "Zorvathians"
+      population: 1000000
+      intelligence: "sentient"
+  resources[2]:
+    - type: "water"
+      quantity: 1.2e12
+    - type: "minerals"
+      quantity: 5.6e9

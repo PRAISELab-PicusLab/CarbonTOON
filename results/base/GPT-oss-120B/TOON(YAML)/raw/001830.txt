@@ -1,0 +1,25 @@
+artifact:
+  name: "Golden Scepter of Ur"
+  origin:
+    culture: Sumerian
+    period: "Bronze Age"
+  materials:
+    primary: gold
+    secondary[2]: electrum,copper
+  dimensions:
+    height_cm: 45.2
+    width_cm: 5.0
+    depth_cm: 5.0
+  current_location:
+    museum: "British Museum"
+    room: "Room 23"
+    display_case: 7
+  inscriptions[1]:
+    - language: Sumerian
+      text: "𒀭𒈹𒈠𒂗𒈾"
+      translation: "To the god Enlil, may he grant prosperity."
+  provenance:
+    history[1]:
+      - owner: "Sir John Smith"
+        date_acquired: 1923-05-14
+        method_of_acquisition: purchase

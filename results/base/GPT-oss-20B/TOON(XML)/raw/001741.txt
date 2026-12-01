@@ -1,0 +1,18 @@
+planet:
+  name: Kepler-442b
+  mass: 12000000000000000000000000
+  orbit:
+    distance: 1.23
+    period: 360
+  atmosphere:
+    composition: "Nitrogen, Oxygen, Argon"
+    pressure: 101.3
+  moons[1]:
+    - name: Lune
+      radius: 1737
+      discovered_by: Galileo Galilei
+      discovery_date: 1610-01-01
+  rings[1]:
+    - inner_radius: 70000
+      outer_radius: 80000
+      composition: "Ice, Dust"

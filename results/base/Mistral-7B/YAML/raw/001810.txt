@@ -1,0 +1,48 @@
+exhibit:
+  title: "Modern Visions: A Journey Through Contemporary Art"
+  curator:
+    name: "Dr. Emily Carter"
+    contact:
+      email: "emily.carter@modernartmuseum.org"
+      phone: "+1 (212) 555-1234"
+  opening_date: "2023-10-15"
+  closing_date: "2024-01-30"
+  rooms:
+    - name: "Abstract Horizons"
+      theme: "Exploring the Boundaries of Form and Color"
+      artworks:
+        - artist: "Jackson Pollock"
+          title: "Number 14: Gray"
+          year: 1951
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 114
+            width_cm: 180
+          provenance: "Private collection, New York; Acquired by Modern Art Museum in 2020"
+        - artist: "Mark Rothko"
+          title: "No. 61 (Rust and Blue)"
+          year: 1953
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 201
+            width_cm: 173
+          provenance: "Gift of the Rothko Foundation, 2018"
+    - name: "Sculptural Narratives"
+      theme: "Three-Dimensional Storytelling"
+      artworks:
+        - artist: "Alexander Calder"
+          title: "Flamingo"
+          year: 1973
+          medium: "Steel"
+          dimensions:
+            height_cm: 200
+            width_cm: 200
+          provenance: "Purchased from the Calder Foundation, 2019"
+        - artist: "Louise Bourgeois"
+          title: "Maman"
+          year: 1999
+          medium: "Bronze, marble"
+          dimensions:
+            height_cm: 927
+            width_cm: 1024
+          provenance: "On loan from the Tate Modern, London"

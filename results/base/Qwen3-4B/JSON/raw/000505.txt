@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "KV17_Carthage_Antiquity_Shape_Scraper",
+    "discovery_date": "2026-01-09",
+    "origin": {
+      "civilization": "Carthage",
+      "era": "6th century BCE"
+    },
+    "materials": [
+      {
+        "type": "bronze",
+        "purity": 95.5
+      },
+      {
+        "type": "gypsum",
+        "purity": 88.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 34.2,
+      "width_cm": 22.7,
+      "depth_cm": 15.4
+    },
+    "inscriptions": [
+      {
+        "language": "Phoenician",
+        "translation": "Elohim, the powerful, the mighty, the invincible"
+      },
+      {
+        "language": "Babylonian",
+        "translation": "Marduk, the master of the waters, the great"
+      }
+    ],
+    "current_location": {
+      "museum": "The British Museum",
+      "display_case": "C12-13"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: "The Sunken Column of Aetolia"
+  discovery_date: "2023-04-15T08:30:00Z"
+  origin:
+    civilization: "Aetolian League"
+    era: "12th century BCE"
+  materials:
+    - type: "lapis lazuli"
+      provenance: "Minaean trade routes, 1000 km NE of the Hellespont"
+    - type: "quintan"
+      provenance: "Cypriot mining sites, 150 km SW of Ptolemais"
+  dimensions:
+    height_cm: 142.3
+    width_cm: 76.4
+    depth_cm: 32.1
+  features:
+    - description: "Engraved with 1200 constellations in cuneiform"
+      condition: "75% intact, with 20% of the base layer eroded"
+    - description: "Inverted triad of 12-lobed carvings on the base"
+      condition: "40% of the base is missing, with 15% of the top layer damaged"
+  current_location:
+    museum: "Museum of the Lost World, Thessaly"
+    display_case: "S-09-12-2023"

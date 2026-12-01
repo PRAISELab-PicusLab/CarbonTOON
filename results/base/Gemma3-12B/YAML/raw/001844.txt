@@ -1,0 +1,28 @@
+creature:
+  name: "Xylar-7"
+  species: "Crystalline Sentient"
+  age: 784
+  origin:
+    planet: "Aethelgard"
+    galaxy: "Andromeda-Sigma"
+  abilities:
+    - type: "Energy Manipulation"
+      power_level: 92
+    - type: "Temporal Distortion"
+      power_level: 65
+  appearance:
+    color: "Iridescent Blue"
+    size: "large"
+    limbs:
+      count: 8
+      types:
+        - "Crystalline Tendril"
+        - "Gravitic Stabilizer"
+        - "Phase Shifter"
+  companions:
+    - name: "Kaelen"
+      species: "Sylvani"
+      role: "Guardian"
+    - name: "Zira"
+      species: "Nebulan Weaver"
+      role: "Navigator"

@@ -1,0 +1,21 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  description: "A classic Italian dish featuring sautéed garlic, tomatoes, and slow-cooked beef."
+  cuisine: "Italian"
+  servings: 4
+  prepTime: PT15M
+  cookTime: PT45M
+  ingredients[1]:
+    name: "Spaghetti"
+    quantity: 250.0
+    unit: "grams"
+    optional: false
+  steps[1]:
+    order: 1
+    instruction: "Sauté garlic in olive oil until fragrant, add crushed tomatoes, and cook for 10 minutes."
+    duration: PT10M
+  nutrition:
+    calories: 450
+    protein: 25.5
+    fat: 18.2
+    carbohydrates: 60.0

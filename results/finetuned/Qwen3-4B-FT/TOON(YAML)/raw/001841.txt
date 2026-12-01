@@ -1,0 +1,15 @@
+artifact.name: "Great Earthen Vessel"
+artifact.type: "Vessel"
+artifact.discovery_date: "2024-07-15T10:30:00Z"
+artifact.origin.civilization: "Mythical Kingdom of Arathor"
+artifact.origin.era: "Golden Age of Arathor"
+artifact.origin.location.latitude: 35.7
+artifact.origin.location.longitude: -118.2
+artifact.materials[2]{name,percentage}:
+  - Clay,95
+  - Lapis Lazuli,5
+artifact.dimensions.height_cm: 45
+artifact.dimensions.width_cm: 30
+artifact.features[2]{description,significance}:
+  - "Distinctive concentric bands", Evidence of advanced craftsmanship
+  - "Intricate carving of mythical creatures", Cultural and religious significance

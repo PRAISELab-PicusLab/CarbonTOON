@@ -1,0 +1,108 @@
+<creatures>
+  <creature>
+    <species>Gloomfang Serpent</species>
+    <anatomy>
+      <size>15 meters</size>
+      <weight>800 kilograms</weight>
+      <skin>
+        <texture>Scaly</texture>
+        <color>Deep Indigo</color>
+      </skin>
+      <limbs>
+        <count>0</count>
+        <type>Serpentine body</type>
+      </limbs>
+      <senses>
+        <sense>
+          <name>Infrared Vision</name>
+          <range>100 meters</range>
+        </sense>
+        <sense>
+          <name>Smell</name>
+          <range>5 kilometers</range>
+        </sense>
+      </senses>
+    </anatomy>
+    <habitat>
+      <region>Shadowfen Marshes</region>
+      <climate>Humid, Temperate</climate>
+      <features>Dense fog, bioluminescent flora, quicksand pits</features>
+    </habitat>
+    <behavior>
+      <diet>Carnivore</diet>
+      <activity_cycle>Nocturnal</activity_cycle>
+      <social_structure>Solitary</social_structure>
+      <temperament>Aggressive</temperament>
+    </behavior>
+    <abilities>
+      <ability>
+        <name>Shadow Blend</name>
+        <description>Can seamlessly merge with shadows, becoming nearly invisible.</description>
+        <rarity>Rare</rarity>
+      </ability>
+      <ability>
+        <name>Venomous Bite</name>
+        <description>Delivers a potent neurotoxin with each bite.</description>
+        <rarity>Common</rarity>
+      </ability>
+    </abilities>
+    <discovery>
+      <discovery_date>1937-06-15</discovery_date>
+      <discoverer>Dr. Aris Thorne</discoverer>
+      <location>Expedition to the Shadowfen Marshes</location>
+    </discovery>
+  </creature>
+  <creature>
+    <species>Skyfire Gryphon</species>
+    <anatomy>
+      <size>3 meters</size>
+      <weight>250 kilograms</weight>
+      <skin>
+        <texture>Feathered</texture>
+        <color>Crimson and Gold</color>
+      </skin>
+      <limbs>
+        <count>4</count>
+        <type>Taloned legs and powerful wings</type>
+      </limbs>
+      <senses>
+        <sense>
+          <name>Keen Vision</name>
+          <range>8 kilometers</range>
+        </sense>
+        <sense>
+          <name>Hearing</name>
+          <range>2 kilometers</range>
+        </sense>
+      </senses>
+    </anatomy>
+    <habitat>
+      <region>Mount Cinderpeak</region>
+      <climate>Cold, Volcanic</climate>
+      <features>Active volcano, rocky cliffs, thermal vents</features>
+    </habitat>
+    <behavior>
+      <diet>Carnivore</diet>
+      <activity_cycle>Diurnal</activity_cycle>
+      <social_structure>Pairs</social_structure>
+      <temperament>Territorial</temperament>
+    </behavior>
+    <abilities>
+      <ability>
+        <name>Fire Breath</name>
+        <description>Exhales a stream of intense flames.</description>
+        <rarity>Rare</rarity>
+      </ability>
+      <ability>
+        <name>Aerial Superiority</name>
+        <description>Exceptional maneuverability and speed in flight.</description>
+        <rarity>Common</rarity>
+      </ability>
+    </abilities>
+    <discovery>
+      <discovery_date>2005-11-03</discovery_date>
+      <discoverer>Aeronautical Survey Team 7</discoverer>
+      <location>Aerial reconnaissance of Mount Cinderpeak</location>
+    </discovery>
+  </creature>
+</creatures>

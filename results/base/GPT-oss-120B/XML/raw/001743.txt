@@ -1,0 +1,46 @@
+<creature>
+  <name>Celestian Aetherdrake</name>
+  <species>Draconic Aetherial</species>
+  <habitat>
+    <region>Floating Archipelago of Zephyria</region>
+    <climate>Temperate misty highlands</climate>
+  </habitat>
+  <traits>
+    <trait>
+      <traitName>Bioluminescent Scales</traitName>
+      <severity>8</severity>
+      <description>Scales emit a soft glow that can illuminate surroundings.</description>
+    </trait>
+    <trait>
+      <traitName>Arcane Resonance</traitName>
+      <severity>High</severity>
+      <description>Natural affinity for magical energies, amplifying spells.</description>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <abilityName>Stormcall Breath</abilityName>
+      <cooldownSeconds>300</cooldownSeconds>
+      <effect>Unleashes a torrent of electrified wind that damages and stuns foes.</effect>
+    </ability>
+    <ability>
+      <abilityName>Temporal Shift</abilityName>
+      <cooldownSeconds>1200</cooldownSeconds>
+      <effect>Briefly rewinds time for the creature, restoring health and repositioning.</effect>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>
+      <primary>Azure</primary>
+      <secondary>Silver</secondary>
+    </color>
+    <size>
+      <heightCm>450</heightCm>
+      <weightKg>1200</weightKg>
+    </size>
+  </appearance>
+  <discovery>
+    <dateDiscovered>2025-07-14</dateDiscovered>
+    <discoveredBy>Dr. Lira Selene of the Arcane Exploration Society</discoveredBy>
+  </discovery>
+</creature>

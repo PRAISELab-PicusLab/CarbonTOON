@@ -1,0 +1,77 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Bring a large pot of salted water to a boil and cook the spaghetti until al dente.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>Pot, Strainer</tools>
+    </step>
+    <step>
+      <instruction>While the pasta cooks, sauté the pancetta in a pan until crisp.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>Pan, Spatula</tools>
+    </step>
+    <step>
+      <instruction>In a bowl, whisk together the eggs, grated Parmesan, black pepper, and a pinch of salt.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>Bowl, Whisk</tools>
+    </step>
+    <step>
+      <instruction>Drain the spaghetti, reserving a cup of pasta water, then combine with pancetta and remove from heat.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>Strainer, Bowl</tools>
+    </step>
+    <step>
+      <instruction>Quickly stir in the egg mixture, adding reserved pasta water as needed to create a creamy sauce, then serve immediately.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>Bowl, Spoon</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <protein_grams>25</protein_grams>
+    <fat_grams>30</fat_grams>
+    <carbohydrates_grams>80</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Intermediate</difficulty>
+    <published_date>2023-08-15</published_date>
+  </metadata>
+</recipe>

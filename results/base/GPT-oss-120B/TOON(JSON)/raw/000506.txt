@@ -1,0 +1,21 @@
+mythicalCreature:
+  name: Zephyrion
+  origin:
+    region: Mistvale Highlands
+    era: Age of Dawn
+  appearance:
+    color: iridescent teal
+    size: gigantic
+  abilities[3|]{title|description|powerLevel}:
+    Skyward Surge|Unleashes a vortex of wind that lifts foes into the air, dealing damage.|8
+    Echoing Roar|A deafening cry that disorients enemies for 5 seconds.|6
+    Luminous Veil|Creates a shimmering shield that absorbs magical attacks.|7
+  habitats[2|]{location|environment|threatLevel}:
+    Zephyr Peaks|mountain|high
+    Celestial Glade|forest|moderate
+  encounters[2|]{date|witness|outcome}:
+    2023-07-14T09:30:00Z|The Order of Skywatchers|Creature retreated after a brief skirmish.
+    2025-11-02T22:15:00Z|Wandering bard Lyra|Bard sang a ballad that calmed the beast.
+  relatedLegends[2|]{title|source}:
+    The Whispering Winds|Ancient Tome of Aeromancy
+    Zephyrion's Pact|Oral tradition of the Highland Tribes

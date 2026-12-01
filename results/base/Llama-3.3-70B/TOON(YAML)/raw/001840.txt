@@ -1,0 +1,24 @@
+museum:
+  name: The Grand Museum of Art
+  location:
+    city: New York
+    country: USA
+  founded_year: 1920
+  curators[1]:
+    - name: Dr. Sophia Patel
+      specialty: Modern Art
+      years_of_experience: 15
+  exhibits[1]:
+    - title: The Starry Night
+      artist: Vincent van Gogh
+      year_created: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_display: true
+      provenance:
+        previous_owners[3]:
+          - The Van Gogh Family
+          - The National Gallery
+          - Private Collector

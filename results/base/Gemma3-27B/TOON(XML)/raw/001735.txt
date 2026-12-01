@@ -1,0 +1,26 @@
+recipe:
+  title: Chocolate Chip Cookies
+  author:
+    name: Alice Miller
+    contact: alice.miller@example.com
+  ingredients:
+    ingredient[2]:
+      - name: Flour
+        quantity: 2.5
+        unit: cups
+        optional: false
+      - name: Sugar
+        quantity: 1
+        unit: cup
+        optional: false
+  instructions:
+    step[2]:
+      - description: Preheat oven to 375°F (190°C).
+        duration: PT5M
+      - description: Combine flour, sugar, and chocolate chips in a bowl.
+        duration: PT3M
+  nutrition:
+    calories: 150
+    protein: 2
+    fat: 8
+    carbohydrates: 18

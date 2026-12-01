@@ -1,0 +1,27 @@
+ecosystem:
+  name: Amazon Rainforest
+  location:
+    region: Amazon Basin
+    country: Brazil
+  climate:
+    type: tropical
+    average_temperature_celsius: 27
+  flora[2]:
+    - species: Bertholletia excelsa
+      population_estimate: 1200000
+      conservation_status: least_concern
+    - species: Hevea brasiliensis
+      population_estimate: 800000
+      conservation_status: vulnerable
+  fauna[2]:
+    - species: Panthera onca
+      population_estimate: 15000
+      diet: carnivore
+      notable_behaviors[3]: solitary_hunting,territorial_marking,arboreal_rest
+    - species: Ateles belzebuth
+      population_estimate: 25000
+      diet: omnivore
+      notable_behaviors[2]: brachiation,seed_dispersal
+  research_projects[2]{title,lead_scientist,start_year}:
+    Amazon Carbon Sequestration,Dr. Maria Silva,2018
+    Jaguar Population Dynamics,Dr. Luis Gomez,2020

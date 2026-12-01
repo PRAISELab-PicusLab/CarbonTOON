@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "name": "Sunstone Disc of Xylos",
+    "origin": {
+      "civilization": "Xylossian",
+      "era": "Late Bronze Age"
+    },
+    "description": "A circular disc crafted from polished obsidian, intricately carved with symbols believed to represent the Xylossian sun deity. Its purpose remains unknown, but it is theorized to have been used in religious ceremonies.",
+    "discovery": {
+      "date": "2024-03-15",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "team": [
+        {
+          "member_name": "Dr. Aris Thorne",
+          "role": "Lead Archaeologist"
+        },
+        {
+          "member_name": "Lena Hanson",
+          "role": "Geological Surveyor"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "Obsidian",
+        "percentage": 95
+      },
+      {
+        "type": "Gold Inlay",
+        "percentage": 5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 30.5,
+      "width_cm": 30.5,
+      "depth_cm": 2.0
+    }
+  }
+}

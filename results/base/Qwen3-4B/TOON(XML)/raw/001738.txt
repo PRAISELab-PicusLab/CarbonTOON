@@ -1,0 +1,20 @@
+planet: "Vespera"
+type: "Terrestrial"
+atmosphere:
+  composition: "N2, O2, CO2"
+  pressure: 120
+  habitable: true
+satellites[1]:
+  name: "Lunara"
+  diameter: 3474
+  orbit:
+    period: 27.3
+    distance: 384400
+    eccentricity: 0.055
+lifeforms[1]:
+  species: "Human"
+  population: 800000000
+  intelligence: "Sentient"
+resources[1]:
+  type: "Water"
+  quantity: 1.2e9

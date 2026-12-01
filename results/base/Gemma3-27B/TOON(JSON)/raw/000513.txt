@@ -1,0 +1,30 @@
+artifact:
+  name: Rosetta Stone
+  discovery_date: 1799-07-15
+  origin:
+    civilization: Ancient Egyptian
+    location: Rashid (Rosetta), Egypt
+  materials[2]:
+    - type: Granodiorite
+      purity: 98.5
+    - type: Diorite
+      purity: 1.5
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[3]:
+    - description: Hieroglyphic text
+      estimated_age_years: 196
+    - description: Demotic script
+      estimated_age_years: 196
+    - description: Ancient Greek translation
+      estimated_age_years: 196
+    - description: Fragmented surface
+      estimated_age_years: 224
+  current_location:
+    museum: British Museum
+    display_case: Room 4, Case 1
+  historical_significance:
+    summary: Key to deciphering Egyptian hieroglyphs. Provided a trilingual text allowing scholars to understand the ancient Egyptian writing system.
+    references[1]: Champollion, J.-F. (1822). Lettre à M. Dacier relative à l'alphabet des hiéroglyphes phonétiques.

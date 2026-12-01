@@ -1,0 +1,26 @@
+creature:
+  name: Xhk'kht
+  species: Insectoid
+  origin:
+    planet: Xeridia
+    galaxy: Andromeda
+  abilities:
+    - ability_name: Energy Blast
+      power_level: 80
+      cooldown_seconds: 30
+    - ability_name: Telepathy
+      power_level: 40
+      cooldown_seconds: 10
+  appearance:
+    height_cm: 180
+    skin_color: Iridescent Blue
+    eye_count: 4
+  inventory:
+    - item_name: Gravity Gauntlets
+      quantity: 1
+      rarity: legendary
+  allies:
+    - name: Zorvath
+      relationship: mentor
+    - name: Xexu
+      relationship: friend

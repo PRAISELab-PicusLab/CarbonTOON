@@ -1,0 +1,54 @@
+planets[2]:
+  name: "Aethel"
+  type: "terrestrial"
+  orbitalPeriod: 365.25
+  atmosphere:
+    composition: "Nitrogen, Oxygen, Argon"
+    pressure: 1.0
+    temperature: 288.0
+  moons[1]:
+    name: "Luna Minor"
+    diameter: 3474
+    hasWater: true
+    discovery: {year: 1995, method: "telescopic"}
+  lifeforms[1]:
+    species: "Sylvani"
+    population: 1000000
+    intelligenceLevel: "sentient"
+    firstObserved: {date: "2023-10-27"}
+  
+  name: "Xylos"
+  type: "gas giant"
+  orbitalPeriod: 84.0
+  atmosphere:
+    composition: "Hydrogen, Helium, Methane"
+    pressure: 200.0
+    temperature: 85.0
+  moons[1]:
+    name: "Titanis"
+    diameter: 5150
+    hasWater: false
+    discovery: {year: 1684, method: "telescopic"}
+  lifeforms[1]:
+    species: "Aeravores"
+    population: 500000000
+    intelligenceLevel: "non-sentient"
+    firstObserved: {date: "2024-01-15"}
+
+  name: "Vorath"
+  type: "ice giant"
+  orbitalPeriod: 164.8
+  atmosphere:
+    composition: "Hydrogen, Helium, Methane"
+    pressure: 150.0
+    temperature: 70.0
+  moons[1]:
+    name: "Tritonia"
+    diameter: 2706
+    hasWater: true
+    discovery: {year: 1877, method: "telescopic"}
+  lifeforms[1]:
+    species: "Cryofauna"
+    population: 2000000
+    intelligenceLevel: "primitive"
+    firstObserved: {date: "2022-05-20"}

@@ -1,0 +1,41 @@
+recipe:
+  name: Pasta Primavera with Lemon-Garlic Sauce
+  author: Chef Anna Rossi
+  cuisine: Italian
+  prepTime: PT20M
+  cookTime: PT35M
+  servings: 4
+  ingredients[4]:
+    - name: Pasta (Spaghetti)
+      quantity: 300
+      unit: g
+      optional: false
+    - name: Asparagus
+      quantity: 1
+      unit: bunch
+      optional: false
+    - name: Peas
+      quantity: 200
+      unit: g
+      optional: false
+    - name: Lemon
+      quantity: 1
+      unit: whole
+      optional: false
+  instructions[4]:
+    - order: 1
+      description: Cook pasta according to package instructions.
+      duration: PT10M
+    - order: 2
+      description: While pasta is cooking, heat olive oil in a large skillet over medium heat.
+      duration: PT5M
+    - order: 3
+      description: Add minced garlic to the skillet and sauté for 1 minute, or until fragrant.
+      duration: PT2M
+    - order: 4
+      description: Add the asparagus, peas, and a pinch of salt and pepper to the skillet. Cook for 5-7 minutes, or until tender-crisp.
+  nutrition:
+    calories: 350
+    fat: 12
+    protein: 18
+    carbohydrates: 65

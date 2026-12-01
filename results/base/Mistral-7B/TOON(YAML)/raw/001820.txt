@@ -1,0 +1,23 @@
+ecosystem:
+  name: "Amazon Rainforest"
+  location:
+    region: "South America"
+    latitude: -3.0
+    longitude: -60.0
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27.0
+    rainfall_mm_per_year: 2200
+  species[3]{common_name,scientific_name,population_estimate,conservation_status,diet,notable_adaptations,sightings}:
+    Jaguar,"Panthera onca",200000,"near threatened","carnivore",
+      ["powerful bite force","excellent night vision","stealthy movement"],
+      - date: "2023-11-15"
+        location_description: "near a riverbank"
+    Harpy Eagle,"Harpia harpyja",50000,"vulnerable","carnivore",
+      ["extremely powerful talons","keen eyesight","specialized for hunting monkeys"],
+      - date: "2023-10-28"
+        location_description: "high in the canopy"
+    Giant Otter,"Pteronura brasiliensis",5000,"endangered","carnivore",
+      ["webbed feet","long slender body","social hunting behavior"],
+      - date: "2023-09-10"
+        location_description: "along a tributary stream"

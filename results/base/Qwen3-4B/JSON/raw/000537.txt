@@ -1,0 +1,41 @@
+{
+  "creatureProfile": {
+    "name": "The Luminoth",
+    "species": "Mythical Luminary Beast",
+    "age": 123,
+    "habitat": {
+      "region": "Crimson Expanse",
+      "climate": "Tropical",
+      "features": [
+        {
+          "type": "luminescent pool",
+          "description": "A bioluminescent spring that sustains the creature's energy"
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Aurora Embrace",
+        "level": 9,
+        "cooldownSeconds": 120
+      }
+    ],
+    "appearance": {
+      "color": "iridescent blue",
+      "size": "4.5 meters",
+      "distinctiveMarks": [
+        {
+          "location": "forelimb",
+          "markType": "crystalline scale"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "luminescent nectar",
+      "secondaryFoods": [
+        "moonlight dust",
+        "starlight spores"
+      ]
+    }
+  }
+}

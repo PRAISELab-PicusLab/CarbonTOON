@@ -1,0 +1,35 @@
+<creature>
+  <name>Gloomfang the Shadow Wyrm</name>
+  <species>Shadow Dragon</species>
+  <age>783</age>
+  <habitat>
+    <region>The Obsidian Peaks</region>
+    <climate>Arctic, Volcanic</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Shadow Breath</name>
+      <powerLevel>92</powerLevel>
+      <element>Shadow</element>
+    </ability>
+    <ability>
+      <name>Spectral Shift</name>
+      <powerLevel>65</powerLevel>
+      <element>Ethereal</element>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>18.5</height>
+    <color>Obsidian Black</color>
+    <features>
+      <feature>
+        <type>Horns</type>
+        <description>Two massive, spiraling horns of polished obsidian.</description>
+      </feature>
+      <feature>
+        <type>Wings</type>
+        <description>Large, leathery wings that shimmer with dark energy.</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

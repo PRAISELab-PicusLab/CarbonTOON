@@ -1,0 +1,31 @@
+recipe:
+  title: "Classic Lasagna"
+  author:
+    name: "John Doe"
+    contact:
+      email: john@example.com
+      phone: "+1234567890"
+  ingredients[3]{name,quantity,unit}:
+    "Ground Beef",500,grams
+    "Tomato Sauce",2,cups
+    "Lasagna Noodles",12,pieces
+  instructions[3]:
+    - stepNumber: 1
+      description: "Preheat the oven to 375°F (190°C)."
+      timer:
+        duration: PT5M
+    - stepNumber: 2
+      description: "Cook the lasagna noodles according to package instructions."
+      timer:
+        duration: PT10M
+    - stepNumber: 3
+      description: "Layer the noodles, meat sauce, and cheese in a baking dish."
+      timer:
+        duration: PT30M
+  nutrition:
+    calories: 250
+    fat: 10
+    protein: 15
+  tags[3]: vegetarian,gluten-free,quick
+  metadata:
+    createdDate: 2023-08-15

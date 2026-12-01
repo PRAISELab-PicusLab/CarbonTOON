@@ -1,0 +1,20 @@
+ecosystem:
+  name: Verdant Rift
+  location:
+    planet: Xylophia
+    region: Emerald Basin
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns[3]: wet,dry,monsoon
+  flora[2]{species,population_estimate,dominant_color}:
+    "Lumina arborea",12000,emerald
+    "Crystallis floris",8000,crystalline
+  fauna[2]{species,population_estimate,diet_type,notable_behavior}:
+    "Skywhale",150,herbivore,"glides on thermal currents"
+    "Emberfox",300,carnivore,"creates bioluminescent trails"
+  human_impact:
+    pollution_level: 3.7
+    conservation_status: Critical
+    projects[1]:
+      - project_name: "Rift Restoration Initiative"
+        start_year: 2042

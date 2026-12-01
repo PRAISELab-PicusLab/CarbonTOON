@@ -1,0 +1,18 @@
+garden:
+  name: Royal Botanic Gardens
+  location:
+    city: London
+    country: United Kingdom
+  size_sq_meters: 12000
+  established_year: 1840
+  sections[1]:
+    - section_name: Orchid House
+      plants[1]:
+        - species: Phalaenopsis amabilis
+          age_years: 3
+          height_cm: 45
+          is_perennial: true
+          flowering_months[3]: March,April,May
+          care:
+            last_watered: 2025-12-01T08:00:00Z
+            fertilizer_type: Balanced

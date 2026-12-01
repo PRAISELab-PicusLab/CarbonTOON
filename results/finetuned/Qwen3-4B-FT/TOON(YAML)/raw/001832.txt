@@ -1,0 +1,21 @@
+exhibit:
+  title: "Ancient Civilizations & Artifacts"
+  curator:
+    name: Dr. Eleanor Hartman
+    contact:
+      email: elhartman@example.com
+      phone: +14155550198
+  opening_date: "2025-03-15T00:00:00.000Z"
+  closing_date: "2025-06-30T00:00:00.000Z"
+  artifacts[1]{name,origin,year,materials,dimensions,loan_info}:
+    name: "Rosetta Stone (Fragment)"
+    origin: Egypt, circa 196 BC (recovered from Rosetta)
+    year: 196
+    materials[3]:Granite,Stucco,Rock
+    dimensions.height_cm: 114.7
+    dimensions.width_cm: 76.2
+    dimensions.depth_cm: 27.8
+    on_loan: true
+    loan_info:
+      institution: British Museum
+      return_date: "2025-07-01T00:00:00.000Z"

@@ -1,0 +1,34 @@
+{
+  "museum": {
+    "name": "",
+    "location": {
+      "city": "",
+      "country": ""
+    },
+    "established_year": 0,
+    "director": {
+      "full_name": "",
+      "tenure_years": 0
+    },
+    "collections": [
+      {
+        "title": "",
+        "category": "",
+        "items_count": 0,
+        "curator": "",
+        "highlighted_items": [
+          {
+            "name": "",
+            "origin": "",
+            "year": "",
+            "description": ""
+          }
+        ]
+      }
+    ],
+    "visitor_statistics": {
+      "annual_visitors": 0,
+      "last_updated": "1970-01-01"
+    }
+  }
+}

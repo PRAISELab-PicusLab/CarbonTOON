@@ -1,0 +1,27 @@
+creature{
+  name: Xylar-7
+  classification: "Chimeric Predator"
+  origin{
+    planet: Kepler-186f
+    galaxy: Milky Way
+  }
+  abilities[0]{
+    name: "Bio-Electric Pulse"
+    power_level: 8
+  }
+  abilities[1]{
+    name: "Camouflage"
+    power_level: 6
+  }
+  habitat{
+    environment: "Volcanic Jungles"
+    temperature_range: "-30C to 50C"
+    resources[0]: "Magmatic Minerals"
+    resources[1]: "Rare Earth Elements"
+  }
+  appearance{
+    color: "Iridescent Black"
+    size: "3 meters"
+    distinctive_feature: "Phosphorescent Spines"
+  }
+}

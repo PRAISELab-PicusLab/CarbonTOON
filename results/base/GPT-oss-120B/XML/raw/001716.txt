@@ -1,0 +1,103 @@
+<recipe>
+  <title>Spicy Thai Basil Chicken</title>
+  <author>
+    <name>Alexandra Lee</name>
+    <contact>
+      <email>alex.lee@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken breast, thinly sliced</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Thai basil leaves</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic, minced</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bird's eye chilies, sliced</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fish sauce</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Oyster sauce</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Vegetable oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Heat the vegetable oil in a wok over medium-high heat.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Add minced garlic and sliced chilies, stir‑fry for 30 seconds until fragrant.</description>
+      <timer>
+        <duration>PT30S</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Introduce the chicken slices, cook until they turn white, about 3 minutes.</description>
+      <timer>
+        <duration>PT3M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Stir in fish sauce, oyster sauce, and sugar; mix well.</description>
+      <timer>
+        <duration>PT1M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Turn off the heat and fold in the Thai basil leaves until wilted.</description>
+      <timer>
+        <duration>PT1M</duration>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat>12.5</fat>
+    <protein>35</protein>
+  </nutrition>
+  <tags>
+    <label>Thai</label>
+    <label>Spicy</label>
+    <label>Chicken</label>
+    <label>Gluten-Free</label>
+  </tags>
+  <metadata>
+    <createdDate>2023-08-15</createdDate>
+  </metadata>
+</recipe>

@@ -1,0 +1,46 @@
+{
+  "creatureProfile": {
+    "name": "Luminara the Radiant",
+    "species": "Celestial Phoenix",
+    "age": 150,
+    "habitat": {
+      "region": "The Astral Peaks",
+      "climate": "Ethereal",
+      "features": [
+        {
+          "type": "floating isle",
+          "description": "A serene, glowing isle suspended in the sky, bathed in perpetual twilight."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Solar Flare",
+        "level": 8,
+        "cooldownSeconds": 300
+      },
+      {
+        "name": "Astral Flight",
+        "level": 10,
+        "cooldownSeconds": 0
+      }
+    ],
+    "appearance": {
+      "color": "golden with silver accents",
+      "size": "large",
+      "distinctiveMarks": [
+        {
+          "location": "wings",
+          "markType": "radiant patterns"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "starlight nectar",
+      "secondaryFoods": [
+        "cosmic fruit",
+        "moonbeam dew"
+      ]
+    }
+  }
+}

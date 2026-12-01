@@ -1,0 +1,43 @@
+ecosystem:
+  name: "Veridian Canopy"
+  region: "Amazon Basin"
+  country: "Brazil"
+  location:
+    latitude: -3.1188
+    longitude: -60.0217
+  climate:
+    type: "Tropical Rainforest"
+    average_temperature_celsius: 28.5
+  flora:
+    - species: "Heliconia psittacorum"
+      population_estimate: 150000
+      conservation_status: "Least Concern"
+    - species: "Ceiba pentandra"
+      population_estimate: 50000
+      conservation_status: "Vulnerable"
+    - species: "Bromeliaceae"
+      population_estimate: 2000000
+      conservation_status: "Near Threatened"
+  fauna:
+    - species: "Harpy Eagle"
+      population_estimate: 500
+      diet: "Carnivore"
+      notable_behaviors: ["Aerial hunting", "Nesting in tall trees", "Powerful talons"]
+    - species: "Jaguar"
+      population_estimate: 800
+      diet: "Carnivore"
+      notable_behaviors: ["Ambush predator", "Swimming", "Solitary"]
+    - species: "Green Anaconda"
+      population_estimate: 2000
+      diet: "Carnivore"
+      notable_behaviors: ["Constriction", "Aquatic ambush", "Large size"]
+  research_projects:
+    - title: "Canopy Biodiversity Assessment"
+      lead_scientist: "Dr. Evelyn Reed"
+      start_year: 2018
+    - title: "Impact of Deforestation on Jaguar Populations"
+      lead_scientist: "Dr. Marcus Silva"
+      start_year: 2020
+    - title: "Genetic Diversity of Heliconia Species"
+      lead_scientist: "Dr. Isabella Cortez"
+      start_year: 2022

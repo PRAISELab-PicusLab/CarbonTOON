@@ -1,0 +1,22 @@
+recipe:
+  title: "Spicy Shrimp Tacos"
+  author:
+    name: "Lena Marquez"
+    contact:
+      email: "lena.marquez@cookingpros.com"
+  ingredients[1]:
+    name: "Shrimp"
+    quantity: 100
+    unit: "grams"
+    optional: true
+  instructions[1]:
+    description: "Prep the shrimp, season with spicy rub, and cook in a hot pan."
+    duration_minutes: 15
+    tools[1]:
+      name: "Non-stick Skillet"
+      required: true
+  nutrition:
+    calories: 200
+    fat_grams: 10.5
+    protein_grams: 15.2
+  tags[1]: "Mexican"

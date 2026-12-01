@@ -1,0 +1,51 @@
+{
+  "museum": {
+    "name": "The Art Museum",
+    "location": {
+      "city": "New York",
+      "country": "USA"
+    },
+    "established_year": 1920,
+    "director": "John Doe",
+    "exhibits": [
+      {
+        "title": "The Starry Night",
+        "artist": "Vincent van Gogh",
+        "year_created": 1889,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 73.7,
+          "width_cm": 91.3
+        },
+        "on_display": true,
+        "provenance": [
+          {
+            "owner": "Paul Gauguin",
+            "acquisition_date": "1889-06-01"
+          }
+        ]
+      },
+      {
+        "title": "Mona Lisa",
+        "artist": "Leonardo da Vinci",
+        "year_created": 1503,
+        "medium": "Oil on poplar wood",
+        "dimensions": {
+          "height_cm": 77,
+          "width_cm": 53
+        },
+        "on_display": true,
+        "provenance": [
+          {
+            "owner": "King Francis I of France",
+            "acquisition_date": "1518-01-01"
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "10:00 AM - 5:00 PM",
+      "weekends": "11:00 AM - 6:00 PM"
+    }
+  }
+}

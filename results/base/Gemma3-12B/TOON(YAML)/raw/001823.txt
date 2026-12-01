@@ -1,0 +1,23 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin:
+    culture: "K'tharr Dynasty"
+    period: "Early Obsidian Age"
+  materials:
+    primary: "Obsidian"
+    secondary: "Silver"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.1
+  condition:
+    status: "Restored"
+    notes: "Minor repairs to obsidian surface. Silver inlay intact."
+  exhibitions[1]:
+    title: "Mysteries of the Obsidian Coast"
+    date_range:
+      start: "2023-10-27"
+      end: "2024-05-15"
+    location:
+      museum: "National Archaeological Museum"
+      city: "Veridia"

@@ -1,0 +1,40 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  author:
+    name: "Maria Rossi"
+    contact: "maria.rossi@example.com"
+  ingredients[3]:
+    - name: "Spaghetti"
+      quantity: 400
+      unit: "grams"
+    - name: "Pancetta"
+      quantity: 150
+      unit: "grams"
+    - name: "Parmesan cheese"
+      quantity: 50
+      unit: "grams"
+  instructions[4]:
+    - stepNumber: 1
+      description: "Cook the spaghetti in boiling salted water until al dente."
+      timer:
+        seconds: 10
+    - stepNumber: 2
+      description: "In a separate pan, fry the pancetta until crispy."
+      timer:
+        seconds: 5
+    - stepNumber: 3
+      description: "Drain the spaghetti, reserving some pasta water."
+      timer:
+        seconds: 2
+    - stepNumber: 4
+      description: "Combine the spaghetti with the pancetta, adding some pasta water and grated Parmesan cheese."
+      timer:
+        seconds: 3
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    servings: 4
+  nutrition:
+    calories: 550
+    fat: 25
+    carbohydrates: 60

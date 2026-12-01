@@ -1,0 +1,46 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Marco</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT20M</prepTime>
+  <cookTime>PT25M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>eggs</name>
+      <quantity>4</quantity>
+      <unit>units</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>bacon</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook spaghetti in boiling salted water until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Fry bacon until crispy, then drain on paper towels.</description>
+      <duration>PT5M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat>30</fat>
+    <protein>30</protein>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+</recipe>

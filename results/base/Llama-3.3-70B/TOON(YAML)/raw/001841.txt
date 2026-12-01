@@ -1,0 +1,23 @@
+artifact:
+  name: Golden Chalice
+  type: Statue
+  discovery_date: 2022-07-25
+  origin:
+    civilization: Ancient Egyptians
+    era: New Kingdom
+    location:
+      latitude: 29.9792
+      longitude: 31.1343
+  materials[2]:
+    - name: Gold
+      percentage: 80
+    - name: Copper
+      percentage: 20
+  dimensions:
+    height_cm: 25
+    width_cm: 15
+  features[2]:
+    - description: Intricate hieroglyphics
+      significance: Demonstrates advanced metallurgy and writing skills
+    - description: Depiction of pharaoh
+      significance: Represents the power and authority of the ruler

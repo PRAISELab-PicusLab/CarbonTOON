@@ -1,0 +1,37 @@
+recipe:
+  title: "Delicious Chocolate Cake"
+  author:
+    name: "Jane Doe"
+    profileUrl: "https://www.example.com/jane.doe"
+  ingredients[3]:
+    name,quantity,unit
+    Flour,2,cups
+    Sugar,1,cup
+    Cocoa Powder,0.5,cup
+  instructions[4]:
+    - stepNumber: 1
+      description: "Preheat oven to 350°F (175°C)."
+      timer:
+        durationMinutes: 0
+        optional: true
+    - stepNumber: 2
+      description: "Mix dry ingredients in a bowl."
+      timer:
+        durationMinutes: 2
+        optional: false
+    - stepNumber: 3
+      description: "Add wet ingredients and mix well."
+      timer:
+        durationMinutes: 5
+        optional: false
+    - stepNumber: 4
+      description: "Bake for 30-35 minutes."
+      timer:
+        durationMinutes: 30
+        optional: false
+  nutrition:
+    calories: 350
+    fat: 15
+    carbohydrates: 45
+    protein: 5
+  tags[3]: cake,chocolate,dessert

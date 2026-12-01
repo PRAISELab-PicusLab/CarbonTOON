@@ -1,0 +1,23 @@
+artifact:
+  name: "UNKNOWN"
+  origin:
+    civilization: "UNKNOWN"
+    epoch: "UNKNOWN"
+  materials[2]:
+    - type: "UNKNOWN"
+      provenance: "UNKNOWN"
+    - type: "UNKNOWN"
+      provenance: "UNKNOWN"
+  dimensions:
+    height_cm: 0
+    width_cm: 0
+    depth_cm: 0
+  features[2]:
+    - description: "UNKNOWN"
+      estimated_age_years: 0
+    - description: "UNKNOWN"
+      estimated_age_years: 0
+  inscriptions:
+    language: "UNKNOWN"
+    text: "UNKNOWN"
+    translation: "UNKNOWN"

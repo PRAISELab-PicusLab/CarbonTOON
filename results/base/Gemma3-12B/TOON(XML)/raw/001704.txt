@@ -1,0 +1,35 @@
+recipe[1]{title,author,ingredients,instructions,nutrition,tags}:
+  title: "Spicy Mango Salsa Chicken"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+  ingredients[3]{name,quantity,unit,optional}:
+    - name: "Chicken Breast"
+      quantity: 1.5
+      unit: "lbs"
+      optional: false
+    - name: "Mango"
+      quantity: 2
+      unit: "cups"
+      optional: false
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "cup"
+      optional: true
+  instructions[2]{description,duration_minutes,tools}:
+    - description: "Preheat oven to 375°F (190°C)."
+      duration_minutes: 5
+      tools[1]{name,required}:
+        - name: "Oven"
+          required: true
+    - description: "Bake chicken for 25-30 minutes, or until cooked through."
+      duration_minutes: 25
+      tools[1]{name,required}:
+        - name: "Baking Sheet"
+          required: true
+  nutrition:
+    calories: 450
+    fat_grams: 15.5
+    protein_grams: 40
+  tags[1]: "chicken"

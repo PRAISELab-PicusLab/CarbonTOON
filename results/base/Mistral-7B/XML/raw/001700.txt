@@ -1,0 +1,94 @@
+<recipe>
+  <title>Chocolate Avocado Mousse</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>
+      <email>sarah.johnson@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>2</quantity>
+      <unit>whole</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cocoa powder</name>
+      <quantity>30</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Maple syrup</name>
+      <quantity>60</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Vanilla extract</name>
+      <quantity>5</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Dark chocolate</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Peel and pit the avocados, then scoop the flesh into a food processor.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Add cocoa powder, maple syrup, and vanilla extract to the food processor.</instruction>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Process until smooth and creamy, scraping down the sides as needed.</instruction>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Melt the dark chocolate in a double boiler or microwave, then stir it into the mousse.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Divide the mousse into serving dishes and refrigerate for at least 1 hour before serving.</instruction>
+      <duration>
+        <minutes>60</minutes>
+      </duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>320</calories>
+    <fat>
+      <grams>22</grams>
+    </fat>
+    <protein>
+      <grams>4</grams>
+    </protein>
+    <carbohydrates>
+      <grams>30</grams>
+    </carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>vegan</tag>
+    <tag>dessert</tag>
+    <tag>gluten-free</tag>
+    <tag>healthy</tag>
+  </tags>
+  <metadata>
+    <created_at>2023-10-15T14:30:00Z</created_at>
+  </metadata>
+</recipe>

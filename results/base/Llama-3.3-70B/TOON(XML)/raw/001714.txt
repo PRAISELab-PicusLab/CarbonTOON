@@ -1,0 +1,18 @@
+planet:
+  name: Xylophia-IV
+  type: gas giant
+  discovery:
+    year: 2087
+    method: Spectrographic analysis
+  atmosphere:
+    composition: hydrogen, helium, methane
+    pressure: 101.3
+  moons[1]:
+    - name: Xylo
+      diameter: 1275.6
+      discovery_date: 2090-02-15
+      features[1]:
+        - type: crater
+          description: Large impact crater on the moon's southern hemisphere
+  rings[1]:
+    - radius: 150000

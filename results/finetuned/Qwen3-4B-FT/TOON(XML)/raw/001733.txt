@@ -1,0 +1,28 @@
+book:
+  title: "The Enchanted Forest"
+  author:
+    name: "Aldous Huxley"
+    nationality: British
+  publication:
+    year: 1931
+    publisher: Harper & Brothers
+  chapters[2]:
+    - chapter:
+        title[2]: Chapter 1:The Magical Forest
+        pageCount: 300
+        summary: A young boy stumbles upon a hidden forest filled with extraordinary creatures and ancient magic.
+        sections[2]:
+          - heading: "The Tree of Life"
+            paragraphCount: 2
+            keyConcepts[2]: Ancient Magic,The Cycle of Life
+      - chapter:
+        title[1]: Appendix A: Character Biographies
+        pageCount: 50
+        summary: A detailed introduction to the major characters of the story.
+  appendices[3]:
+    - appendix:
+        topic: "Appendix B: Historical Context"
+        pageStart: 1000
+  metadata:
+    isbn: 9780060028787
+    genres[3]: Fantasy,Literary Fiction,Coming-of-Age

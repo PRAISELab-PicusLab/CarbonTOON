@@ -1,0 +1,17 @@
+planet:
+  name: Zypher
+  type: gas giant
+  discovery:
+    year: 2025
+    method: space telescope
+  atmosphere:
+    composition: "Hydrogen, Helium, Methane"
+    pressure: 1.5
+  moons[1]:
+    - name: Luna
+      diameter: 3000
+      discovery_date: 2025-06-01
+      features[1]{type,description}:
+        crater,A large impact crater
+  rings[1]{radius}:
+    50000

@@ -1,0 +1,34 @@
+exhibit:
+  title: "Ancient Civilizations: The Dawn of Writing"
+  opening_date: "2026-03-15"
+  closing_date: "2026-09-30"
+  curator:
+    name: "Dr. Elena Martínez"
+    contact:
+      email: "elena.martinez@museum.org"
+      phone: "+1-555-123-4567"
+  artifacts:
+    - name: "Rosetta Stone Replica"
+      origin: "Egypt"
+      year: -196
+      materials:
+        - "Granodiorite"
+        - "Paint"
+      dimensions:
+        height_cm: 112.3
+        width_cm: 75.7
+        depth_cm: 28.0
+      on_loan: true
+      loan_info:
+        institution: "British Museum"
+        return_date: "2027-01-10"
+    - name: "Terracotta Warrior"
+      origin: "China"
+      year: -210
+      materials:
+        - "Terracotta"
+      dimensions:
+        height_cm: 180.0
+        width_cm: 60.0
+        depth_cm: 45.0
+      on_loan: false

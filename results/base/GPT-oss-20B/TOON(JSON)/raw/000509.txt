@@ -1,0 +1,9 @@
+game:
+  title: "Eternal Horizons"
+  release_year: 2025
+  developer:
+    name: "Celestial Studios"
+    founded: 2010
+  platforms[2]:
+    - name: PC
+      release_date:

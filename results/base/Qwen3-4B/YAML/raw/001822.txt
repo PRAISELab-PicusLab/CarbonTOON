@@ -1,0 +1,22 @@
+creature:
+    name: Zyphorion
+    species: Xenoliths
+    origin:
+      planet: Vortan-7
+      galaxy: Trilith
+    abilities:
+      - type: bioluminescent
+        description: emits a light to communicate with other species
+        energy_cost: 15
+      - type: sonar
+        description: emits a high-pitched sound to detect objects in the environment
+        energy_cost: 22
+    appearance:
+      height_cm: 230
+      skin_color: iridescent
+      eye_count: 6
+    inventory:
+      - item_name: crystalline_shard
+        quantity: 10
+      - item_name: vibro-plate
+        quantity: 3

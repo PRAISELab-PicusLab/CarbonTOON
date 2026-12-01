@@ -1,0 +1,33 @@
+creature:
+  species: "Silvanus Umbra"
+  habitat:
+    region: "The Whispering Woods of Eldoria"
+    climate: "Temperate, perpetually damp"
+  appearance:
+    color: "Deep charcoal grey with bioluminescent moss patterns"
+    size: 1.2
+    size_unit: "meters"
+  abilities:
+    primary: "Shadow Mimicry - capable of blending seamlessly with shadows"
+    secondary: "Echolocation - uses high-frequency clicks to navigate in darkness"
+  diet:
+    type: "Carnivore"
+    frequency: "Opportunistic - hunts small mammals and insects"
+  behavior:
+    social_structure: "Solitary - primarily active alone"
+    active_hours: "Nocturnal"
+  offspring:
+    list:
+      - name: "Nyx"
+        age: 6
+        traits:
+          - "Possesses a slightly brighter bioluminescence than its parents"
+          - "Displays an unusually strong affinity for shadows"
+      - name: "Umbra"
+        age: 4
+        traits:
+          - "Slightly smaller in size than average"
+          - "More cautious and reserved"
+  discovery:
+    year: 2347
+    discoverer: "Dr. Aris Thorne and the Eldorian Expedition Team"

@@ -1,0 +1,34 @@
+mythicalCreature:
+  name: Aetheris
+  origin:
+    region: "Eldoria's Shrouded Expanse"
+    era: "The Age of Luminous Veils"
+  appearance:
+    color: "luminescent blue with opalescent veils"
+    size: "gigantic, reaching 120 feet in height"
+  abilities[3]{title,description,powerLevel}:
+    Aetheric Resonance:
+      description: "Sings to the core of the earth, causing tremors and stabilizing landmasses"
+      powerLevel: 9
+    Lightweave:
+      description: "Weaves light into physical forms, creating temporary barriers or tools"
+      powerLevel: 7
+    Void Siphon:
+      description: "Drains energy from objects, leaving them depleted and disfigured"
+      powerLevel: 10
+  habitats[1]{location,environment,threatLevel}:
+    "Crimson Mire":
+      environment: "swampy, bioluminescent, and ever-shifting"
+      threatLevel: 8
+  encounters[2]{date,witness,outcome}:
+    2023-04-17T03:14:00Z:
+      witness: "Dr. Lysandra Voss, geologist"
+      outcome: "Aetheris was seen in the Mire, but no direct contact was made"
+    2024-09-22T14:30:00Z:
+      witness: "The Veldt Clan, nomadic sky-tribe"
+      outcome: "Aetheris was last seen at the Mire's edge, with a siren's call"
+  relatedLegends[2]{title,source}:
+    "The Luminous Warden":
+      source: "Eldoria's Annals, 12th cycle"
+    "The Mire's Veil":
+      source: "Rituals of the Shrouded Expanse, 17th century"

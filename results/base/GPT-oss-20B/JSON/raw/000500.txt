@@ -1,0 +1,53 @@
+{
+  "novel": {
+    "title": "Shadows of the Forgotten City",
+    "author": {
+      "name": "Elena Marquez",
+      "birth_year": 1978
+    },
+    "publication": {
+      "year": 2021,
+      "publisher": "Ravenwood Press"
+    },
+    "genres": [
+      "Historical Fiction",
+      "Mystery",
+      "Adventure"
+    ],
+    "characters": [
+      {
+        "name": "Lysander Vale",
+        "role": "protagonist",
+        "traits": [
+          "curious",
+          "resourceful",
+          "stoic"
+        ]
+      },
+      {
+        "name": "Mara Thorne",
+        "role": "antagonist",
+        "traits": [
+          "cunning",
+          "ambitious",
+          "cold"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "title": "The First Light",
+        "word_count": 3500,
+        "events": [
+          "Lysander discovers an ancient map",
+          "Mara confronts Lysander in the market",
+          "A mysterious figure watches from the shadows"
+        ]
+      },
+      {
+        "title": "Echoes of the Past",
+        "word_count": 4200
+      }
+    ]
+  }
+}

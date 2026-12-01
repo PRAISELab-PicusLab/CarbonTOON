@@ -1,0 +1,30 @@
+brewery:
+  name: "Hearthstone Brewery"
+  location:
+    city: Portland
+    country: USA
+  founded_year: 2015
+  owner: "Lena McKay"
+  beers[1]:
+    - name: "Hearthstone IPA"
+      style: IPA
+      abv: 5.2
+      awards[2]:
+        - title: "Best IPA"
+          year: 2018
+        - title: "Golden Tap"
+          year: 2019
+      ingredients:
+        hops:
+          - Cascade
+          - Citra
+        malts:
+          - "Pale Malt"
+          - "Munich Malt"
+        yeast: "Safale US-05"
+  tours:
+    available: true
+    schedule[1]:
+      - day: Saturday
+        start_time: "14:00"
+        duration_minutes: 90

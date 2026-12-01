@@ -1,0 +1,52 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>45</prep_time_minutes>
+    <tags>
+      <tag>pesto</tag>
+      <tag>lasagna</tag>
+      <tag>oven</tag>
+    </tags>
+  </metadata>
+  <title>Classic Italian Lasagna</title>
+  <author>
+    <name>Francesca Rossi</name>
+    <contact>
+      <email>francesca.rossi@example.com</email>
+      <phone>+39123456789</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>lasagna sheets</name>
+      <quantity>12</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>ricotta cheese</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Preheat oven to 180°C (350°F). Mix lasagna sheets with ricotta cheese, eggs, and bread crumbs.</description>
+      <duration_minutes>20</duration_minutes>
+      <tools>
+        <tool>oven</tool>
+        <tool>mixing bowl</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Layer the lasagna sheets with the cheese mixture, adding a final layer of sauce and cheese on top.</description>
+      <duration_minutes>15</duration_minutes>
+      <tools>
+        <tool>spatula</tool>
+        <tool>oven</tool>
+      </tools>
+    </step>
+  </steps>
+</recipe>

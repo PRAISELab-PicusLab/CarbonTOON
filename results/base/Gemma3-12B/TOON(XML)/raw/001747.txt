@@ -1,0 +1,30 @@
+planet[1]{name,type,discovery,orbit,atmosphere,moons,rings}:
+  name: Kepler-186f
+  type: terrestrial
+  discovery:
+    date: 2014-03-15
+    method: transit
+    telescope: Kepler Space Telescope
+  orbit:
+    period: 129.9
+    eccentricity: 0.08
+    semi_major_axis: 0.4
+  atmosphere: "Nitrogen, Carbon Dioxide, Water Vapor"
+  pressure: 1.2
+  moons[2]{name,diameter,discovery,composition}:
+    - name: Luna-186f
+      diameter: 500
+      discovery:
+        year: 2077
+      composition: "Ice and Rock"
+    - name: Luna-2
+      diameter: 100
+      discovery:
+        year: 1959
+      composition: "Rock"
+  rings:
+    present: true
+    count: 3
+    rings_details[1]{material,width}:
+      material: Ice
+      width: 1000

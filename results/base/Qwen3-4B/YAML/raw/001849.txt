@@ -1,0 +1,33 @@
+game:
+  title: "Eldoria: Legacy of the Shards"
+  release_year: 2024
+  genre: "Action-Adventure"
+  platforms:
+    - name: "PC"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "French"
+        - "Spanish"
+  developer:
+    name: "Aetheris Games"
+    founded: 2008
+    location:
+      city: "Nordkapp"
+      country: "Norway"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 8.7
+      date: "2024-03-20"
+      comment: "A masterclass in open-world design and narrative depth."
+    - reviewer: "PC Gamer"
+      score: 9.0
+      date: "2024-03-22"
+      comment: "Pioneering use of dynamic weather systems and combat mechanics."
+  expansions:
+    - title: "Eldoria: The Shattered Realms"
+      release_year: 2025
+      features:
+        - "Introduces 12 new biomes and 30+ new enemy types"
+        - "Dynamic world events that alter the game's environment"
+        - "New character class: The Shatterer"

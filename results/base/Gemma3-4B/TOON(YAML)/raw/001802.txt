@@ -1,0 +1,27 @@
+creature:
+  name: "Gloomfang"
+  species: "Shadow Drake"
+  habitat:
+    region: "Murkwood Forest"
+    climate: "Temperate, perpetually twilight"
+    features:
+      - "Dense canopy"
+      - "Swampy terrain"
+      - "Ancient ruins"
+  abilities:
+    - type: "Shadow Manipulation"
+      description: "Can conjure and control shadows, creating illusions and temporary barriers."
+      power_level: 8
+    - type: "Venomous Bite"
+      description: "Delivers a potent neurotoxin through its bite."
+      power_level: 6
+  appearance:
+    size: "medium"
+    color: "Obsidian black"
+    distinctive_marks:
+      - "Glowing crimson eyes"
+      - "Spikes along its back"
+  history:
+    discovery_date: "2023-10-27"
+    discoverer: "Professor Eldrin Blackwood"
+    legend: "Said to guard the lost treasures of the Murkwood."

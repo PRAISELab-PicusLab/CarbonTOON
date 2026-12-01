@@ -1,0 +1,49 @@
+exhibition:
+  title: "Chromatic Echoes"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "evelyn.reed@artgallery.com"
+      phone: "+1-555-123-4567"
+  dates:
+    opening_date: "2024-10-26"
+    closing_date: "2024-12-24"
+  rooms:
+    - name: "Geometric Landscapes"
+      theme: "Exploring spatial relationships and color theory"
+      artworks:
+        - artist: "Jean-Luc Dubois"
+          title: "Fractured Reflections"
+          year: 2022
+          medium: "Acrylic on Canvas"
+          dimensions:
+            height_cm: 150
+            width_cm: 200
+          provenance: "Private Collection, Paris"
+        - artist: "Anya Sharma"
+          title: "Chromatic Fields"
+          year: 2023
+          medium: "Oil on Wood Panel"
+          dimensions:
+            height_cm: 100
+            width_cm: 100
+          provenance: "Smithsonian Institution"
+    - name: "Abstract Expressions"
+      theme: "The power of emotion and non-representational forms"
+      artworks:
+        - artist: "Kenji Tanaka"
+          title: "Silent Storm"
+          year: 2021
+          medium: "Mixed Media Collage"
+          dimensions:
+            height_cm: 80
+            width_cm: 120
+          provenance: "Galerie Moderne, Berlin"
+        - artist: "Isabelle Moreau"
+          title: "Ephemeral Dreams"
+          year: 2024
+          medium: "Watercolor on Paper"
+          dimensions:
+            height_cm: 60
+            width_cm: 90
+          provenance: "Royal Academy of Arts, London"

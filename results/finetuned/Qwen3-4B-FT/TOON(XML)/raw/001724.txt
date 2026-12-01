@@ -1,0 +1,18 @@
+recipe:
+  name: "Spicy Tofu Stir-Fry"
+  author: Jane Doe
+  cuisine: Asian
+  prepTime: P10M
+  cookTime: P15M
+  servings: 4
+  ingredients[1]{name,quantity,unit,optional}:
+    Tofu,200,g
+    Soy Sauce,2,flask
+    Goji Berries,false
+  instructions[1]{order,description,duration}:
+    1,"Heat pan, add tofu and stir-fry.",P2M
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 30
+    carbohydrates: 20

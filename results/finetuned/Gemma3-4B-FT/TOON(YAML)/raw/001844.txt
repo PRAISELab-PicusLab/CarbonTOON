@@ -1,0 +1,25 @@
+creature:
+  name: Xylos Prime 7
+  species: Lumina Sylvani
+  age: 427
+  origin:
+    planet: Aethel Minor
+    galaxy: Andromeda VII
+  appearance:
+    color: Cerulean-shifting
+    size: Medium
+    limbs:
+      count: 6
+      types[6]: Branching Root,Pneumatic Appendage, Bioluminescent Membrane, Sensory Filament, Stabilizing Strut, Auxiliary Node
+  abilities[2]:
+    - type: Bio-luminescent Manipulation
+      power_level: 87
+    - type: Temporal Distortion (Localized)
+      power_level: 33
+  companions[2]:
+    - name: Echo
+      species: Whisper Weaver
+      role: Cognitive Conduit/Memory Archivist
+    - name: Shard
+      species: Obsidian Core
+      role: Passive Defense/Energy Redirector

@@ -1,0 +1,93 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Jane Doe</name>
+    <profileUrl>https://www.example.com/jane-doe</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>small</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>1/4</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat oven to 375°F (190°C).</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Season chicken breasts with salt and pepper.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Bake chicken for 20-25 minutes, or until cooked through.</instruction>
+      <durationMinutes>25</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>While chicken is baking, dice mango, red onion, and jalapeño.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>In a bowl, combine diced mango, red onion, jalapeño, cilantro, and lime juice.</instruction>
+      <durationMinutes>3</durationMinutes>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Once chicken is cooked, slice and serve with mango salsa.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>10</fat>
+    <protein>30</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <created>2023-10-27T10:00:00Z</created>
+  </metadata>
+</recipe>

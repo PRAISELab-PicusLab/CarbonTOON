@@ -1,0 +1,29 @@
+creature:
+  name: "Aetheris the Luminous"
+  species: "Celestial Myrth"
+  age: 12345
+  habitat:
+    region: "Aurora Expanse"
+    climate: "Eternal twilight, 24/7"
+  abilities[3]:
+    - type: "Luminal Surge"
+      power_level: 9
+      description: "Emanates a blinding light that disorients foes"
+    - type: "Aetheric Symbiosis"
+      power_level: 7
+      description: "Binds to other creatures, sharing energy"
+    - type: "Stellar Vortex"
+      power_level: 10
+      description: "Generates a gravity well that traps objects"
+  appearance:
+    color: "Gossamer blue with opal veining"
+    size: "Towering, 100+ feet"
+    distinctive_markings: "Crescent-shaped bioluminescent patterns"
+  history:
+    origin_story: "Born from a star's last breath, Aetheris is a living star that once burned in the void. It was drawn to Earth by a cosmic event, where it found a new home in the auroras."
+    discovery_date: "2026-01-10"
+  relationships[2]:
+    - related_creature: "Luminescent Sylph"
+      relationship_type: "Symbiotic partner"
+    - related_creature: "Eclipsing Warden"
+      relationship_type: "Feral rival"

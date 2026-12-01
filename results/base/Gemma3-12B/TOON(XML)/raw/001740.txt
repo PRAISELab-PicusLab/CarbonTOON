@@ -1,0 +1,34 @@
+creature:
+  name: Sparkfang
+  species: Draconis Ignis
+  age: 157
+  habitat:
+    type: Volcanic
+    location: Mount Cinderpeak
+    temperature: 45.2
+  appearance:
+    height: 185.5
+    color: Crimson
+    markings: Obsidian scales with gold trim
+  abilities[3]:
+    - name: Fire Breath
+      level: 9
+      cooldown: 15.5
+    - name: Shadowstep
+      level: 6
+      cooldown: 8.0
+    - name: Scale Shield
+      level: 7
+      cooldown: 12.2
+  history:
+    origin: Ancient volcanic eruption
+    majorEvents[2]:
+      - eventName: First Flight
+        year: 10
+      - eventName: Encounter with the Elder Dragons
+        year: 78
+  relationships[2]:
+    - relationType: Rival
+      individual: Grimscale
+    - relationType: Offspring
+      individual: Emberclaw

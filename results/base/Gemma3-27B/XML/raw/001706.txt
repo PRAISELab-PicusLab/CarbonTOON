@@ -1,0 +1,95 @@
+<recipe>
+  <title>Spicy Mango Black Bean Salsa</title>
+  <author>
+    <name>Aisha Khan</name>
+    <contact>
+      <email>aisha.khan@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Beans</name>
+      <quantity>1</quantity>
+      <unit>can (15oz)</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Dice the mango and red onion.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+      <tools>
+        <toolName required="true">Knife</toolName>
+        <toolName required="false">Cutting Board</toolName>
+      </tools>
+    </step>
+    <step>
+      <description>Mince the jalapeño (remove seeds for less heat).</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>
+        <toolName required="true">Knife</toolName>
+      </tools>
+    </step>
+    <step>
+      <description>Rinse and drain the black beans.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+      <tools>
+        <toolName required="true">Colander</toolName>
+      </tools>
+    </step>
+    <step>
+      <description>Combine all ingredients in a bowl and mix well.</description>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+      <tools>
+        <toolName required="true">Bowl</toolName>
+        <toolName required="true">Spoon</toolName>
+      </tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>220</calories>
+    <fat>
+      <grams>3</grams>
+    </fat>
+    <protein>
+      <grams>8</grams>
+    </protein>
+  </nutrition>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>easy</difficulty>
+    <published date="2024-01-26"/>
+  </metadata>
+</recipe>

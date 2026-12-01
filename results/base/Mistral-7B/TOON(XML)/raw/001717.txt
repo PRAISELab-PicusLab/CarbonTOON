@@ -1,0 +1,21 @@
+recipe:
+  title: Spaghetti Carbonara
+  description: Classic Italian pasta dish with eggs, cheese, and pancetta
+  cuisine: Italian
+  servings: 4
+  prepTime: PT10M
+  cookTime: PT15M
+  ingredients[4]{name,quantity,unit,optional}:
+    Eggs,2,units,false
+    Pecorino Romano,50,grams,false
+    Pancetta,100,grams,false
+    Black pepper,1,teaspoon,true
+  steps[3]{order,instruction,duration}:
+    1,Cook spaghetti in boiling salted water until al dente.,PT10M
+    2,In a bowl, whisk eggs, cheese, and pepper.,PT2M
+    3,Combine cooked pasta with egg mixture and pancetta.,PT3M
+  nutrition:
+    calories: 550
+    protein: 25
+    fat: 30
+    carbohydrates: 45

@@ -1,0 +1,39 @@
+recipe[1]{title,metadata,author,ingredients,steps}:
+  - title: Spicy Shrimp Scampi
+  - metadata{cuisine,difficulty,prep_time_minutes,tags}:
+    cuisine: Italian
+    difficulty: medium
+    prep_time_minutes: 15
+    tags[3]: seafood,pasta,spicy
+  - author{name,contact}:
+    name: "Giovanni Rossi"
+    contact{email,phone}:
+      email: giovanni.rossi@example.com
+      phone: "+39 333 1234567"
+  - ingredients[4]{name,quantity,unit,optional}:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+      optional: false
+    - name: Linguine
+      quantity: 250
+      unit: grams
+      optional: false
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+      optional: false
+    - name: White Wine
+      quantity: 120
+      unit: ml
+      optional: true
+  - steps[3]{description,duration_minutes,tools}:
+    - description: "Cook the linguine according to package directions."
+      duration_minutes: 8
+      tools: pot
+    - description: "Sauté the garlic in olive oil until fragrant."
+      duration_minutes: 2
+      tools: pan
+    - description: "Add the shrimp and cook until pink."
+      duration_minutes: 5
+      tools: pan

@@ -1,0 +1,20 @@
+expedition:
+  mission_name: Project Stardust
+  leader:
+    name: Dr. Evelyn Reed
+    rank: Senior Xenobiologist
+    contact:
+      email: evelyn.reed@planetaryexploration.com
+      phone: +1-555-123-4567
+  crew[2]{name,role,skills}:
+    James Carter,Pilot,Navigation,Aircraft Control,Emergency Procedures
+    Alice Johnson,Geologist,Rock Analysis,Mineral Identification,Sediment Sampling
+  destination:
+    planet: Kepler-186f
+    coordinates:
+      latitude: 34.567
+      longitude: -123.456
+  supply_list[3]{item,quantity}:
+    Oxygen Tanks,5
+    Medical Supplies,Emergency Set
+    Communication Array,2

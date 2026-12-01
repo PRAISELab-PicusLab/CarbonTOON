@@ -1,0 +1,38 @@
+{
+  "name": "Zyphor",
+  "species": "Luminoid",
+  "origin": {
+    "planet": "Epsilon-9",
+    "galaxy": "Andromeda"
+  },
+  "abilities": [
+    {
+      "type": "Photonic Pulse",
+      "description": "Emits a focused burst of light that can disintegrate matter.",
+      "power_level": 85
+    },
+    {
+      "type": "Quantum Teleportation",
+      "description": "Instantly relocates across subspace, bypassing physical barriers.",
+      "power_level": 92
+    }
+  ],
+  "appearance": {
+    "height_cm": 210,
+    "skin_color": "emerald green",
+    "eye_count": 3
+  },
+  "history": {
+    "first_sighting": "2024-07-12T14:30:00Z",
+    "known_encounters": [
+      {
+        "location": "Ceres Crater, Mars",
+        "date": "2024-07-12T14:30:00Z"
+      },
+      {
+        "location": "Sahara Desert, Earth",
+        "date": "2025-03-08T09:15:00Z"
+      }
+    ]
+  }
+}

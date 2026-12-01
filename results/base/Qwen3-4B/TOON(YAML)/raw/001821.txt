@@ -1,0 +1,31 @@
+expedition:
+  mission_name: "Deep Blue Veil: Trenchwarden"
+  launch_date: 2026-01-10
+  duration_days: 30
+  crew[2]:
+    - name: "Dr. Elara M. Voss"
+      role: "Lead Researcher"
+      age: 38
+      skills: 
+        - deep-sea sonar analysis
+        - data interpretation
+        - submersible operation
+    - name: "Commander R. J. 'Kai' Tatum"
+      role: "Crew Captain"
+      age: 42
+      skills: 
+        - ship navigation
+        - emergency procedures
+        - underwater communication
+  cargo:
+    manifest_id: "M-2026-01-10-001"
+    items[3]:
+      - item_name: "ROV-1"
+        quantity: 1
+        weight_kg: 1200.0
+      - item_name: "Batteries"
+        quantity: 5
+        weight_kg: 2400.0
+      - item_name: "Sediment Sample Collectors"
+        quantity: 2
+        weight_kg: 1500.0

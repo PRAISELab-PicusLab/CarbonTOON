@@ -1,0 +1,41 @@
+{
+  "artifact": {
+    "name": "The Sunstone Tablet",
+    "period": "Early Bronze Age",
+    "origin": {
+      "civilization": "Minoan",
+      "region": "Crete"
+    },
+    "discovery": {
+      "date": "2023-10-27",
+      "location": {
+        "latitude": 35.34,
+        "longitude": 25.17
+      }
+    },
+    "materials": [
+      "limestone",
+      "copper",
+      "gold"
+    ],
+    "dimensions": {
+      "height_cm": 30.5,
+      "width_cm": 45.7,
+      "depth_cm": 8.9
+    },
+    "inscriptions": [
+      {
+        "language": "Minoan Linear A",
+        "text": "𐒅𐒪𐒱𐒳 𐒉𐒩𐒫𐒻𐒱𐒳",
+        "translation": "Blessing of the Sun God",
+        "condition": "partially eroded"
+      },
+      {
+        "language": "Ancient Greek",
+        "text": "Ἥλιος θεός",
+        "translation": "Helios, God of the Sun",
+        "condition": "intact"
+      }
+    ]
+  }
+}

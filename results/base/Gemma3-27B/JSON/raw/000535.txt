@@ -1,0 +1,36 @@
+{
+  "artifact": {
+    "name": "AX-2024-001",
+    "type": "tool",
+    "materials": [
+      "obsidian",
+      "bone"
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 5.2,
+      "depth_cm": 3.1
+    },
+    "hypotheses": [
+      {
+        "theory": "The artifact was used for scraping hides.",
+        "proposed_by": "Dr. Evelyn Reed",
+        "evidence": "Microscopic analysis reveals wear patterns consistent with hide processing."
+      }
+    ]
+  },
+  "discovery": {
+    "date": "2024-03-15",
+    "location": {
+      "latitude": 34.0522,
+      "longitude": -118.2437
+    },
+    "team": [
+      {
+        "member_name": "Dr. Alistair Finch",
+        "role": "archaeologist",
+        "experience_years": 15
+      }
+    ]
+  }
+}

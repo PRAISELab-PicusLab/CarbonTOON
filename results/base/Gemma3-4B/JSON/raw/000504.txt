@@ -1,0 +1,52 @@
+{
+  "creature": {
+    "species": "Silvanus Umbra",
+    "habitat": {
+      "region": "Amazonian Rainforest",
+      "climate": "tropical",
+      "features": [
+        "Dense canopy cover",
+        "High humidity levels"
+      ]
+    },
+    "appearance": {
+      "size": 2.5,
+      "color": "deep indigo",
+      "secondary_color": "silver"
+    },
+    "abilities": [
+      {
+        "name": "Shadow Blend",
+        "power_level": 8,
+        "cooldown_seconds": 15
+      },
+      {
+        "name": "Echolocation",
+        "power_level": 6,
+        "cooldown_seconds": 30
+      },
+      {
+        "name": "Venomous Touch",
+        "power_level": 7,
+        "cooldown_seconds": 60
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "carnivore",
+        "favorite_foods": [
+          "Giant insects",
+          "Small mammals"
+        ]
+      },
+      "social": {
+        "is_social": false,
+        "group_size": null
+      }
+    },
+    "discovery": {
+      "discovery_date": "2024-03-15",
+      "discoverer": "Dr. Evelyn Reed"
+    }
+  }
+}

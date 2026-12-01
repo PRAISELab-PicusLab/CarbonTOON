@@ -1,0 +1,65 @@
+{
+  "recipe": {
+    "title": "Mango Coconut Sorbet with Chili Lime Zest",
+    "author": "Chef Sofia Martinez",
+    "cuisine": "Fusion",
+    "servings": 6,
+    "prep_time_minutes": 15,
+    "cook_time_minutes": 30,
+    "ingredients": [
+      {
+        "name": "Ripe mangoes",
+        "quantity": 3,
+        "unit": "fruits"
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 1,
+        "unit": "can (400ml)"
+      },
+      {
+        "name": "Lime juice",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Honey",
+        "quantity": 3,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Red chili flakes",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Peel and dice the mangoes, removing the pit.",
+        "duration_minutes": 10
+      },
+      {
+        "description": "Blend mango pieces, coconut milk, lime juice, and honey until smooth.",
+        "duration_minutes": 5
+      },
+      {
+        "description": "Pour the mixture into an ice cream maker and churn according to manufacturer's instructions.",
+        "duration_minutes": 25
+      },
+      {
+        "description": "Transfer the sorbet to a freezer-safe container and freeze for at least 2 hours.",
+        "duration_minutes": 120
+      },
+      {
+        "description": "Before serving, sprinkle with red chili flakes and lime zest.",
+        "duration_minutes": 2
+      }
+    ],
+    "nutrition": {
+      "calories": 180,
+      "fat_grams": 8,
+      "protein_grams": 2,
+      "carbohydrates_grams": 30
+    }
+  }
+}

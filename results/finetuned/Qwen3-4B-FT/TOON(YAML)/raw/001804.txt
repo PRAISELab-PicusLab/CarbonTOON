@@ -1,0 +1,16 @@
+garden:
+  location:
+    city: London
+    country: United Kingdom
+  size_sq_meters: 120000
+  established_year: 1850
+  sections[1]{section_name,plants}:
+    Herb Garden:
+      - species: Salvia officinalis
+        age_years: 5
+        height_cm: 150
+        is_perennial: true
+        flowering_months[2]: May,September
+        care:
+          last_watered: "2024-10-25T14:30:00Z"
+          fertilizer_type: Organic compost

@@ -1,0 +1,18 @@
+garden:
+  name: "Royal Botanical Gardens"
+  location:
+    city: "Vancouver"
+    country: "Canada"
+  size_sq_meters: 150000
+  established_year: 1886
+  sections[1]{section_name,plants}:
+    - section_name: "Rose Garden"
+      plants[3]{species,age_years,height_cm,is_perennial,flowering_months,care}:
+        - species: "Rosa 'Peace'"
+          age_years: 5.2
+          height_cm: 150
+          is_perennial: true
+          flowering_months: ["June","July","August"]
+          care:
+            last_watered: "2024-01-20T10:00:00Z"
+            fertilizer_type: "Rose Bloom Booster"

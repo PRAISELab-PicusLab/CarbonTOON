@@ -1,0 +1,54 @@
+recipe:
+  title: "Spicy Mango Salsa with Grilled Shrimp"
+  author:
+    name: "Elena Rodriguez"
+    contact:
+      email: "elena.rodriguez@example.com"
+  ingredients[3]:
+    - name: "Mango"
+      quantity: 2
+      unit: "large"
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "medium"
+    - name: "Jalapeño"
+      quantity: 1
+      unit: "medium"
+  steps[4]{
+    description: "Combine mango, red onion, and jalapeño in a bowl."
+    duration:
+      minutes: 10
+    tools:
+      - toolName: "Cutting Board"
+        required: true
+      - toolName: "Knife"
+        required: true
+  }
+  steps[4]{
+    description: "Grill shrimp until pink and cooked through."
+    duration:
+      minutes: 8
+    tools:
+      - toolName: "Grill"
+        required: true
+      - toolName: "Tongs"
+        required: true
+  }
+  steps[4]{
+    description: "Pour salsa over grilled shrimp and serve."
+    duration:
+      minutes: 5
+    tools:
+      - toolName: "Serving Spoon"
+        required: true
+  }
+  nutrition:
+    calories: 250
+    fat:
+      grams: 10
+    protein:
+      grams: 15
+  metadata:
+    cuisine: "Mexican"
+    difficulty: "easy"
+    published: "2024-10-27T10:00:00.000Z"

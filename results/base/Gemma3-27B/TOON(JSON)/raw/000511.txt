@@ -1,0 +1,3 @@
+exhibit:
+  title: "Echoes of the Past: Rediscovering Forgotten Masters"
+  opening

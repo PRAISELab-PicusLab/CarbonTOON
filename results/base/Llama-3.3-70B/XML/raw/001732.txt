@@ -1,0 +1,37 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <contact>
+      <email>emily.miller@example.com</email>
+      <phone>+1 123 456 7890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>0.5</quantity>
+      <unit>kilograms</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook the spaghetti in boiling water until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <description>Heat the tomato sauce in a pan over medium heat.</description>
+      <duration>PT5M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <fat>20</fat>
+    <protein>30</protein>
+  </nutrition>
+</recipe>

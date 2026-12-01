@@ -1,0 +1,44 @@
+exhibit:
+  name: "Echoes of the Past: A Journey Through Ancient Civilizations"
+  curator: "Dr. Evelyn Reed"
+  opening_date: "2024-03-15"
+  rooms:
+    - title: "The Nile Valley"
+      description: "Discover the wonders of ancient Egypt."
+      artworks:
+        - artist: "Thutmose"
+          title: "Bust of Nefertiti"
+          year: 1345
+          medium: "Limestone and pigment"
+          dimensions:
+            height_cm: 48.0
+            width_cm: 22.5
+            depth_cm: null
+          provenance: "Amarna, Egypt; Berlin Museums"
+          on_loan: false
+        - artist: "Unknown"
+          title: "Sarcophagus of Ankhesenpepi II"
+          year: 2200
+          medium: "Granite"
+          dimensions:
+            height_cm: 210.0
+            width_cm: 80.0
+            depth_cm: 60.0
+          provenance: "Saqqara, Egypt"
+          on_loan: true
+          loan_details:
+            lender: "The Metropolitan Museum of Art"
+            return_date: "2025-12-31"
+    - title: "The Mediterranean World"
+      description: "Explore the art and culture of ancient Greece and Rome."
+      artworks:
+        - artist: "Phidias"
+          title: "Parthenon Sculptures"
+          year: -447
+          medium: "Marble"
+          dimensions:
+            height_cm: 170.0
+            width_cm: 310.0
+            depth_cm: 80.0
+          provenance: "Athens, Greece"
+          on_loan: false

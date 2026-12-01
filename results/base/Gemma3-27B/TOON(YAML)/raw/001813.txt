@@ -1,0 +1,40 @@
+ecosystem:
+  name: The Azure Atoll
+  location:
+    latitude: 12.5
+    longitude: -75.2
+  climate:
+    type: tropical
+    average_temperature_celsius: 28.5
+  flora[2]:
+    - species: Lumiflora
+      population_estimate: 50000
+      notable_features:
+        - Bioluminescent petals
+        - Salt-tolerant roots
+        - Attracts nocturnal pollinators
+    - species: Mangrove Prime
+      population_estimate: 10000
+      notable_features:
+        - Extensive root system
+        - Provides coastal protection
+        - Habitat for diverse species
+  fauna[2]:
+    - species: Azure Reef Drake
+      diet: carnivore
+      population_estimate: 250
+      conservation_status: endangered
+    - species: Sunscale Skink
+      diet: omnivore
+      population_estimate: 7500
+      conservation_status: least concern
+  events[3]:
+    - event_name: Coral Bleaching Event
+      date: 2018-07-15
+      impact_summary: Significant coral die-off due to rising water temperatures.
+    - event_name: Invasive Species Introduction
+      date: 2020-03-01
+      impact_summary: Introduction of the Crimson Vine, threatening native plant life.
+    - event_name: Major Hurricane Season
+      date: 2022-09-20
+      impact_summary: Widespread damage to coastal habitats and infrastructure.

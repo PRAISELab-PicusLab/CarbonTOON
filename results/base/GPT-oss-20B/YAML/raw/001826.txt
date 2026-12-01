@@ -1,0 +1,26 @@
+creature:
+  name: "Zylox Prime"
+  species: "Luminoid"
+  origin:
+    planet: "Epsilon-9"
+    galaxy: "Andromeda"
+  abilities:
+    - ability_name: "Photon Pulse"
+      power_level: 85
+      cooldown_seconds: 12
+    - ability_name: "Quantum Camouflage"
+      power_level: 70
+      cooldown_seconds: 30
+  appearance:
+    height_cm: 210
+    skin_color: "emerald green"
+    eye_count: 3
+  inventory:
+    - item_name: "Stellar Core"
+      quantity: 2
+      rarity: "legendary"
+  allies:
+    - name: "Lira the Navigator"
+      relationship: "friend"
+    - name: "Karn the Strategist"
+      relationship: "mentor"

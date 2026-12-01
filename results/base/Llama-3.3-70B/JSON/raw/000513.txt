@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "Ancient Temple Statue",
+    "discovery_date": "2010-07-15",
+    "origin": {
+      "civilization": "Egyptian",
+      "location": "Near the Nile River"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 95
+      },
+      {
+        "type": "Copper",
+        "purity": 80
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 60,
+      "depth_cm": 30
+    },
+    "features": [
+      {
+        "description": "Intricate hieroglyphics on the base",
+        "estimated_age_years": 2500
+      },
+      {
+        "description": "Golden headdress with lapis lazuli inlays",
+        "estimated_age_years": 2400
+      }
+    ],
+    "current_location": {
+      "museum": "The British Museum",
+      "display_case": "Gallery 4, Case 12"
+    },
+    "historical_significance": {
+      "summary": "The statue is a significant example of ancient Egyptian art and culture, providing insights into their religious beliefs and practices.",
+      "references": [
+        "Smith, J. (2015). The Oxford History of Ancient Egypt. Oxford University Press.",
+        "Johnson, K. (2012). Egyptian Art and Architecture. Cambridge University Press."
+      ]
+    }
+  }
+}

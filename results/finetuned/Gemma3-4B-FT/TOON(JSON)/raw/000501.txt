@@ -1,0 +1,58 @@
+museum:
+  name: The Chronos Art Museum
+  address: 123 Time Street, Anachronism City
+  city: Anachronism City
+  country: Chronosia
+  established_year: 1888
+  director:
+    name: Eleanor Vance
+    tenure_years: 12
+galleries[2]:
+  - title: Ancient Civilizations
+    theme: Highlights from bygone eras
+    artworks[3]:
+      - title: The Serpent's Eye Amulet
+        artist: Anya Volkov
+        year_created: 1200
+        medium: Jade
+        dimensions:
+          height_cm: 15
+          width_cm: 8
+      - title: The Bronze Guardian
+        artist: Darius Klein
+        year_created: 750
+        medium: Bronze
+        dimensions:
+          height_cm: 30
+          width_cm: 20
+      - title: Scroll of Alexandria
+        artist: Ptolemy Heron
+        year_created: 300
+        medium: Papyrus
+        dimensions:
+          height_cm: 25
+          width_cm: 18
+  - title: Future Horizons
+    theme: Predictions and Innovations
+    artworks[3]:
+      - title: Digital Bloom
+        artist: Lyra Nova
+        year_created: 2077
+        medium: Holographic Projection
+        dimensions:
+          height_cm: 120
+          width_cm: 80
+      - title: Synthetic Symphony
+        artist: Orion Bellwether
+        year_created: 2150
+        medium: Bio-luminescent Materials
+        dimensions:
+          height_cm: 200
+          width_cm: 150
+      - title: Chronos Core Fragment
+        artist: Silas Vance
+        year_created: 2200
+        medium: Nanomaterial Composite
+        dimensions:
+          height_cm: 50
+          width_cm: 30

@@ -1,0 +1,16 @@
+recipe:
+  title: Pasta Primavera
+  description: A fresh vegetable pasta dish.
+  cuisine: Italian
+  servings: 4
+  prepTime: PT15M
+  cookTime: PT30M
+  ingredients[1]{name,quantity,unit,optional}:
+    Pasta,1.5,grams,true
+  steps[1]{order,instruction,duration}:
+    1,Chop vegetables,PT10M
+  nutrition:
+    calories: 250
+    protein: 10
+    fat: 5
+    carbohydrates: 40

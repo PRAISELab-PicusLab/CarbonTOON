@@ -1,0 +1,25 @@
+artifact:
+  name: "The Scepter of the Forgotten Pharaoh"
+  origin:
+    civilization: "Ancient Thebes"
+    estimated_age: 3500
+  materials:
+    - type: "gold"
+      provenance: "Nubian mines"
+    - type: "lapis lazuli"
+      provenance: "Afghanistan"
+  dimensions:
+    height_cm: 45
+    width_cm: 8
+    depth_cm: 5
+  inscriptions:
+    - language: "Hieroglyphics"
+      text: "By the will of Ra, this scepter grants dominion over the sands of time"
+    - language: "Demotic"
+      text: "Property of the High Priest of Amun"
+  current_location:
+    museum: "Louvre Museum"
+    display_case: "Egyptian Antiquities Wing, Case 17"
+  discovery:
+    date: "1892-05-14"
+    location: "Valley of the Kings, Egypt"

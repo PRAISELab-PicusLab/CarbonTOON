@@ -1,0 +1,29 @@
+"museum":
+  name: Metropolitan Museum of Ancient Art (MMAA)
+  location:
+    country: Egypt
+    city: Cairo
+  founded_year: 1982
+  director:
+    name: Amira Hassan
+    tenure_years: 7
+  collections[2]:
+    - title: Ancient Egyptian Treasures
+      era: New Kingdom
+      items[1]:
+        name: Rosetta Stone Reproduction
+        type: Sculpture
+        origin_country: Egypt
+        year_acquired: 2005
+        on_display: true
+    - title: Roman Antiquities
+      era: Imperial Era
+      items[1]:
+        name: Bust of Emperor Hadrian
+        type: Portrait Sculpture
+        origin_country: Italy
+        year_acquired: 1998
+        on_display: false
+  visitor_stats:
+    annual_visitors: 150000
+    most_popular_collection: Roman Antiquities

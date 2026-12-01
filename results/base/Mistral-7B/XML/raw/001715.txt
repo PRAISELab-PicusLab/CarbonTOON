@@ -1,0 +1,56 @@
+<alien_creature>
+  <creature>
+    <name>Zyx'thul the Radiant</name>
+    <species>Vortaxian</species>
+    <origin>
+      <planet>Xyphar-7</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <abilities>
+      <ability>
+        <type>Telepathy</type>
+        <description>Can read and influence surface thoughts within 10 meters</description>
+        <level>7</level>
+      </ability>
+      <ability>
+        <type>Energy Absorption</type>
+        <description>Absorbs and stores solar energy for sustenance</description>
+        <level>9</level>
+      </ability>
+      <ability>
+        <type>Camouflage</type>
+        <description>Can blend with surroundings by altering skin pigmentation</description>
+        <level>5</level>
+      </ability>
+    </abilities>
+    <physical_traits>
+      <height>215.3</height>
+      <weight>187.2</weight>
+      <eye_color>bioluminescent violet</eye_color>
+      <limbs>
+        <count>6</count>
+        <type>tentacle</type>
+      </limbs>
+    </physical_traits>
+    <history>
+      <birth_date>2012-05-15</birth_date>
+      <events>
+        <event>
+          <title>First Contact</title>
+          <year>2020</year>
+          <impact>Initial encounter with human scientists on Xyphar-7</impact>
+        </event>
+        <event>
+          <title>Galactic Migration</title>
+          <year>2023</year>
+          <impact>Relocated to Earth for interspecies research</impact>
+        </event>
+        <event>
+          <title>Ability Awakening</title>
+          <year>2025</year>
+          <impact>Discovered and mastered energy absorption capabilities</impact>
+        </event>
+      </events>
+    </history>
+  </creature>
+</alien_creature>

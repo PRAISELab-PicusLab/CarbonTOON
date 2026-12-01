@@ -1,0 +1,54 @@
+{
+  "creature": {
+    "species": "Luminaeth",
+    "habitat": {
+      "region": "Eldertide Forests",
+      "climate": "temperate with high humidity",
+      "features": [
+        "bioluminescent flora",
+        "dense, ancient trees with thick canopies"
+      ]
+    },
+    "appearance": {
+      "size": 3.5,
+      "color": {
+        "primary": "emerald green",
+        "secondary": "silver"
+      }
+    },
+    "abilities": [
+      {
+        "name": "Soulflare",
+        "power_level": 8,
+        "cooldown_seconds": 120
+      },
+      {
+        "name": "Tideform",
+        "power_level": 7,
+        "cooldown_seconds": 180
+      },
+      {
+        "name": "Mistveil",
+        "power_level": 6,
+        "cooldown_seconds": 240
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "omnivore",
+        "favorite_foods": [
+          "crystalline fruit",
+          "glowspore nectar"
+        ]
+      },
+      "social": {
+        "is_social": true,
+        "group_size": 15
+      }
+    },
+    "discovery": {
+      "date": "2026-01-09",
+      "discoverer": "Dr. Elara Morn and the Eldertide Research Team"
+    }
+  }
+}

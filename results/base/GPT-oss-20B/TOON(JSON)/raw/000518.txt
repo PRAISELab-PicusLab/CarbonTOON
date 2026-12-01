@@ -1,0 +1,25 @@
+artifact:
+  name: Golden Scepter
+  period: Bronze Age
+  origin:
+    civilization: Hittite
+    region: Anatolia
+  discovery:
+    date: "2023-07-15"
+    location:
+      latitude: 37.1234
+      longitude: 35.5678
+  materials[3]: bronze,clay,stone
+  dimensions:
+    height_cm: 45
+    width_cm: 10
+    depth_cm: 5
+  inscriptions[2]:
+    - language: Hittite Hieroglyphic
+      text: 𒀀𒁀𒂀
+      translation: The scepter of the king
+      condition: intact
+    - language: Hittite Hieroglyphic
+      text: 𒀀𒁀𒂀𒃰
+      translation: Guarded by the gods
+      condition: eroded

@@ -1,0 +1,23 @@
+artifact:
+  name: "Sankofa Vase"
+  discovery_date: 2023-04-15T08:30:00Z
+  origin:
+    civilization: "Achaemenid Empire"
+    era: "5th century BCE"
+  materials[2]:
+    - type: "basalt"
+      purity: 93.2
+    - type: "lapis lazuli"
+      purity: 87.5
+  dimensions:
+    height_cm: 42.7
+    width_cm: 28.4
+    depth_cm: 14.1
+  inscriptions[2]:
+    - language: "Elamite"
+      translation: "Sankofa: Remember the past to shape the future"
+    - language: "Cuneiform"
+      translation: "Yashtu: The path of the ancestors"
+  current_location:
+    museum: "British Museum"
+    display_case: "Egyptian Antiquities III"

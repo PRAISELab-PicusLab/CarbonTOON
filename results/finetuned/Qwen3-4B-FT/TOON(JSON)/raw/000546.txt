@@ -1,0 +1,30 @@
+ecosystem:
+  name: Verdant Expanse
+  location:
+    latitude: 34.0522
+    longitude: -118.2437
+  climate:
+    type: Tropical
+    average_temperature_celsius: 28
+  flora[1]:
+    - species: Pinus palustris
+      population_estimate: 15000
+      is_endangered: false
+  fauna[1]:
+    - species: Calliostoma zonatum
+      population_estimate: 88500
+      is_nocturnal: true
+  researchers[2]:
+    - name: Dr. Eleanor Voss
+      field_of_study: Ecology
+      years_active: 12
+    - name: Dr. Marcus Li
+      field_of_study: Biodiversity
+      years_active: 9
+  historical_events[3]:
+    - year: 1995
+      description: Discovery of unique microbial species
+    - year: 2008
+      description: Establishment of conservation reserve
+    - year: 2023
+      description: Climate change mitigation project launched

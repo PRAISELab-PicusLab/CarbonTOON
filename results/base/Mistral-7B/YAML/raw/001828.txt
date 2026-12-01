@@ -1,0 +1,31 @@
+artifact:
+  metadata:
+    name: "Ancient Artifact X-729"
+    discovery_date: "2023-10-15"
+    origin_civilization: "Minoan"
+    current_location: "Heraklion Archaeological Museum"
+  specifications:
+    dimensions:
+      length_cm: 45.3
+      width_cm: 20.1
+      height_cm: 12.7
+    materials:
+      - "Terracotta"
+      - "Gold leaf"
+    age_years: 3200
+  analysis:
+    hypotheses:
+      - summary: "Ritual offering to the goddess of fertility"
+        confidence_score: 0.85
+      - summary: "Personal adornment for noble elites"
+        confidence_score: 0.62
+    researchers:
+      - name: "Dr. Eleni Papadakis"
+        institution: "University of Crete"
+        contribution: "Primary excavator and ceramic analysis"
+      - name: "Prof. Marcus Whitmore"
+        institution: "British Museum"
+        contribution: "Gold metallurgy specialist"
+  related_artifacts:
+    - "Minoan Votive Figurine #452"
+    - "Gold Diadem of Knossos"

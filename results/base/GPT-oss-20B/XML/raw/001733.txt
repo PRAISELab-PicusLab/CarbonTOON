@@ -1,0 +1,43 @@
+<book>
+  <title>Echoes of the Forgotten</title>
+  <author>
+    <name>Elena Marquez</name>
+    <nationality>Spanish</nationality>
+  </author>
+  <publication>
+    <year>2021</year>
+    <publisher>Horizon Press</publisher>
+  </publication>
+  <chapters>
+    <chapter>
+      <title>Chapter One: Dawn of the Lost</title>
+      <pageCount>35</pageCount>
+      <summary>Introduces the protagonist and sets the stage for the journey.</summary>
+      <sections>
+        <section>
+          <heading>Origins</heading>
+          <paragraphCount>12</paragraphCount>
+          <keyConcepts>
+            <concept>Identity</concept>
+            <concept>Memory</concept>
+            <concept>Legacy</concept>
+          </keyConcepts>
+        </section>
+      </sections>
+    </chapter>
+  </chapters>
+  <appendices>
+    <appendix>
+      <topic>Glossary of Terms</topic>
+      <pageStart>300</pageStart>
+    </appendix>
+  </appendices>
+  <metadata>
+    <isbn>978-1-4028-9462-6</isbn>
+    <genres>
+      <genre>Fantasy</genre>
+      <genre>Adventure</genre>
+      <genre>Historical</genre>
+    </genres>
+  </metadata>
+</book>

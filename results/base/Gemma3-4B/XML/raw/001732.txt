@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>unit</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <duration>PT15M</duration>
+    </step>
+    <step>
+      <description>Cut chicken breasts into 1-inch cubes.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <description>In a bowl, combine mango, red onion, jalapeño, cilantro, lime juice, and olive oil.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <description>Season chicken with salt and pepper.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <description>Spread chicken on a baking sheet and bake for 20-25 minutes, or until cooked through.</description>
+      <duration>PT25M</duration>
+    </step>
+    <step>
+      <description>Top chicken with mango salsa and serve immediately.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>10</fat>
+    <protein>30</protein>
+  </nutrition>
+</recipe>

@@ -1,0 +1,41 @@
+creature {
+  species: "Silvanus Lux"
+  habitat {
+    region: "Veridian Peaks"
+    climate: "Temperate Rainforest"
+  }
+  appearance {
+    color: "Emerald Green with Bioluminescent Patches"
+    size: 1.2
+  }
+  abilities {
+    primary: "Camouflage and Bioluminescence"
+    secondary: "Sonic Communication"
+  }
+  diet {
+    type: "Herbivore"
+    frequency: "Daily"
+  }
+  behavior {
+    social_structure: "Small Family Groups"
+    active_hours: "Nocturnal"
+  }
+  offspring {
+    list {
+      - {
+        name: "Lumina"
+        age: 6
+        traits: ["Large Bioluminescent Patches", "Exceptional Hearing"]
+      }
+      - {
+        name: "Veridian"
+        age: 4
+        traits: ["Agile Movement", "Sharp Claws"]
+      }
+    }
+  }
+  discovery {
+    year: 2024
+    discoverer: "Dr. Evelyn Reed"
+  }
+}

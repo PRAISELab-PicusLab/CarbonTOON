@@ -1,0 +1,32 @@
+<s> artifact:
+  metadata:
+    name: string
+    discovery_date: string
+    origin_civilization: string
+    current_location: string
+  specifications:
+    dimensions:
+      length_cm: number
+      width_cm: number
+      height_cm: number
+    materials: [string]
+    age_years: integer
+  analysis:
+    hypotheses: [
+      {
+        summary: string
+        confidence_score: number
+      },
+      {
+        summary: string
+        confidence_score: number
+      }
+    ]
+    researchers: [
+      {
+        name: string
+        institution: string
+        contribution: string
+      }
+    ]
+  related_artifacts: [string]

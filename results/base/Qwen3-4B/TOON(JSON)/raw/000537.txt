@@ -1,0 +1,28 @@
+creatureProfile:
+  name: "Gryphon"
+  species: "Mythical Griffon"
+  age: 200
+  habitat:
+    region: "Himalayan Mountains"
+    climate: "alpine"
+    features:
+      - type: "cave"
+        description: "a deep, dark cave with a natural spring"
+  abilities:
+    - name: "Sonic Roar"
+      level: 8
+      cooldownSeconds: 120
+    - name: "Mist Walk"
+      level: 7
+      cooldownSeconds: 180
+  appearance:
+    color: "iridescent blue"
+    size: "large"
+    distinctiveMarks:
+      - location: "back"
+        markType: "scar"
+  diet:
+    primaryFood: "maraithen"
+    secondaryFoods:
+      - "frosted morsel"
+      - "solar nectar"

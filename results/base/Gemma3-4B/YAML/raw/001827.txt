@@ -1,0 +1,60 @@
+expedition:
+  name: "Project Chimera"
+  team:
+    members:
+      - full_name: "Dr. Aris Thorne"
+        role: "Lead Biologist"
+        skills:
+          - "Xenobotany"
+          - "Genetic Sequencing"
+          - "Sample Analysis"
+        equipment:
+          - item: "Scanning Drone"
+            quantity: 1
+          - item: "Bio-Containment Suit"
+            quantity: 2
+      - full_name: "Captain Eva Rostova"
+        role: "Pilot"
+        skills:
+          - "Astrogation"
+          - "Vehicle Operation"
+          - "Emergency Procedures"
+        equipment:
+          - item: "Navigation System"
+            quantity: 1
+          - item: "Repair Kit"
+            quantity: 1
+      - full_name: "Jax Meridian"
+        role: "Geologist"
+        skills:
+          - "Mineral Analysis"
+          - "Terrain Mapping"
+          - "Drilling"
+        equipment:
+          - item: "Geological Scanner"
+            quantity: 1
+          - item: "Drill Unit"
+            quantity: 1
+  destination:
+    planet: "Xylos-7"
+    coordinates:
+      latitude: 34.567
+      longitude: -12.890
+    atmosphere: "Nitrogen-Oxygen"
+  objectives:
+    primary: "Assess Xylos-7's potential for supporting indigenous life."
+    secondary:
+      - "Analyze Xylos-7's geological composition."
+      - "Map the planet's surface features."
+      - "Collect samples for further study."
+  timeline:
+    departure_date: "2077-03-15"
+    estimated_arrival: "2077-06-20"
+  resources:
+    supplies:
+      food_kg: 5000
+      water_liters: 10000
+    vehicles:
+      - "Long-Range Shuttle"
+      - "Rover Vehicle"
+      - "Landing Craft"

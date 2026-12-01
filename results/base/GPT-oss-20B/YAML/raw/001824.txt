@@ -1,0 +1,25 @@
+artifact:
+  name: "Scepter of the Sun King"
+  origin:
+    civilization: "Ancient Nubia"
+    estimated_age: 3500
+  materials:
+    - type: "bronze"
+      provenance: "Copper mines of the Eastern Desert"
+    - type: "lapis lazuli"
+      provenance: "Lapis mines of the Harar region"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 8.0
+  inscriptions:
+    - language: "Nubian"
+      text: "𓂋𓏏𓊪𓏏𓏏"
+    - language: "Egyptian hieroglyphs"
+      text: "𓂋𓏏𓊪𓏏𓏏"
+  current_location:
+    museum: "National Museum of Sudan"
+    display_case: "Case 12B"
+  discovery:
+    date: "1923-07-15"
+    location: "Nubian Valley, near Meroë"

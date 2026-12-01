@@ -1,0 +1,37 @@
+expedition:
+  name: "Odyssey to Titan"
+  launch_date: "2035-07-14"
+  destination:
+    planet: "Saturn"
+    moons:
+      - "Titan"
+      - "Enceladus"
+  crew:
+    - name: "Dr. Elena Ramirez"
+      role: "Commander"
+      age: 42
+      skills:
+        - "Astrophysics"
+        - "Navigation"
+        - "Leadership"
+    - name: "Lt. Marcus Lee"
+      role: "Engineer"
+      skills:
+        - "Mechanical Engineering"
+        - "Systems Maintenance"
+        - "Robotics"
+  cargo:
+    supplies:
+      food_kg: 1200
+      water_liters: 3500
+    equipment:
+      - type: "Habitat Module"
+        quantity: 2
+      - type: "Rover"
+        quantity: 1
+  mission_objectives:
+    primary: "Investigate the subsurface ocean of Titan for signs of prebiotic chemistry."
+    secondary:
+      - "Map Titan's surface geology"
+      - "Collect atmospheric samples"
+      - "Deploy autonomous probes"

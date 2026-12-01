@@ -1,0 +1,16 @@
+planet:
+  name: Xylophia-IV
+  type: gas giant
+  discovery:
+    year: 2087
+    method: space probe
+    observer: Galactic Union of Astronomers
+  moons[2]{name,diameter,orbit_period}:
+    Xylo-1,2100,3.5
+    Xylo-2,1800,7.2
+  atmosphere:
+    composition: hydrogen,helium,methane
+    pressure: 101325
+    temperature: -20
+  rings[1]{width,composition}:
+    5000,ice rock

@@ -1,0 +1,29 @@
+tooon
+creature:
+  species: Silvanus Umbra
+  taxonomy[3]: Animalia,Chordata,Mammalia
+  biology:
+    size: 0.8 meters
+    weight: 25 kilograms
+    lifespan: 15 years
+    skin_texture: Rough, moss-covered.
+  habitat:
+    region: Emberwood Forest, Northwood Mountains
+    climate: Temperate, cool with frequent rainfall
+    features: Dense foliage, underground caves, volcanic vents
+  behavior:
+    diet: Herbivore
+    activity_cycle: Nocturnal
+    social_structure: Solitary
+  anatomy:
+    limbs[2]{count,type}:
+      4,Legs - Sturdy, clawed feet for climbing
+    senses[3]{name,range}:
+      Hearing,15 meters
+      Smell,30 meters
+      Echolocation,5 meters (underground)
+  abilities[2]{name,description,rarity}:
+    Shadowblend,The creature can blend seamlessly into shadows. This ability is not visually detected. Low (3).
+    Resonance Gifting,Can induce resonant vibrations in plants to communicate and stimulate growth. High (9).
+  discovery:
+    date: "2024-10-27T14:30:00Z"

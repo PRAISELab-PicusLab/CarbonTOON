@@ -1,0 +1,30 @@
+expedition {
+  mission_name: "Abyssal Horizon"
+  launch_date: "2024-10-27T10:00:00Z"
+  duration_days: 30
+  crew[2]{
+    name: "Dr. Evelyn Reed"
+    role: "Lead Marine Biologist"
+    age: 42
+    skills[3]: "Deep-Sea Imaging", "Species Identification", "ROV Operation"
+  }
+  crew[2]{
+    name: "Ben Carter"
+    role: "ROV Technician"
+    age: 35
+    skills[3]: "Robotics", "Electrical Engineering", "Underwater Maintenance"
+  }
+  cargo {
+    manifest_id: "MH-789"
+    items[2]{
+      item_name: "Hydrothermal Vent Sample"
+      quantity: 5
+      weight_kg: 12.5
+    }
+    items[2]{
+      item_name: "Deep-Sea Camera System"
+      quantity: 1
+      weight_kg: 8.2
+    }
+  }
+}

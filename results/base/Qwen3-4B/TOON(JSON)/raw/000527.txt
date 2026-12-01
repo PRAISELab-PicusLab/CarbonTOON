@@ -1,0 +1,25 @@
+ecosystem:
+  name: "Aurora Tundra"
+  location:
+    region: "Aurora Tundra"
+    coordinates:
+      latitude: -78.2345
+      longitude: 12.3456
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 1200
+  species[1]:
+    common_name: "Glimmerfin"
+    scientific_name: "Luminispectra glimma"
+    population_estimate: 150000
+    conservation_status: "Least Concern"
+    diet:
+      - "crustacean fragments"
+      - "algae"
+    habitat:
+      description: "shallow, bioluminescent lagoons with high salinity"
+      area_sq_km: 1200
+    notable_behaviors:
+      - "bioluminescent communication"
+      - "symbiotic relationships with bioluminescent microorganisms"

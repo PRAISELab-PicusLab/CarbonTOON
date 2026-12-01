@@ -1,0 +1,63 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Anya Sharma</name>
+    <id>AS123</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>2</quantity>
+      <unit>lbs</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Mango Salsa</name>
+      <quantity>16</quantity>
+      <unit>oz</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Place chicken breasts in a slow cooker.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Pour mango salsa over the chicken.</description>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <description>Add lime juice and cilantro (optional).</description>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <description>Cook on low for 6-8 hours or high for 3-4 hours.</description>
+      <duration_minutes>420</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <fat_grams>15</fat_grams>
+    <protein_grams>40</protein_grams>
+    <carbohydrates_grams>30</carbohydrates_grams>
+  </nutrition>
+  <tags>
+    <tag>Chicken</tag>
+    <tag>Salsa</tag>
+    <tag>Spicy</tag>
+    <tag>Easy</tag>
+  </tags>
+</recipe>

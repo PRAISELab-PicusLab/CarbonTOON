@@ -1,0 +1,22 @@
+creature:
+  name: Zephyr
+  species: Wind Drake
+  age: 42
+  habitat:
+    type: forest
+    location: Misty Vale
+    features[3]: mist, towering, ancient
+  abilities[2]:
+    - name: Gale Breath
+      description: Unleashes a powerful wind blast
+      power_level: 9
+    - name: Cloud Camouflage
+      description: Merges with cloud cover
+      power_level: 6
+  diet:
+    primary_food: insects
+    secondary_foods[2]: worms, berries
+    feeding_times[3]: 06:00,12:00,18:00
+  social_behavior:
+    group_size: 5
+    hierarchy: alpha-led

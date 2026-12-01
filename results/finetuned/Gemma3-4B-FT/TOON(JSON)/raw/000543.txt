@@ -1,0 +1,40 @@
+artifact:
+  name: "Terracotta Figurine of the Guardian"
+  origin:
+    civilization: "Etruscan"
+    era: "Orientalizing Period"
+  date: "2024-03-15T10:30:00Z"
+  description: "A detailed terracotta figurine depicting a stylized guardian figure, characteristic of Etruscan funerary art.  The figurine is well-preserved with traces of original pigment."
+  materials[2]:
+    - type: Terracotta
+      percentage: 95
+    - type: Pigment (Red Ochre)
+      percentage: 5
+  dimensions:
+    height: "25.3 cm"
+    width: 18.2 cm
+    depth: 12.5 cm
+  provenance:
+    - "Excavated near Cerveteri, Italy, 2024"
+    - "Currently held in the Museo Archeologico Nazionale di Roma"
+  inscriptions[2]:
+    - language: Etruscan
+      translation: "Protect the dead from the underworld."
+    - language: Latin
+      translation: "Guardians of the afterlife."
+  condition:
+    status: Fragmentary
+    restoration:
+      details: "Several missing sections were reconstructed using similar terracotta fragments. Original paint restoration completed in 2022."
+  discovery:
+    location:
+      latitude: 41.8781
+      longitude: 12.4927
+      country: Italy
+  images[3]:
+    - url: "https://example.com/image1.jpg"
+      caption: "Close-up of the figurine's face."
+    - url: "https://example.com/image2.jpg"
+      caption: "Figurine on display in the museum."
+    - url: "https://example.com/image3.png"
+      caption: "Photograph taken in the 1950s."

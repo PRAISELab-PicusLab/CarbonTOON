@@ -1,0 +1,43 @@
+<book>
+  <title>Echoes of Eternity</title>
+  <author>
+    <name>Lydia Marlowe</name>
+    <birthYear>1975</birthYear>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Starlight Press</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Science Fiction</name>
+      <popularity>85</popularity>
+    </genre>
+    <genre>
+      <name>Philosophical Thriller</name>
+      <popularity>73</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>The Awakening</title>
+      <pages>32</pages>
+    </chapter>
+    <chapter>
+      <title>Beyond the Veil</title>
+      <pages>45</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Jordan Patel</reviewer>
+      <rating>4.5</rating>
+      <date>2023-09-12</date>
+    </review>
+    <review>
+      <reviewer>Emily Chen</reviewer>
+      <rating>4</rating>
+      <date>2023-10-05</date>
+    </review>
+  </reviews>
+</book>

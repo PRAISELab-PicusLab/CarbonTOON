@@ -1,0 +1,33 @@
+creatureProfile:
+  name: Lumiflora
+  species: Sylvani Bloom
+  age: 237
+  habitat:
+    region: Whisperwind Forest
+    climate: Temperate Rainforest
+    features[2]:
+      - type: Ancient Tree
+        description: A colossal, bioluminescent tree serving as the Lumiflora's central nesting site.
+      - type: Crystal Caves
+        description: Subterranean caves filled with energy-rich crystals, a secondary habitat.
+  abilities[3]:
+    - name: Luminescence
+      level: 8
+      cooldownSeconds: 5
+    - name: Root Manipulation
+      level: 6
+      cooldownSeconds: 10
+    - name: Spore Cloud
+      level: 4
+      cooldownSeconds: 15
+  appearance:
+    color: Emerald Green with Silver Highlights
+    size: Medium (approximately 6ft tall)
+    distinctiveMarks[1]:
+      - location: Forehead
+        markType: Floral Crest
+  diet:
+    primaryFood: Moonpetal Nectar
+    secondaryFoods[2]:
+      - Sunberries
+      - Glowshrooms

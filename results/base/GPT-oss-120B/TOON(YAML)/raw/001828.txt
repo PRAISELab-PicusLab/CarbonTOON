@@ -1,0 +1,21 @@
+artifact:
+  metadata:
+    name: Ancient Sun Disk
+    discovery_date: 2022-07-15
+    origin_civilization: Minoan
+    current_location: National Archaeology Museum
+  specifications:
+    dimensions:
+      length_cm: 45.2
+      width_cm: 45.2
+      height_cm: 5.0
+    materials[3]: bronze,stone,glass
+    age_years: 3400
+  analysis:
+    hypotheses[2]{summary,confidence_score}:
+      "Solar worship device",0.78
+      "Ceremonial offering plate",0.62
+    researchers[2]{name,institution,contribution}:
+      "Dr. Elena Rossi","University of Rome","Lead analyst"
+      "Prof. Mark Liu","Harvard University","Material composition study"
+  related_artifacts[2]: "Minoan Fresco Panel","Cycladic Marble Figurine"

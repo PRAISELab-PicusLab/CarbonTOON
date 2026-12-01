@@ -1,0 +1,40 @@
+garden{
+  name: "Royal Botanical Gardens Victoria"
+  city: "Melbourne"
+  country: "Australia"
+  size_sq_meters: 300000
+  established_year: 1842
+  sections[1]{
+    section_name: "Australian Flora"
+    plants[1]{
+      species: "Eucalyptus globulus"
+      age_years: 50
+      height_cm: 25
+      is_perennial: true
+      flowering_months: ["September", "October", "November"]
+      last_watered: "2024-10-26T10:00:00.000Z"
+      fertilizer_type: "Balanced"
+    }
+    plants[2]{
+      species: "Banksia integrifolia"
+      age_years: 30
+      height_cm: 18
+      is_perennial: true
+      flowering_months: ["July", "August"]
+      last_watered: "2024-10-25T14:30:00.000Z"
+      fertilizer_type: "Native"
+    }
+  }
+  sections[2]{
+    section_name: "Mediterranean Plants"
+    plants[1]{
+      species: "Lavandula angustifolia"
+      age_years: 12
+      height_cm: 60
+      is_perennial: true
+      flowering_months: ["June", "July"]
+      last_watered: "2024-10-27T08:15:00.000Z"
+      fertilizer_type: "Citrus"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+ecosystem:
+  name: "Coraline Trench Ecosystem"
+  location:
+    region: "Australo-Southern Oceanic Range"
+    latitude: -34.9034
+    longitude: 138.5312
+  climate:
+    type: "temperate marine"
+    average_temperature_celsius: 12.3
+    rainfall_mm_per_year: 1450
+  species:
+    - common_name: "Gossamerfin Tuna"
+      scientific_name: "Thunnus falcatus"
+      population_estimate: 12345
+      conservation_status: "least concern"
+      diet: "plankton, small fish"
+      notable_adaptations:
+        - "iridescent body for camouflage"
+        - "migratory breeding patterns"
+      sightings:
+        - date: "2025-01-10"
+          location_description: "Northwest corner of the rainforest"
+    - common_name: "Dusky Midgee"
+      scientific_name: "Ceratophyllum dactylopterus"
+      population_estimate: 87654
+      conservation_status: "vulnerable"
+      diet: "algae, detritus"
+      notable_adaptations:
+        - "bioluminescent lures"
+        - "mucus-coated exoskeleton"
+      sightings:
+        - date: "2024-11-22"
+          location_description: "Sediment-laden estuary"
+    - common_name: "Crimson Sable"
+      scientific_name: "Pteropodium crassifolium"
+      population_estimate: 345678
+      conservation_status: "endangered"
+      diet: "sponges, bryozoans"
+      notable_adaptations:
+        - "symbiotic relationship with bioluminescent bacteria"
+        - "pulmonary respiration in anoxic zones"
+      sightings:
+        - date: "2025-01-05"
+          location_description: "Sediment-laden estuary"

@@ -1,0 +1,38 @@
+{
+  "name": "Xenorian",
+  "species": "Unknown",
+  "origin": {
+    "planet": "Xylophia-IV",
+    "galaxy": "Andromeda"
+  },
+  "abilities": [
+    {
+      "type": "Telekinesis",
+      "description": "Ability to move objects with the mind",
+      "power_level": 80
+    },
+    {
+      "type": "Energy Projection",
+      "description": "Ability to project energy blasts from the hands",
+      "power_level": 90
+    }
+  ],
+  "appearance": {
+    "height_cm": 250.0,
+    "skin_color": "Iridescent Blue",
+    "eye_count": 4
+  },
+  "history": {
+    "first_sighting": "2022-01-01T00:00:00Z",
+    "known_encounters": [
+      {
+        "location": "New Titan Colony",
+        "date": "2022-02-15T14:30:00Z"
+      },
+      {
+        "location": "Earth Orbit",
+        "date": "2023-03-20T10:45:00Z"
+      }
+    ]
+  }
+}

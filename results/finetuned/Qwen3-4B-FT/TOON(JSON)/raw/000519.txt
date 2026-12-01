@@ -1,0 +1,22 @@
+creature:
+  name: Zorblax-3
+  species: Exo-Primateoid
+  origin:
+    planet: Sargoth-9
+    galaxy: Andromeda
+  abilities[2]{type,description,power_level}:
+    Energy Manipulation: Gravitationally warps nearby spacetime to deflect projectiles and projectiles of energy.
+    10
+    Bio-Luminescence: Emits bioluminescent light to confuse and communicate with potential predators.
+    75
+  appearance:
+    height_cm: 2.8
+    skin_color: Prismatic (varies with emotion)
+    eye_count: 6
+  history:
+    first_sighting: "2025-12-25T08:00:00Z"
+    known_encounters[2]:
+      - location: "Sargoth-9 - Prime Research Station"
+        date: "2025-12-25T08:00:00Z"
+      - location: "Orbital Observation Deck - Sargoth-9"
+        date: "2026-01-05T12:30:00Z"

@@ -1,0 +1,30 @@
+exhibition:
+  title: "Abstract Visions: Modern Art in Transition"
+  curator:
+    name: "Dr. Elara M. Voss"
+    contact:
+      email: "elara.voss@artcurator.com"
+      phone: "+12345678901"
+  exhibit:
+    opening_date: "2026-01-09"
+    closing_date: "2026-01-11"
+  rooms:
+    - name: "Eclipse of Form"
+      theme: "Exploring the interplay of light and shadow in post-war abstract expressionism"
+      artworks:
+        - artist: "Lars R. Nørgaard"
+          title: "Flicker 123"
+          year: 2018
+          medium: "Acrylic on canvas"
+          dimensions:
+            height_cm: 120.5
+            width_cm: 160.3
+          provenance: "Acquired from 2015 gallery show; private collection since 2017"
+        - artist: "Mina S. Kaur"
+          title: "Luminous Fracture"
+          year: 2020
+          medium: "Mixed media"
+          dimensions:
+            height_cm: 95.2
+            width_cm: 110.7
+          provenance: "Bought at 2019 Art Basel; loaned to 2021 Museum of Modern Art"

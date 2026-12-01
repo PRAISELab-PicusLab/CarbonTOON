@@ -1,0 +1,24 @@
+artifact:
+  name: "Golden Sun Disk"
+  origin:
+    civilization: "Minoan"
+    era: "Late Bronze Age"
+  materials:
+    primary: "Gold"
+    secondary: "Electrum"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2.0
+  features:
+    - description: "Intricate concentric sunburst pattern with raised relief."
+      type: "engraving"
+    - description: "Central cavity that holds a small amber bead."
+      type: "mechanism"
+  provenance:
+    previous_owners:
+      - name: "British Museum"
+        acquisition_year: 1902
+    discovery:
+      location: "Knossos Palace, Crete"
+      date: "1900-05-14"

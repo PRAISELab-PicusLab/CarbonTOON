@@ -1,0 +1,24 @@
+artifact:
+  name: Sunstone Disc of Quetzal
+  origin:
+    civilization: Aztec
+    era: Postclassic Period
+  materials:
+    primary: Obsidian
+    secondary: Jade, Gold
+  dimensions:
+    height_cm: 30.5
+    width_cm: 30.5
+    depth_cm: 7.6
+  features:
+    - type: Engraving
+      description: Intricate carvings depicting the sun god Tonatiuh and calendrical glyphs.
+    - type: Polishing
+      description: Highly polished surface reflecting light, suggesting ritualistic use.
+  provenance:
+    previous_owners:
+      - name: Lord Harrington
+        acquisition_year: 1888
+    discovery:
+      location: Tenochtitlan, Mexico
+      date: 1521-08-13

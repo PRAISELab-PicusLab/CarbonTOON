@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Minoan Snake Goddess",
+    "origin": {
+      "culture": "Minoan",
+      "period": "Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "faience",
+        "quantity_grams": 120
+      },
+      {
+        "type": "gold",
+        "quantity_grams": 5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 29.5,
+      "width_cm": 12.5,
+      "depth_cm": 8.3
+    },
+    "features": [
+      {
+        "description": "Intricate detailing of snakes in the goddess's hands",
+        "estimated_age_years": 3600
+      },
+      {
+        "description": "Polychrome faience with gold accents",
+        "estimated_age_years": 3600
+      }
+    ],
+    "current_location": {
+      "museum": "Heraklion Archaeological Museum",
+      "room": "Room 12",
+      "display_case": "Case 24"
+    }
+  }
+}

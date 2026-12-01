@@ -1,0 +1,31 @@
+recipe:
+  title: "Spicy Shrimp and Avocado Tacos"
+  author:
+    name: "Ava Rodriguez"
+    profileUrl: "https://www.avarodriguez.com"
+  metadata:
+    cuisine: Mexican
+    prepTimeMinutes: 25
+    tags[2]: spicy,vegetarian
+  nutrition:
+    calories: 350
+  ingredients[3]:
+    - name: Shrimp
+      quantity: 1
+      unit: lbs
+      preparation: peeled & deveined
+    - name: Avocado
+      quantity: 2
+      unit: medium
+      preparation: diced
+    - name: Lime Juice
+      quantity: 0.5
+      unit: cup
+  steps[2]:
+    - order: 1
+      instruction: "Cook shrimp according to package directions."
+      timer: 5
+      notes: "Be careful not to overcook."
+    - order: 2
+      instruction: "Assemble tacos with shrimp, avocado, and a squeeze of lime juice."
+      timer: 0

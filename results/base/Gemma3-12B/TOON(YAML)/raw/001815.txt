@@ -1,0 +1,20 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: "New York"
+    country: "USA"
+  established_year: 1925
+  director:
+    name: "Dr. Eleanor Vance"
+    tenure_years: 15
+  galleries[1]:
+    - title: "Renaissance Masters"
+      theme: "European Renaissance Art"
+      artworks[1]:
+        - title: "Portrait of a Young Man"
+          artist: "Leonardo da Vinci"
+          year_created: 1503
+          medium: "Oil on wood"
+          dimensions:
+            height_cm: 77.6
+            width_cm: 53.0

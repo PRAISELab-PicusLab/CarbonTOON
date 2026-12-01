@@ -1,0 +1,40 @@
+<recipe>
+  <name>Spicy Thai Coconut Curry</name>
+  <author>Chef Ananda</author>
+  <cuisine>Thai</cuisine>
+  <prepTime>PT20M</prepTime>
+  <cookTime>PT40M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>coconut milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>red curry paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Sauté aromatics until fragrant.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Add curry paste and coconut milk, simmer.</description>
+      <duration>PT15M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>20</fat>
+    <protein>8</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+</recipe>

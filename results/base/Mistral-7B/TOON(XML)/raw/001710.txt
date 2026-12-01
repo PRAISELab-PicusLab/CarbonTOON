@@ -1,0 +1,20 @@
+planet:
+  name: Xylos
+  mass: 1.4
+  orbital_period: 365.2
+  distance_from_star: 1.0
+  atmosphere:
+    composition: nitrogen, oxygen, argon
+    pressure: 1.01
+    layers[1]:
+      - name: Troposphere
+        altitude_range: 0-12
+        temperature: 15
+  moons[1]:
+    - name: Luminara
+      diameter: 3474
+      discovered_by: Dr. Elara Voss
+      discovery_date: 2045-03-15
+  rings[1]:
+    - composition: ice, dust
+      radius: 100000

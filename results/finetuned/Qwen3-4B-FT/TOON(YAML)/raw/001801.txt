@@ -1,0 +1,43 @@
+museum:
+  name: The Picasso Museum
+  location:
+    city: Paris
+    country: France
+  founded_year: 1800
+  director:
+    name: John Doe
+    tenure_years: 5
+  exhibits[3]:
+    - title: "The Starry Night"
+      artist: Vincent van Gogh
+      year: 1889
+      medium: oil on canvas
+      dimensions:
+        height_cm: 79.0
+        width_cm: 92.0
+      on_loan: true
+      provenance:
+        previous_owners[2]: Private Collection
+        acquisition_date: "1995-04-15"
+    - title: "The Persistence of Memory"
+      artist: Salvador Dalí
+      year: 1931
+      medium: oil on canvas
+      dimensions:
+        height_cm: 73.0
+        width_cm: 92.0
+      on_loan: false
+      provenance:
+        previous_owners[1]: Museum of Modern Art
+        acquisition_date: "1957-07-25"
+    - title: "Guernica"
+      artist: Pablo Picasso
+      year: 1937
+      medium: oil on canvas
+      dimensions:
+        height_cm: 349.0
+        width_cm: 776.0
+      on_loan: true
+      provenance:
+        previous_owners[1]: Spanish National Museum of Modern Art
+        acquisition_date: "2005-11-10"

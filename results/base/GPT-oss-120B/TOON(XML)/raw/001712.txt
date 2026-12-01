@@ -1,0 +1,17 @@
+creature:
+  name: Zorath the Nebula Walker
+  species: Xelorian
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  stats:
+    height: 250
+    weight: 340
+    age: 127
+  abilities:
+    ability[2]{name,power_level,type}:
+      Mind Surge,85,telepathy
+      Gravimetric Pulse,70,strength
+  companions:
+    companion[1]{name,species,role}:
+      Lyra Quill,Quillian,Navigator

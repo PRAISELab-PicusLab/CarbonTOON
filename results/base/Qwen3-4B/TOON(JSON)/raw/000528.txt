@@ -1,0 +1,17 @@
+artifact.name: "Celestial Vase"  
+artifact.origin.culture: "Minoan Civilization"  
+artifact.origin.period: "Late Bronze Age"  
+artifact.materials.primary: "Ceramic"  
+artifact.materials.secondary: "Lacquer"  
+artifact.dimensions.height_cm: 25.5  
+artifact.dimensions.width_cm: 18.2  
+artifact.dimensions.depth_cm: 0  
+artifact.location.current_museum: "Museum of Fine Arts"  
+artifact.location.room: "Ceramic and Pottery Gallery"  
+artifact.provenance.history[1]{event,date,location}:  
+  - event: "discovered"  
+    date: "2023-04-15"  
+    location: "Thessaly, Greece"  
+artifact.images[1]{url,description}:  
+  - url: "https://example.com/image1.jpg"  
+    description: "Vase with intricate floral patterns"

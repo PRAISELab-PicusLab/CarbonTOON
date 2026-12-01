@@ -1,0 +1,21 @@
+museum:
+  name: The Stellaris Museum of Intergalactic Art
+  location:
+    city: Nova Prime
+    country: Xylos
+  founded_year: 2347
+  curators[1]:
+    - name: Dr. Aris Thorne
+      specialty: Xenolithic Sculpture
+      years_of_experience: 32
+  exhibits[1]:
+    - title: "Echoes of the Void"
+      artist: Lyra Nova
+      year_created: 2345
+      medium: Bioluminescent Crystal Weaving
+      dimensions:
+        height_cm: 150.0
+        width_cm: 80.0
+      on_display: true
+      provenance:
+        previous_owners[3]: The Nova Collective, Zarthus Mining Corporation, Private Collector on Kepler-186f

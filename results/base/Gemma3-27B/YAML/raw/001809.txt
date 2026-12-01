@@ -1,0 +1,43 @@
+artifact:
+  name: "The Sunstone of Aethelred"
+  origin: "Anglo-Saxon Northumbria"
+  dimensions:
+    height_cm: 25.5
+    width_cm: 18.2
+    depth_cm: 7.1
+    weight_kg: 3.4
+  materials:
+    - "Gold"
+    - "Garnet"
+    - "Silver"
+    - "Enamel"
+  inscriptions:
+    - language: "Old English"
+      text: "ᚪᚦᚩᚣᚫᚣᚫ ᚠᚢᚦᚪᚱᚳ"
+    - language: "Latin"
+      text: "Gloria in excelsis Deo"
+  discovery:
+    date: "1931-07-15"
+    location: "Sutton Hoo, Suffolk, England"
+    discoverer: "Basil Brown"
+  current_location:
+    museum: "British Museum"
+    city: "London"
+  restorations:
+    - year: 1932
+      description: "Initial cleaning and consolidation of enamel."
+    - year: 1985
+      description: "Detailed analysis of metal composition."
+    - year: 2003
+      description: "Minor repairs to gold filigree."
+  historical_significance: "Believed to be a royal emblem, possibly belonging to a Northumbrian king."
+  associated_figures:
+    - name: "Aethelred of Northumbria"
+      role: "Possible Owner"
+    - name: "Raedwald of East Anglia"
+      role: "Possible Patron"
+  provenance:
+    - period: "Early 7th Century"
+      details: "Burial context suggests high status."
+    - period: "Medieval Period"
+      details: "Likely lost or hidden during Viking raids."

@@ -1,0 +1,25 @@
+artifact:
+  name: "The Scepter of Anubis"
+  origin:
+    civilization: "Ancient Egyptian"
+    era: "New Kingdom"
+  composition:
+    materials:
+      - type: "Gold"
+        percentage: 75
+      - type: "Lapis Lazuli"
+        percentage: 25
+  dimensions:
+    height_cm: 60
+    width_cm: 10
+    depth_cm: 5
+  discovery:
+    location:
+      country: "Egypt"
+      site: "Valley of the Kings"
+    date: "1922-11-04"
+  features:
+    - description: "Intricate hieroglyphics depicting the afterlife"
+      is_unique: true
+    - description: "Crafted with a rare alloy of gold and lapis lazuli"
+      is_unique: false

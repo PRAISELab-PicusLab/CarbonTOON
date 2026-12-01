@@ -1,0 +1,26 @@
+artifact:
+    name: "The Star-Whisperer Vase"
+    origin: "Eldoriaan Civilisation"
+    discovery:
+      date: "2023-04-05"
+      location: "Sahara Desert, 35.6828° N, 9.1516° E"
+    dimensions:
+      height_cm: 72.3
+      width_cm: 45.8
+    materials:
+      - "Gold"
+      - "Lapis Lazuli"
+      - "Carnelian"
+    inscriptions:
+      - language: "Hieroglyphic"
+        text: "Sah, the Star-Whisperer, blesses the land of Eldoriaan. May the stars guide your path."
+      - language: "Coptic"
+        text: "Hosanna, the Star-Whisperer, who holds the key to the Celestial Code."
+    current_location:
+      museum: "Eldoriaan National Museum of Antiquities"
+      city: "Aelthorin"
+    restorations:
+      - year: 1998
+        description: "Stabilized fragile lapis lazuli inlay; replaced cracked gold cladding."
+      - year: 2017
+        description: "Reinforced base with modern composite material to prevent further degradation."

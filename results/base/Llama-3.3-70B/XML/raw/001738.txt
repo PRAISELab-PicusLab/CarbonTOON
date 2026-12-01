@@ -1,0 +1,32 @@
+<planet type="terrestrial">
+  <name>Xylophia-IV</name>
+  <atmosphere habitable="true">
+    <composition>nitrogen, oxygen, carbon dioxide</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <satellites>
+    <satellite diameter="3476">
+      <name>Luna-Nova</name>
+      <orbit eccentricity="0.05">
+        <period>27.3</period>
+        <distance>384400</distance>
+      </orbit>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform intelligence="sentient">
+      <species>Xylophians</species>
+      <population>1000000</population>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>water</type>
+      <quantity>1000000 km^3</quantity>
+    </resource>
+    <resource>
+      <type>minerals</type>
+      <quantity>5000000 tons</quantity>
+    </resource>
+  </resources>
+</planet>

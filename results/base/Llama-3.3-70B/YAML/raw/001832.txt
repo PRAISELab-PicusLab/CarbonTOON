@@ -1,0 +1,24 @@
+exhibit:
+  title: Ancient Civilizations
+  curator:
+    name: Dr. Maria Rodriguez
+    contact:
+      email: maria.rodriguez@museum.org
+      phone: +1 123 456 7890
+  artifacts:
+    - name: Golden Chalice
+      origin: Ancient Egypt
+      year: 1200
+      materials:
+        - Gold
+        - Lapis Lazuli
+      dimensions:
+        height_cm: 20.5
+        width_cm: 15.2
+        depth_cm: 10.8
+      on_loan: true
+      loan_info:
+        institution: The British Museum
+        return_date: 2024-12-31
+  opening_date: 2024-06-01
+  closing_date: 2024-12-31

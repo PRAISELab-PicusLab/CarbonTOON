@@ -1,0 +1,26 @@
+expedition:
+  team:
+    name: "Interstellar Voyager Alpha-1"
+    members[1]:
+      - full_name: "Alice S. Explorer"
+        role: pilot
+        skills[3]: astrophysics,first-aid,autonomous navigation
+        equipment[1]:
+          item: thruster module
+          quantity: 2
+  destination:
+    planet: Titan
+    coordinates:
+      latitude: 66.67
+      longitude: -90.0
+  objectives:
+    primary: "Collect biological samples from Titan's methane lakes"
+    secondary[2]: "Investigate cryovolcanic activity","Analyze Titan's atmosphere for potential methane sources"
+  timeline:
+    departure_date: "2025-01-15T08:00:00Z"
+    estimated_arrival: "2025-02-28T10:00:00Z"
+  resources:
+    supplies:
+      food_kg: 1500
+      water_liters: 3000
+    vehicles[3]: lander-1,hovercraft-2,transport-3

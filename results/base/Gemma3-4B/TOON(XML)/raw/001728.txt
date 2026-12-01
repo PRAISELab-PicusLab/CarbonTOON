@@ -1,0 +1,52 @@
+recipe:
+  title: "Spicy Shrimp Tacos"
+  author:
+    name: "Maria Rodriguez"
+    role: "Chef"
+  ingredients:
+    - name: "Shrimp"
+      quantity: 1.5
+      unit: "lbs"
+    - name: "Corn Tortillas"
+      quantity: 12
+      unit: "count"
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "medium"
+    - name: "Cilantro"
+      quantity: 1
+      unit: "bunch"
+    - name: "Lime"
+      quantity: 2
+      unit: "count"
+    - name: "Salsa"
+      quantity: 1
+      unit: "cup"
+    - name: "Avocado"
+      quantity: 1
+      unit: "medium"
+  steps:
+    - instruction: "Cook the shrimp in a skillet with chili powder, cumin, and paprika."
+      duration_minutes: 8
+      tools: ["Skillet", "Chili powder", "Cumin", "Paprika"]
+    - instruction: "Warm the tortillas."
+      duration_minutes: 5
+      tools: ["Skillet", "Tongs"]
+    - instruction: "Dice the red onion and cilantro."
+      duration_minutes: 3
+      tools: ["Knife"]
+    - instruction: "Slice the avocado."
+      duration_minutes: 2
+      tools: ["Knife"]
+    - instruction: "Assemble the tacos with shrimp, tortillas, red onion, cilantro, avocado, and salsa."
+      duration_minutes: 5
+      tools: ["Tongs"]
+  nutrition:
+    calories: 350
+    protein_grams: 25
+    fat_grams: 15
+    carbohydrates_grams: 20
+  metadata:
+    cuisine: "Mexican"
+    difficulty: "Easy"
+    published_date: "2024-01-26"

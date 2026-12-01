@@ -1,0 +1,22 @@
+expedition:
+  mission_name: "Abyssal Horizon Expedition"
+  launch_date: "2024-03-15"
+  duration_days: 120
+  crew[2]{name,role,age,skills}:
+    - name: "Dr. Aris Thorne"
+      role: "Lead Marine Biologist"
+      age: 45
+      skills: "deep-sea ecology, ROV operation, data analysis"
+    - name: "Jia Li"
+      role: "Chief Engineer"
+      age: 32
+      skills: "hydrothermal vent systems, submersible maintenance, robotics"
+  cargo:
+    manifest_id: "AHX-2024-03-15-001"
+    items[2]{item_name,quantity,weight_kg}:
+      - name: "Deep-Sea Camera System"
+        quantity: 1
+        weight_kg: 250.5
+      - name: "Sediment Coring Device"
+        quantity: 2
+        weight_kg: 180.2

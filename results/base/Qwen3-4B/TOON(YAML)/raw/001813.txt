@@ -1,0 +1,26 @@
+ecosystem:
+  name: "Luminara Tundra"
+  location:
+    latitude: 62.123456
+    longitude: -147.654321
+  climate:
+    type: "Polar Tundra"
+    average_temperature_celsius: -25.5
+  flora:
+    - species: "Luminara Virea"
+      population_estimate: 120000
+      notable_features:
+        - "bioluminescent leaves that emit soft blue light at night"
+        - "symbiotic relationship with glacial fungi"
+  fauna:
+    - species: "Gigas Ovivore"
+      diet: "herbivore"
+      population_estimate: 450000
+      conservation_status: "least concern"
+  events:
+    - event_name: "Bioluminescent Bloom of 2022"
+      date: "2022-03-15"
+      impact_summary: "Widespread bioluminescent spores created a 1000km radius light show, altering local migratory patterns"
+    - event_name: "Gigas Ovivore Migration"
+      date: "2023-07-22"
+      impact_summary: "Massive herbivore movement caused temporary soil nutrient depletion in 30% of tundra regions"

@@ -1,0 +1,61 @@
+<recipe>
+  <title>Spiced Pumpkin and Coconut Curry</title>
+  <author>
+    <name>Aisha Sharma</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <name>Pumpkin</name>
+    <quantity>500</quantity>
+    <unit>grams</unit>
+    <name>Coconut Milk</name>
+    <quantity>400</quantity>
+    <unit>ml</unit>
+    <name>Red Onion</name>
+    <quantity>1</quantity>
+    <unit>medium</unit>
+    <name>Ginger</name>
+    <quantity>2</quantity>
+    <unit>cm</unit>
+    <name>Garlic</name>
+    <quantity>4</quantity>
+    <unit>cloves</unit>
+    <name>Curry Powder</name>
+    <quantity>2</quantity>
+    <unit>tbsp</unit>
+    <name>Chili Powder</name>
+    <quantity>1</quantity>
+    <unit>tsp</unit>
+    <name>Lime Juice</name>
+    <quantity>1</quantity>
+    <unit>tbsp</unit>
+  </ingredients>
+  <steps>
+    <instruction>Heat oil in a large pot over medium heat. Add chopped onion and cook until softened.</instruction>
+    <duration_minutes>5</duration_minutes>
+    <tools>Pot, Knife</tools>
+    <instruction>Add grated ginger and minced garlic. Cook for 1 minute more.</instruction>
+    <duration_minutes>1</duration_minutes>
+    <tools>Pot, Grater, Knife</tools>
+    <instruction>Stir in curry powder and chili powder. Cook for 30 seconds.</instruction>
+    <duration_minutes>0</duration_minutes>
+    <tools>Pot</tools>
+    <instruction>Add cubed pumpkin and coconut milk. Bring to a simmer, then reduce heat and cook for 20 minutes, or until pumpkin is tender.</instruction>
+    <duration_minutes>20</duration_minutes>
+    <tools>Pot</tools>
+    <instruction>Stir in lime juice. Season with salt and pepper to taste.</instruction>
+    <duration_minutes>1</duration_minutes>
+    <tools>Pot</tools>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <protein_grams>8</protein_grams>
+    <fat_grams>25</fat_grams>
+    <carbohydrates_grams>30</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Indian</cuisine>
+    <difficulty>Easy</difficulty>
+    <published_date>2023-10-27</published_date>
+  </metadata>
+</recipe>

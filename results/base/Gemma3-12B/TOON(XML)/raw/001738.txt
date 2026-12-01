@@ -1,0 +1,21 @@
+planet[1]{name,type,satellites[1],atmosphere,lifeforms[1],resources[1]}:
+  name: Xylos
+  type: terrestrial
+  atmosphere:
+    composition: nitrogen,oxygen,argon
+    pressure: 101.3
+    habitable: true
+  satellites[1]{name,diameter,orbit}:
+    name: Luna-X
+    diameter: 3474
+    orbit:
+      period: 27.3
+      distance: 384400
+      eccentricity: 0.0549
+  lifeforms[1]{species,population,intelligence}:
+    species: Xylosian
+    population: 1000000000
+    intelligence: sentient
+  resources[1]{type,quantity}:
+    type: water
+    quantity: 1.2e18

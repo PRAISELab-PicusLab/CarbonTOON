@@ -1,0 +1,26 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: +1-555-123-4567
+  ingredients[3]{name,quantity,unit}:
+    Flour,200,grams
+    Sugar,150,grams
+    Cocoa Powder,50,grams
+  steps[2]:
+    - instruction: Preheat oven to 180C.
+      duration:
+        minutes: 10
+      tools: oven, baking tray
+    - instruction: Mix dry ingredients and bake.
+      duration:
+        minutes: 30
+      tools: mixer, spatula
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 5
+    carbohydrates: 45
+  tags[3]: vegan,dessert,quick

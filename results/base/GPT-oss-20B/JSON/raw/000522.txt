@@ -1,0 +1,54 @@
+{
+  "expedition": {
+    "mission_name": "Odyssey IX",
+    "leader": {
+      "name": "Commander Elena Voss",
+      "rank": "Commander",
+      "contact": {
+        "email": "elena.voss@deepspace.org",
+        "phone": "+1-555-0198"
+      }
+    },
+    "crew": [
+      {
+        "name": "Dr. Marcus Li",
+        "role": "Chief Science Officer",
+        "skills": [
+          "Astrobiology",
+          "Geology",
+          "Data Analysis"
+        ]
+      },
+      {
+        "name": "Lt. Aisha Rahman",
+        "role": "Flight Engineer",
+        "skills": [
+          "Propulsion Systems",
+          "Mechanical Engineering",
+          "EVA Operations"
+        ]
+      }
+    ],
+    "destination": {
+      "planet": "Kepler-442b",
+      "coordinates": {
+        "latitude": 12.345,
+        "longitude": -98.765
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Oxygen Tanks",
+        "quantity": 50
+      },
+      {
+        "item": "Food Rations",
+        "quantity": 200
+      },
+      {
+        "item": "Medical Kit",
+        "quantity": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: "The Star-Whisperer"
+  discovery_date: "2023-04-05"
+  origin:
+    civilization: "Auric Union"
+    era: "Golden Age of Luminara"
+  materials[2]:
+    - type: "quartzite"
+      provenance: "Mount Sireon, northern expanse"
+    - type: "goldsil"
+      provenance: "Crimson Dune, southern deserts"
+  dimensions:
+    height_cm: 135.2
+    width_cm: 72.4
+    depth_cm: 34.8
+  features[2]:
+    - description: "Inlaid constellations in iridite"
+      condition: "intact, with 12% surface etching"
+    - description: "Micro-etched star map in 14K gold"
+      condition: "preserved, with 3% corrosion"
+  current_location:
+    museum: "Luminara National Museum of Antiquities"
+    display_case: "A-12, Hall of Celestial Artifacts"

@@ -1,0 +1,22 @@
+to
+ecosystem:
+  name: Azure Basin
+  location:
+    latitude: 34.5
+    longitude: -118.2
+  climate:
+    type: Mediterranean
+    average_temperature_celsius: 18.5
+  dominant_species: Giant Sequoia
+  plant_species[2]:
+    - scientific_name: Sequoia sempervirens
+      common_name: Coast Redwood
+      population_estimate: 150000
+  animal_species[2]:
+    - scientific_name: Ursus americanus
+      conservation_status: Least Concern
+      average_lifespan_years: 20
+      diet: Omnivore
+  environmental_threats[2]:
+    - type: Habitat Loss
+      severity: Medium

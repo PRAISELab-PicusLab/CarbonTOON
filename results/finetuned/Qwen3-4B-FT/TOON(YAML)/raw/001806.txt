@@ -1,0 +1,26 @@
+brewery:
+  name: "The Crafted Bean Brewery"
+  location:
+    city: "Portland, OR"
+    country: United States
+  founded_year: 2008
+  owner: "Green Valley Brewing Co."
+  beers[1]:
+    name: "IPA Express"
+    style: IPA
+    abv: 7.5
+    awards[2]:
+      - title: "Best IPAs - Pacific Northwest Regional Championship"
+        year: 2021
+      - title: "Top 10 IPAs - Craft Brewers Guild Awards"
+        year: 2022
+    ingredients:
+      hops[2]: Cascade,Hallertau
+      malts[2]: Pilsner,Malt
+      yeast: "California Ale Strain"
+  tours:
+    available: true
+    schedule[1]:
+      day: Saturday
+      start_time: "10:00"
+      duration_minutes: 90

@@ -1,0 +1,15 @@
+creature:
+  name: Zephyr Swiftclaw
+  species: Skywolf
+  age: 127
+  attributes:
+    height: 185
+    color: Azure
+    abilities[3]: Shadowmeld,Windwalking,Enhanced Perception
+  habitat:
+    location: The Floating Peaks of Aethel
+    climate: Temperate
+    resources[3]: Mithril Veins,Sky Crystals,Air Elemental Deposits
+companions[2]{name,species,bond_level}:
+  - Whisperwind,Griffon,9
+  - Solara,Glimmering Moth,5

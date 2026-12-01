@@ -1,0 +1,28 @@
+festival:
+  name: "Stellar Harmony Festival"
+  location:
+    city: "Portland"
+    venue: "Waterfront Park"
+  dates:
+    start: "2024-07-15"
+    end: "2024-07-17"
+  lineup:
+    - artist: "The Cosmic Waves"
+      set_time: "19:30"
+      stage: "Main Stage"
+      special_guests: ["DJ Nova", "Luna Vibes"]
+    - artist: "Echoes of Tomorrow"
+      set_time: "21:00"
+      stage: "Main Stage"
+      special_guests: []
+  tickets:
+    types:
+      - category: "General Admission"
+        price: 99.99
+        availability: 5000
+      - category: "VIP"
+        price: 199.99
+        availability: 1000
+  sponsors:
+    main: "Stellar Audio Systems"
+    secondary: ["Portland Music Collective", "Green Stage Initiative", "Local Brews Co."]

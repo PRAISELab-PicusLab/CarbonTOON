@@ -1,0 +1,20 @@
+artifact:
+  name: Bronze Scepter of Nefertari
+  origin:
+    culture: Ancient Egypt
+    period: Late Bronze Age
+  materials:
+    primary: Bronze
+    secondary: Gold leaf
+  dimensions:
+    height_cm: 120
+    width_cm: 5
+    depth_cm: 3
+  location:
+    current_museum: The British Museum
+    room: Egyptian Antiquities Gallery 3
+  provenance:
+    history[1]{event,date,location}:
+      discovered,2023-07-15,Giza Plateau
+  images[1]{url,description}:
+    "https://example.com/images/bronze_scepter.jpg",Close-up of the bronze scepter with gold leaf detailing.

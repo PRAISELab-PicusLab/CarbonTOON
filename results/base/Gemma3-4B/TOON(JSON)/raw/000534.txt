@@ -1,0 +1,41 @@
+artifact{
+  name: "The Serpent's Eye Amulet"
+  origin{
+    culture: "Ancient Egyptian"
+    estimated_period: "New Kingdom"
+  }
+  materials[
+    "Gold"
+    "Lapis Lazuli"
+    "Carnelian"
+  ]
+  dimensions{
+    height_cm: 7.5
+    width_cm: 5.2
+    depth_cm: 2.8
+  }
+  provenance{
+    previous_owners[
+      {
+        name: "Lord Harrington"
+        acquisition_year: 1888
+      }
+      {
+        name: "The Blackwood Collection"
+        acquisition_year: 1922
+      }
+    ]
+    restoration_history[
+      {
+        date: "1955-03-15"
+        description: "Cleaning and stabilization"
+        restorer: "Dr. Evelyn Reed"
+      }
+    ]
+  }
+  exhibition_records{
+    venue: "The Metropolitan Museum of Art"
+    venue: "The British Museum"
+    venue: "The Louvre"
+  }
+}

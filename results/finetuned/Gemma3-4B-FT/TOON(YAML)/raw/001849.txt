@@ -1,0 +1,22 @@
+game:
+  title: "Aethelgard: Echoes of the Fallen"
+  release_year: 2023
+  genre: RPG
+  platforms[1]{name,release_date}:
+    PC,2023-03-15
+    Switch,2023-03-22
+    PS5,2023-04-05
+    XboxSeriesX,"2023-04-12"
+  supported_languages[3]: English,French,German
+  developer:
+    name: "Silverleaf Studios"
+    founded: 2018
+    location:
+      city: Oakhaven
+      country: Eldoria
+  reviews[3]{reviewer,score,date,comment}:
+    "GameSpot",8.5,"2023-03-28","A stunning RPG with rich lore and engaging combat."
+    "IGN",9.2,"2023-04-01","Excellent storytelling and gorgeous visuals."
+    "Kotaku",7.8,"2023-04-10","Can be a little slow-paced at times, but a worthwhile experience."
+  expansions[1]{title,release_year,features}:
+    The Obsidian Heart,2024,Adds a new region,new playable characters,and a challenging endgame dungeon.

@@ -1,0 +1,35 @@
+{
+  "creature": {
+    "name": "Aetherwing",
+    "species": "Draconic",
+    "age": 120,
+    "traits": {
+      "color": "emerald",
+      "size": "large",
+      "abilities": [
+        {
+          "name": "Skyfire",
+          "power_level": 9
+        },
+        {
+          "name": "Echo Step",
+          "power_level": 7
+        }
+      ]
+    },
+    "habitat": {
+      "region": "Eldermist Peaks",
+      "climate": "temperate",
+      "features": [
+        {
+          "type": "glimmering lake",
+          "description": "A crystal-clear lake that reflects the sky."
+        },
+        {
+          "type": "ancient forest",
+          "description": "A dense forest of towering silver trees."
+        }
+      ]
+    }
+  }
+}

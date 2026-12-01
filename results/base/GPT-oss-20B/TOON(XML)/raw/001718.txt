@@ -1,0 +1,20 @@
+creature:
+  name: Aetherwyrm
+  species: Draconic
+  age: 1200
+  habitat:
+    region: Elderglen
+    climate: Temperate
+  abilities[2]{type,power_level,description}:
+    Fire Breath,9,Emits a torrent of flame.
+    Invisibility,7,Can become unseen.
+  appearance:
+    color: Silver
+    size: Large
+    distinctive_markings: Glowing runes along spine
+  history:
+    origin_story: Born from the fusion of sky and stone.
+    discovery_date: 2023-07-15
+  relationships[2]{related_creature,relationship_type}:
+    Stormwing,ally
+    Nightmare Serpent,rival

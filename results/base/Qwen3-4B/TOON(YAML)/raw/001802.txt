@@ -1,0 +1,22 @@
+creature:
+  name: Luminara
+  species: Starweaver
+  habitat:
+    region: Celestial Expanse
+    climate: Tidally Cyclic
+    features: [ "bioluminescent filaments", "shifting iridescence", "resonant vocalizations" ]
+  abilities:
+    - type: "Auric Symbiosis"
+      description: "Mimics starlight patterns to disorient predators"
+      power_level: 7
+    - type: "Chromatic Surge"
+      description: "Emits paralyzing light waves in specific spectral ranges"
+      power_level: 3
+  appearance:
+    size: "medium"
+    color: "silver with opalescent undertones"
+    distinctive_marks: [ "crescent-shaped bioluminescent patterns", "luminescent crests" ]
+  history:
+    discovery_date: "2023-04-15"
+    discoverer: "Dr. Elara Voss and the Interstellar Mycological Society"
+    legend: "The Starweaver is said to be a living bridge between cosmic forces and terrestrial life, its light patterns containing ancient star maps."

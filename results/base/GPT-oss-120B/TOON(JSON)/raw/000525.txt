@@ -1,0 +1,19 @@
+name: Ancient Golden Scepter
+origin:
+  period: Late Bronze Age
+  region: Anatolia
+materials[2]{type,provenance}:
+  Gold,Local mine
+  Electrum,Trade route
+dimensions:
+  height_cm: 45
+  width_cm: 5
+  depth_cm: 5
+features[2]{description,condition}:
+  Intricate filigree work on shaft,Excellent
+  Engraved hieroglyphic inscription,Good
+discovery:
+  location:
+    latitude: 38.423
+    longitude: 27.142
+  date_found: 2023-07-15

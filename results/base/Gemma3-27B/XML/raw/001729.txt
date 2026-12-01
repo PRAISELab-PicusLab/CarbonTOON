@@ -1,0 +1,44 @@
+<creature>
+  <name>Xylarion</name>
+  <species>Crystalline Sentient</species>
+  <origin>
+    <planet>Ky'than</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <physiology>
+    <height>280</height>
+    <weight>150.5</weight>
+    <limbs>6</limbs>
+  </physiology>
+  <abilities>
+    <ability>
+      <name>Crystalline Resonance</name>
+      <powerLevel>75</powerLevel>
+      <type>Psychic</type>
+      <cooldownSeconds>12.3</cooldownSeconds>
+    </ability>
+    <ability>
+      <name>Shard Projection</name>
+      <powerLevel>60</powerLevel>
+      <type>Physical</type>
+      <cooldownSeconds>5.0</cooldownSeconds>
+    </ability>
+  </abilities>
+  <equipment>
+    <item>
+      <itemName>Aetherium Blade</itemName>
+      <rarity>Legendary</rarity>
+      <acquiredFrom>The Sunken City of Zargoth</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Grants increased energy damage and life steal.</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+    <item>
+      <itemName>Ky'thanian Shield</itemName>
+      <rarity>Rare</rarity>
+      <acquiredFrom>Ancient Ky'thanian Ruins</acquiredFrom>
+    </item>
+  </equipment>
+</creature>

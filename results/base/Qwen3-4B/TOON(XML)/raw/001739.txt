@@ -1,0 +1,15 @@
+recipe:
+  title: "Spicy Venetian Stuffed Shells"
+  author:
+    name: "Lina Conti"
+    profileUrl: "https://veniceai.com/author/lna123"
+  ingredients[1]{name,quantity,unit,optional}:
+    "Mild Spicy Pimentón": 150, "grams", true
+  steps[1]{order, instruction, seconds, notes}:
+    1, "Sauté 1/2 cup pimentón in 1/4 cup olive oil until fragrant", 2, "Stir in 1/2 cup water to create a velvety base"
+  metadata:
+    cuisine: "Venetian"
+    prepTimeMinutes: 30
+    tags[0]: "Stuffed"
+  nutrition:
+    calories: 320

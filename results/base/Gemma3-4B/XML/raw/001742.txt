@@ -1,0 +1,68 @@
+<ecosystem>
+  <planet>
+    <name>Xylos</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>420.5</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>101.3</pressure>
+      <temperature>298.15</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna Xylos</name>
+        <diameter>1000</diameter>
+        <hasWater>true</hasWater>
+        <discovery>
+          <year>2342</year>
+          <method>Telescopic Observation</method>
+        </discovery>
+      </moon>
+      <moon>
+        <name>Stella Xylos</name>
+        <diameter>500</diameter>
+        <hasWater>false</hasWater>
+        <discovery>
+          <year>2345</year>
+          <method>Radar Mapping</method>
+        </discovery>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Silvanus</species>
+        <population>12000000</population>
+        <intelligenceLevel>Sentient</intelligenceLevel>
+        <firstObserved>2077-03-15T10:00:00Z</firstObserved>
+      </lifeform>
+      <lifeform>
+        <species>Lithos</species>
+        <population>50000000</population>
+        <intelligenceLevel>Non-Sentient</intelligenceLevel>
+        <firstObserved>2080-07-22T14:30:00Z</firstObserved>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Veridia</name>
+    <type>Gas Giant</type>
+    <orbitalPeriod>840.0</orbitalPeriod>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Methane</composition>
+      <pressure>100000</pressure>
+      <temperature>120</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Europa Veridia</name>
+        <diameter>3000</diameter>
+        <hasWater>true</hasWater>
+        <discovery>
+          <year>2298</year>
+          <method>Space Probe</method>
+        </discovery>
+      </moon>
+    </moons>
+    <lifeforms/>
+  </planet>
+</ecosystem>

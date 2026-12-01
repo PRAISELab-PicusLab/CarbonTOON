@@ -1,0 +1,50 @@
+{
+  "planet": {
+    "name": "Kepler-186f",
+    "type": "terrestrial",
+    "discovery": {
+      "year": 2014,
+      "method": "transit"
+    },
+    "atmosphere": {
+      "composition": [
+        "nitrogen",
+        "oxygen",
+        "carbon dioxide"
+      ],
+      "pressure": 101.3
+    },
+    "moons": [
+      {
+        "name": "Moon A",
+        "diameter_km": 1000,
+        "orbital_period_days": 365.25,
+        "features": [
+          {
+            "type": "crater",
+            "description": "Large impact crater with evidence of ice deposits."
+          },
+          {
+            "type": "volcano",
+            "description": "Potential dormant volcano system."
+          }
+        ]
+      },
+      {
+        "name": "Moon B",
+        "diameter_km": 500,
+        "orbital_period_days": 730,
+        "features": [
+          {
+            "type": "canyon",
+            "description": "Extensive canyon system, possibly formed by tectonic activity."
+          }
+        ]
+      }
+    ],
+    "surface": {
+      "temperature_c": 288,
+      "gravity_ms2": 9.81
+    }
+  }
+}

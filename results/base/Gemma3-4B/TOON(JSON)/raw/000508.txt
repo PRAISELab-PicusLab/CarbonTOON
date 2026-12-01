@@ -1,0 +1,35 @@
+species {
+  name: "Azure Sky Serpent"
+  habitat {
+    type: "Tropical Rainforest"
+    climate: "Humid and Warm"
+    continents: ["South America", "Central America"]
+    average_years: 65
+    max_recorded: 82
+  }
+  diet {
+    primary: "Insects and Fruit"
+    secondary: ["Small Reptiles", "Bird Eggs"]
+  }
+  appearance {
+    size {
+      length_cm: 120
+      weight_kg: 8
+    }
+    coloration {
+      primary: ["Azure Blue", "Emerald Green"]
+    }
+  }
+  behavior {
+    migration_patterns: null
+    social_structure: "Solitary"
+  }
+  discovery {
+    discoverers {
+      name: "Dr. Evelyn Reed"
+      affiliation: "Amazonian Research Institute"
+      contribution: "Primary identification and initial behavioral observations"
+    }
+    date: "2023-11-15T14:30:00Z"
+  }
+}

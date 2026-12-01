@@ -1,0 +1,27 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic period
+  materials:
+    primary: Granodiorite
+    secondary: [null]
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  current_location:
+    museum: British Museum
+    room: Room 4
+    display_case: EA24
+  inscriptions: [
+    - language: Ancient Greek
+      text: "ΔΕΔΩΚΕΝ ΤΟΎΣ ΦΟΡΟΎΣ ΤΟῚΣ ΑΥΤΟῚΣ"
+      translation: "He has given the taxes levied on them"
+  ]
+  provenance:
+    history: [
+      - owner: Julius Caesar
+        date_acquired: 47-07-27
+        method_of_acquisition: conquest
+    ]

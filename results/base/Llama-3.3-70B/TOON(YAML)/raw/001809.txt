@@ -1,0 +1,28 @@
+artifact:
+  name: The Golden Chalice of Eldarado
+  origin: Ancient Eldarian Civilization
+  discovery:
+    date: 1923-07-15
+    location: Deep within the jungle of modern-day Peru
+  dimensions:
+    height_cm: 25
+    width_cm: 15
+  materials:
+    - Gold
+    - Copper
+    - Jade
+  inscriptions:
+    - language: Ancient Eldarian
+      text: "For the glory of the sun god, this chalice was forged"
+    - language: Latin
+      text: "Veni, Vidi, Vici"
+  current_location:
+    museum: The Museum of Ancient Antiquities
+    city: New York City
+  restorations:
+    - year: 1950
+      description: Cleaning and polishing of the gold surface
+    - year: 1985
+      description: Reattachment of the jade stones and reinforcement of the handle
+    - year: 2010
+      description: Advanced conservation techniques applied to prevent further degradation

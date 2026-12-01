@@ -1,0 +1,35 @@
+creature:
+  name: Xylar'th
+  species: Kryllian Sentient
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  abilities:
+    - type: Bio-luminescence
+      description: Emits a blinding flash of light.
+      energy_cost: 15
+    - type: Telekinesis
+      description: Manipulates objects with the mind.
+      energy_cost: 25
+  appearance:
+    height_cm: 210
+    skin_color: Indigo
+    eye_count: 3
+  culture:
+    social_structure: Hive Mind
+    communication_method: Pheromones & Telepathy
+    technology_level: Galactic
+  inventory:
+    - item_name: Phase Disruptor
+      quantity: 1
+    - item_name: Kryllian Crystal
+      quantity: 5
+    - item_name: Nutrient Paste
+      quantity: 10
+  biology:
+    lifespan_years: 300
+    diet: Energy Absorption
+    reproduction: Budding
+  weaknesses:
+    - Sonic Frequencies
+    - Extreme Cold

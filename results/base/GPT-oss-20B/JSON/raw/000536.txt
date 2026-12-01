@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Verdant Expanse",
+    "location": {
+      "latitude": -12.345,
+      "longitude": 45.678
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5
+    },
+    "dominant_species": "Emerald Treefrog",
+    "plant_species": [
+      {
+        "scientific_name": "Flora viridis",
+        "common_name": "Greenleaf Fern",
+        "population_estimate": 1200000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Anura viridis",
+        "conservation_status": "vulnerable",
+        "average_lifespan_years": 8,
+        "diet": "insectivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "habitat loss",
+        "severity": "high"
+      }
+    ]
+  }
+}

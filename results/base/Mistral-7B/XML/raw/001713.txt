@@ -1,0 +1,40 @@
+<recipe>
+  <title>Creamy Avocado Pasta</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <id>auth_12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>2</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook the pasta according to package instructions until al dente. Drain and set aside.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a blender, combine the avocados, lemon juice, garlic, and olive oil. Blend until smooth to create the avocado sauce.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat_grams>30</fat_grams>
+    <protein_grams>15</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Vegetarian</tag>
+    <tag>Quick Meal</tag>
+  </tags>
+</recipe>

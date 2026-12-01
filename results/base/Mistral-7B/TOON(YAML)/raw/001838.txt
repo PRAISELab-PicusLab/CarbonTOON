@@ -1,0 +1,25 @@
+<s> artifact:
+  name: "Mask of the Sun King"
+  origin:
+    culture: "Maya"
+    era: "Classic Period"
+    discovery_date: "1985-06-15"
+  dimensions:
+    height_cm: 24.5
+    width_cm: 18.3
+  materials:
+    - "jade"
+    - "obsidian"
+  condition:
+    status: "intact"
+    restoration_history:
+      - date: "2001-03-10"
+        description: "Conservation treatment to remove surface deposits"
+  exhibitions:
+    - location: "British Museum"
+      start_date: "2010-05-12"
+      end_date: "2011-01-30"
+      visitor_count: 125000
+  references:
+    - citation: "Miller, M. (1999). The Art of Mesoamerica. Thames & Hudson."
+    - citation: "Coe, M. D. (1987). The Maya. Thames & Hudson." [/INST]

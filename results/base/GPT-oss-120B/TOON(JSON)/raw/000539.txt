@@ -1,0 +1,21 @@
+artifact:
+  name: "Example Artifact"
+  origin:
+    civilization: "Ancient Civilization"
+    era: "Bronze Age"
+  materials[2]{type,provenance}:
+    Bronze,Region A
+    Gold,Region B
+  dimensions:
+    height_cm: 45.2
+    width_cm: 30.0
+    depth_cm: 15.5
+  inscriptions[2]{language,translation,position}:
+    Ancient Greek,To the gods,Front
+    Latin,In memory of...,Back
+  current_location:
+    museum: "National Museum"
+    display_case: "Gallery 3, Case 5"
+  discovery:
+    date: "1923-07-15"
+    discoverer: "Dr. John Smith"

@@ -1,0 +1,32 @@
+recipe:
+  title: "Spaghetti Aglio e Olio"
+  author:
+    name: "Alice Johnson"
+    profile_url: https://example.com/author/alice
+  ingredients[2]:
+    - name: "Spaghetti"
+      quantity: 400
+      unit: grams
+      optional: false
+    - name: "Garlic Cloves"
+      quantity: 5
+      unit: units
+      optional: true
+  steps[2]:
+    - instruction: "Cook spaghetti in boiling salted water until al dente."
+      duration_minutes: 8
+      tools[2]: pan,spaghetti
+    - instruction: "In a separate pan, sauté garlic in olive oil until fragrant."
+      duration_minutes: 2
+      tools[2]: pan,olive oil
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 2
+    tags[3]: "Spaghetti","Pasta","Italian Food"
+  nutritional_info:
+    calories: 320
+    macros:
+      protein: 15
+      fat: 18
+      carbohydrates: 45

@@ -1,0 +1,34 @@
+expedition:
+  mission_name: "Abyssal Horizon"
+  launch_date: "2024-10-27"
+  duration_days: 30
+  crew:
+    - name: "Dr. Evelyn Reed"
+      role: "Chief Marine Biologist"
+      age: 42
+      skills:
+        - "Deep-Sea Ecology"
+        - "Submersible Operation"
+        - "Genetic Sequencing"
+    - name: "Marcus Chen"
+      role: "Robotics Engineer"
+      age: 35
+      skills:
+        - "Autonomous Vehicle Programming"
+        - "Sensor Integration"
+        - "Underwater Maintenance"
+  cargo:
+    manifest_id: "MH-2024-10-27-001"
+    items:
+      - item_name: "ROV 'Triton'"
+        quantity: 1
+        weight_kg: 850.0
+      - item_name: "Sediment Core Sampler"
+        quantity: 2
+        weight_kg: 50.0
+      - item_name: "High-Resolution Sonar"
+        quantity: 1
+        weight_kg: 120.0
+      - item_name: "Sample Containers"
+        quantity: 100
+        weight_kg: 10.0

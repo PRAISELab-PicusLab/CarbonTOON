@@ -1,0 +1,23 @@
+expedition:
+  mission_name: Deep Space Voyager I
+  leader:
+    name: Dr. Elena Ramirez
+    rank: Commander
+    contact:
+      email: elena.ramirez@spaceagency.org
+      phone: +1-555-0123
+  crew[2]:
+    - name: Dr. Kai Liu
+      role: Astrophysicist
+      skills[3]: spectroscopy,data_analysis,navigation
+    - name: Lt. Maya Patel
+      role: Engineer
+      skills[2]: robotics,EVA
+  destination:
+    planet: Kepler-442b
+    coordinates:
+      latitude: 12.3456
+      longitude: -98.7654
+  supply_list[2]{item,quantity}:
+    Food Rations,30
+    Oxygen Tanks,12

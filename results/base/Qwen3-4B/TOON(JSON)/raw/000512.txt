@@ -1,0 +1,24 @@
+puzzle:
+  title: LogicPuzzle123
+  description: A classic logic grid puzzle with 4 variables and 8 constraints.
+  difficulty:
+    level: medium
+    estimated_time_minutes: 15
+  author:
+    name: "Dr. Elspeth Voss"
+    contact:
+      email: "elspeth.voss@puzzlemaster.com"
+      website: "https://puzzlemaster.com/author/elspeth"
+  hints[2]:
+    - text: "Start by listing all possible values for each variable."
+      relevance_score: 0.8
+    - text: "Use the constraints to eliminate impossible options."
+      relevance_score: 0.7
+  steps[2]:
+    - instruction: "Identify the four variables and their possible values."
+      expected_answer: "Variables: A, B, C, D; Values: 1-4"
+    - instruction: "Apply the constraints to narrow down the options."
+      expected_answer: "Determine the correct associations through elimination"
+  metadata:
+    tags: [logic, grid, deduction, brain-teaser]
+    date_created: "2026-01-10T12:00:00Z"

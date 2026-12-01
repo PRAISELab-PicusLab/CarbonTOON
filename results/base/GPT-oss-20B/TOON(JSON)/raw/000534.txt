@@ -1,0 +1,23 @@
+artifact:
+  name: Bronze Sword of the Hittites
+  origin:
+    culture: Hittite
+    estimated_period: Late Bronze Age
+  materials: bronze,wood
+  dimensions:
+    height_cm: 90
+    width_cm: 5
+    depth_cm: 2
+  provenance:
+    previous_owners[2]:
+      - name: John Smith
+        acquisition_year: 1920
+      - name: Museum of Ancient Art
+        acquisition_year: 1950
+  restoration_history[1]:
+    - date: 1945-06-15
+      description: Polishing and corrosion removal
+      restorer: Dr. Emily Carter
+  exhibition_records[2]:
+    - venue: London Museum
+    - venue: Berlin Historical Gallery

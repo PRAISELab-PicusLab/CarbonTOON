@@ -1,0 +1,32 @@
+creature:
+  name: Dragon
+  species: Wyrm
+  age: 500
+  habitat:
+    region: Mountains
+    climate: Temperate
+    resources: Gems, Metals, Freshwater
+  abilities[3]:
+    - type: Flight
+      level: 8
+      description: Ability to soar through the skies
+    - type: FireBreath
+      level: 9
+      description: Capacity to exhale intense flames
+    - type: Regeneration
+      level: 7
+      description: Power to heal from injuries
+  appearance:
+    color: ScaleBlack
+    size: 10 meters
+    distinctiveMarkings: Glowing red eyes, spiked scales
+  history:
+    origin: Ancient caves
+    legend: Said to hoard treasure and knowledge
+  relationships[2]:
+    - relatedTo: Unicorn
+      relationshipType: Ally
+      duration: Centuries
+    - relatedTo: Griffin
+      relationshipType: Rival
+      duration: 200 years

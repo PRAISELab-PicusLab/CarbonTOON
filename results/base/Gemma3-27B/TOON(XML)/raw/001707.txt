@@ -1,0 +1,24 @@
+creature:
+  name: "Zephyra, the Storm Weaver"
+  species: "Aetherial Sylph"
+  age: 342
+  habitat:
+    region: "The Cloud Peaks of Aerilon"
+    climate: "Temperate, with frequent thunderstorms"
+  abilities:
+    ability[2]:
+      - name: "Tempest Control"
+        powerLevel: 95
+        element: "Air"
+      - name: "Aetherial Shift"
+        powerLevel: 70
+        element: "Energy"
+  appearance:
+    height: 2.5
+    color: "Iridescent Blue"
+    features:
+      feature[2]:
+        - type: "Wings"
+          description: "Large, feathered wings that shimmer with electricity."
+        - type: "Horns"
+          description: "Two spiraling horns made of condensed cloud."

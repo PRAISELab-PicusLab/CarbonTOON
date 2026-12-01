@@ -1,0 +1,64 @@
+<s> exhibit:
+  title: "Modern Visions: A Contemporary Art Exhibition"
+  curator:
+    name: "Dr. Emily Carter"
+    contact:
+      email: "emily.carter@artmuseum.org"
+      phone: "+1 (555) 123-4567"
+  opening_date: "2023-10-15"
+  closing_date: "2024-01-31"
+  rooms[1]:
+    - name: "Abstract Expressions"
+      theme: "Exploring the boundaries of abstract art"
+      artworks[3]:
+        - artist: "Mark Rothko"
+          title: "No. 61 (Rust and Blue)"
+          year: 1953
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 200
+            width_cm: 150
+          provenance: "Private collection, New York"
+        - artist: "Wassily Kandinsky"
+          title: "Composition VIII"
+          year: 1923
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 195
+            width_cm: 195
+          provenance: "Guggenheim Museum, New York (on loan)"
+        - artist: "Joan Miró"
+          title: "The Harlequin's Carnival"
+          year: 1924
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 194
+            width_cm: 142
+          provenance: "Museum of Modern Art, New York"
+    - name: "Sculptural Innovations"
+      theme: "Revolutionary approaches to three-dimensional art"
+      artworks[2]:
+        - artist: "Constantin Brancusi"
+          title: "Bird in Space"
+          year: 1928
+          medium: "Polished bronze"
+          dimensions:
+            height_cm: 125
+            width_cm: 25
+          provenance: "Philadelphia Museum of Art"
+        - artist: "Alexander Calder"
+          title: "Flamingo"
+          year: 1973
+          medium: "Steel"
+          dimensions:
+            height_cm: 200
+            width_cm: 150
+          provenance: "Chicago Public Art Collection"
+        - artist: "Barbara Hepworth"
+          title: "Single Form"
+          year: 1937
+          medium: "Bronze"
+          dimensions:
+            height_cm: 120
+            width_cm: 80
+          provenance: "Tate Modern, London"

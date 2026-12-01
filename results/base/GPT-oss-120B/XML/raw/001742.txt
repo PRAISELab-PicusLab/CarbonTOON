@@ -1,0 +1,28 @@
+<planetaryEcosystem>
+  <planet>
+    <name>Azura</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>487.3</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>1.02</pressure>
+      <temperature>285</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Lunara</name>
+        <diameter>1737</diameter>
+        <hasWater>true</hasWater>
+        <discovery year="2074" method="Spectroscopic"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Azurian Sylph</species>
+        <population>1240000</population>
+        <intelligenceLevel>Sentient</intelligenceLevel>
+        <firstObserved date="2098-04-12T00:00:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</planetaryEcosystem>

@@ -1,0 +1,35 @@
+planet:
+  name: Xylos
+  type: terrestrial
+  discovery:
+    year: 2342
+    method: space telescope
+  atmosphere:
+    composition:
+      - nitrogen
+      - oxygen
+      - argon
+      - carbon dioxide
+    pressure: 101.3
+    temperature: 298.15
+  moons:
+    - name: Lumina
+      diameter_km: 3475
+      orbital_period_days: 7.2
+      surface_features:
+        - feature_type: crater
+          description: Large impact crater with central peak.
+          coordinates: "45.5N, 12.3W"
+        - feature_type: mountain range
+          description: Jagged peaks formed by tectonic activity.
+          coordinates: "10.2S, 88.7E"
+    - name: Nocturne
+      diameter_km: 1737
+      orbital_period_days: 12.5
+      surface_features:
+        - feature_type: canyon
+          description: Deep canyon system carved by ancient rivers.
+          coordinates: "22.1N, 55.9E"
+        - feature_type: plains
+          description: Vast, flat plains covered in volcanic rock.
+          coordinates: "5.8S, 177.2W"

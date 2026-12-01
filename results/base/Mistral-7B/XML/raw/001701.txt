@@ -1,0 +1,31 @@
+<planet>
+  <name>Xypharion</name>
+  <type>gas giant</type>
+  <discovery year="2045">
+    <method>space probe</method>
+    <observer>Dr. Elara Voss and the Deep Space Initiative</observer>
+  </discovery>
+  <moons>
+    <moon>
+      <name>Luminara</name>
+      <diameter>1250</diameter>
+      <orbit_period>4.2</orbit_period>
+    </moon>
+    <moon>
+      <name>Obsidia</name>
+      <diameter>875</diameter>
+      <orbit_period>7.8</orbit_period>
+    </moon>
+  </moons>
+  <atmosphere>
+    <composition>hydrogen, helium, methane, ammonia</composition>
+    <pressure>1.2e6</pressure>
+    <temperature>-180</temperature>
+  </atmosphere>
+  <rings>
+    <ring>
+      <width>50000</width>
+      <composition>ice particles and dust</composition>
+    </ring>
+  </rings>
+</planet>

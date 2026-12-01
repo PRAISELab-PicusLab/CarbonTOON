@@ -1,0 +1,32 @@
+artifact {
+  name: "The Serpent's Eye"
+  origin: "Aztec Empire"
+  date: "1487-03-15"
+  discovery {
+    location: "Teotihuacan, Mexico"
+    dimensions {
+      height_cm: 25
+      width_cm: 18
+    }
+    materials:
+      - Obsidian
+      - Jade
+      - Gold
+    inscriptions {
+      language: "Nahuatl"
+      text: "The Eye of Quetzalcoatl watches over the sun."
+      language: "Spanish"
+      text: "Fragment of an ancient prophecy."
+    }
+  }
+  current_location {
+    museum: "National Museum of Anthropology"
+    city: "Mexico City"
+  }
+  restorations {
+    year: 1952
+    description: "Stabilization of the obsidian."
+    year: 1988
+    description: "Cleaning and consolidation of the jade."
+  }
+}

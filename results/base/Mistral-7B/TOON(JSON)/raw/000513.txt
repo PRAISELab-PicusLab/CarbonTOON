@@ -1,0 +1,24 @@
+artifact:
+  name: "Rosetta Stone"
+  discovery_date: "1799-07-15"
+  origin:
+    civilization: "Ptolemaic Egypt"
+    location: "Rashid (Rosetta), Egypt"
+  materials[2]{type,purity}:
+    stone,95
+    ink,98
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[3]{description,estimated_age_years}:
+    "Contains three parallel texts in Ancient Egyptian hieroglyphs, Demotic, and Ancient Greek",2150
+    "Shows signs of deliberate damage to the hieroglyphic text",2000
+    "Has a polished surface indicating it was meant to be displayed",2100
+  current_location:
+    museum: "British Museum"
+    display_case: "Room 4"
+  historical_significance:
+    summary: "Key to deciphering Egyptian hieroglyphs, crucial for understanding ancient Egyptian civilization"
+    references[1]:
+      "Champollion, J.-F. (1822). Précis du système hiéroglyphique des anciens Égyptiens."

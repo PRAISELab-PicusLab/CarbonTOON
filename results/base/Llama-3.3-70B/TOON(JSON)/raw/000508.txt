@@ -1,0 +1,29 @@
+species:
+  name: Example Animal
+  habitat:
+    type: forest
+    climate: temperate
+    continents[2]: North America,Europe
+  lifespan:
+    average_years: 10
+    max_recorded: 15
+  diet:
+    primary: plants
+    secondary[2]: 
+      - insects
+      - fruits
+  appearance:
+    size:
+      length_cm: 50
+      weight_kg: 2
+    coloration:
+      primary_colors[3]: brown,green,white
+  behavior:
+    migration_patterns: null
+    social_structure: solitary
+  discovery:
+    discovery_date: 2022-01-01
+    discoverers[1]:
+      - name: John Doe
+        affiliation: Example University
+        contribution: Lead researcher

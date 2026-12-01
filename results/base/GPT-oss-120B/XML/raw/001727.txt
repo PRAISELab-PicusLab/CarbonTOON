@@ -1,0 +1,63 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Luigi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>15</prepTime>
+  <cookTime>20</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>0.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water in a large pot, add salt, and cook spaghetti until al dente.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a pan, cook pancetta until crisp. Remove from heat.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk eggs and Parmesan together in a bowl.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, reserving some cooking water. Combine spaghetti with pancetta, then quickly stir in egg mixture, adding water to create a creamy sauce.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Season with black pepper and serve immediately.</description>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein>25.5</protein>
+    <fat>18.2</fat>
+    <carbohydrates>65.0</carbohydrates>
+  </nutrition>
+</recipe>

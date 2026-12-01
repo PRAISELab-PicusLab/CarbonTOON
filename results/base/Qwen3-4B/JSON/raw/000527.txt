@@ -1,0 +1,37 @@
+{
+  "ecosystem": {
+    "name": "Lumina Tundra",
+    "location": {
+      "region": "Arctic Circle",
+      "coordinates": {
+        "latitude": 72.5,
+        "longitude": 10.2
+      }
+    },
+    "climate": {
+      "type": "polar",
+      "average_temperature_celsius": -15.3,
+      "rainfall_mm_per_year": 100
+    },
+    "species": [
+      {
+        "common_name": "Froststalker Reindeer",
+        "scientific_name": "Lepidus arcto-fro",
+        "population_estimate": 12000,
+        "conservation_status": "least concern",
+        "diet": [
+          "lichen",
+          "snowflakes"
+        ],
+        "habitat": {
+          "description": "tundra with permafrost and glacial features",
+          "area_sq_km": 5000
+        },
+        "notable_behaviors": [
+          "ice hunting",
+          "bioluminescent fur"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+game:
+  title: "Echoes of the Aetherium"
+  release_year: 2023
+  genre: "RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-10-27"
+      supported_languages:
+        - "English"
+        - "French"
+        - "German"
+        - "Spanish"
+    - name: "PlayStation 5"
+      release_date: "2023-11-15"
+      supported_languages:
+        - "English"
+        - "French"
+        - "German"
+  developer:
+    name: "Starlight Studios"
+    founded: 2010
+    location:
+      city: "San Francisco"
+      country: "USA"
+  reviews:
+    - reviewer: "IGN"
+      score: 9.2
+      date: "2023-10-28"
+      comment: "A stunning RPG with a captivating story and innovative gameplay."
+    - reviewer: "GameSpot"
+      score: 8.8
+      date: "2023-10-29"
+      comment: "Echoes of the Aetherium delivers a rich and immersive experience."
+    - reviewer: "PC Gamer"
+      score: 9.0
+      date: "2023-10-30"
+      comment: "The combat system is incredibly satisfying, and the world is beautifully realized."
+  expansions:
+    - title: "The Sunken City"
+      release_year: 2024
+      features:
+        - "New underwater region to explore"
+        - "Introduction of new aquatic creatures"
+        - "Expanded crafting system with underwater resources"
+        - "New questline focused on uncovering the secrets of the sunken city"

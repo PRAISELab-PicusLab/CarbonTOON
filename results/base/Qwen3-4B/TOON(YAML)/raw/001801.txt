@@ -1,0 +1,47 @@
+museum:
+  name: "The Art Deco Foundation"
+  location:
+    city: "Venice"
+    country: "Italy"
+  founded_year: 1924
+  director:
+    name: "Ludovico Conti"
+    tenure_years: 12
+  exhibits[3]:
+    - title: "Futurist Visions"
+      artist: "Ferruccio Fiore"
+      year: 1912
+      medium: "Acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 180.3
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Cesare Piazzini"
+          - "Galleria del Rialto"
+        acquisition_date: "1998-03-15"
+    - title: "Matisse Mosaics"
+      artist: "Henri Matisse"
+      year: 1913
+      medium: "Ceramic tile"
+      dimensions:
+        height_cm: 85.2
+        width_cm: 102.4
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Museum of Modern Art"
+        acquisition_date: "2001-11-22"
+    - title: "Cubist Panels"
+      artist: "Pablo Picasso"
+      year: 1912
+      medium: "Oil on panel"
+      dimensions:
+        height_cm: 72.1
+        width_cm: 96.3
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Private collection, 1965-1988"
+        acquisition_date: "1989-07-03"

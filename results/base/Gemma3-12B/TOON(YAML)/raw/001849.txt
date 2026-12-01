@@ -1,0 +1,34 @@
+game:
+  title: "Echoes of the Ancients"
+  release_year: 2023
+  genre: "RPG"
+  platforms[2]:
+    - name: "PC"
+      release_date: "2023-10-27"
+      supported_languages[3]: English,French,German,Spanish
+    - name: "Switch"
+      release_date: "2024-03-15"
+      supported_languages[2]: English,French,Spanish
+  developer:
+    name: "Starlight Studios"
+    founded: 2015
+    location:
+      city: "San Francisco"
+      country: "USA"
+  reviews[3]:
+    - reviewer: "IGN"
+      score: 9.2
+      date: "2023-10-28"
+      comment: "A captivating RPG with stunning visuals and a compelling story."
+    - reviewer: "GameSpot"
+      score: 8.8
+      date: "2023-10-29"
+      comment: "Excellent gameplay and a rich world to explore."
+    - reviewer: "PC Gamer"
+      score: 9.0
+      date: "2023-10-30"
+      comment: "One of the best RPGs of the year, with a memorable cast of characters."
+  expansions[1]:
+    - title: "The Sunken City"
+      release_year: 2024
+      features[3]: New underwater areas,New enemy types,Expanded crafting system,Additional quests

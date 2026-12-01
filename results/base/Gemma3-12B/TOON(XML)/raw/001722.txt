@@ -1,0 +1,17 @@
+recipe[1]{title,author,ingredients,instructions,metadata}:
+  title: Spicy Shrimp Scampi
+  author:
+    name: Isabella Rossi
+    contact:
+      email: isabella.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    shrimp: 500
+    grams: grams
+    garlic: 4
+    cloves: cloves
+  instructions[2]{order,description}:
+    1: Sauté garlic in olive oil until fragrant.
+    2: Add shrimp and cook until pink.
+  metadata:
+    cuisine: Italian
+    prepTime: PT15M

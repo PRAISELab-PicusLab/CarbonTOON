@@ -1,0 +1,22 @@
+toon:
+  exhibit:
+    title: "Modern Visions: A Contemporary Art Showcase"
+    curator:
+      name: "Dr. Elena Moreau"
+      contact_email: "curator@example.com"
+    opening_date: "2025-03-15"
+    closing_date: "2025-07-15"
+    artworks[1]:
+      artist: "James Lin"
+      title: "Echoes of Light"
+      year_created: 2020
+      medium: "Acrylic on Canvas"
+      dimensions:
+        height_cm: 120
+        width_cm: 150
+      provenance:
+        previous_owners[2]: "Art Gallery A","Private Collection B"
+        acquisition_date: "2023-09-27"
+      on_loan: false
+      gallery_location:
+        room_number: "Gallery B-3"

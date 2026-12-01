@@ -1,0 +1,25 @@
+{
+  "exhibit.title": "Modern Masters",
+  "exhibit.curator.name": "Emily J. Miller",
+  "exhibit.curator.email": "emily.miller@museum.org",
+  "exhibit.artworks": [
+    {
+      "artist": "John Smith",
+      "title": "Cityscape",
+      "year_created": 1998,
+      "medium": "oil on canvas",
+      "dimensions": {
+        "height_cm": 120,
+        "width_cm": 150,
+        "depth_cm": 0
+      },
+      "provenance": {
+        "previous_owners": ["Private Collector", "Art Gallery"],
+        "acquisition_date": "2010-02-15"
+      },
+      "on_display": true,
+      "tags": ["modern", "urban", "landscape"]
+    }
+  ],
+  "exhibit.opening_date": "2026-03-01"
+}

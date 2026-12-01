@@ -1,0 +1,39 @@
+ecosystem:
+  name: "Veridian Expanse"
+  planet: "Aethel"
+  region: "The Azure Coast"
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns:
+      - "Warm, humid summers"
+      - "Mild, wet winters"
+      - "Sporadic, short-lived 'Mist' seasons"
+  flora:
+    - species: "Luminaria Sylvestris"
+      population_estimate: 1200000
+      dominant_color: "Emerald Green"
+    - species: "Crystalline Bloom"
+      population_estimate: 50000
+      dominant_color: "Sapphire Blue"
+    - species: "Shadow Vine"
+      population_estimate: 800000
+      dominant_color: "Deep Purple"
+  fauna:
+    - species: "Sky Serpent"
+      population_estimate: 35000
+      diet_type: "Carnivore"
+      notable_behavior: "Gliding on thermal currents, communal nesting"
+    - species: "Stone Beetle"
+      population_estimate: 2000000
+      diet_type: "Herbivore"
+      notable_behavior: "Constructing intricate tunnel systems"
+    - species: "Echo Moth"
+      population_estimate: 1500000
+      diet_type: "Nectarivore"
+      notable_behavior: "Echolocation for navigation and foraging"
+  human_impact:
+    pollution_level: 6.2
+    conservation_status: "Vulnerable"
+    projects:
+      - project_name: "Coastal Restoration Initiative"
+        start_year: 2042

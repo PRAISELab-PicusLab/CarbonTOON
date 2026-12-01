@@ -1,0 +1,39 @@
+artifact{
+  name: "Serpent's Eye Amulet"
+  origin: "Xantus Dynasty, Southern Zythos"
+  discovery: {
+    year: 1987
+    discoverer: "Dr. Evelyn Reed"
+  }
+  materials: ["Obsidian", "Gold", "Lapis Lazuli"]
+  dimensions: {
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.2
+  }
+  type: "Religious Icon"
+  description: "A stylized serpent coiled around a central eye, inlaid with lapis lazuli."
+  condition: "Fragmentary, significant erosion"
+  features: [
+    {
+      type: "Symbol"
+      description: "The serpent represents the god of storms and secrets."
+      condition: "Good"
+    },
+    {
+      type: "Gemstone"
+      description: "The eye is a large, polished obsidian stone."
+      condition: "Fair"
+    }
+  ]
+  provenance: {
+    previous_owners: ["Lord Valerius Thorne", "The Blackwood Collection", "Private Collector, Mr. Silas Finch"]
+    auction_history: [
+      {
+        date: "1988-03-15"
+        price_usd: 75000.00
+        auction_house: "Blackwell & Sons Auctioneers"
+      }
+    ]
+  }
+}

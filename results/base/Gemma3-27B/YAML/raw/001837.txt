@@ -1,0 +1,51 @@
+ecosystem:
+  name: "The Emerald Canopy"
+  location:
+    region: "Congo Basin"
+    country: "Democratic Republic of the Congo"
+    coordinates:
+      latitude: -0.6745
+      longitude: 29.9372
+  climate:
+    type: "Tropical Rainforest"
+    average_temperature_celsius: 25.5
+    rainfall_mm: 2000
+  flora:
+    - species: "Okoumé (Aucoumea klaineana)"
+      population_estimate: 800000
+      conservation_status: "Vulnerable"
+      average_height_meters: 50
+    - species: "African Mahogany (Khaya ivorensis)"
+      population_estimate: 500000
+      conservation_status: "Endangered"
+      average_height_meters: 40
+  fauna:
+    - species: "Western Lowland Gorilla (Gorilla gorilla gorilla)"
+      population_estimate: 360000
+      diet: "Herbivore"
+      notable_behaviors:
+        - "Tool use for foraging"
+        - "Complex social structures"
+        - "Knuckle-walking locomotion"
+      average_weight_kg: 175
+    - species: "Congo Peacock (Afropavo congensis)"
+      population_estimate: 20000
+      diet: "Omnivore"
+      notable_behaviors:
+        - "Elaborate courtship displays"
+        - "Arboreal nesting"
+  research_projects:
+    - title: "Gorilla Behavioral Ecology and Conservation"
+      lead_scientist: "Dr. Jane Goodall-inspired Researcher"
+      start_year: 2010
+      funding_source: "International Wildlife Fund"
+    - title: "Impact of Deforestation on Biodiversity"
+      lead_scientist: "Professor David Attenborough II"
+      start_year: 2015
+      funding_source: "National Geographic Society"
+    - title: "Canopy Ecosystem Dynamics"
+      lead_scientist: "Dr. Evelyn Hayes"
+      start_year: 2018
+      funding_source: "Rainforest Alliance"
+  dominant_soil_type: "Oxisol"
+  average_canopy_height_meters: 30

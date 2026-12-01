@@ -1,0 +1,55 @@
+exhibit:
+  title: "Impressionist Horizons"
+  curator:
+    name: "Dr. Eleanor Whitaker"
+    contact:
+      email: "e.whitaker@artmuseum.org"
+      phone: "+1-202-555-0198"
+  schedule:
+    opening_date: "2026-03-15"
+    closing_date: "2026-09-30"
+  artworks:
+    - id: "ART-001"
+      artist: "Claude Monet"
+      title: "Water Lilies"
+      year: 1916
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 200.5
+        width_cm: 300.0
+      provenance:
+        - owner: "National Gallery of Art"
+          acquisition_date: "1955-06-12"
+    - id: "ART-002"
+      artist: "Pierre-Auguste Renoir"
+      title: "Dance at Le Moulin de la Galette"
+      year: 1876
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 131.0
+        width_cm: 175.0
+      provenance:
+        - owner: "Private Collection – John Doe"
+          acquisition_date: "1998-11-03"
+    - id: "ART-003"
+      artist: "Camille Pissarro"
+      title: "The Harvest"
+      year: 1882
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 92.0
+        width_cm: 115.0
+      provenance:
+        - owner: "Museum of Modern Art"
+          acquisition_date: "1972-04-20"
+    - id: "ART-004"
+      artist: "Edgar Degas"
+      title: "The Ballet Class"
+      year: 1874
+      medium: "Pastel on paper"
+      dimensions:
+        height_cm: 100.0
+        width_cm: 80.0
+      provenance:
+        - owner: "Louvre Museum"
+          acquisition_date: "1930-09-15"

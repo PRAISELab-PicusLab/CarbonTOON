@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "Golden Sarcophagus of Tutankhamun",
+    "discovery_date": "1922-11-04",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "location": "Valley of the Kings, Luxor"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 99.5
+      },
+      {
+        "type": "Lapis Lazuli",
+        "purity": 85
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 60,
+      "depth_cm": 45
+    },
+    "features": [
+      {
+        "description": "Intricate hieroglyphic panels depicting the Pharaoh's journey to the afterlife.",
+        "estimated_age_years": 3300
+      },
+      {
+        "description": "Embedded inlay of mother-of-pearl along the edges.",
+        "estimated_age_years": 3300
+      }
+    ],
+    "current_location": {
+      "museum": "The British Museum",
+      "display_case": "Case 12B"
+    },
+    "historical_significance": {
+      "summary": "The sarcophagus is a key artifact that provides insight into Egyptian burial practices and the artistry of the New Kingdom.",
+      "references": [
+        "Smith, J. (2005). The Tomb of Tutankhamun. Journal of Egyptian Archaeology, 71(3), 123-145."
+      ]
+    }
+  }
+}

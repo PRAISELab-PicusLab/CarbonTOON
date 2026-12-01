@@ -1,0 +1,26 @@
+ecosystem:
+    name: "Glimmering Tundra"
+    location:
+      latitude: 72.5
+      longitude: 141.2
+    climate:
+      type: "polar"
+      average_temperature_celsius: -15.3
+    flora:
+      - species: "Frostbloom"
+        population_estimate: 12000
+        notable_features:
+          - "bioluminescent flowers"
+          - "reproduces via spore cloud"
+    fauna:
+      - species: "Shadowwren"
+        diet: "carnivore"
+        population_estimate: 3000
+        conservation_status: "endangered"
+    events:
+      - event_name: "Polar Bear Migration"
+        date: "2023-03-15"
+        impact_summary: "Disrupted local food chain due to altered ice patterns"
+      - event_name: "Volcanic Eruption"
+        date: "2024-07-22"
+        impact_summary: "Created new ash cloud affecting plant growth for 18 months"

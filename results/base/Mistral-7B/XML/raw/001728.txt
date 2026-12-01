@@ -1,0 +1,67 @@
+<recipe>
+  <title>Creamy Garlic Parmesan Pasta</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>4</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Heavy Cream</name>
+      <quantity>200</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Boil water in a large pot and add salt. Cook pasta according to package instructions until al dente. Drain and set aside.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>pot, colander, spoon</tools>
+    </step>
+    <step>
+      <instruction>In a separate pan, melt butter over medium heat. Add minced garlic and sauté until fragrant.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>pan, spatula, knife, cutting board</tools>
+    </step>
+    <step>
+      <instruction>Pour in heavy cream and bring to a gentle simmer. Stir in grated Parmesan cheese until melted and smooth.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, whisk, measuring cup</tools>
+    </step>
+    <step>
+      <instruction>Add the cooked pasta to the cream sauce and toss until well coated. Cook for an additional 2 minutes to let the flavors meld.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>pan, tongs, spoon</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <protein_grams>25</protein_grams>
+    <fat_grams>40</fat_grams>
+    <carbohydrates_grams>50</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Intermediate</difficulty>
+    <published_date>2023-10-15</published_date>
+  </metadata>
+</recipe>

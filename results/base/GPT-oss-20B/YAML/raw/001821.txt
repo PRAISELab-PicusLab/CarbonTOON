@@ -1,0 +1,25 @@
+expedition:
+  mission_name: "Abyssal Frontier Expedition"
+  launch_date: "2025-07-15"
+  duration_days: 90
+  crew:
+    - name: "Dr. Elena Ramirez"
+      role: "Lead Marine Biologist"
+      age: 42
+      skills:
+        - "Deep-sea sampling"
+        - "Genetic analysis"
+        - "Marine ecology"
+    - name: "Lt. Marcus Chen"
+      role: "Submersible Pilot"
+      age: 38
+      skills:
+        - "Navigation"
+        - "Mechanical repair"
+        - "Emergency response"
+  cargo:
+    manifest_id: "CARGO-2025-001"
+    items:
+      - item_name: "High-Pressure Sample Containers"
+        quantity: 50
+        weight_kg: 1200

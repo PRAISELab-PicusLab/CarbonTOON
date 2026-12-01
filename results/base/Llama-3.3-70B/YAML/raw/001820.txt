@@ -1,0 +1,44 @@
+ecosystem:
+  name: Azure Forest Ecosystem
+  location:
+    region: Northern Hemisphere
+    latitude: 45.5236
+    longitude: -122.6750
+  climate:
+    type: temperate
+    average_temperature_celsius: 12.5
+    rainfall_mm_per_year: 1200
+  species:
+    - common_name: Azure Bird
+      scientific_name: Avium caeruleum
+      population_estimate: 5000
+      conservation_status: vulnerable
+      diet: Insects and seeds
+      notable_adaptations:
+        - Iridescent feathers for camouflage
+        - Enhanced vocal abilities for communication
+      sightings:
+        - date: 2022-07-15
+          location_description: Near the eastern lake shore
+    - common_name: Forest Panther
+      scientific_name: Panthera silvana
+      population_estimate: 200
+      conservation_status: endangered
+      diet: Small mammals and fish
+      notable_adaptations:
+        - Retractable claws for climbing
+        - Night vision capabilities
+      sightings:
+        - date: 2023-02-20
+          location_description: In the dense forest area near the river
+    - common_name: River Otter
+      scientific_name: Lutra fluvialis
+      population_estimate: 1000
+      conservation_status: least concern
+      diet: Fish and crustaceans
+      notable_adaptations:
+        - Webbed feet for swimming
+        - Thick fur for insulation
+      sightings:
+        - date: 2022-10-01
+          location_description: Along the southern riverbank

@@ -1,0 +1,28 @@
+museum:
+  name: The Grand Antiquity Museum
+  location:
+    city: Florence
+    country: Italy
+  established_year: 1869
+  director:
+    full_name: Isabella Rossi
+    start_date: "1995-07-15"
+  galleries[1]:
+    - title: Renaissance Masters
+      theme: Paintings and sculptures from the Italian Renaissance
+      artworks[3]:
+        - title: The Annunciation
+          artist: Leonardo da Vinci
+          year_created: 1472
+          medium: Oil on wood
+          dimensions: "98x84 cm"
+        - title: David
+          artist: Michelangelo
+          year_created: 1501
+          medium: Marble
+          dimensions: "517x199 cm"
+        - title: The Birth of Venus
+          artist: Sandro Botticelli
+          year_created: 1486
+          medium: Tempera on canvas
+          dimensions: "172.5x278.9 cm"

@@ -1,0 +1,23 @@
+artifact:
+  name: "Sphinx of Thutmose III"
+  type: "statue"
+  discovery_date: "2023-04-05"
+  origin:
+    civilization: "New Kingdom of Egypt"
+    era: "15th century BCE"
+    location:
+      latitude: 30.0333
+      longitude: 21.7333
+  materials:
+    - name: "limestone"
+      percentage: 75.0
+    - name: "gold"
+      percentage: 25.0
+  dimensions:
+    height_cm: 2.4
+    width_cm: 1.2
+  features:
+    - description: "Eyes made of lapis lazuli"
+      significance: "Symbolizes divine protection"
+    - description: "Carved with hieroglyphs"
+      significance: "Records religious rituals"

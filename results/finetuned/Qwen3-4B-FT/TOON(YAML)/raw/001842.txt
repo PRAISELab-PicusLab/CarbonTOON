@@ -1,0 +1,21 @@
+museum:
+  name: "Imaginary Art Museum"
+  location:
+    city: "Paris"
+    country: France
+  founding_year: 1923
+  director:
+    full_name: "Dr. Clara L. Moreau"
+    tenure_years: 35
+  exhibits[1]:
+    - title: "The Celestial Vase"
+      artist: "René Dupont"
+      year_created: 1985
+      medium: porcelain and gold leaf
+      dimensions:
+        height_cm: 150
+        width_cm: 80
+      on_display: true
+      provenance:
+        previous_owners[2]: "Gaston de Vaulx","The Marquis d'Harcourt"
+        acquisition_date: "2008-11-23T10:30:00Z"

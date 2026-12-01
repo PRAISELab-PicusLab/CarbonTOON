@@ -1,0 +1,42 @@
+to
+ecosystem:
+  name: Verdant Valley
+  location:
+    region: Andean Highlands
+    country: Ecuador
+  climate:
+    type: Temperate
+    average_temperature_celsius: 18.5
+  flora[2]:
+    - species: Espeletia pycnophylla
+      population_estimate: 12000
+      conservation_status: Vulnerable
+    - species: Chuquiraga jussieui
+      population_estimate: 85000
+      conservation_status: Least Concern
+    - species: Lupinus ecuadoriensis
+      population_estimate: 45000
+      conservation_status: Near Threatened
+  fauna[2]:
+    - species: Spectacled Bear (Tremarctos ornatus)
+      population_estimate: 2000
+      diet: Omnivore
+      notable_behaviors:
+        - "Forages for bromeliads and fruits"
+        - "Climbs trees to access food"
+    - species: Andean Condor (Vultur gryphus)
+      population_estimate: 500
+      diet: Scavenger
+      notable_behaviors:
+        - "Soars at high altitudes"
+        - "Plays a crucial role in ecosystem cleanup"
+  research_projects[3]:
+    - title: "Impact of Climate Change on Espeletia Populations"
+      lead_scientist: Dr. Isabella Rodriguez
+      start_year: 2018
+    - title: "Spectacled Bear Diet and Habitat Use"
+      lead_scientist: Dr. Mateo Vargas
+      start_year: 2020
+    - title: "Andean Condor Migration Patterns"
+      lead_scientist: Dr. Sofia Ramirez
+      start_year: 2022

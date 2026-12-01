@@ -1,0 +1,21 @@
+recipe[1]{title,author,ingredients,steps,metadata,nutrition,tags}:
+  - title: "Spicy Shrimp Scampi"
+    author:
+      name: "Gordon Ramsay"
+      profileUrl: "https://www.gordonramsay.com/"
+    ingredients[1]{name,quantity,unit,optional}:
+      - name: "Shrimp"
+        quantity: 1
+        unit: "lb"
+        optional: false
+    steps[1]{order,instruction,timer,notes}:
+      - order: 1
+        instruction: "Sauté garlic and red pepper flakes in butter."
+        timer: 60
+        notes: "Don't burn the garlic!"
+    metadata:
+      cuisine: "Italian"
+      prepTimeMinutes: 20
+      tags[1]: quick
+    nutrition:
+      calories: 500

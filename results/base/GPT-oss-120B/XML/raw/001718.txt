@@ -1,0 +1,40 @@
+<creature>
+  <name>Celestian Aetherwing</name>
+  <species>Draconic Avian</species>
+  <age>842</age>
+  <habitat>
+    <region>Floating Peaks of Luminara</region>
+    <climate>Temperate with perpetual aurora breezes</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Skyforge Breath</type>
+      <power_level>9</power_level>
+      <description>Exhales a torrent of crystalline wind that solidifies into temporary bridges or barriers.</description>
+    </ability>
+    <ability>
+      <type>Luminescent Pulse</type>
+      <power_level>7</power_level>
+      <description>Emits a radiant pulse that heals allies and blinds foes within a 30‑meter radius.</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>Opalescent silver with shifting violet veins</color>
+    <size>Large</size>
+    <distinctive_markings>Three luminous sigils on each wing and a crown of floating feathers</distinctive_markings>
+  </appearance>
+  <history>
+    <origin_story>Born from the first sunrise that touched the highest clouds, the Celestian Aetherwing guards the balance between sky and earth.</origin_story>
+    <discovery_date>2023-07-15</discovery_date>
+  </history>
+  <relationships>
+    <relationship>
+      <related_creature>Solaris Gryphon</related_creature>
+      <relationship_type>Ally</relationship_type>
+    </relationship>
+    <relationship>
+      <related_creature>Obsidian Basilisk</related_creature>
+      <relationship_type>Rival</relationship_type>
+    </relationship>
+  </relationships>
+</creature>

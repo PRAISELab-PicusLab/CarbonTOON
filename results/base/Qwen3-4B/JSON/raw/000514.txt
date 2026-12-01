@@ -1,0 +1,39 @@
+{
+"ecosystem": {
+  "name": "Luminara Tundra",
+  "location": {
+    "planet": "Virellion",
+    "region": "Auroral Expanse"
+  },
+  "climate": {
+    "average_temperature_celsius": -25,
+    "rainfall_mm_per_year": 1200
+  },
+  "flora": [
+    {
+      "species": "Spectraflora",
+      "population_estimate": 150000,
+      "conservation_status": "least concern"
+    }
+  ],
+  "fauna": [
+    {
+      "species": "Auroravore",
+      "average_weight_kg": 180,
+      "diet_type": "carnivore",
+      "conservation_status": "endangered"
+    }
+  ],
+  "researchers": [
+    {
+      "name": "Dr. Lysandra Virell",
+      "specialization": "bioluminescent ecosystems",
+      "years_active": 22
+    },
+    {
+      "name": "Dr. Thalor Dain",
+      "specialization": "extremophile biology",
+      "years_active": 15
+    }
+  ]
+}

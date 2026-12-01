@@ -1,0 +1,34 @@
+ecosystem:
+  name: "Luminara Tundra"
+  location:
+    planet: "Virellion-7"
+    region: "Aurora Expanse"
+  climate:
+    average_temperature_c: -15.3
+    seasonal_patterns:
+      - "Polar Spring (1-2 months)"
+      - "Aurora Season (3-4 months)"
+      - "Polar Winter (5-6 months)"
+      - "Transition Season (7-8 months)"
+  flora:
+    - species: "Lumisera Virellia"
+      population_estimate: 1200000
+      dominant_color: "violet"
+    - species: "Aurorabloom"
+      population_estimate: 850000
+      dominant_color: "blue"
+  fauna:
+    - species: "Glowstalker"
+      population_estimate: 50000
+      diet_type: "carnivore"
+      notable_behavior: "emits bioluminescent sigils to attract prey"
+    - species: "Lumivore"
+      population_estimate: 150000
+      diet_type: "herbivore"
+      notable_behavior: "synchronizes photosynthesis with aurora cycles"
+  human_impact:
+    pollution_level: 3.2
+    conservation_status: "Endangered"
+    projects:
+      - project_name: "Aurora Renewal"
+        start_year: 2024

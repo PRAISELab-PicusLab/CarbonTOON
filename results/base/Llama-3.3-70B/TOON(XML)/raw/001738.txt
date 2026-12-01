@@ -1,0 +1,16 @@
+planet:
+  name: Xylophia-IV
+  type: terrestrial
+  atmosphere:
+    composition: nitrogen, oxygen, carbon dioxide
+    pressure: 101.3
+    habitable: true
+  satellites[1]{name,diameter,orbit}:
+    Xylo-1,2500,
+      period: 30
+      distance: 500000
+      eccentricity: 0.1
+  lifeforms[1]{species,population,intelligence}:
+    Xylophians,1000000,sentient
+  resources[1]{type,quantity}:
+    water,1000000

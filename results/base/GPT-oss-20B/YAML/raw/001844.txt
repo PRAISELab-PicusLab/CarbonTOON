@@ -1,0 +1,28 @@
+creature:
+  name: "Zyphorion X-9"
+  species: "Luminoid"
+  age: 452
+  origin:
+    planet: "Epsilon Prime"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Photon Manipulation"
+      power_level: 87
+    - type: "Temporal Distortion"
+      power_level: 73
+  appearance:
+    color: "emerald glow"
+    size: "large"
+    limbs:
+      count: 8
+      types:
+        - "tentacle"
+        - "wing"
+        - "claw"
+  companions:
+    - name: "Kara"
+      species: "Nebula Sprite"
+      role: "guardian"
+    - name: "Thrax"
+      species: "Quantum Drone"
+      role: "navigator"

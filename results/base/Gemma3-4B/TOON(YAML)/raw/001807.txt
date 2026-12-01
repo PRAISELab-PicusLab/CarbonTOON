@@ -1,0 +1,39 @@
+creature {
+  name: "Xylar-7"
+  species: "Chronomite"
+  origin {
+    planet: "Aethel"
+    galaxy: "Andromeda-Prime"
+  }
+  abilities {
+    type: "Temporal Distortion"
+    description: "Xylar-7 can manipulate localized time fields, accelerating or decelerating the flow of time around itself or other objects."
+    power_level: 8
+  }
+  abilities {
+    type: "Phase Shifting"
+    description: "Allows Xylar-7 to briefly shift out of phase with normal space, becoming intangible and immune to physical attacks."
+    power_level: 6
+  }
+  physical_traits {
+    height_cm: 2.10
+    coloration: "Iridescent blue and silver"
+    limbs: [
+      "arm",
+      "tentacle",
+      "tentacle"
+    ]
+  }
+  history {
+    first_sighting: "2347-08-15"
+    location: "Xantus Research Outpost, Kepler-186f"
+    known_encounters {
+      date: "2352-03-22"
+      description: "Xylar-7 disrupted the outpost's temporal monitoring systems, causing a localized time loop."
+    }
+    known_encounters {
+      date: "2361-11-01"
+      description: "Observed observing a distant nebula, seemingly unaffected by the passage of time."
+    }
+  }
+}

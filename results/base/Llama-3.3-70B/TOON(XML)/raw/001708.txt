@@ -1,0 +1,30 @@
+creature:
+  name: Zorvath
+  species: Xhk'kht
+  age: 250
+  origin:
+    planet: Xeridia
+    galaxy: Andromeda
+  abilities[3]:
+    - type: Telekinesis
+      level: 8
+      description: Moves objects
+    - type: Telepathy
+      level: 9
+      description: Reads minds
+    - type: Empathy
+      level: 7
+      description: Feels emotions
+  companions[2]:
+    - name: Thorvath
+      species: Xhk'kht
+      bondStrength: 0.9
+    - name: Lyra
+      species: N'Tari
+      bondStrength: 0.8
+  physiology:
+    height: 190.5
+    weight: 85.2
+    coloration:
+      primary: Blue
+      secondary: Green

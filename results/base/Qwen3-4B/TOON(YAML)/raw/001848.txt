@@ -1,0 +1,21 @@
+museum:
+  location:
+    city: Venice
+    country: Italy
+  founded_year: 1892
+  director:
+    name: Dr. Elena Vittoria
+    tenure_years: 14
+  exhibitions[1]:
+    title: "Gondola of Light"
+    year: 2023
+    artworks[1]:
+      title: "Luna in the Gondola"
+      artist: "Ferrante Malfatti"
+      medium: "acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 180.3
+      on_loan: false
+  visitor_statistics:
+    annual_visitors: 150000

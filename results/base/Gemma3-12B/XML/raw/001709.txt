@@ -1,0 +1,112 @@
+<creatures>
+  <creature>
+    <species>Lumiflora</species>
+    <biology>
+      <size>1.5 meters</size>
+      <lifespan>80 years</lifespan>
+      <anatomy>
+        <limbs>
+          <count>0</count>
+          <type>Root System</type>
+        </limbs>
+        <senses>
+          <sense>
+            <name>Photosynthesis</name>
+            <range>Unlimited</range>
+          </sense>
+          <sense>
+            <name>Vibration</name>
+            <range>10 meters</range>
+          </sense>
+        </senses>
+        <organs>
+          <organ>Luminescent Core</organ>
+          <organ>Root Network</organ>
+        </organs>
+      </anatomy>
+    </biology>
+    <habitat>
+      <region>Whispering Caves</region>
+      <climate>Humid, Dark</climate>
+      <features>Glowstone Deposits, Underground Rivers</features>
+    </habitat>
+    <behavior>
+      <diet>Lithovore</diet>
+      <activity_cycle>Nocturnal</activity_cycle>
+      <social_structure>Solitary</social_structure>
+      <communication>Bioluminescence</communication>
+    </behavior>
+    <abilities>
+      <ability>
+        <name>Luminescence</name>
+        <description>Emits a bright, pulsating light.</description>
+        <rarity>Common</rarity>
+      </ability>
+      <ability>
+        <name>Mineral Absorption</name>
+        <description>Absorbs minerals from the surrounding rock.</description>
+        <rarity>Uncommon</rarity>
+      </ability>
+    </abilities>
+    <discovery>
+      <discovery_date>2077-03-15</discovery_date>
+      <discoverer>Dr. Aris Thorne</discoverer>
+      <location>Sector 7, Whispering Caves</location>
+    </discovery>
+  </creature>
+  <creature>
+    <species>Skymanta</species>
+    <biology>
+      <size>10 meters wingspan</size>
+      <lifespan>50 years</lifespan>
+      <anatomy>
+        <limbs>
+          <count>4</count>
+          <type>Wings</type>
+        </limbs>
+        <senses>
+          <sense>
+            <name>Echolocation</name>
+            <range>500 meters</range>
+          </sense>
+          <sense>
+            <name>Air Pressure</name>
+            <range>100 meters</range>
+          </sense>
+        </senses>
+        <organs>
+          <organ>Sonic Projector</organ>
+          <organ>Air Sacs</organ>
+        </organs>
+      </anatomy>
+    </biology>
+    <habitat>
+      <region>Aetherial Peaks</region>
+      <climate>Cold, Windy</climate>
+      <features>Floating Islands, Perpetual Storms</features>
+    </habitat>
+    <behavior>
+      <diet>Aeroplankton</diet>
+      <activity_cycle>Diurnal</activity_cycle>
+      <social_structure>Groups</social_structure>
+      <communication>Sonic Pulses</communication>
+    </behavior>
+    <abilities>
+      <ability>
+        <name>Sonic Burst</name>
+        <description>Emits a powerful sonic blast.</description>
+        <rarity>Rare</rarity>
+      </ability>
+      <ability>
+        <name>Aerial Maneuvering</name>
+        <description>Exceptional agility in flight.</description>
+        <rarity>Common</rarity>
+      </ability>
+    </abilities>
+    <discovery>
+      <discovery_date>2142-11-02</discovery_date>
+      <discoverer>Expedition Zenith</discoverer>
+      <location>Aetherial Peaks, Observation Post Alpha</location>
+    </discovery>
+  </creature>
+</creatures>

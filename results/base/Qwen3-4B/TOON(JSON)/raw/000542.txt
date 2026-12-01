@@ -1,0 +1,19 @@
+recipe:
+  title: "Baked Ziti with Spinach and Cheesy Breadcrumb Mixture"
+  cuisine: "American-Italian fusion"
+  difficulty: "medium"
+  prep_time_minutes: 15
+  cook_time_minutes: 30
+  ingredients[1]:
+    name: "Baked Ziti"
+    quantity: 400
+    unit: "grams"
+  steps[1]:
+    instruction: "Preheat oven to 180°C (350°F). Mix 200g ziti, 100g spinach, 100g breadcrumb mixture, and 100g mozzarella. Spread in a greased 20cm x 20cm baking dish. Bake for 25-30 minutes until golden."
+    duration_minutes: 30
+    tools: ["oven", "baking sheet"]
+  nutrition:
+    calories: 450
+    protein_grams: 20
+    carbs_grams: 50
+    fat_grams: 15

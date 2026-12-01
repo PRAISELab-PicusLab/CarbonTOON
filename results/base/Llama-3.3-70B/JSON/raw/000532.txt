@@ -1,0 +1,38 @@
+{
+  "museum.name": "National Heritage Museum",
+  "museum.location.city": "New York",
+  "museum.location.country": "United States",
+  "museum.founded_year": 1920,
+  "museum.director.name": "Dr. Emily J. Wilson",
+  "museum.director.tenure_years": 10,
+  "museum.collections": [
+    {
+      "title": "Ancient Civilizations",
+      "era": "Prehistoric",
+      "items": [
+        {
+          "name": "Golden Chalice",
+          "type": "Artifact",
+          "origin_country": "Egypt",
+          "year_acquired": 1950,
+          "on_display": true
+        }
+      ]
+    },
+    {
+      "title": "Modern Art",
+      "era": "20th Century",
+      "items": [
+        {
+          "name": "Starry Night",
+          "type": "Painting",
+          "origin_country": "Netherlands",
+          "year_acquired": 2001,
+          "on_display": false
+        }
+      ]
+    }
+  ],
+  "museum.visitor_stats.annual_visitors": 500000,
+  "museum.visitor_stats.most_popular_collection": "Ancient Civilizations"
+}

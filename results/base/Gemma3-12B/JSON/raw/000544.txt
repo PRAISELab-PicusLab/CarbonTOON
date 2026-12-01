@@ -1,0 +1,55 @@
+{
+  "planet": {
+    "name": "Kepler-186f",
+    "discovery": {
+      "year": 2014,
+      "method": "transit"
+    },
+    "orbital_parameters": {
+      "semi_major_axis": 0.423,
+      "eccentricity": 0.05,
+      "inclination": 3.3
+    },
+    "atmosphere": {
+      "composition": {
+        "primary_gas": "Nitrogen",
+        "trace_gases": [
+          "Oxygen",
+          "Carbon Dioxide",
+          "Methane"
+        ]
+      },
+      "pressure": 1.2
+    },
+    "moons": [
+      {
+        "name": "Luna-186f",
+        "diameter_km": 500,
+        "orbit": {
+          "period_days": 10.5,
+          "distance_km": 250000
+        }
+      },
+      {
+        "name": "Luna-2",
+        "diameter_km": 200,
+        "orbit": {
+          "period_days": 3,
+          "distance_km": 100000
+        }
+      }
+    ],
+    "rings": [
+      {
+        "name": "A Ring",
+        "radius_inner_km": 50000,
+        "radius_outer_km": 75000
+      },
+      {
+        "name": "B Ring",
+        "radius_inner_km": 75000,
+        "radius_outer_km": 100000
+      }
+    ]
+  }
+}

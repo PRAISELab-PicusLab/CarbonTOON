@@ -1,0 +1,45 @@
+{
+  "puzzle": {
+    "title": "The Curious Case of the Missing Gems",
+    "description": "A renowned collector's prized gems have vanished! Can you deduce the thief and their method?",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 30
+    },
+    "author": {
+      "name": "Alice Wonderland",
+      "contact": {
+        "email": "alice.wonderland@example.com",
+        "website": "https://www.aliceinwonderland.com"
+      }
+    },
+    "hints": [
+      {
+        "text": "The thief was wearing a distinctive hat.",
+        "relevance_score": 0.8
+      },
+      {
+        "text": "The gems were taken during the afternoon.",
+        "relevance_score": 0.7
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Identify the suspect based on the hat clue.",
+        "expected_answer": "Mr. Fitzwilliam"
+      },
+      {
+        "instruction": "Determine the time of the theft.",
+        "expected_answer": "3:00 PM"
+      }
+    ],
+    "metadata": {
+      "tags": [
+        "logic",
+        "deduction",
+        "mystery"
+      ],
+      "date_created": "2023-10-27T10:00:00Z"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+ecosystem:
+  name: Mystic Forest
+  location:
+    region: Northern Hemisphere
+    latitude: 45.5236
+    longitude: -122.6750
+  climate:
+    type: temperate
+    average_temperature_celsius: 12.4
+    rainfall_mm_per_year: 1200
+  species[3]:
+    - common_name: Giant Oak
+      scientific_name: Quercus robur
+      population_estimate: 5000
+      conservation_status: least concern
+      diet: Omnivorous
+      notable_adaptations[2]:
+        - Deep roots for water absorption
+        - Thick bark for fire resistance
+      sightings[1]:
+        - date: 2024-07-22
+          location_description: Near the eastern stream
+    - common_name: Red Fox
+      scientific_name: Vulpes vulpes
+      population_estimate: 200
+      conservation_status: least concern
+      diet: Carnivorous
+      notable_adaptations[1]:
+        - Thick fur for cold climates
+      sightings[1]:
+        - date: 2024-09-15
+          location_description: By the old oak tree
+    - common_name: White-tailed Deer
+      scientific_name: Odocoileus virginianus
+      population_estimate: 800
+      conservation_status: vulnerable
+      diet: Herbivorous
+      notable_adaptations[2]:
+        - White tail for signaling
+        - Brown coat for camouflage
+      sightings[1]:
+        - date: 2024-11-01
+          location_description: In the meadow

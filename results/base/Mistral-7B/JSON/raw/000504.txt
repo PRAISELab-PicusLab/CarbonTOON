@@ -1,0 +1,49 @@
+{
+  "creature": {
+    "species": "Luminara Nocturna",
+    "habitat": {
+      "region": "Deep Jungles of Eldoria",
+      "climate": "tropical",
+      "features": [
+        "Bioluminescent fungi covering the forest floor",
+        "Ancient stone ruins hidden among the trees"
+      ]
+    },
+    "appearance": {
+      "size": 2.5,
+      "color": {
+        "primary": "emerald green",
+        "secondary": "silver"
+      }
+    },
+    "abilities": [
+      {
+        "name": "Luminescent Camouflage",
+        "power_level": 7,
+        "cooldown_seconds": 120
+      },
+      {
+        "name": "Sonic Howl",
+        "power_level": 8,
+        "cooldown_seconds": 180
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "omnivore",
+        "favorite_foods": [
+          "Glowing jungle berries",
+          "Small nocturnal mammals"
+        ]
+      },
+      "social": {
+        "is_social": true,
+        "group_size": 5
+      }
+    },
+    "discovery": {
+      "discovery_date": "2023-11-15",
+      "discoverer": "Dr. Elara Voss and the Eldorian Expedition Team"
+    }
+  }
+}

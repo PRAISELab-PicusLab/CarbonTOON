@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "civilization": "Ptolemaic Egypt",
+      "era": "Hellenistic Period"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "provenance": "Memphis, Egypt"
+      },
+      {
+        "type": "Paint",
+        "provenance": "Egyptian workshops"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Egyptian (Hieroglyphs)",
+        "translation": "Decree of Memphis",
+        "position": "Top section"
+      },
+      {
+        "language": "Ancient Egyptian (Demotic)",
+        "translation": "Decree of Memphis",
+        "position": "Middle section"
+      },
+      {
+        "language": "Ancient Greek",
+        "translation": "Decree of Memphis",
+        "position": "Bottom section"
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Room 4"
+    },
+    "discovery": {
+      "date": "1799-07-15",
+      "discoverer": "Napoleon's troops"
+    }
+  }
+}

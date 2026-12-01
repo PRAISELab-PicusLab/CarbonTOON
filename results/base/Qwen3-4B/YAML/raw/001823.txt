@@ -1,0 +1,22 @@
+artifact:
+  name: "Ceramic Vase of the Myanite Period"
+  origin:
+    culture: "Myanite"
+    period: "Late Bronze Age"
+  materials:
+    primary: "Ceramic"
+    secondary: "Lapis Lazuli"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.4
+  condition:
+    status: "Excellent"
+    notes: "No visible damage"
+  exhibitions:
+    - date_range:
+        start: "2023-03-15"
+        end: "2023-05-15"
+      location:
+        museum: "Museum of Antiquities"
+        city: "Cairo"

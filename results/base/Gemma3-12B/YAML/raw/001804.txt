@@ -1,0 +1,44 @@
+garden:
+  name: "Serenity Botanical Gardens"
+  location:
+    city: "Willow Creek"
+    country: "USA"
+  size_sq_meters: 12500
+  established_year: 1978
+  sections:
+    - section_name: "Rose Garden"
+      plants:
+        - species: "Rosa 'Peace'"
+          age_years: 5.2
+          height_cm: 150
+          is_perennial: true
+          flowering_months:
+            - June
+            - July
+            - August
+          care:
+            last_watered: "2024-01-20"
+            fertilizer_type: "Rose Bloom Booster"
+        - species: "Rosa 'Mr. Lincoln'"
+          age_years: 8
+          height_cm: 200
+          is_perennial: true
+          flowering_months:
+            - May
+            - June
+            - July
+          care:
+            last_watered: "2024-01-15"
+            fertilizer_type: "All-Purpose Bloom"
+    - section_name: "Japanese Garden"
+      plants:
+        - species: "Acer palmatum 'Bloodgood'"
+          age_years: 15
+          height_cm: 300
+          is_perennial: true
+          flowering_months:
+            - April
+            - May
+          care:
+            last_watered: "2024-01-22"
+            fertilizer_type: "Slow-Release Granules"

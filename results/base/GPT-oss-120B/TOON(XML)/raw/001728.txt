@@ -1,0 +1,22 @@
+recipe:
+  title: Spicy Thai Noodles
+  author:
+    name: Maya Lee
+    role: Chef
+  ingredients[3]{name,quantity,unit}:
+    Rice Noodles,200,grams
+    Coconut Milk,1,cup
+    Red Curry Paste,2,tbsp
+  steps[3]{instruction,duration_minutes,tools}:
+    Soak noodles in warm water until soft,10,bowl
+    Heat coconut milk and stir in curry paste,5,pan
+    Combine noodles with sauce and serve,2,spoon
+  nutrition:
+    calories: 450
+    protein_grams: 12
+    fat_grams: 18
+    carbohydrates_grams: 55
+  metadata:
+    cuisine: Thai
+    difficulty: Easy
+    published_date: 2023-08-15

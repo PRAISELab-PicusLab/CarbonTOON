@@ -1,0 +1,22 @@
+creature:
+  name: Lumiflora
+  species: Flora-Fauna Hybrid
+  habitat:
+    type: Forest
+    region: Whisperwind Glade
+    climate: Temperate
+  abilities[2]:
+    - name: Bioluminescence
+      description: Emits a soft, pulsating light to attract prey or deter predators.
+      cooldown_seconds: 10
+    - name: Root Entanglement
+      description: Rapidly grows roots to ensnare and immobilize nearby creatures.
+      cooldown_seconds: 30
+  stats:
+    size_meters: 1.5
+    weight_kg: 25.0
+    lifespan_years: 150
+    diet: Herbivore
+  discovery:
+    discovered_by: Dr. Vivian Holloway
+    discovery_date: 2023-11-15

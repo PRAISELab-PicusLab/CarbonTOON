@@ -1,0 +1,21 @@
+artifact:
+  name: Celestria Starstone
+  discovery_date: "2025-01-15T14:30:00Z"
+  origin:
+    civilization: Eldoria Empire
+    era: 12th Century BCE
+  materials[2]:
+    - type: Obsidian
+      provenance: Mount Ashen
+    - type: Gold
+      provenance: River Silt
+  dimensions:
+    height_cm: 65
+    width_cm: 30
+    depth_cm: 20
+  features[2]{description,condition}:
+    Inscribed with celestial patterns:Well-preserved
+    Serpentine carving:Minor wear
+  current_location:
+    museum: The Great Museum of Ancient Civilizations
+    display_case: Case 147

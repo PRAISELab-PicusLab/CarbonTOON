@@ -1,0 +1,18 @@
+ecosystem:
+  location:
+    planet: Virellis-7b
+    region: Zepharid Basin
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns[2]: "Periodic Frost Spells","Vernal Bloom Season"
+  flora[2]{species,population_estimate,dominant_color}:
+    Erythraea Luminis,150000,Blue
+    Thalassia Verdant,850000,Green
+  fauna[2]{species,population_estimate,diet_type,notable_behavior}:
+    Aequoria Virellis,5000,Carnivore,Uses bioluminescence for predation
+    Myctophora Siphonaria,120000,Omnivore,Synchronizes feeding cycles
+  human_impact:
+    pollution_level: 0.75
+    conservation_status: Critical
+    projects[1]{project_name,start_year}:
+      Reclamation of Zepharid Basin,2028

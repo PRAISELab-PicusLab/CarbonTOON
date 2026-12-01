@@ -1,0 +1,24 @@
+ecosystem:
+  name: The Verdant Expanse
+  location:
+    planet: Kepler-186f
+    region: The Emerald Delta
+  climate:
+    average_temperature_celsius: 18.5
+    rainfall_mm_per_year: 1200
+  flora[1]:
+    - species: Zephyria arborea
+      population_estimate: 500000
+      conservation_status: least concern
+  fauna[1]:
+    - species: Luminara nocturna
+      average_weight_kg: 45
+      diet_type: herbivore
+      conservation_status: vulnerable
+  researchers[2]:
+    - name: Dr. Elara Voss
+      specialization: exobiology
+      years_active: 15
+    - name: Prof. Orion Kade
+      specialization: planetary ecology
+      years_active: 22

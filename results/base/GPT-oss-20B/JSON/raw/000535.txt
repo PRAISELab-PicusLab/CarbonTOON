@@ -1,0 +1,37 @@
+{
+  "artifact": {
+    "name": "Stone Tablet of Nara",
+    "type": "ornament",
+    "materials": [
+      "stone",
+      "copper",
+      "glass"
+    ],
+    "dimensions": {
+      "height_cm": 30,
+      "width_cm": 20,
+      "depth_cm": 5
+    },
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "team": [
+        {
+          "member_name": "Dr. Elena Ramirez",
+          "role": "archaeologist",
+          "experience_years": 12
+        }
+      ]
+    },
+    "hypotheses": [
+      {
+        "theory": "The tablet served as a ceremonial marker for ancient trade routes.",
+        "proposed_by": "Dr. Ramirez and Dr. Liu",
+        "evidence": "The tablet bears inscriptions matching known trade symbols and its location aligns with known caravan paths."
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: "Paris"
+    country: "France"
+  founded_year: 1892
+  director:
+    name: "Sophie Laurent"
+    tenure_years: 5
+  exhibitions:
+    - title: "Impressionist Masters"
+      year: 2023
+      artworks:
+        - title: "Sunset at Giverny"
+          artist: "Claude Monet"
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 80
+            width_cm: 100
+          on_loan: true
+  visitor_statistics:
+    annual_visitors: 1500000

@@ -1,0 +1,41 @@
+{
+  "creature": {
+    "name": "Glimmerwing",
+    "species": "Luminoptera nocturna",
+    "age": 27,
+    "habitat": {
+      "region": "Whispering Caves of Xylos",
+      "climate": "Humid, perpetually twilight"
+    },
+    "abilities": [
+      {
+        "type": "Bioluminescence",
+        "power_level": 8
+      },
+      {
+        "type": "Sonic Resonance",
+        "power_level": 6
+      }
+    ],
+    "appearance": {
+      "size": "medium",
+      "color_pattern": "Iridescent scales, deep violet underwings"
+    },
+    "diet": {
+      "primary_foods": [
+        "Glowfungus",
+        "Cave Nectar",
+        "Crystal Moths"
+      ],
+      "hunting_methods": [
+        "Echolocation",
+        "Ambush predation",
+        "Lure with bioluminescence"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 12,
+      "hierarchy_level": "beta"
+    }
+  }
+}

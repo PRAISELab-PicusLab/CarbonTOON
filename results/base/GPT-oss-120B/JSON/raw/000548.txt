@@ -1,0 +1,33 @@
+{
+  "artifact": {
+    "name": "",
+    "origin": {
+      "culture": "",
+      "period": "",
+      "discovery_date": "YYYY-MM-DD"
+    },
+    "materials": {
+      "primary": "",
+      "secondary": null
+    },
+    "dimensions": {
+      "height_cm": 0,
+      "width_cm": 0,
+      "depth_cm": 0
+    },
+    "features": [
+      {
+        "description": "",
+        "estimated_age_years": 0,
+        "condition": ""
+      }
+    ],
+    "exhibition_history": [
+      {
+        "location": "",
+        "start_date": "YYYY-MM-DD",
+        "end_date": "YYYY-MM-DD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+expedition:
+  name: "Aurora Mission"
+  launch_date: 2026-03-15
+  destination:
+    planet: "Tyrion-7"
+    moons:
+      - "Lunara"
+      - "Marduk"
+  crew[2]:
+    - role: "Commander"
+      name: "Commander Elara Voss"
+      age: 42
+      skills:
+        - "Expedition Command"
+        - "Astronomy"
+        - "Engineer"
+    - name: "Dr. Mira Tansar"
+      skills:
+        - "Biology"
+        - "Data Analysis"
+        - "Navigation"
+  cargo:
+    supplies:
+      food_kg: 5000
+      water_liters: 10000
+    equipment[1]:
+      - type: "Thermal Exosuits"
+        quantity: 10
+  mission_objectives:
+    primary: "To study the mineral resources of Tyrion-7"
+    secondary:
+      - "To map the lunar surface"
+      - "To test the new life support system"
+      - "To establish a communication relay"

@@ -1,0 +1,37 @@
+mythicalCreature:
+  name: Dragonox
+  origin:
+    region: Eastern Mountains
+    era: Medieval
+  appearance:
+    color: Iridescent Blue
+    size: gigantic
+  abilities[3]:
+    - title: Fire Breath
+      description: The ability to exhale powerful flames
+      powerLevel: 8
+    - title: Earthquake Stomp
+      description: Causing tremors with each step
+      powerLevel: 9
+    - title: Healing Roar
+      description: Emitting a roar that heals allies
+      powerLevel: 7
+  habitats[2]:
+    - location: Ancient Forest
+      environment: forest
+      threatLevel: high
+    - location: Mystic Mountains
+      environment: mountain
+      threatLevel: extreme
+  encounters[2]:
+    - date: 2022-01-01T00:00:00.000Z
+      witness: Local Villagers
+      outcome: Creature sighting and subsequent village evacuation
+    - date: 2023-06-15T12:00:00.000Z
+      witness: Expedition Team
+      outcome: Successful observation and documentation
+  relatedLegends[2]:
+    - title: The Dragonox Prophecy
+      source: Ancient Tomes
+    - title: The Blue Beast of the Mountains
+      source: Local Folklore

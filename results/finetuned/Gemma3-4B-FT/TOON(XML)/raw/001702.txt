@@ -1,0 +1,31 @@
+recipe:
+  title: Chocolate Decadence Brownies
+  author:
+    name: "Marie Curie O'Malley"
+    contact: marie.o@example.com
+  ingredients[4]:
+    - name: Dark Chocolate
+      quantity: 1
+      unit: pound
+    - name: Sugar
+      quantity: 3/4
+      unit: cup
+    - name: Butter
+      quantity: 1/2
+      unit: cup
+    - name: Eggs
+      quantity: 2
+      unit: "large"
+  steps[3]{description,duration_minutes,tools}:
+    "Preheat oven to 350°F (175°C).",10,"Oven,Mixing bowl"
+    "Melt butter and chocolate.","5","Double boiler,Heat source"
+    "Beat in sugar and eggs.","5","Mixer"
+    "Pour into 9x13 inch pan.","1","Spatula"
+  metadata:
+    cuisine: American
+    difficulty: Medium
+    servings: 12
+  nutrition:
+    calories: 250
+    fat: 15
+    protein: 8

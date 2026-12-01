@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Zephyr",
+    "species": "Gryphon",
+    "age": 150,
+    "attributes": {
+      "height": 250,
+      "color": "Golden",
+      "abilities": [
+        "Flight",
+        "Enhanced Vision",
+        "Sonic Screech"
+      ]
+    },
+    "habitat": {
+      "location": "Mount Cinderpeak",
+      "climate": "Temperate",
+      "resources": [
+        "Iron Ore",
+        "Rare Herbs",
+        "Cinderstone"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Ember",
+        "species": "Salamander",
+        "bond_level": 8
+      },
+      {
+        "name": "Willow",
+        "species": "Dryad",
+        "bond_level": 6
+      }
+    ]
+  }
+}

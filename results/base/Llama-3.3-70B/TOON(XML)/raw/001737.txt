@@ -1,0 +1,23 @@
+recipe:
+  title: Grilled Chicken Fajitas
+  author:
+    name: John Doe
+    contact:
+      email: johndoe@example.com
+      phone: +1 123-456-7890
+  ingredients[2]:
+    - name: Chicken Breast
+      quantity: 500
+      unit: grams
+    - name: Bell Peppers
+      quantity: 2
+      unit: pieces
+  instructions[2]:
+    - description: Season the chicken with salt, pepper, and your favorite spices.
+      duration_minutes: 10
+    - description: Grill the chicken and bell peppers until the chicken is cooked through and the peppers are tender.
+      duration_minutes: 20
+  nutrition:
+    calories: 800
+    fat_grams: 20
+    carbohydrates_grams: 60

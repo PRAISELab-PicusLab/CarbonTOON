@@ -1,0 +1,28 @@
+artifact:
+  name: "The Scepter of Anubis"
+  origin: "Ancient Egyptian"
+  discovery:
+    date: "1923-11-15"
+    location: "Valley of the Kings, Egypt"
+  dimensions:
+    height_cm: 45.7
+    width_cm: 8.2
+  materials:
+    - gold
+    - lapis lazuli
+    - obsidian
+  inscriptions:
+    - language: "Hieroglyphic"
+      text: "By the will of the gods, this scepter shall guide the righteous"
+    - language: "Demotic"
+      text: "Property of the High Priest of Anubis, Year 32 of Pharaoh Ramses II"
+  current_location:
+    museum: "The Grand Museum of Antiquities"
+    city: "Cairo"
+  restorations:
+    - year: 1925
+      description: "Initial cleaning and stabilization of the gold plating"
+    - year: 1987
+      description: "Reattachment of a broken lapis lazuli inlay"
+    - year: 2015
+      description: "Conservation of the obsidian base and inscription restoration"

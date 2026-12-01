@@ -1,0 +1,136 @@
+<recipeBook>
+  <recipe>
+    <name>Spaghetti Carbonara</name>
+    <author>Chef Mario</author>
+    <cuisine>Italian</cuisine>
+    <prepTime>15</prepTime>
+    <cookTime>20</cookTime>
+    <servings>4</servings>
+    <ingredients>
+      <ingredient>
+        <name>Spaghetti</name>
+        <quantity>400</quantity>
+        <unit>grams</unit>
+      </ingredient>
+      <ingredient>
+        <name>Guanciale</name>
+        <quantity>150</quantity>
+        <unit>grams</unit>
+      </ingredient>
+      <ingredient>
+        <name>Egg Yolks</name>
+        <quantity>4</quantity>
+        <unit>large</unit>
+      </ingredient>
+      <ingredient>
+        <name>Pecorino Romano Cheese</name>
+        <quantity>50</quantity>
+        <unit>grams</unit>
+      </ingredient>
+      <ingredient>
+        <name>Black Pepper</name>
+        <quantity>2</quantity>
+        <unit>teaspoons</unit>
+      </ingredient>
+    </ingredients>
+    <instructions>
+      <step>
+        <order>1</order>
+        <description>Bring a large pot of salted water to a boil. Add spaghetti and cook according to package directions.</description>
+      </step>
+      <step>
+        <order>2</order>
+        <description>While pasta is cooking, dice the guanciale and cook in a pan over medium heat until crispy.</description>
+      </step>
+      <step>
+        <order>3</order>
+        <description>In a bowl, whisk together egg yolks, pecorino romano cheese, and black pepper.</description>
+      </step>
+      <step>
+        <order>4</order>
+        <description>Drain spaghetti, reserving about 1/2 cup of pasta water. Add spaghetti to the pan with guanciale and toss.</description>
+      </step>
+      <step>
+        <order>5</order>
+        <description>Remove from heat and immediately pour egg mixture over spaghetti. Toss vigorously, adding pasta water as needed to create a creamy sauce.</description>
+      </step>
+      <step>
+        <order>6</order>
+        <description>Serve immediately, topped with extra pecorino romano cheese and black pepper.</description>
+      </step>
+    </instructions>
+    <nutrition>
+      <calories>600</calories>
+      <protein>25</protein>
+      <fat>30</fat>
+      <carbohydrates>60</carbohydrates>
+    </nutrition>
+  </recipe>
+  <recipe>
+    <name>Chicken Fajitas</name>
+    <author>Maria Rodriguez</author>
+    <cuisine>Mexican</cuisine>
+    <prepTime>20</prepTime>
+    <cookTime>25</cookTime>
+    <servings>6</servings>
+    <ingredients>
+      <ingredient>
+        <name>Chicken Breast</name>
+        <quantity>1.5</quantity>
+        <unit>lbs</unit>
+      </ingredient>
+      <ingredient>
+        <name>Bell Peppers (mix of colors)</name>
+        <quantity>3</quantity>
+        <unit>large</unit>
+      </ingredient>
+      <ingredient>
+        <name>Onion</name>
+        <quantity>1</quantity>
+        <unit>large</unit>
+      </ingredient>
+      <ingredient>
+        <name>Fajita Seasoning</name>
+        <quantity>2</quantity>
+        <unit>tablespoons</unit>
+      </ingredient>
+      <ingredient>
+        <name>Tortillas</name>
+        <quantity>12</quantity>
+        <unit>count</unit>
+      </ingredient>
+    </ingredients>
+    <instructions>
+      <step>
+        <order>1</order>
+        <description>Slice chicken breast into thin strips.</description>
+      </step>
+      <step>
+        <order>2</order>
+        <description>Slice bell peppers and onion into strips.</description>
+      </step>
+      <step>
+        <order>3</order>
+        <description>In a bowl, combine chicken with fajita seasoning.</description>
+      </step>
+      <step>
+        <order>4</order>
+        <description>Heat a large skillet or grill pan over medium-high heat. Add chicken and cook until browned and cooked through.</description>
+      </step>
+      <step>
+        <order>5</order>
+        <description>Add bell peppers and onion to the skillet and cook until softened and slightly charred.</description>
+      </step>
+      <step>
+        <order>6</order>
+        <description>Warm tortillas. Serve chicken and vegetables in tortillas with desired toppings (sour cream, guacamole, salsa).</description>
+      </step>
+    </instructions>
+    <nutrition>
+      <calories>450</calories>
+      <protein>40</protein>
+      <fat>20</fat>
+      <carbohydrates>40</carbohydrates>
+    </nutrition>
+  </recipe>
+</recipeBook>

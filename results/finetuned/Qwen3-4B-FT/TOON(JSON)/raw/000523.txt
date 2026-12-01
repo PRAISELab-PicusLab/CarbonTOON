@@ -1,0 +1,19 @@
+creature:
+  name: Xylothriphid
+  classification: Quadrupedal Vertebrate
+  origin:
+    planet: Zyphorion
+    galaxy: Andromeda
+  abilities[2]:
+    - name: Luminescent Pulse
+      power_level: 7.5
+    - name: Gravitational Tether
+      power_level: 4.2
+  habitat:
+    environment: Tundra-like Biomes
+    temperature_range: "-20C to 35C"
+    resources[2]: Cryogenic Nectar,Aqueous Resin
+  appearance:
+    color: Deep Indigo
+    size: 3.8
+    distinctive_feature: Bioluminescent Frills on Spine

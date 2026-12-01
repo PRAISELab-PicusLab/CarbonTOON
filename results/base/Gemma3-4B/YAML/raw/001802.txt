@@ -1,0 +1,28 @@
+creature:
+  name: "Gloomfang"
+  species: "Shadow Drake"
+  region: "The Murkwood"
+  climate: "Temperate, perpetually damp"
+  habitat:
+    features:
+      - "Ancient, gnarled trees"
+      - "Dense fog"
+      - "Underground caverns"
+  abilities:
+    - type: "Shadow Manipulation"
+      description: "Can manipulate shadows to create illusions and conceal itself."
+      power_level: 7
+    - type: "Venomous Bite"
+      description: "Possesses a potent venom delivered through its bite."
+      power_level: 6
+  appearance:
+    size: "medium"
+    color: "Obsidian black"
+    distinctive_marks:
+      - "Glowing crimson eyes"
+      - "Spikes along its back"
+      - "Shadowy aura"
+  history:
+    discovery_date: "2023-10-27"
+    discoverer: "Professor Armitage Blackwood"
+    legend: "Said to guard a lost artifact of immense power."

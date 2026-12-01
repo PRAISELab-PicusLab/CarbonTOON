@@ -1,0 +1,9 @@
+ecosystem:
+  name: "Amazonian Rainforest"
+  location:
+    region: "Amazon Basin"
+    country: Brazil
+  climate:
+    type: tropical
+    average_temperature_celsius: 25.3
+  flora

@@ -1,0 +1,35 @@
+artifact:
+  name: "Golden Mask of Tutankhamun"
+  origin:
+    culture: "Ancient Egyptian"
+    era: "New Kingdom"
+    discovery_date: "1922-11-04"
+  dimensions:
+    height_cm: 54
+    width_cm: 39
+    depth_cm: 49
+  materials:
+    - "Gold"
+    - "Lapis Lazuli"
+    - "Glass"
+    - "Quartz"
+  condition:
+    status: "Intact"
+    restoration_history:
+      - date: "2010-05-15"
+        description: "Cleaning and stabilization of gold leaf."
+      - date: "2018-03-22"
+        description: "Minor repairs to inlaid stones."
+  exhibitions:
+    - location: "Egyptian Museum, Cairo"
+      start_date: "1922-11-05"
+      end_date: "Ongoing"
+      visitor_count: 1000000
+    - location: "British Museum, London"
+      start_date: "1930-01-01"
+      end_date: "1931-12-31"
+      visitor_count: 500000
+  references:
+    - citation: "Carter, H. (1923). The Discovery of the Tomb of Tutankhamun. Cassell & Company."
+    - citation: "Reeves, N. (2001). Tutankhamun: The Untold Story. Thames & Hudson."
+    - citation: "Nicholson, P. T. (1998). Egyptian Gold: Production, Technology and Exchange. British Museum Press."

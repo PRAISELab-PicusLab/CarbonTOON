@@ -1,0 +1,35 @@
+{
+  "artifact": {
+    "name": "The Celestial Scepter of Zorath",
+    "discovery_date": "2023-05-15",
+    "origin": {
+      "civilization": "Zorathian",
+      "era": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "purity": 98.7
+      },
+      {
+        "type": "lapis lazuli",
+        "purity": 95.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 45.3,
+      "width_cm": 8.2,
+      "depth_cm": 3.1
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Zorathian",
+        "translation": "By the will of the celestial gods, this scepter grants wisdom to the righteous ruler."
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of Antiquities",
+      "display_case": "Hall of Royal Artifacts, Case 12"
+    }
+  }
+}

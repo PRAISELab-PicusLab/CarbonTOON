@@ -1,0 +1,51 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: "Paris"
+    country: "France"
+  established_year: 1895
+  director:
+    name: "Sophie Laurent"
+    tenure_years: 8
+  galleries[2]:
+    - title: "Renaissance Masterpieces"
+      theme: "Renaissance Art"
+      artworks[3]:
+        - title: "The Last Supper"
+          artist: "Leonardo da Vinci"
+          year_created: 1498
+          medium: "Tempera on plaster"
+          dimensions:
+            height_cm: 460
+            width_cm: 880
+        - title: "Mona Lisa"
+          artist: "Leonardo da Vinci"
+          year_created: 1503
+          medium: "Oil on poplar"
+          dimensions:
+            height_cm: 77
+            width_cm: 53
+        - title: "The Birth of Venus"
+          artist: "Sandro Botticelli"
+          year_created: 1486
+          medium: "Tempera on canvas"
+          dimensions:
+            height_cm: 172.5
+            width_cm: 278.5
+    - title: "Modern Art Gallery"
+      theme: "20th Century Art"
+      artworks[2]:
+        - title: "The Persistence of Memory"
+          artist: "Salvador Dalí"
+          year_created: 1931
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 24
+            width_cm: 33
+        - title: "Starry Night"
+          artist: "Vincent van Gogh"
+          year_created: 1889
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 73.7
+            width_cm: 92.1

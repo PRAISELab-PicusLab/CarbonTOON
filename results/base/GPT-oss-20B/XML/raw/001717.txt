@@ -1,0 +1,40 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <description>A classic Italian pasta dish with creamy sauce.</description>
+  <cuisine>Italian</cuisine>
+  <servings>4</servings>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil the spaghetti in salted water until al dente.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Whisk eggs with grated Parmesan and pepper.</instruction>
+      <duration>PT5M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>550</calories>
+    <protein>22.5</protein>
+    <fat>18.0</fat>
+    <carbohydrates>65.0</carbohydrates>
+  </nutrition>
+</recipe>

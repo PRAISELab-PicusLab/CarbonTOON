@@ -1,0 +1,78 @@
+garden:
+  name: Redwood Botanical Garden
+  location:
+    city: San Francisco
+    country: USA
+  size_sq_meters: 120000
+  established_year: 1888
+  sections[3]:
+    - section_name: Redwood Grove
+      plants[2]:
+        - species: Sequoia sempervirens
+          age_years: 250
+          height_cm: 80
+          is_perennial: false
+          flowering_months[2]: November,December
+          care:
+            last_watered: "2024-10-27T10:30:00Z"
+            fertilizer_type: Slow-release organic
+        - species: Sequoia sempervirens var. tenelensis
+          age_years: 120
+          height_cm: 150
+          is_perennial: false
+          flowering_months[2]:
+          - December
+          - January
+          care:
+            last_watered: "2024-10-29T11:45:00Z"
+            fertilizer_type: Fish emulsion
+      care:
+        irrigation_schedule: Every other day
+        pruning_frequency: Once per year
+      notes: "This section features the tallest trees in the garden."
+    - section_name: Mediterranean Herb Garden
+      plants[3]:
+        - species: Lavandula angustifolia
+          age_years: 5
+          height_cm: 30
+          is_perennial: true
+          flowering_months:
+          - June
+          - July
+          care:
+            last_watered: "2024-11-01T14:00:00Z"
+            fertilizer_type: Compost tea
+        - species: Rosmarinus officinalis
+          age_years: 10
+          height_cm: 60
+          is_perennial: true
+          flowering_months: July
+          care:
+            last_watered: "2024-10-28T09:00:00Z"
+            fertilizer_type: Poultry manure
+        - species: Salvia officinalis
+          age_years: 3
+          height_cm: 40
+          is_perennial: true
+          flowering_months: June,July
+          care:
+            last_watered: "2024-10-27T12:15:00Z"
+            fertilizer_type: Worm castings
+    - section_name: Orchid Conservatory
+      plants[2]:
+        - species: Cattleya labiata
+          age_years: 15
+          height_cm: 75
+          is_perennial: true
+          flowering_months: January, February
+          care:
+            last_watered: "2024-11-01T16:30:00Z"
+            fertilizer_type: Orchid fertilizer
+        - species: Phalaenopsis amabilis
+          age_years: 8
+          height_cm: 40
+          is_perennial: true
+          flowering_months: April, May
+          care:
+            last_watered: "2024-10-26T13:00:00Z"
+            fertilizer_type: Orchid fertilizer

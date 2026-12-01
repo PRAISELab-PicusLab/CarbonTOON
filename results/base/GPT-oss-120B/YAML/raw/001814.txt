@@ -1,0 +1,23 @@
+artifact:
+  name: "Scepter of Amun-Re"
+  discovery_date: "1923-04-15"
+  origin:
+    civilization: "Ancient Egyptian"
+    era: "New Kingdom, 18th Dynasty"
+  materials:
+    - type: "Gold"
+      provenance: "Nubian gold mines"
+    - type: "Lapis Lazuli"
+      provenance: "Afghanistan (Balkh region)"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 8.0
+  features:
+    - description: "Intricate hieroglyphic inscriptions along the shaft"
+      condition: "Well-preserved, minor surface wear"
+    - description: "Embedded scarab amulet at the handle"
+      condition: "Intact, slight tarnish on metal"
+  current_location:
+    museum: "The British Museum"
+    display_case: "Case A12, Egyptian Antiquities Gallery"

@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Ancient Civilizations: Treasures of the Past",
+    "curator": {
+      "name": "Dr. Emily Johnson",
+      "contact": {
+        "email": "emily.johnson@museum.org",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "ART-001",
+        "name": "The Golden Mask of Pharaoh Tutankhamun",
+        "artist": "Unknown",
+        "year": 1323,
+        "medium": "Gold, Lapis Lazuli, Quartz",
+        "provenance": {
+          "previous_owners": [
+            "Tutankhamun",
+            "Howard Carter",
+            "Egyptian Museum"
+          ],
+          "acquisition_date": "1922-11-04"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 32.4,
+          "width_cm": 21.6,
+          "depth_cm": 15.2
+        }
+      }
+    ]
+  }
+}

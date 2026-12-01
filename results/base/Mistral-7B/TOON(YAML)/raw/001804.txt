@@ -1,0 +1,52 @@
+<s>garden:
+  name: Royal Botanical Gardens
+  location:
+    city: Kew
+    country: United Kingdom
+  size_sq_meters: 121
+  established_year: 1759
+  sections[2]:
+    - section_name: Tropical House
+      plants[3]:
+        - species: Victoria amazonica
+          age_years: 15
+          height_cm: 120
+          is_perennial: true
+          flowering_months[3]: June,July,August
+          care:
+            last_watered: 2023-10-15
+            fertilizer_type: slow-release
+        - species: Cycas revoluta
+          age_years: 20
+          height_cm: 180
+          is_perennial: true
+          flowering_months[1]: December
+          care:
+            last_watered: 2023-10-10
+            fertilizer_type: organic
+        - species: Ananas comosus
+          age_years: 5
+          height_cm: 90
+          is_perennial: true
+          flowering_months[1]: April
+          care:
+            last_watered: 2023-10-12
+            fertilizer_type: liquid
+    - section_name: Alpine Garden
+      plants[2]:
+        - species: Saxifraga oppositifolia
+          age_years: 3
+          height_cm: 15
+          is_perennial: true
+          flowering_months[2]: May,June
+          care:
+            last_watered: 2023-10-14
+            fertilizer_type: balanced
+        - species: Androsace alpina
+          age_years: 4
+          height_cm: 10
+          is_perennial: true
+          flowering_months[1]: July
+          care:
+            last_watered: 2023-10-11
+            fertilizer_type: slow-release

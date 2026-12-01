@@ -1,0 +1,20 @@
+exhibit:
+  name: "Renaissance masterpieces"
+  curator: "Dr. Emily Thompson"
+  opening_date: "2026-01-10"
+  rooms[1]:
+    title: "Central Hall"
+    artworks[1]:
+      artist: "Leonardo da Vinci"
+      title: "The Last Supper"
+      year: 1498
+      medium: "Dried plaster"
+      dimensions:
+        height_cm: 760
+        width_cm: 800
+        depth_cm: 10
+      provenance: "Acquired from the Louvre, 2023"
+      on_loan: true
+      loan_details:
+        lender: "Louvre Museum"
+        return_date: "2026-01-15"

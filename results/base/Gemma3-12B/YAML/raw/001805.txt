@@ -1,0 +1,56 @@
+brewery:
+  name: "Emberglow Brewing Co."
+  established_year: 2012
+  specialties:
+    - "Barrel-aged Stouts"
+    - "West Coast IPAs"
+    - "Saison"
+  location:
+    city: "Asheville"
+    country: "USA"
+  master_brewer:
+    name: "Eleanor Vance"
+    experience_years: 15
+    awards:
+      - title: "Golden Pint Award"
+        year: 2020
+  beers:
+    - name: "Smoldering Dusk"
+      style: "Imperial Stout"
+      abv: 10.5
+      ingredients:
+        malts:
+          - "Pale Malt"
+          - "Roasted Barley"
+          - "Chocolate Malt"
+          - "Oatmeal"
+        hops:
+          - "Centennial"
+          - "Cascade"
+      release_dates:
+        - "2023-10-27"
+    - name: "Citrus Burst IPA"
+      style: "West Coast IPA"
+      abv: 7.2
+      ingredients:
+        malts:
+          - "2-Row Pale Malt"
+          - "Vienna Malt"
+        hops:
+          - "Mosaic"
+          - "Simcoe"
+          - "Citra"
+      release_dates:
+        - "2024-03-15"
+    - name: "Wildflower Saison"
+      style: "Saison"
+      abv: 6.8
+      ingredients:
+        malts:
+          - "Pilsner Malt"
+          - "Wheat Malt"
+        hops:
+          - "Saaz"
+          - "East Kent Goldings"
+      release_dates:
+        - "2024-05-01"

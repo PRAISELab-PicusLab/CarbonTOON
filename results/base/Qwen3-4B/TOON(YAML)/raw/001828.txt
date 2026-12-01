@@ -1,0 +1,35 @@
+artifact:
+  metadata:
+    name: "Ceramic Vase of the Minoan Style"
+    discovery_date: "2023-04-05"
+    origin_civilization: "Minoan Bronze Age"
+    current_location: "Museum of Ancient Art, Athens"
+  specifications:
+    dimensions:
+      length_cm: 34.2
+      width_cm: 22.5
+      height_cm: 15.8
+    materials: ["clay", "saddled glaze", "luminescent underglaze"]
+    age_years: 3200
+  analysis:
+    hypotheses:
+      0:
+        summary: "Serving as a ritual offering in the Minoan pantheon"
+        confidence_score: 0.87
+      1:
+        summary: "A decorative vessel for water storage in a Mycenaean context"
+        confidence_score: 0.62
+    researchers:
+      0:
+        name: "Dr. Elara M. Thalassos"
+        institution: "Institute of Archaeological Studies, London"
+        contribution: "Conducted initial radiocarbon dating and material analysis"
+      1:
+        name: "Dr. Anwen S. Dendy"
+        institution: "University of Crete"
+        contribution: "Interpreted the glazing techniques and iconography"
+      2:
+        name: "Dr. Ivo R. M. Brouwer"
+        institution: "Museum of Fine Arts, Boston"
+        contribution: "Proposed the Minoan trade connection hypothesis"
+    related_artifacts: ["Ceramic Beaker 127", "Minoan Seashell Amulet", "Mycenaean Gold Torc 43"]

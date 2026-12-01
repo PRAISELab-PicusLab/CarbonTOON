@@ -1,0 +1,18 @@
+museum:
+  name: Imaginary Art Museum
+  location:
+    city: New York
+    country: United States
+  established_year: 1995
+  director:
+    full_name: John Doe
+    start_date: 2018-06-01
+  galleries[1]:
+    - title: Modern Art Gallery
+      theme: Contemporary Art
+      artworks[1]:
+        - title: Untitled (Blue)
+          artist: Jane Smith
+          year_created: 2020
+          medium: Oil on canvas
+          dimensions: 120x80 cm

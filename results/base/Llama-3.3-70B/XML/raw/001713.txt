@@ -1,0 +1,40 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Emily Johnson</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Penne Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Tomatoes</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook the penne pasta according to the package instructions until al dente.</description>
+      <duration_minutes>12</duration_minutes>
+    </step>
+    <step>
+      <description>Blend the fresh tomatoes with olive oil, garlic, and basil to make the sauce.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <fat_grams>25</fat_grams>
+    <protein_grams>20</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>Pasta</tag>
+  </tags>
+</recipe>

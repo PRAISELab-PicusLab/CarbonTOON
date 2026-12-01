@@ -1,0 +1,87 @@
+<recipe>
+  <title>Spicy Shrimp Scampi with Linguine</title>
+  <author>
+    <name>Giada De Laurentiis</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Dry White Wine</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Parsley</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook linguine according to package directions.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>Pot, Strainer</tools>
+    </step>
+    <step>
+      <instruction>Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook until fragrant, about 1 minute.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>Skillet, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Add shrimp and cook until pink and opaque, about 3-5 minutes.</instruction>
+      <duration_minutes>4</duration_minutes>
+      <tools>Skillet, Tongs</tools>
+    </step>
+    <step>
+      <instruction>Pour in white wine and lemon juice; bring to a simmer and cook for 2 minutes.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>Skillet, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Add cooked linguine to the skillet and toss to coat. Garnish with parsley and serve immediately.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>Skillet, Tongs</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>450</calories>
+    <protein_grams>30</protein_grams>
+    <fat_grams>20</fat_grams>
+    <carbohydrates_grams>40</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Easy</difficulty>
+    <published_date>2023-10-26</published_date>
+  </metadata>
+</recipe>

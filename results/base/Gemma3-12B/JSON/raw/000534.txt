@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "estimated_period": "Ptolemaic Period"
+    },
+    "materials": [
+      "Granodiorite"
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "provenance": {
+      "previous_owners": [
+        {
+          "name": "Jean-François Champollion",
+          "acquisition_year": 1822
+        },
+        {
+          "name": "British Museum",
+          "acquisition_year": 1802
+        }
+      ]
+    },
+    "restoration_history": [
+      {
+        "date": "1802-07-15",
+        "description": "Initial cleaning and stabilization",
+        "restorer": "British Museum Conservation Department"
+      }
+    ],
+    "exhibition_records": [
+      {
+        "venue": "British Museum, London"
+      },
+      {
+        "venue": "Louvre Museum, Paris"
+      }
+    ]
+  }
+}

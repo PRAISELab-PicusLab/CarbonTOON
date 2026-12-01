@@ -1,0 +1,49 @@
+creature {
+  name: "Silvanus"
+  species: "Sylvan Sentinel"
+  age: 347
+  habitat {
+    type: "Ancient Forest"
+    location: "Whispering Woods, Eldoria"
+    temperature: 15
+  }
+  abilities[3]{
+    name: "Root Binding"
+    level: 8
+    cooldown: 15
+  }
+  abilities[3]{
+    name: "Bark Shield"
+    level: 6
+    cooldown: 20
+  }
+  abilities[3]{
+    name: "Photosynthesis"
+    level: 10
+    cooldown: 30
+  }
+  appearance {
+    height: 2.10
+    color: "Emerald Green"
+    markings: "Silver Vines, Glowing Moss"
+  }
+  history {
+    origin: "Born from the heartwood of the Elder Tree"
+    majorEvents[2]{
+      eventName: "The Great Blight"
+      year: 872
+    }
+    majorEvents[2]{
+      eventName: "The Pact of Guardians"
+      year: 1215
+    }
+  }
+  relationships[2]{
+    relationType: "Ally"
+    individual: "Lyra Meadowlight"
+  }
+  relationships[2]{
+    relationType: "Rival"
+    individual: "Kael Stonehand"
+  }
+}

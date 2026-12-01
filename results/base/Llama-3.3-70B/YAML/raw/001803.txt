@@ -1,0 +1,36 @@
+museum:
+  name: Bellwether Museum of Art
+  location:
+    city: Ashwood
+    country: United States
+  founded_year: 1950
+  director:
+    full_name: Dr. Sophia Elena Rodriguez
+    tenure_years: 10
+  galleries:
+    - title: Modern Masters
+      floor: 2
+      artworks:
+        - artist: Leonardo da Vinci
+          title: Lady with an Ermine
+          year_created: 1489
+          medium: Oil on wood
+          on_display: true
+        - artist: Vincent van Gogh
+          title: Starry Night
+          year_created: 1889
+          medium: Oil on canvas
+          on_display: true
+    - title: Contemporary Art
+      floor: 3
+      artworks:
+        - artist: Frida Kahlo
+          title: The Broken Column
+          year_created: 1944
+          medium: Oil on canvas
+          on_display: false
+        - artist: Claude Monet
+          title: Impression, Sunrise
+          year_created: 1872
+          medium: Oil on canvas
+          on_display: true

@@ -1,0 +1,38 @@
+enchantedForest:
+  name: Verdant Hollow
+  location:
+    region: Ancient Glade of Sylphire
+    coordinates:
+      latitude: 43.60985
+      longitude: -79.34269
+  magicLevel: 8
+  creatures[3]:
+    - species: Luminoth
+      population: 450
+      abilities[3]: Lightweaving,Aetheric Resonance,Arcane Healing
+      leader:
+        name: Lirael Sylph
+        age: 235
+    - species: Glimmerling
+      population: 1200
+      abilities[3]: Shadow Projection,Sentient Scent Detection,Telepathic Communication
+      leader:
+        name: Thistlemoon
+        age: 178
+    - species: Whispheral Drone
+      population: 885
+      abilities[3]: Sound Amplification,Aurorain Wave Projection,Time Distortion
+      leader:
+        name: Zephyrion
+        age: 312
+  landmarks[1]:
+    title: The Heart of Verdant
+    history: A living nexus of energy, birthed from the union of starlight and ancient magic.
+    mysticalProperties[3]: Gravity Manipulation,Energy Replenishment,Mind Linking
+  seasonalEvents[3]:
+    - eventName: Festival of Echoes
+      date: 2025-04-15
+    - eventName: Twilight Requiem
+      date: 2025-10-29
+    - eventName: Bloom of Living Shadows
+      date: 2025-06-21

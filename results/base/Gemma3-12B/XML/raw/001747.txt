@@ -1,0 +1,17 @@
+<exoplanet>
+  <planet name="Kepler-186f" type="terrestrial" date="2014-03-15">
+    <discovery method="transit" telescope="Kepler Space Telescope"/>
+    <orbit period="129.9" eccentricity="0.08" semi_major_axis="0.43"/>
+    <atmosphere composition="Nitrogen, Carbon Dioxide, Water Vapor" pressure="1.2"/>
+    <moons>
+      <moon name="Luna-186f-a" diameter="500" discovery="2023" composition="Rocky"/>
+      <moon name="Luna-186f-b" diameter="250" discovery="2024" composition="Icy"/>
+    </moons>
+    <rings present="true">
+      <count>3</count>
+      <details>
+        <ring material="Ice" width="100"/>
+      </details>
+    </rings>
+  </planet>
+</exoplanet>

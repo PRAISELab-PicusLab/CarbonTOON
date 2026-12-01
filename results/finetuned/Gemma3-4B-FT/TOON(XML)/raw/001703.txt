@@ -1,0 +1,39 @@
+recipe:
+  title: "Spicy Mango Salsa Chicken with Coconut Rice"
+  author:
+    name: "Ada Lovelace, PhD"
+    contact:
+      email: ada.lovelace@example.com
+      phone: "+1-555-123-4567"
+  ingredients[5]:
+    - name: Chicken Breasts
+      quantity: 1.5
+      unit: lbs
+    - name: Mangoes
+      quantity: 2
+      unit: medium
+    - name: Red Onion
+      quantity: 0.75
+      unit: medium
+    - name: Cilantro
+      quantity: 0.5
+      unit: cups
+    - name: Lime Juice
+      quantity: 2
+      unit: tbsp
+  steps[3]:
+    - instruction: "Preheat the oven to 375°F (190°C)."
+      minutes: 20
+      tools[2]: Oven, Mixing Bowl
+    - instruction: "In a mixing bowl, combine the diced mangoes, red onion, cilantro, and lime juice. Season with salt and pepper."
+      minutes: 10
+      tools[1]: Knife
+    - instruction: "Place the chicken breasts in a baking dish. Pour the salsa mixture over the chicken."
+      minutes: 5
+      tools[1]: Baking Dish
+  nutrition:
+    calories: 450
+    fat: 25
+    protein: 40
+    carbohydrates: 35
+  tags[3]: recipe,mexican,dinner

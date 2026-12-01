@@ -1,0 +1,32 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin: "The Xylos Empire"
+  date: "1245-03-15"
+  discovery:
+    location: "Ruins of Xylos, Serpent's Peak, Eldoria"
+    date: "1987-11-02"
+  dimensions:
+    height_cm: 18
+    width_cm: 12
+  materials:
+    - "Obsidian"
+    - "Gold"
+    - "Lapis Lazuli"
+    - "Serpentine Stone"
+  inscriptions:
+    - language: "Xylossian"
+      text: "Guardians of the Serpent's Path."
+    - language: "Ancient Eldorian"
+      text: "May its wisdom guide your steps."
+  museum: "The Eldorian National Museum"
+  city: "Silverhaven"
+  current_location:
+    museum: "The Eldorian National Museum"
+    city: "Silverhaven"
+  restorations:
+    - year: 1992
+      description: "Stabilization of obsidian matrix."
+    - year: 2005
+      description: "Cleaning and polishing of gold accents."
+    - year: 2018
+      description: "Minor repair of serpentine stone fracture."

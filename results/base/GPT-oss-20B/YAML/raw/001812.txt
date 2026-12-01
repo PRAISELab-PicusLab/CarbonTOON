@@ -1,0 +1,37 @@
+brewery:
+  name: "Hearthstone Brewing Co."
+  location:
+    city: "Portsmouth"
+    country: "United Kingdom"
+  founded_year: 2014
+  owner: "Elena Marquez"
+  beers:
+    - name: "Midnight Stout"
+      style: "Stout"
+      abv: 6.8
+      awards:
+        - title: "Gold Medal"
+          year: 2022
+          organization: "World Beer Awards"
+    - name: "Sunrise IPA"
+      style: "IPA"
+      abv: 5.5
+      awards:
+        - title: "Silver Trophy"
+          year: 2021
+          organization: "Great British Beer Festival"
+  tours:
+    available: true
+    schedule:
+      days:
+        - "Monday"
+        - "Wednesday"
+        - "Friday"
+      times:
+        - "10:00"
+        - "14:00"
+        - "18:00"
+    languages_supported:
+      - "English"
+      - "Spanish"
+      - "German"

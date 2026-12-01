@@ -1,0 +1,54 @@
+recipe:
+  title: Creamy Tomato Pasta Bake
+  author:
+    name: Emma Taylor
+    contact:
+      email: "emmataylor@example.com"
+  ingredients[3]:
+    - name: pasta
+      quantity: 250
+      unit: grams
+    - name: tomato sauce
+      quantity: 400
+      unit: grams
+    - name: mozzarella cheese
+      quantity: 200
+      unit: grams
+  steps[4]:
+    - description: Preheat the oven to 180°C.
+      duration:
+        minutes: 10
+      tools[2]:
+        - toolName: oven
+          required: true
+        - toolName: baking dish
+          required: true
+    - description: Cook the pasta according to package instructions.
+      duration:
+        minutes: 8
+      tools[1]:
+        - toolName: pot
+          required: true
+    - description: Combine cooked pasta, tomato sauce, and mozzarella cheese in the baking dish.
+      duration:
+        minutes: 5
+      tools[1]:
+        - toolName: spoon
+          required: true
+    - description: Bake in the preheated oven for 20 minutes.
+      duration:
+        minutes: 20
+      tools[1]:
+        - toolName: oven
+          required: true
+  nutrition:
+    calories: 750
+    fat:
+      grams: 25
+    protein:
+      grams: 30
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    published:
+      date: "2022-01-01T00:00:00.000Z"

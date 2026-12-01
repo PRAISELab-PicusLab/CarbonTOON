@@ -1,0 +1,61 @@
+{
+  "game": {
+    "title": "Chronicles of Aetheria",
+    "release_year": 2024,
+    "developer": {
+      "name": "Celestial Forge Studios",
+      "founded": 2010
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2024-07-15",
+        "features": [
+          {
+            "feature_name": "crossplay",
+            "is_multiplayer_supported": true
+          },
+          {
+            "feature_name": "mod_support",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation 5",
+        "release_date": "2024-07-15",
+        "features": [
+          {
+            "feature_name": "crossplay",
+            "is_multiplayer_supported": true
+          }
+        ]
+      }
+    ],
+    "genres": ["RPG", "Adventure"],
+    "ratings": {
+      "ESRB": "T",
+      "PEGI": "12"
+    },
+    "awards": [
+      {
+        "award_name": "Game of the Year",
+        "year": 2024
+      },
+      {
+        "award_name": "Best Narrative",
+        "year": 2024
+      }
+    ],
+    "characters": [
+      {
+        "name": "Elysia Dawn",
+        "role": "protagonist"
+      },
+      {
+        "name": "Malik the Shade",
+        "role": "antagonist"
+      }
+    ]
+  }
+}

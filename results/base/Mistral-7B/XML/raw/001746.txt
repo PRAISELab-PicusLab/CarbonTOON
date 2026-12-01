@@ -1,0 +1,62 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Mario</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT20M</prepTime>
+  <cookTime>PT15M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook spaghetti in salted boiling water until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Fry pancetta in a pan until crispy.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk eggs, grated parmesan, and black pepper in a bowl.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti and mix with pancetta and egg mixture.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein>30</protein>
+    <fat>35</fat>
+  </nutrition>
+</recipe>

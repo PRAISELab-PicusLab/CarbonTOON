@@ -1,0 +1,35 @@
+brewery:
+  name: "Riverbend Brewing Co."
+  location:
+    city: "Portland"
+    country: "USA"
+  founded_year: 2012
+  owner: "Jenna Marshall"
+  beers:
+    - name: "Cascade IPA"
+      style: "American IPA"
+      abv: 6.2
+      awards:
+        - title: "Gold Medal"
+          year: 2021
+          organization: "World Beer Awards"
+    - name: "Midnight Stout"
+      style: "Imperial Stout"
+      abv: 9.0
+      awards:
+        - title: "Best Stout"
+          year: 2020
+          organization: "International Stout Competition"
+    - name: "Sunset Saison"
+      style: "Saison"
+      abv: 5.5
+      awards:
+        - title: "Seasonal Beer Award"
+          year: 2022
+          organization: "Craft Beer Expo"
+  tours:
+    available: true
+    schedule:
+      days: ["Monday", "Wednesday", "Friday"]
+      times: ["13:00", "15:30"]
+    languages_supported: ["English", "Spanish", "German"]

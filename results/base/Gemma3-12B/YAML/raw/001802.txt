@@ -1,0 +1,28 @@
+creature:
+  name: "Glimmerscale Wyrm"
+  species: "Draconis Luminis"
+  habitat:
+    region: "Azure Peaks"
+    climate: "Alpine, Subarctic"
+    features:
+      - "Glacial Caves"
+      - "Luminescent Flora"
+      - "High Altitude Winds"
+  abilities:
+    - type: "Light Emission"
+      description: "The Wyrm can generate and manipulate bioluminescent light, creating dazzling displays or blinding flashes."
+      power_level: 8
+    - type: "Sonic Resonance"
+      description: "It emits low-frequency vibrations that can disorient prey or trigger avalanches."
+      power_level: 6
+  appearance:
+    size: "medium"
+    color: "Iridescent Blue"
+    distinctive_marks:
+      - "Scales shimmer with internal light"
+      - "Long, flowing whiskers"
+      - "Sharp, crystalline horns"
+  history:
+    discovery_date: "2023-07-15"
+    discoverer: "Dr. Aris Thorne Expedition"
+    legend: "Local tribes believe the Glimmerscale Wyrm is a guardian spirit of the mountains, its light guiding lost travelers."

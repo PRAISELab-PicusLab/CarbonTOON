@@ -1,0 +1,117 @@
+<recipe>
+  <title>Spiced Apple and Cinnamon Crumble</title>
+  <author>
+    <name>Eleanor Vance</name>
+    <contact>
+      <email>eleanor.vance@example.com</email>
+    </contact>
+  </author>
+  <metadata>
+    <prep_time_minutes>15</prep_time_minutes>
+    <cook_time_minutes>35</cook_time_minutes>
+    <servings>6</servings>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Apples</name>
+      <quantity>6</quantity>
+      <unit>medium</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cinnamon</name>
+      <quantity>2</quantity>
+      <unit>teaspoons</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>
+        <tool>
+          <name>Oven</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Peel, core, and slice the apples.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>
+          <name>Knife</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Peeler</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>In a bowl, combine flour, butter, and sugar. Cut in the butter until the mixture resembles coarse crumbs.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>
+          <name>Mixing Bowl</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Pastry Blender</name>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Place the apples in a baking dish and sprinkle with cinnamon. Top with the crumble mixture.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>
+        <tool>
+          <name>Baking Dish</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Bake for 35 minutes, or until the topping is golden brown and the apples are tender.</description>
+      <duration_minutes>35</duration_minutes>
+      <tools>
+        <tool>
+          <name>Oven</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>15.5</fat_grams>
+    <protein_grams>4.2</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Dessert</tag>
+    <tag>Apple</tag>
+    <tag>Cinnamon</tag>
+    <tag>Baking</tag>
+  </tags>
+</recipe>

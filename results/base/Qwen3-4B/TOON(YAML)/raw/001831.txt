@@ -1,0 +1,33 @@
+exhibit:
+  title: "Renaissance Revival"
+  curator:
+    name: "Dr. Emily Thompson"
+    contact:
+      email: "emily.thompson@museum.org"
+      phone: "+1-202-555-0198"
+  artworks[3]:
+    id: "A-001"
+    artist: "Leonardo da Vinci"
+    title: "The Last Supper"
+    year: 1498
+    medium: "Tempera on plaster"
+    dimensions:
+      height_cm: 2.5
+      width_cm: 3.4
+    provenance[1]:
+      owner: "The National Gallery"
+      acquisition_date: "1992-03-15"
+    id: "A-002"
+    artist: "Michelangelo"
+    title: "The David"
+    year: 1501
+    medium: "Marble"
+    dimensions:
+      height_cm: 56.5
+      width_cm: 20.2
+    provenance[1]:
+      owner: "The J. Paul Getty Trust"
+      acquisition_date: "1987-07-22"
+  schedule[2]:
+    opening_date: "2026-01-10"
+    closing_date: "2026-01-10"

@@ -1,0 +1,67 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Giovanni Rossi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Guanciale</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti until al dente. Reserve some pasta water.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a pan, cook the guanciale over medium heat until crispy. Remove from pan and set aside, leaving the fat in the pan.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>In a bowl, whisk together the eggs, grated Pecorino Romano, and black pepper.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain the spaghetti, reserving some pasta water, and add it to the pan with the guanciale fat. Toss well to coat.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Remove the pan from heat and quickly stir in the egg mixture, adding a little pasta water if needed to create a creamy sauce. Add the crispy guanciale back in and mix well.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein>30</protein>
+    <fat>40</fat>
+  </nutrition>
+</recipe>

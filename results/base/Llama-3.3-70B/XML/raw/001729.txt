@@ -1,0 +1,52 @@
+<creature>
+  <name>Zorvathian Sentinel</name>
+  <species>Xenomorphus Zorvath</species>
+  <origin>
+    <planet>Zorvath-IV</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <physiology>
+    <height>250</height>
+    <weight>150</weight>
+    <limbs>6</limbs>
+  </physiology>
+  <abilities>
+    <ability>
+      <name>Energy Blast</name>
+      <powerLevel>80</powerLevel>
+      <type>elemental</type>
+      <cooldownSeconds>30</cooldownSeconds>
+    </ability>
+    <ability>
+      <name>Shield Regeneration</name>
+      <powerLevel>40</powerLevel>
+      <type>physical</type>
+      <cooldownSeconds>60</cooldownSeconds>
+    </ability>
+  </abilities>
+  <equipment>
+    <item>
+      <itemName>Graviton Sword</itemName>
+      <rarity>legendary</rarity>
+      <acquiredFrom>Artifact Repository on Xeridia-Prime</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Increased damage output by 25% against targets with energy shields</effect>
+        </enchantment>
+        <enchantment>
+          <effect>10% chance to stun targets for 2 seconds on hit</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+    <item>
+      <itemName>Neurocore Helmet</itemName>
+      <rarity>rare</rarity>
+      <acquiredFrom>Scavenged from a derelict spaceship in the Kuiper Belt</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Enhanced cognitive abilities, increasing ability cooldown reduction by 15%</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+  </equipment>
+</creature>

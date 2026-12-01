@@ -1,0 +1,25 @@
+mysteryBox:
+  name: The Obsidian Enigma
+  origin: The Sunken City of Azmar
+  discovery:
+    date: 1988-07-15
+    location: Coastal caves of Cornwall, England
+  contents[1]:
+    - itemName: Amulet of Lost Voices
+      itemType: Relic
+      properties:
+        weight: 0.25
+        isMagical: true
+        material: Obsidian
+      history[2]:
+        - event: Forged by the High Priestess Lyra during the Age of Whispers.
+          year: -1200
+        - event: Lost during the Great Cataclysm that sank Azmar.
+          year: -800
+  seal:
+    isIntact: false
+    sealedBy: High Priestess Lyra
+    dateSealed: -1200-01-01
+  estimatedValue:
+    amount: 75000
+    currency: USD

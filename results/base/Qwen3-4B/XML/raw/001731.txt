@@ -1,0 +1,57 @@
+<recipe>
+  <title>Vegetarian Quiche</title>
+  <author>
+    <name>Marie LaFleur</name>
+    <contact>
+      <email>marie.lafleur@cooking.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cheddar Cheese</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 350°F (175°C)</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>Whisk eggs with milk and cheese until smooth</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Bake for 25 minutes until golden brown</instruction>
+      <duration_minutes>25</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>French</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Vegan</tag>
+      <tag>Gluten-Free</tag>
+      <tag>Dessert</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>300</calories>
+    <fat_grams>10.2</fat_grams>
+    <protein_grams>15.3</protein_grams>
+    <carbs_grams>25.1</carbs_grams>
+  </nutrition>
+</recipe>

@@ -1,0 +1,21 @@
+creature:
+  name: Zorblax-7
+  species: Xylophoran
+  origin:
+    planet: Virellion-3
+    galaxy: Epsilon
+  physiology:
+    height: 2.3
+    weight: 145
+    limbs: 4
+  abilities[1]:
+    - name: Energy Siphon
+      powerLevel: 85
+      type: psychic
+      cooldownSeconds: 12.5
+  equipment[1]:
+    - itemName: Quantum Blade
+      rarity: legendary
+      acquiredFrom: Black Market
+      enchantments:
+        - effect: "Rewards 10% energy resistance for 30 seconds"

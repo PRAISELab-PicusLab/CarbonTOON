@@ -1,0 +1,48 @@
+<planet>
+  <name>Xylophia-IV</name>
+  <type>gas giant</type>
+  <discovery>
+    <year>2087</year>
+    <method>space telescope</method>
+  </discovery>
+  <atmosphere>
+    <composition>hydrogen, helium, methane</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Aethon</name>
+      <diameter>3478</diameter>
+      <discovery_date>2090-02-15</discovery_date>
+      <features>
+        <feature>
+          <type>crater</type>
+          <description>Large impact crater with a diameter of 500 km</description>
+        </feature>
+        <feature>
+          <type>ridge</type>
+          <description>Mountainous ridge system stretching over 1000 km</description>
+        </feature>
+      </features>
+    </moon>
+    <moon>
+      <name>Lysander</name>
+      <diameter>1275</diameter>
+      <discovery_date>2092-08-20</discovery_date>
+      <features>
+        <feature>
+          <type>volcano</type>
+          <description>Active volcano with a height of 2 km</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>150000</radius>
+    </ring>
+    <ring>
+      <radius>200000</radius>
+    </ring>
+  </rings>
+</planet>

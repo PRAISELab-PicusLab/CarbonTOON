@@ -1,0 +1,24 @@
+creature:
+  name: Zephyr
+  species: Sylph
+  age: 142
+  attributes:
+    height: 150.0
+    color: iridescent
+    abilities:
+      - wind manipulation
+      - illusion casting
+      - flight
+  habitat:
+    location: Whispering Highlands
+    climate: temperate
+    resources:
+      - aerium crystals
+      - cloudsilk lichen
+  companions:
+    - name: Lumina
+      species: Glowsprite
+      bond_level: 8
+    - name: Stonefoot
+      species: Grolak
+      bond_level: 5

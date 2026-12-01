@@ -1,0 +1,45 @@
+<creature>
+  <name>Sylvanius Umbra</name>
+  <species>Shadowwood Sprite</species>
+  <age>347</age>
+  <habitat>
+    <region>Whispering Woods</region>
+    <climate>Temperate, perpetually twilight</climate>
+  </habitat>
+  <abilities>
+    <item>
+      <type>Shadow Manipulation</type>
+      <power_level>8</power_level>
+      <description>Can manipulate shadows to create illusions, conceal themselves, and briefly solidify into weapons.</description>
+    </item>
+    <item>
+      <type>Ethereal Flight</type>
+      <power_level>7</power_level>
+      <description>Capable of gliding silently through the air, phasing partially into the shadow realm.</description>
+    </item>
+    <item>
+      <type>Minor Healing</type>
+      <power_level>4</power_level>
+      <description>Can accelerate the natural healing process of plants and small animals.</description>
+    </item>
+  </abilities>
+  <appearance>
+    <color>Deep Indigo and Charcoal Gray</color>
+    <size>Small</size>
+    <distinctive_markings>Constellation-like patterns of bioluminescent moss on their wings.</distinctive_markings>
+  </appearance>
+  <history>
+    <origin_story>Born from the convergence of ancient forest spirits and the lingering shadows of a forgotten battle.</origin_story>
+    <discovery_date>2023-10-27</discovery_date>
+  </history>
+  <relationships>
+    <item>
+      <related_creature>Luminara</related_creature>
+      <relationship_type>Ally</relationship_type>
+    </item>
+    <item>
+      <related_creature>Grimfang</related_creature>
+      <relationship_type>Rival</relationship_type>
+    </item>
+  </relationships>
+</creature>

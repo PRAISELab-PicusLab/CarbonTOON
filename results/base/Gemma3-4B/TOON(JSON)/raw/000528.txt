@@ -1,0 +1,40 @@
+artifact {
+  name: "Ceremonial Mask of the Serpent God"
+  origin {
+    culture: "Mayan"
+    period: "Late Classic Period"
+  }
+  materials {
+    primary: "Jade"
+    secondary: "Gold, Obsidian"
+  }
+  dimensions {
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 5
+  }
+  location {
+    current_museum: "National Museum of Anthropology, Mexico City"
+    room: "Mayan Art Gallery"
+  }
+  provenance {
+    history[0] {
+      event: "Discovered in Palenque, 1931"
+      date: "1931-07-15"
+      location: "Palenque, Mexico"
+    }
+    history[1] {
+      event: "Donated to the museum by private collector"
+      date: "1955-03-20"
+      location: "London, UK"
+    }
+  }
+  images[0] {
+    url: "https://example.com/images/mask_1.jpg"
+    description: "Close-up of the mask's intricate carvings"
+  }
+  images[1] {
+    url: "https://example.com/images/mask_2.jpg"
+    description: "Full view of the mask in its display case"
+  }
+}

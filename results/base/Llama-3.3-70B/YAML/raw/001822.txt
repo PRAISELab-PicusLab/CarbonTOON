@@ -1,0 +1,29 @@
+creature:
+  name: Zorvath
+  species: Xhk'kht
+  origin:
+    planet: Xeridia
+    galaxy: Andromeda
+  abilities:
+    - 
+      type: Telekinesis
+      description: Ability to move objects with the mind
+      energy_cost: 50
+    - 
+      type: Energy Shield
+      description: Ability to generate a protective energy barrier
+      energy_cost: 30
+  appearance:
+    height_cm: 180
+    skin_color: Blue-green
+    eye_count: 4
+  inventory:
+    - 
+      item_name: Energy Cell
+      quantity: 5
+    - 
+      item_name: Gravity Boots
+      quantity: 1
+    - 
+      item_name: Alien Rations
+      quantity: 10

@@ -1,0 +1,32 @@
+name: Louvre
+location:
+  city: Paris
+  country: France
+established_year: 1793
+director: Jean-Luc Lemoine
+exhibits[2]:
+  - title: Mona Lisa
+    artist: Leonardo da Vinci
+    year_created: 1503
+    medium: Oil on poplar panel
+    dimensions:
+      height_cm: 77
+      width_cm: 53
+    on_display: true
+    provenance[1]:
+      - owner: King Francis I
+        acquisition_date: 1519-01-01
+  - title: The Starry Night
+    artist: Vincent van Gogh
+    year_created: 1889
+    medium: Oil on canvas
+    dimensions:
+      height_cm: 73.7
+      width_cm: 92.1
+    on_display: false
+    provenance[1]:
+      - owner: Vincent van Gogh
+        acquisition_date: 1889-06-01
+opening_hours:
+  weekdays: "9:00-18:00"
+  weekends: "10:00-20:00"

@@ -1,0 +1,15 @@
+ecosystem:
+  name: "Aurora Borealis Biosphere"
+  location:
+    planet: Eldoria
+    region: "Northern Glacial Plateau"
+  climate:
+    average_temperature_celsius: -12.5
+    rainfall_mm_per_year: 820
+  flora[1]{species,population_estimate,conservation_status}:
+    "Luminaria aurora",5000000,endangered
+  fauna[1]{species,average_weight_kg,diet_type,conservation_status}:
+    "Glacial elk",85.3,herbivore,least concern
+  researchers[2]{name,specialization,years_active}:
+    "Dr. Amina Patel",ecology,12
+    "Prof. Liu Wei",climatology,15

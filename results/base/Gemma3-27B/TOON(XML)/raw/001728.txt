@@ -1,0 +1,37 @@
+recipe:
+  title: Spicy Shrimp Scampi with Linguine
+  author:
+    name: Gordon Ramsay
+    role: Chef
+  ingredients[3]:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+    - name: Linguine
+      quantity: 200
+      unit: grams
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+  steps[4]:
+    - instruction: Devein and clean the shrimp.
+      duration_minutes: 10
+      tools: knife, cutting board
+    - instruction: Cook linguine according to package directions.
+      duration_minutes: 8
+      tools: pot, strainer
+    - instruction: Sauté garlic in olive oil until fragrant. Add shrimp and cook until pink.
+      duration_minutes: 5
+      tools: pan, spatula
+    - instruction: Toss linguine with shrimp and garlic. Season with red pepper flakes, salt, and pepper.
+      duration_minutes: 2
+      tools: pan, tongs
+  nutrition:
+    calories: 600
+    protein_grams: 40
+    fat_grams: 25
+    carbohydrates_grams: 60
+  metadata:
+    cuisine: Italian
+    difficulty: Intermediate
+    published_date: 2024-03-15

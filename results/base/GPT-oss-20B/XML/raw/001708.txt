@@ -1,0 +1,41 @@
+<creature>
+  <name>Zephyrus</name>
+  <species>Stellar Serpent</species>
+  <age>452</age>
+  <origin>
+    <planet>Vespera</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telepathy</type>
+      <level>8</level>
+      <description>Can read and influence thoughts across light-years.</description>
+    </ability>
+    <ability>
+      <type>Phase Shift</type>
+      <level>7</level>
+      <description>Passes through matter, leaving a shimmering trail.</description>
+    </ability>
+  </abilities>
+  <companions>
+    <member>
+      <name>Luna</name>
+      <species>Quantum Hound</species>
+      <bondStrength>0.92</bondStrength>
+    </member>
+    <member>
+      <name>Orion</name>
+      <species>Solar Falcon</species>
+      <bondStrength>0.85</bondStrength>
+    </member>
+  </companions>
+  <physiology>
+    <height>280</height>
+    <weight>1200</weight>
+    <coloration>
+      <primary>Midnight Blue</primary>
+      <secondary>Silver</secondary>
+    </coloration>
+  </physiology>
+</creature>

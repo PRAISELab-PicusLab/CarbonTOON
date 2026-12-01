@@ -1,0 +1,30 @@
+artifact{
+  name: "Ceremonial Obsidian Knife"
+  origin{
+    culture: "Aztec"
+    era: "Post-Classic"
+    discovery_date: "1978-05-12"
+    dimensions{
+      height_cm: 22.5
+      width_cm: 8.0
+    }
+    materials: ["Obsidian", "Jade", "Gold"]
+    condition{
+      status: "Intact"
+      restoration_history{
+        date: "1985-03-15"
+        description: "Minor polishing and stabilization of obsidian edge."
+      }
+    }
+    exhibitions{
+      location: "National Museum of Anthropology, Mexico City"
+      start_date: "1986-07-20"
+      end_date: "2000-12-31"
+      visitor_count: 150000
+    }
+  }
+  references{
+    citation: "Smith, J. (1992). *Aztec Ritual and Symbolism*. University Press."
+    citation: "Jones, A. (2010). *Obsidian Craftsmanship*. Archaeological Publications."
+  }
+}

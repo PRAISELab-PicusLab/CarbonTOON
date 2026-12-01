@@ -1,0 +1,19 @@
+planet:
+  name: Kepler-186f-b
+  discovery:
+    year: 2023
+    method: transit
+  orbital_parameters:
+    semi_major_axis: 0.22
+    eccentricity: 0.03
+    inclination: 2.5
+  atmosphere:
+    composition:
+      primary_gas: Nitrogen
+    trace_gases[3]: Helium,Methane,Carbon Dioxide
+    pressure: 1.2
+  moons[2]{name,diameter_km,orbit.period_days,orbit.distance_km}:
+    Luna Nova,300,17,150
+    Umbriel Minor,150,25,200
+  rings[1]{name,radius_inner_km,radius_outer_km}:
+    Dust Ring,1000000,1500000

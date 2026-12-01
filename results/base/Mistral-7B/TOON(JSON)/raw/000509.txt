@@ -1,0 +1,26 @@
+game:
+  title: "Eclipse: Shadows of the Cosmos"
+  release_year: 2024
+  developer:
+    name: "Nebula Games"
+    founded: 2010
+  platforms[1]:
+    - name: "PC"
+      release_date: "2024-11-15"
+      features[2]:
+        - feature_name: "crossplay"
+          is_multiplayer_supported: true
+        - feature_name: "ray_tracing"
+          is_multiplayer_supported: false
+  genres[3]: "Sci-Fi", "RPG", "Adventure"
+  ratings:
+    ESRB: "M"
+    PEGI: "18"
+  awards[2]:
+    - award_name: "Game of the Year"
+      year: 2024
+    - award_name: "Best Story"
+      year: 2024
+  characters[1]:
+    - name: "Kael Veythar"
+      role: "protagonist"

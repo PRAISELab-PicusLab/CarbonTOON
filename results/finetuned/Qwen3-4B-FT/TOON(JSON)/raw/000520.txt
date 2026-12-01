@@ -1,0 +1,25 @@
+artifact:
+  name: Venus Figurine of Kemet
+  origin:
+    civilization: Egyptian
+    era: Predynastic Period
+  description: A small, stylized female figurine depicting a mother goddess, featuring curvilinear forms and a prominent protruding belly, likely representing fertility and rebirth.
+  discovery:
+    date: "2023-10-25"
+    location:
+      latitude: 29.9803
+      longitude: 31.1480
+    team[2]:
+      - member_name: Dr. Emily Carter
+        role: Archaeologist
+      - member_name: Dr. Ahmed Ramadan
+        role: Geologist
+  materials[2]:
+    - type: gold
+      percentage: 0.5
+    - type: clay
+      percentage: 99.5
+  dimensions:
+    height_cm: 30
+    width_cm: 25
+    depth_cm: 5

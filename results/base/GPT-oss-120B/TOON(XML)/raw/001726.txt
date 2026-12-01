@@ -1,0 +1,26 @@
+recipe:
+  title: Spicy Tomato Pasta
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+  ingredients[3]{name,quantity,unit}:
+    Tomato,2,pcs
+    Olive Oil,30,ml
+    Garlic,3,cloves
+  steps[3]{instruction,duration,tip}:
+    "Chop the tomatoes and garlic",PT5M,"Use a sharp knife for even pieces"
+    "Heat olive oil in a pan",PT2M,"Do not let the oil smoke"
+    "Sauté garlic, add tomatoes, cook",PT10M,"Stir occasionally"
+  nutrition:
+    calories: 250
+    fat: 10
+    protein: 5
+    carbohydrates: 30
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags[3]{label}:
+      vegetarian
+      quick
+      dinner

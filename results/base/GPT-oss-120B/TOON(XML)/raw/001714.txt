@@ -1,0 +1,18 @@
+planet:
+  name: Xandar
+  type: terrestrial
+  discovery:
+    year: 2145
+    method: radar imaging
+  atmosphere:
+    composition: "nitrogen,oxygen,argon"
+    pressure: 101.3
+  moons[1]:
+    - name: LunaX
+      diameter: 1737
+      discovery_date: 2146-07-12
+      features[1]:
+        - type: crater
+          description: "Large impact basin near the equator"
+  rings[1]{radius}:
+    45000

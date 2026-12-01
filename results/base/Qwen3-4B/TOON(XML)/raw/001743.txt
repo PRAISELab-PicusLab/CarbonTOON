@@ -1,0 +1,33 @@
+creature:
+  name: "Aetheris the Luminous Warden"
+  species: "Mythos-Elemental"
+  habitat:
+    region: "Crimson Tundras"
+    climate: "Eterneous"
+  traits[3]:
+    - traitName: "Luminal Resonance"
+      severity: "high"
+      description: "Emits a bioluminescent aura that disorients predators"
+    - traitName: "Aetheric Symbiosis"
+      severity: "medium"
+      description: "Absorbs ambient energy to sustain its form"
+    - traitName: "Tectonic Stasis"
+      severity: "critic"
+      description: "Can suspend time in a 10-meter radius"
+  abilities[2]:
+    - abilityName: "Soulweave"
+      cooldownSeconds: 120
+      effect: "Melds with a target's spirit to grant temporary invincibility"
+    - abilityName: "Aetheric Surge"
+      cooldownSeconds: 300
+      effect: "Creates a shockwave that corrupts nearby elements"
+  appearance:
+    color:
+      primary: "Crimson"
+      secondary: "Lavender"
+    size:
+      heightCm: 210
+      weightKg: 150
+  discovery:
+    dateDiscovered: "2026-01-10"
+    discoveredBy: "The Great Mythic Research Institute"

@@ -1,0 +1,74 @@
+<galaxy>
+  <name>Orion's Web</name>
+  <discoveryYear>2345</discoveryYear>
+  <type>spiral</type>
+  <stars>
+    <star>
+      <name>Rigel</name>
+      <spectralClass>G</spectralClass>
+      <ageMillionYears>1200</ageMillionYears>
+      <massSolar>2.3</massSolar>
+      <planets>
+        <planet>
+          <name>Tyrion</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>1.2</orbitalPeriod>
+          <massEarths>0.8</massEarths>
+          <atmosphere>
+            <composition>N2, O2, Ar</composition>
+            <pressureAtm>1.5</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Lune</name>
+              <diameterKm>1000</diameterKm>
+              <discoveryDate>2026-01-10</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+        <planet>
+          <name>Virel</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>0.8</orbitalPeriod>
+          <massEarths>1.2</massEarths>
+          <atmosphere>
+            <composition>O2, N2</composition>
+            <pressureAtm>0.7</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Lunus</name>
+              <diameterKm>1200</diameterKm>
+              <discoveryDate>2026-01-05</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+      </planets>
+    </star>
+    <star>
+      <name>Deneb</name>
+      <spectralClass>K</spectralClass>
+      <ageMillionYears>1500</ageMillionYears>
+      <massSolar>1.8</massSolar>
+      <planets>
+        <planet>
+          <name>Thalor</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>2.1</orbitalPeriod>
+          <massEarths>0.5</massEarths>
+          <atmosphere>
+            <composition>Ar, N2</composition>
+            <pressureAtm>0.3</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Phalor</name>
+              <diameterKm>800</diameterKm>
+              <discoveryDate>2026-01-12</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+      </planets>
+    </star>
+  </stars>
+</galaxy>

@@ -1,0 +1,55 @@
+recipe:
+  title: "Spicy Thai Green Curry"
+  metadata:
+    cuisine: "Thai"
+    difficulty: "Medium"
+    lastUpdated: "2024-10-27T10:00:00Z"
+  author:
+    name: "Pimmy Srisawat"
+    contact: "pimmy.s@email.com"
+  nutrition:
+    calories: 450
+    fat: 25
+    protein: 20
+    carbohydrates: 40
+  ingredients:
+    - name: "Coconut Milk"
+      quantity: 4
+      unit: "cups"
+    - name: "Green Curry Paste"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Chicken Breast"
+      quantity: 1
+      unit: "lb"
+    - name: "Bamboo Shoots"
+      quantity: 1
+      unit: "cup"
+    - name: "Green Beans"
+      quantity: 1
+      unit: "cup"
+    - name: "Thai Basil"
+      quantity: 1
+      unit: "cup"
+    - name: "Fish Sauce"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Lime Juice"
+      quantity: 1
+      unit: "tablespoon"
+  steps:
+    - description: "Sauté the green curry paste in coconut milk until fragrant."
+      duration: 5
+      tools: "Wok"
+    - description: "Add the chicken breast and cook until browned."
+      duration: 8
+      tools: "Wok"
+    - description: "Stir in the bamboo shoots and green beans. Cook for 3 minutes."
+      duration: 3
+      tools: "Wok"
+    - description: "Add the Thai basil and fish sauce. Simmer for 2 minutes."
+      duration: 2
+      tools: "Pot"
+    - description: "Stir in the lime juice. Serve hot with rice."
+      duration: 1
+      tools: "Serving Spoon"

@@ -1,0 +1,24 @@
+artifact:
+  name: "Circean Vase"
+  origin: "Mycenae, Greece"
+  discovery:
+    year: 1987
+    discoverer: "Dr. Elara M. Voss"
+  materials: ["clay", "lapis lazuli", "gold inlay"]
+  dimensions:
+    height_cm: 42.3
+    width_cm: 34.7
+    depth_cm: 18.9
+  features:
+    - type: "funerary vessel"
+      description: "Distinctive geometric patterns with an eagle-headed handle"
+      condition: "fragmentary with 35% intact"
+    - type: "ritual altar base"
+      description: "Carved relief of the Twin Cyclops"
+      condition: "preserved"
+  provenance:
+    previous_owners: ["Royal Anthology Museum", "Private Collection (1995-2010)", "Venice Archaeological Trust"]
+    auction_history:
+      - date: "2023-04-15"
+        price_usd: 1250000
+        auction_house: "Sotheby's Venice Sale"

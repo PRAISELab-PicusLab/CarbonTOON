@@ -1,0 +1,28 @@
+creature[1]:
+  species: Glimmerfang
+  habitat:
+    region: Luminara Glade
+    climate: Epic, temperate with frequent fog
+    features: lush underbrush, bioluminescent fungi, misty atmosphere
+  anatomy:
+    limbs:
+      count: 4
+      type: winged limbs
+    senses[2]:
+      - name: vision
+        range: 100 meters
+      - name: echolocation
+        range: 50 meters
+  behavior:
+    diet: omnivorous, consuming both plants and small fauna
+    activity_cycle: nocturnal
+    social_structure: solitary
+  abilities[2]:
+    - name: Luminous Bite
+      description: Causes temporary blindness in prey
+      rarity: 7
+    - name: Bioluminescent Camouflage
+      description: Temporarily blurs the creature's silhouette to avoid predators
+      rarity: 6
+  discovery:
+    date: 2023-10-25

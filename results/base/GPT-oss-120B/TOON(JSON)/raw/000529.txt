@@ -1,0 +1,16 @@
+creature:
+  name: Xel'ra
+  species: Zephyrian
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  abilities[2]{type,strength,cooldown_seconds}:
+    Telekinetic Pulse,85,30
+    Temporal Shift,70,120
+  appearance:
+    color: azure
+    size_meters: 3.2
+    features[2]: luminescent tendrils,crystalline exoskeleton
+  companions[2]{name,species,role}:
+    Quor,Glimmermite,Scout
+    Vexa,Shadow Wyrm,Protector

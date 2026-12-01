@@ -1,0 +1,23 @@
+name: Xylophia
+type: terrestrial
+discovery:
+  year: 2245
+  method: deep-space probe
+atmosphere:
+  composition:
+    - nitrogen
+    - oxygen
+    - argon
+  pressure: 101.3
+  temperature: 288.15
+moons[1]:
+  - name: Harmonia
+    diameter_km: 1200
+    orbital_period_days: 45.2
+    surface_features[2]:
+      - feature_type: crater
+        description: "The largest impact crater on Harmonia, measuring 300 km in diameter."
+        coordinates: "45°N, 120°W"
+      - feature_type: mountain
+        description: "A towering peak reaching 12 km above the moon's surface."
+        coordinates: "20°S, 80°E"

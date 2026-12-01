@@ -1,0 +1,24 @@
+creature:
+  name: "Zylar"
+  species: "Luminoid"
+  origin:
+    planet: "Elysion"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Photonic Shield"
+      description: "Creates a protective field of concentrated light that deflects energy weapons."
+      energy_cost: 120
+    - type: "Quantum Teleport"
+      description: "Instantly relocates the creature across subspace, leaving a brief afterimage."
+      energy_cost: 200
+  appearance:
+    height_cm: 185
+    skin_color: "emerald green"
+    eye_count: 3
+  inventory:
+    - item_name: "Nano-Toolkit"
+      quantity: 1
+    - item_name: "Stellar Map"
+      quantity: 2
+    - item_name: "Bio-Scanner"
+      quantity: 1

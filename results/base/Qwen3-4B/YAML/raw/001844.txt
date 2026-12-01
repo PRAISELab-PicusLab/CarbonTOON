@@ -1,0 +1,29 @@
+creature:
+  name: Xylothrix-7
+  species: Bioluminescent Molluscozoa
+  age: 142
+  origin:
+    planet: Virellion-9
+    galaxy: Trisystem-6
+  abilities:
+    - type: "Telepathic Resonance"
+      power_level: 87
+    - type: "Nanite Symbiosis"
+      power_level: 42
+  appearance:
+    color: "Violet-tinged bioluminescence"
+    size: "Gigantic"
+    limbs:
+      count: 8
+      types:
+        - "Cephalic tentacle"
+        - "Thoracic plating"
+        - "Abdominal ripples"
+        - "Pectoral spines"
+  companions:
+    - name: Zorlak
+      species: Quantum Symbiont
+      role: "Energy conduit and battle AI"
+    - name: Nerys
+      species: Crystalline Fungus
+      role: "Toxicology and bioremediation expert"

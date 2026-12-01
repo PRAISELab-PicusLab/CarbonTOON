@@ -1,0 +1,24 @@
+puzzle:
+  title: Knight's Dinner Dilemma
+  description: A logical deduction puzzle involving knights and knaves dining at a table.
+  difficulty:
+    level: medium
+    estimated_time_minutes: 20
+  author:
+    name: Dr. Elara Voss
+    contact:
+      email: elara.voss@example.com
+      website: https://www.elaravoss.com
+  hints[2]:
+    - text: The knights always tell the truth, and knaves always lie.
+      relevance_score: 0.85
+    - text: The guest on the far right of the table is a liar.
+      relevance_score: 0.72
+  steps[2]:
+    - instruction: Identify and label the types of the individuals seated at the table.
+      expected_answer: [knight, knave, knight, knave]
+    - instruction: Determine the actual seating arrangement based on statements made.
+      expected_answer: "Positions 1: Knight, Position 2: Knave, Position 3: Knight, Position 4: Knave"
+  metadata:
+    tags[2]: logic_puzzle,knight_knave,knights_and_knaves
+    date_created: "2024-03-15T14:30:00Z"

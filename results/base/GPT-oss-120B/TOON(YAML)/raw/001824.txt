@@ -1,0 +1,21 @@
+artifact:
+  name: "Sun Disk of Ur"
+  origin:
+    civilization: Sumerian
+    estimated_age: 4500
+  materials[2]{type,provenance}:
+    bronze,Mesopotamia
+    lapis_lazuli,Afghanistan
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2.0
+  inscriptions[2]{language,text}:
+    Sumerian,"𒀭𒈹𒈗𒁕"
+    Akkadian,"Šulgi's dedication"
+  current_location:
+    museum: "British Museum"
+    display_case: "Room 4, Case A"
+  discovery:
+    date: "1922-04-15"
+    location: "Tell al-Ubaid, Iraq"

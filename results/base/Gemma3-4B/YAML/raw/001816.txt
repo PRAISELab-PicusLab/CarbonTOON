@@ -1,0 +1,41 @@
+recipe:
+  title: "Spicy Shrimp Tacos"
+  author:
+    name: "Maria Rodriguez"
+    contact:
+      email: "maria.rodriguez@email.com"
+  ingredients:
+    - name: "Shrimp"
+      quantity: 1.5
+      unit: "pounds"
+    - name: "Corn Tortillas"
+      quantity: 12
+      unit: "count"
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "medium"
+    - name: "Cilantro"
+      quantity: 1
+      unit: "bunch"
+    - name: "Lime Juice"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Salsa"
+      quantity: 1
+      unit: "cup"
+  steps:
+    - description: "Cook the shrimp in a skillet with olive oil, chili powder, cumin, and paprika until pink and cooked through."
+      duration_minutes: 8
+    - description: "Warm the corn tortillas. Fill each tortilla with shrimp, red onion, cilantro, lime juice, and salsa."
+      duration_minutes: 3
+  metadata:
+    cuisine: "Mexican"
+    difficulty: "easy"
+    tags:
+      - "tacos"
+      - "shrimp"
+      - "spicy"
+      - "easy"
+  nutrition:
+    calories: 350
+    protein_grams: 25

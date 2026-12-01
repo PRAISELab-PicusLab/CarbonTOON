@@ -1,0 +1,44 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  description: "A classic Italian pasta dish with eggs, cheese, pancetta, and black pepper."
+  cuisine: "Italian"
+  servings: 4
+  prepTime: "PT5M"
+  cookTime: "PT20M"
+  ingredients:
+    - name: "Spaghetti"
+      quantity: 350.0
+      unit: "g"
+      optional: false
+    - name: "Pancetta"
+      quantity: 150.0
+      unit: "g"
+      optional: false
+    - name: "Eggs"
+      quantity: 4.0
+      unit: "large"
+      optional: false
+    - name: "Pecorino Romano Cheese"
+      quantity: 50.0
+      unit: "g"
+      optional: false
+    - name: "Black Pepper"
+      quantity: 1.0
+      unit: "tsp"
+      optional: false
+  steps:
+    - order: 1
+      instruction: "Cook spaghetti according to package directions."
+      duration: "PT10M"
+    - order: 2
+      instruction: "While pasta is cooking, dice pancetta and cook in a pan until crispy."
+      duration: "PT5M"
+    - order: 3
+      instruction: "Whisk eggs, cheese, and black pepper in a bowl."
+    - order: 4
+      instruction: "Drain pasta and add it to the pan with pancetta. Remove from heat and quickly pour in the egg mixture, tossing to coat."
+  nutrition:
+    calories: 600
+    protein: 30.0
+    fat: 35.0
+    carbohydrates: 50.0

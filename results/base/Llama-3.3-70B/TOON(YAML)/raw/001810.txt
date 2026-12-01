@@ -1,0 +1,65 @@
+exhibit:
+  title: Modern Art Exhibition
+  curator:
+    name: Dr. Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+      phone: +1 123 456 7890
+  opening_date: 2024-03-01
+  closing_date: 2024-05-31
+  rooms[2]{name,theme}:
+    Room 1,Introduction to Modern Art
+    Room 2,Contemporary Techniques
+rooms[2]:
+  - name: Room 1
+    theme: Introduction to Modern Art
+    artworks[3]{artist,title,year}:
+      John Doe,Abstract Expression,2020
+      Jane Smith,Modern Sculpture,2019
+      Bob Johnson,Pop Art,2021
+  - name: Room 2
+    theme: Contemporary Techniques
+    artworks[2]{artist,title,year}:
+      Alice Brown,Digital Art,2022
+      Mike Davis,Installation Art,2023
+artworks[5]:
+  - artist: John Doe
+    title: Abstract Expression
+    year: 2020
+    medium: Oil on Canvas
+    dimensions:
+      height_cm: 100
+      width_cm: 150
+    provenance: Private Collection
+  - artist: Jane Smith
+    title: Modern Sculpture
+    year: 2019
+    medium: Bronze
+    dimensions:
+      height_cm: 50
+      width_cm: 70
+    provenance: Museum of Modern Art
+  - artist: Bob Johnson
+    title: Pop Art
+    year: 2021
+    medium: Acrylic on Paper
+    dimensions:
+      height_cm: 80
+      width_cm: 120
+    provenance: Artist's Estate
+  - artist: Alice Brown
+    title: Digital Art
+    year: 2022
+    medium: Digital Print
+    dimensions:
+      height_cm: 60
+      width_cm: 90
+    provenance: Gallery Exhibition
+  - artist: Mike Davis
+    title: Installation Art
+    year: 2023
+    medium: Mixed Media
+    dimensions:
+      height_cm: 120
+      width_cm: 180
+    provenance: Public Commission

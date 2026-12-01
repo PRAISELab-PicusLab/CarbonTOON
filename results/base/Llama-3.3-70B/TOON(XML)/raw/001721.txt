@@ -1,0 +1,21 @@
+recipe:
+  title: Chicken Fajitas
+  author:
+    name: Maria Rodriguez
+    contact:
+      email: maria.rodriguez@example.com
+      phone: +1 123 456 7890
+  metadata:
+    cuisine: Mexican
+    difficulty: medium
+    prep_time_minutes: 30
+    tags[4]: Mexican, chicken, fajitas, spicy
+  ingredients[3]{name,quantity,unit,optional}:
+    Chicken breast,500,grams,false
+    Bell peppers,2,cups,false
+    Onion,1,cup,false
+  steps[4]{description,duration_minutes,tools}:
+    Slice the chicken into thin strips,10,"knife, cutting board"
+    Heat a large skillet over medium-high heat,5,"skillet, stove"
+    Add the chicken to the skillet and cook until browned,10,"spatula, skillet"
+    Serve the chicken with sautéed bell peppers and onion,5,"-serving spoon, plate"

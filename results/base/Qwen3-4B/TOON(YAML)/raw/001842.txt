@@ -1,0 +1,23 @@
+museum:
+  name: "Aurora Gallery"
+  location:
+    city: "Venice"
+    country: "Italy"
+  founding_year: 1987
+  director:
+    full_name: "Isabelle Moreau"
+    tenure_years: 12
+  exhibits[1]:
+    title: "Eclipse of the Sun"
+    artist: "Ludovico Conti"
+    year_created: 2003
+    medium: "acrylic on canvas"
+    dimensions:
+      height_cm: 135.2
+      width_cm: 180.5
+    on_display: true
+    provenance:
+      previous_owners:
+        - "Ludovico Conti Foundation"
+        - "Museo del Novecento"
+      acquisition_date: "2021-04-15"

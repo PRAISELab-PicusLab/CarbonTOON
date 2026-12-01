@@ -1,0 +1,43 @@
+<book>
+  <title>The Lost City</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <birthYear>1980</birthYear>
+  </author>
+  <publication>
+    <year>2015</year>
+    <publisher>Penguin Books</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Adventure</name>
+      <popularity>80</popularity>
+    </genre>
+    <genre>
+      <name>Mystery</name>
+      <popularity>70</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>Introduction to the Lost City</title>
+      <pages>20</pages>
+    </chapter>
+    <chapter>
+      <title>Uncovering the Secrets</title>
+      <pages>30</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Alice Brown</reviewer>
+      <rating>4</rating>
+      <date>2022-01-01T00:00:00Z</date>
+    </review>
+    <review>
+      <reviewer>Bob Davis</reviewer>
+      <rating>5</rating>
+      <date>2022-06-01T00:00:00Z</date>
+    </review>
+  </reviews>
+</book>

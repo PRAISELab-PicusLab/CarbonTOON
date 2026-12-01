@@ -1,0 +1,29 @@
+creature:
+  name: Lumiflora
+  species: Sylvani
+  habitat:
+    region: Whisperwind Glade
+    climate: Temperate, humid
+    features[3]:
+      - Bioluminescent flora
+      - Ancient trees
+      - Crystal-clear streams
+      - Hidden caves
+  abilities[2]{type,description,power_level}:
+    - type: Photosynthesis
+      description: Absorbs sunlight to generate energy.
+      power_level: 8
+    - type: Camouflage
+      description: Blends seamlessly with surrounding foliage.
+      power_level: 6
+  appearance:
+    size: medium
+    color: Emerald green
+    distinctive_marks[2]:
+      - Glowing petals
+      - Branch-like antlers
+      - Iridescent scales
+  history:
+    discovery_date: 2023-10-27
+    discoverer: Elara Meadowlight
+    legend: "Said to bring good fortune to those who respect the forest."

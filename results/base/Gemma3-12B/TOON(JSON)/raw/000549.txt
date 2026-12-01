@@ -1,0 +1,23 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin:
+    culture: "Minoan"
+    period: "Late Bronze Age"
+  materials[2]:
+    type: bronze
+    quantity_grams: 125.7
+    type: lapis_lazuli
+    quantity_grams: 18.3
+  dimensions:
+    height_cm: 7.2
+    width_cm: 4.8
+    depth_cm: 1.5
+  features[2]:
+    description: "Intricate carvings of intertwined serpents adorn the surface."
+    estimated_age_years: 3500
+    description: "A single, perfectly round lapis lazuli cabochon forms the 'eye'."
+    estimated_age_years: 3500
+  current_location:
+    museum: "Heraklion Archaeological Museum"
+    room: "Room 12: Minoan Jewelry"
+    display_case: "D-4"

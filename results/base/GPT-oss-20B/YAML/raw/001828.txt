@@ -1,0 +1,31 @@
+artifact:
+  metadata:
+    name: "Sumerian Cylinder Seal of Ur"
+    discovery_date: "2023-07-15"
+    origin_civilization: "Sumer"
+    current_location: "British Museum, London"
+  specifications:
+    dimensions:
+      length_cm: 4.5
+      width_cm: 4.5
+      height_cm: 1.2
+    materials:
+      - "copper"
+      - "lapis lazuli"
+    age_years: 4100
+  analysis:
+    hypotheses:
+      - summary: "The seal was used to authenticate documents in the royal court of Ur."
+        confidence_score: 0.85
+      - summary: "The seal served a ceremonial purpose during temple rituals."
+        confidence_score: 0.55
+    researchers:
+      - name: "Dr. Elena Martinez"
+        institution: "University of Oxford"
+        contribution: "Lead archaeologist and context analysis"
+      - name: "Prof. Kenji Tanaka"
+        institution: "Tokyo National Museum"
+        contribution: "Material composition study"
+  related_artifacts:
+    - "Cylinder Seal of Uruk"
+    - "Sumerian Tablet of Enmetena"

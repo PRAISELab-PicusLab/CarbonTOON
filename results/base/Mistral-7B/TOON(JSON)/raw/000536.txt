@@ -1,0 +1,21 @@
+ecosystem:
+  name: Veridian Rainforest
+  location:
+    latitude: -3.5
+    longitude: -55.0
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+  dominant_species: Giant Kapok Tree
+  plant_species[1]:
+    - scientific_name: Ceiba pentandra
+      common_name: Giant Kapok Tree
+      population_estimate: 150000
+  animal_species[1]:
+    - scientific_name: Panthera onca
+      conservation_status: vulnerable
+      average_lifespan_years: 12
+      diet: carnivore
+  environmental_threats[1]:
+    - type: deforestation
+      severity: high

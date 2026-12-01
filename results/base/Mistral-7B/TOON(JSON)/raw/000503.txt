@@ -1,0 +1,29 @@
+recipe:
+  title: "Mango Coconut Chia Pudding"
+  author: "Chef Lina"
+  cuisine: "Tropical Fusion"
+  servings: 4
+  prep_time_minutes: 10
+  cook_time_minutes: 0
+  ingredients[3]:
+    - name: "Chia seeds"
+      quantity: 0.5
+      unit: "cups"
+    - name: "Coconut milk"
+      quantity: 1.5
+      unit: "cups"
+    - name: "Ripe mango"
+      quantity: 1
+      unit: "whole"
+  steps[3]:
+    - description: "Combine chia seeds and coconut milk in a bowl. Stir well and let it sit for 5 minutes, then stir again."
+      duration_minutes: 10
+    - description: "Peel and dice the mango into small cubes."
+      duration_minutes: 5
+    - description: "Layer the chia pudding and mango cubes in glasses. Refrigerate for at least 2 hours before serving."
+      duration_minutes: 120
+  nutrition:
+    calories: 250
+    fat_grams: 12
+    protein_grams: 5
+    carbohydrates_grams: 35

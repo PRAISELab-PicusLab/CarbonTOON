@@ -1,0 +1,29 @@
+planets[2]{name,type,orbitalPeriod}:
+  Terra[2]{name,type,orbitalPeriod}:
+    atmosphere:
+      composition: Nitrogen, Oxygen, Argon
+      pressure: 1.0
+      temperature: 288
+    moons[1]{name,diameter,hasWater}:
+      Ganymede:
+        discovery:
+          year: 1971
+          method: Radar Reflectivity Analysis
+    lifeforms[1]{species,population,intelligenceLevel}:
+      "Homo Sapiens":
+        firstObserved:
+          date: "2023-10-25T15:30:00Z"
+  Zephyr[2]{name,type,orbitalPeriod}:
+    atmosphere:
+      composition: Hydrogen, Helium, Methane
+      pressure: 0.0001
+      temperature: 120
+    moons[1]{name,diameter,hasWater}:
+      Pholus:
+        discovery:
+          year: 1998
+          method: Gravity Anomaly Detection
+    lifeforms[1]{species,population,intelligenceLevel}:
+      "Zephyrian Mycelium":
+        firstObserved:
+          date: "2025-01-15T08:00:00Z"

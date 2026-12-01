@@ -1,0 +1,19 @@
+name: Ancient Vase
+origin:
+  period: Bronze Age
+  region: Mesopotamia
+materials[2]{type,provenance}:
+  Ceramic,Local clay deposit
+  Gold,Trade route
+dimensions:
+  height_cm: 45
+  width_cm: 30
+  depth_cm: 20
+features[2]{description,condition}:
+  Intricate geometric patterns,Well-preserved
+  Cracked rim,Partial damage
+discovery:
+  location:
+    latitude: 32.1234
+    longitude: 44.5678
+  date_found: "2023-07-15T10:30:00Z"

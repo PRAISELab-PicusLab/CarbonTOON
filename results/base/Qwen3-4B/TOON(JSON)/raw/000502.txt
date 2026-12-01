@@ -1,0 +1,20 @@
+artifact:
+  name: "Crescent of Aethir"
+  origin:
+    civilization: "Aethirian Pantheon"
+    estimated_age: 2145
+  materials:
+    primary: "gold"
+    secondary: "lapis lazuli"
+    composition_percentage: 72.3
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.8
+    depth_cm: 10.4
+  features:
+    - type: "engraving"
+      description: "sacred astral constellations"
+      preservation_state: "intact"
+    - type: "inlay"
+      description: "blue glass inlay"
+      preservation_state: "partially eroded"

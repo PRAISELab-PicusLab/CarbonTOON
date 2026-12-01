@@ -1,0 +1,27 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic period
+    discovery_date: 1799-07-15
+  materials:
+    primary: Granodiorite
+    secondary: null
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[3]:
+    - description: Contains inscriptions in three scripts: Hieroglyphic, Demotic, and Ancient Greek.
+      estimated_age_years: 2200
+      condition: Fragmented
+    - description: Key to deciphering Egyptian hieroglyphs.
+      estimated_age_years: 2200
+      condition: Intact
+    - description: Discovered during Napoleon's Egyptian campaign.
+      estimated_age_years: 2200
+      condition: Good
+  exhibition_history[1]:
+    - location: British Museum
+      start_date: 1802-02-01
+      end_date: null

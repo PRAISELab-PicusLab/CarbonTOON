@@ -1,0 +1,35 @@
+{
+  "artifact": {
+    "name": "Aethelred Fragment 7",
+    "discovery_date": "2023-11-15",
+    "civilization": "Anglo-Saxon",
+    "origin": {
+      "era": "Early Medieval"
+    },
+    "materials": [
+      {
+        "type": "Bronze",
+        "purity": 85.2
+      },
+      {
+        "type": "Iron",
+        "purity": 78.9
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 6.3,
+      "depth_cm": 2.1
+    },
+    "inscriptions": [
+      {
+        "language": "Old English",
+        "translation": "Protect this relic."
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Case 3B, Room 4"
+    }
+  }
+}

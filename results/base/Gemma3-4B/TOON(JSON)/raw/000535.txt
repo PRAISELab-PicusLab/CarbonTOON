@@ -1,0 +1,34 @@
+artifact {
+  name: "Ceremonial Obsidian Knife"
+  type: "Weapon"
+  discovery {
+    date: "2024-03-15T10:30:00.000Z"
+    location {
+      latitude: 40.7128
+      longitude: -74.0060
+    }
+    team {
+      - member_name: "Dr. Evelyn Reed"
+        role: "Archaeologist"
+        experience_years: 15
+      - member_name: "Ben Carter"
+        role: "Geologist"
+        experience_years: 8
+    }
+  }
+  dimensions {
+    height_cm: 25
+    width_cm: 8
+    depth_cm: 3
+  }
+  materials {
+    - Obsidian
+    - Copper
+    - Gold
+  }
+  hypotheses {
+    - theory: "Ritualistic Offering"
+      proposed_by: "Dr. Evelyn Reed"
+      evidence: "Presence of blood residue and intricate carvings suggesting ceremonial use."
+  }
+}

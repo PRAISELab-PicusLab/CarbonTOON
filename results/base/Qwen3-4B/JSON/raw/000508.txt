@@ -1,0 +1,41 @@
+{
+  "species": {
+    "name": "Glimmerback",
+    "habitat": {
+      "type": "tundra",
+      "climate": "arctic",
+      "continents": ["Antarctica", "North America"]
+    },
+    "lifespan": {
+      "average_years": 15,
+      "max_recorded": 22
+    },
+    "diet": {
+      "primary": "mineral-rich lichen",
+      "secondary": ["crustacean exoskeletons", "frozen insect remains"]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 120,
+        "weight_kg": 18
+      },
+      "coloration": {
+        "primary_colors": ["iridescent blue", "frosted white"]
+      }
+    },
+    "behavior": {
+      "migration_patterns": "seasonal northward shift",
+      "social_structure": "solitary"
+    },
+    "discovery": {
+      "date": "2023-04-05",
+      "discoverers": [
+        {
+          "name": "Dr. Elara M. Voss",
+          "affiliation": "Arctic Biome Research Institute",
+          "contribution": "First documented live specimen in subzero conditions"
+        }
+      ]
+    }
+  }
+}

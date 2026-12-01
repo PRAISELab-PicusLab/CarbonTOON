@@ -1,0 +1,43 @@
+recipe:
+  title: "Spiced Coconut Lentil Curry"
+  author:
+    name: "Aisha Patel"
+    profile_url: "https://culinarycreations.com/authors/aisha-patel"
+  ingredients:
+    - name: "Red lentils"
+      quantity: 200
+      unit: "grams"
+      optional: false
+    - name: "Coconut milk"
+      quantity: 400
+      unit: "ml"
+      optional: false
+    - name: "Garam masala"
+      quantity: 2
+      unit: "teaspoons"
+      optional: true
+  steps:
+    - instruction: "Rinse lentils, then simmer in water for 15 minutes until partially cooked."
+      duration_minutes: 15
+      tools:
+        - "Saucepan"
+        - "Stirring spoon"
+    - instruction: "In a large pot, heat oil, sauté onions, garlic, and ginger until fragrant."
+      duration_minutes: 10
+      tools:
+        - "Large pot"
+        - "Wooden spoon"
+  metadata:
+    cuisine: "Indian"
+    difficulty: "medium"
+    servings: 4
+    tags:
+      - "vegan"
+      - "gluten-free"
+      - "comfort food"
+  nutritional_info:
+    calories: 350
+    macros:
+      protein: 18
+      fat: 12
+      carbohydrates: 45

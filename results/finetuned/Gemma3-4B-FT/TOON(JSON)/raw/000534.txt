@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "artifact.name": "Terracotta Army Soldier",
+    "artifact.origin": {
+      "culture": "Qin Dynasty",
+      "estimated_period": "221-206 BC"
+    },
+    "artifact.materials": [
+      Terracotta,
+      Clay,
+      Paint (traces)
+    ],
+    "artifact.dimensions": {
+      "height_cm": 180,
+      "width_cm": 60,
+      "depth_cm": 45
+    },
+    "artifact.provenance": {
+      "previous_owners": [
+        {
+          "name": "Lord Elgin",
+          "acquisition_year": "1817"
+        },
+        {
+          "name": "The British Museum",
+          "acquisition_year": "1818"
+        }
+      ]
+    },
+    "artifact.restoration_history": [
+      {
+        "date": "1974-01-12T00:00:00Z",
+        "description": "Stabilization and consolidation of the clay structure and removal of loose fragments.",
+        "restorer": "British Museum Conservation Department"
+      },
+      {
+        "date": "2011-08-18T00:00:00Z",
+        "description": "Reapplication of paint layer following a carefully planned and digitally enhanced process.",
+        "restorer": "Cultural Heritage Restoration Inc."
+      }
+    ],
+    "artifact.exhibition_records[2]{venue}":
+      "British Museum,National Museum of China"
+  }
+}

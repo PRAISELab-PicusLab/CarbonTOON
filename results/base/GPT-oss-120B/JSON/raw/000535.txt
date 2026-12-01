@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "Obsidian Blade of Khar",
+    "type": "weapon",
+    "materials": [
+      "obsidian",
+      "copper alloy"
+    ],
+    "dimensions": {
+      "height_cm": 45.2,
+      "width_cm": 5.8,
+      "depth_cm": 0.7
+    },
+    "discovery": {
+      "date": "2025-07-14",
+      "location": {
+        "latitude": -12.3456,
+        "longitude": 98.7654
+      },
+      "team": [
+        {
+          "member_name": "Dr. Elena Ruiz",
+          "role": "archaeologist",
+          "experience_years": 12
+        },
+        {
+          "member_name": "Prof. Mark Tan",
+          "role": "geologist",
+          "experience_years": 15
+        }
+      ]
+    },
+    "hypotheses": [
+      {
+        "theory": "Ceremonial status symbol used in elite burial rites",
+        "proposed_by": "Dr. Elena Ruiz et al.",
+        "evidence": "Presence of intricate inlays and burial context alongside high-status grave goods"
+      },
+      {
+        "theory": "Ritualistic sacrificial weapon",
+        "proposed_by": "Prof. Mark Tan",
+        "evidence": "Wear patterns consistent with ceremonial use rather than combat"
+      }
+    ]
+  }
+}

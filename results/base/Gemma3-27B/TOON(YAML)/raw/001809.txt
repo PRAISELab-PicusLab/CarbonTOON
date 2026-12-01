@@ -1,0 +1,23 @@
+artifact:
+  name: The Sunstone of Quetzal
+  origin: Aztec Empire
+  dimensions:
+    height_cm: 30.5
+    width_cm: 22.1
+  materials[3]: obsidian, jade, gold
+  inscriptions[2]:
+    - language: Nahuatl
+      text: "Tonalpohualli in icuac motecpan"
+    - language: Classical Mayan
+      text: "Ahau kin xul tun"
+  discovery:
+    date: "1938-07-15"
+    location: Mexico City, Templo Mayor
+  current_location:
+    museum: National Museum of Anthropology
+    city: Mexico City
+  restorations[2]:
+    - year: 1985
+      description: Cleaning and minor crack repair
+    - year: 2010
+      description: Gold leaf reapplication and stabilization of obsidian elements

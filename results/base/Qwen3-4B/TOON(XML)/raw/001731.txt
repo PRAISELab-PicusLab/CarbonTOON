@@ -1,0 +1,39 @@
+recipe:
+  title: "Spicy Tofu Stir-Fry"
+  author:
+    name: "Lina Chen"
+    contact:
+      email: "linachen.cooking@gmail.com"
+      phone: "+1234567890"
+  ingredients[3]:
+    - name: "Tofu"
+      quantity: 1.5
+      unit: "kg"
+    - name: "Ginger"
+      quantity: 0.1
+      unit: "cup"
+    - name: "Soy sauce"
+      quantity: 2
+      unit: "tablespoons"
+  steps[4]:
+    - instruction: "Sauté tofu in a wok over medium heat"
+      duration_minutes: 3
+    - instruction: "Add chopped ginger and stir for 1 minute"
+      duration_minutes: 2
+    - instruction: "Pour in soy sauce and mix well"
+      duration_minutes: 1
+    - instruction: "Taste and adjust seasoning if needed"
+      duration_minutes: 1
+  metadata:
+    cuisine: "Chinese"
+    difficulty: "Medium"
+    servings: 4
+    tags:
+      - "Vegan"
+      - "One-Pan"
+      - "Quick"
+  nutrition:
+    calories: 250
+    fat_grams: 10.2
+    protein_grams: 15.5
+    carbs_grams: 12.3

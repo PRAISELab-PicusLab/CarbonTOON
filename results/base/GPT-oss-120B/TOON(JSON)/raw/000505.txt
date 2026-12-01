@@ -1,0 +1,19 @@
+artifact:
+  name: Example Artifact
+  discovery_date: 2023-07-15
+  origin:
+    civilization: Ancient Civilization
+    era: Bronze Age
+  materials[2]{type,purity}:
+    Gold,92.5
+    Silver,87.3
+  dimensions:
+    height_cm: 45.2
+    width_cm: 30
+    depth_cm: 12.5
+  inscriptions[2]{language,translation}:
+    Ancient Greek,A tribute to the gods
+    Latin,Victory to the emperor
+  current_location:
+    museum: National Museum of History
+    display_case: Hall A Shelf 3

@@ -1,0 +1,44 @@
+<creature>
+  <name>Galactic Wraith</name>
+  <species>Xenomorphus Intergalacticus</species>
+  <origin>
+    <planet>Xylophia-IV</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>agility</type>
+      <description>Ability to move quickly and evade attacks</description>
+      <rarity>common</rarity>
+    </trait>
+    <trait>
+      <type>camouflage</type>
+      <description>Ability to blend into surroundings and become nearly invisible</description>
+      <rarity>rare</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Energy Blast</name>
+      <level>5</level>
+      <cooldown>30.0</cooldown>
+    </ability>
+    <ability>
+      <name>Teleportation</name>
+      <level>3</level>
+      <cooldown>60.0</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>250.0</height>
+    <color>Indigo</color>
+    <appendages>
+      <count>6</count>
+      <type>tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2023-07-25T14:30:00Z</date>
+    <discovered_by>Dr. Maria Rodriguez</discovered_by>
+  </discovery>
+</creature>

@@ -1,0 +1,128 @@
+<recipe>
+  <title>Spiced Coconut Mango Curry</title>
+  <author>
+    <name>Aisha Patel</name>
+    <role>chef</role>
+  </author>
+  <metadata>
+    <cuisine>Indian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <tags>vegetarian</tags>
+    <tags>gluten-free</tags>
+    <tags>summer</tags>
+    <tags>one-pot</tags>
+  </metadata>
+  <ingredients>
+    <item>
+      <name>Mango, ripe and diced</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </item>
+    <item>
+      <name>Coconut milk</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+    </item>
+    <item>
+      <name>Red lentils</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Onion, finely chopped</name>
+      <quantity>1</quantity>
+      <unit>large</unit>
+    </item>
+    <item>
+      <name>Garlic cloves</name>
+      <quantity>3</quantity>
+      <unit>pieces</unit>
+    </item>
+    <item>
+      <name>Fresh ginger, grated</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </item>
+    <item>
+      <name>Turmeric powder</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Garam masala</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Chili flakes</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Fresh cilantro, chopped</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Olive oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Heat olive oil in a large pot over medium heat.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>pot, stove</tools>
+    </step>
+    <step>
+      <instruction>Add chopped onion and sauté until translucent, about 5 minutes.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>spatula, pot</tools>
+    </step>
+    <step>
+      <instruction>Stir in garlic and ginger; cook for another 1 minute.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>spatula, pot</tools>
+    </step>
+    <step>
+      <instruction>Mix in turmeric, garam masala, and chili flakes; toast spices for 30 seconds.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>spatula, pot</tools>
+    </step>
+    <step>
+      <instruction>Add red lentils and coconut milk; bring to a gentle boil.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>pot, ladle</tools>
+    </step>
+    <step>
+      <instruction>Reduce heat, cover, and simmer for 15 minutes, stirring occasionally.</instruction>
+      <duration_minutes>15</duration_minutes>
+      <tools>pot, lid, spoon</tools>
+    </step>
+    <step>
+      <instruction>Stir in diced mango and salt; cook for an additional 5 minutes until mango softens.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>spoon, pot</tools>
+    </step>
+    <step>
+      <instruction>Remove from heat, garnish with fresh cilantro, and serve hot.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>serving bowl, spoon</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <macros>
+      <protein>12</protein>
+      <carbohydrates>58</carbohydrates>
+      <fat>16</fat>
+    </macros>
+  </nutrition>
+</recipe>

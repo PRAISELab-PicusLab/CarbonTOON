@@ -1,0 +1,19 @@
+recipe:
+  title: "Italian Pasta Salad"
+  author:
+    name: "Mario Rossi"
+    contact:
+      email: "mario.rossi@example.com"
+  ingredients[2]{name,quantity,unit}:
+    Basil, 50, grams
+    Parmesan, 25, grams
+  steps[2]{description,duration_minutes}:
+    Combine basil and Parmesan, 10
+    Serve immediately, 2
+  metadata:
+    cuisine: "Italian"
+    difficulty: "easy"
+    tags: ["Italian", "vegetarian"]
+  nutrition:
+    calories: 200
+    protein_grams: 15

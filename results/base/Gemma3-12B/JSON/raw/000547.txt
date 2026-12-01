@@ -1,0 +1,40 @@
+{
+  "creature": {
+    "name": "Lumiflora",
+    "species": "Flora-Animata Lux",
+    "age": 78,
+    "habitat": {
+      "region": "Glimmering Caves of Xylos",
+      "climate": "Humid, bioluminescent"
+    },
+    "appearance": {
+      "size": "medium",
+      "color_pattern": "Iridescent blue and green with glowing yellow veins"
+    },
+    "abilities": [
+      {
+        "type": "Light Emission",
+        "power_level": 8
+      },
+      {
+        "type": "Symbiotic Healing",
+        "power_level": 6
+      }
+    ],
+    "diet": {
+      "primary_foods": [
+        "Cave fungi",
+        "Glow-worms",
+        "Mineral deposits"
+      ],
+      "hunting_methods": [
+        "Luring with light",
+        "Passive absorption"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 12,
+      "hierarchy_level": "beta"
+    }
+  }
+}

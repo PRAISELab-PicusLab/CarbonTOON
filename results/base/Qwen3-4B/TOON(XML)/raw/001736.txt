@@ -1,0 +1,16 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "John Doe"
+    id: "123"
+  ingredients[2]{name,quantity,unit,optional}:
+    Tomatoes,2,kg,false
+    Onions,1,kg,false
+  instructions[2]{description,duration_minutes}:
+    Sauté onions and tomatoes,10
+    Simmer for 30 minutes,30
+  nutrition:
+    calories: 200
+    protein_grams: 15
+    fat_grams: 10
+    carbs_grams: 10

@@ -1,0 +1,22 @@
+creature:
+  name: "The Lumina Serpent"
+  species: "Celestial Serpent"
+  age: 127
+  habitat:
+    region: Ethereal Mountains
+    climate: Perpetual Twilight
+  abilities[2]:
+    - name: "Flame Breath"
+      powerLevel: 95
+      element: fire
+    - name: "Mist Walk"
+      powerLevel: 88
+      element: air
+  appearance:
+    height: 5.2
+    color: "Aurora Veil"
+    features[2]:
+      - type: "Celestial Horn"
+        description: "Glows with shifting constellations"
+      - type: "Starborn Tail"
+        description: "Tapers to a glowing tip like a comet's trail"

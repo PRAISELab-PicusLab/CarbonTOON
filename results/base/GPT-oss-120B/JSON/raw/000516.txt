@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Echoes of Light",
+    "curator": {
+      "name": "Dr. Maya Alvarez",
+      "contact": {
+        "email": "maya.alvarez@example.com",
+        "phone": "+1-202-555-0198"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Liam Chen",
+        "title": "Radiant Horizons",
+        "year_created": 2019,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 120.5,
+          "width_cm": 85.0,
+          "depth_cm": 2.5
+        },
+        "provenance": [
+          {
+            "owner": "National Gallery of Art",
+            "acquisition_date": "2020-03-15"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2024-09-01",
+      "closing_date": "2025-01-31"
+    }
+  }
+}

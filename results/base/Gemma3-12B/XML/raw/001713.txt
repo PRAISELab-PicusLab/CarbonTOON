@@ -1,0 +1,66 @@
+<recipe>
+  <title>Spiced Apple Crumble</title>
+  <author>
+    <id>12345</id>
+    <name>Alice Baker</name>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Apples</name>
+      <quantity>6</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>75</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cinnamon</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Peel and core the apples, then slice them.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Mix the flour, sugar, and butter to form a crumble topping.</description>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <description>Spread the apples in a baking dish and sprinkle with the crumble topping.</description>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <description>Bake at 180°C for 30 minutes.</description>
+      <duration_minutes>30</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>15</fat_grams>
+    <protein_grams>5</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Dessert</tag>
+    <tag>Autumn</tag>
+  </tags>
+</recipe>

@@ -1,0 +1,25 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Giovanni Rossi
+    contact:
+      email: giovanni.rossi@example.com
+      phone: +39 02 1234567
+  ingredients[3]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Pancetta,100,grams
+    Egg yolks,4,units
+  steps[3]{instruction,duration_minutes}:
+    Boil water and cook spaghetti until al dente,10
+    Fry pancetta until crisp,5
+    Mix eggs with cheese, stir,2
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    tags[3]: Vegan,Gluten-Free,Quick
+  nutrition:
+    calories: 550
+    fat_grams: 22.5
+    protein_grams: 18.3
+    carbs_grams: 65.0

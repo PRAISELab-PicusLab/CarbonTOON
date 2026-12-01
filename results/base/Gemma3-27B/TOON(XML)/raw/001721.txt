@@ -1,0 +1,42 @@
+recipe:
+  metadata:
+    title: Chocolate Chip Cookies
+    cuisine: American
+    difficulty: easy
+    prep_time_minutes: 15
+    tags[3]: cookies,dessert,chocolate chip,baking
+  author:
+    name: Alice Wonderland
+    contact:
+      email: alice@example.com
+      phone: +1-555-123-4567
+  ingredients[2]:
+    - name: Flour
+      quantity: 2.5
+      unit: cups
+      optional: false
+    - name: Sugar
+      quantity: 1
+      unit: cup
+      optional: false
+  steps[5]:
+    - step_number: 1
+      description: Preheat oven to 375°F (190°C).
+      duration_minutes: 5
+      tools: oven
+    - step_number: 2
+      description: Cream together butter and sugar.
+      duration_minutes: 3
+      tools: mixer
+    - step_number: 3
+      description: Beat in eggs.
+      duration_minutes: 2
+      tools: mixer
+    - step_number: 4
+      description: Gradually add flour.
+      duration_minutes: 2
+      tools: mixer
+    - step_number: 5
+      description: Stir in chocolate chips.
+      duration_minutes: 1
+      tools: spoon

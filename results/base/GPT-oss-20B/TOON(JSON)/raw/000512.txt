@@ -1,0 +1,24 @@
+puzzle:
+  title: Logic Puzzle
+  description: A simple logic puzzle about arranging items.
+  difficulty:
+    level: easy
+    estimated_time_minutes: 15
+  author:
+    name: John Doe
+    contact:
+      email: john@example.com
+      website: "https://example.com"
+  hints[2]:
+    - text: "Hint: Look at the first item."
+      relevance_score: 0.8
+    - text: "Hint: Consider the second item."
+      relevance_score: 0.6
+  steps[2]:
+    - instruction: "Step 1: Identify the first item."
+      expected_answer: "Answer: The first item is X."
+    - instruction: "Step 2: Determine the second item."
+      expected_answer: "Answer: The second item is Y."
+  metadata:
+    tags: logic,puzzle,brain-teaser
+    date_created: 2023-08-01

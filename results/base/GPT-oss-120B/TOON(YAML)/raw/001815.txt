@@ -1,0 +1,20 @@
+museum:
+  name: Grand Art Museum
+  established_year: 1895
+  location:
+    city: Paris
+    country: France
+  director:
+    name: Marie Dupont
+    tenure_years: 12
+  galleries[1]:
+    - title: Impressionist Hall
+      theme: 19th Century French Impressionism
+      artworks[1]:
+        - title: Sunrise
+          artist: Claude Monet
+          year_created: 1872
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 48
+            width_cm: 63

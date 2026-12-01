@@ -1,0 +1,24 @@
+planet:
+  name: "KIC-123456b"
+  discovery:
+    year: 2023
+    method: "transit"
+  orbital_parameters:
+    semi_major_axis: 0.5
+    eccentricity: 0.1
+    inclination: 85
+  atmosphere:
+    composition:
+      primary_gas: "hydrogen"
+      trace_gases: ["helium", "methane", "neon"]
+    pressure: 10
+  moons[1]:
+    - name: "Callisto"
+      diameter_km: 3000
+      orbit:
+        period_days: 10
+        distance_km: 100000
+  rings[1]:
+    - name: "Aurora"
+      radius_inner_km: 10000
+      radius_outer_km: 20000

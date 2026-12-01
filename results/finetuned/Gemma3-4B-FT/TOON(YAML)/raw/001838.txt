@@ -1,0 +1,38 @@
+artifact:
+  name: Aztec Obsidian Mirror
+  origin:
+    culture: Mexica Civilization
+    era: Postclassic Period (1300-1521 CE)
+    discovery_date: "2010-05-18"
+  dimensions:
+    height_cm: 15.2
+    width_cm: 9.8
+  materials:
+    Obsidian
+    Gold
+  condition:
+    status: Intact
+    restoration_history[2]:
+      - date: "2012-03-01"
+        description: Re-cleaning and stabilization of the obsidian surface.
+      - date: "2021-09-15"
+        description: Minor gold backing patch repair.
+  exhibitions[2]:
+    - location: Museum of Anthropology, Mexico City
+      start_date: "2014-07-25"
+      end_date: "2014-12-15"
+      visitor_count: 12500
+    - location: Metropolitan Museum of Art, New York
+      start_date: "2016-02-10"
+      end_date: "2016-06-20"
+      visitor_count: 8750
+  references[3]:
+    - author: López, M. & Gutiérrez, A.
+      title: The Obsidian Mirrors of the Valley of Mexico
+      publication: Journal of Archaeological Sciences, Vol. 10, pp. 200-220
+    - author: Seler, J.
+      title: Ancient Mexican Art
+      publication: The Clarendon Press, Oxford, 1914
+    - author: Ramirez, F.
+      title: Mirrors of Their Souls: Ritual and Symbolism in Aztec Art
+      publication: University of California Press, 1997

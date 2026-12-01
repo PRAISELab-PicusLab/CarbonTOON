@@ -1,0 +1,49 @@
+recipe:
+  title: Spicy Shrimp Scampi with Linguine
+  author:
+    name: Isabella Rossi
+    contact:
+      email: isabella.rossi@example.com
+  ingredients[3]:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+    - name: Linguine
+      quantity: 200
+      unit: grams
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+  steps[4]:
+    - description: Cook linguine according to package directions.
+      duration:
+        minutes: 8
+      tools[2]{toolName,required}:
+        - Large Pot,true
+        - Strainer,true
+    - description: Sauté garlic in olive oil until fragrant.
+      duration:
+        minutes: 2
+      tools[1]{toolName,required}:
+        - Frying Pan,true
+    - description: Add shrimp and cook until pink and opaque.
+      duration:
+        minutes: 5
+      tools[1]{toolName,required}:
+        - Frying Pan,true
+    - description: Toss with cooked linguine and serve immediately.
+      duration:
+        minutes: 3
+      tools[1]{toolName,required}:
+        - Large Bowl,true
+  nutrition:
+    calories: 600
+    fat:
+      grams: 25
+    protein:
+      grams: 40
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    published:
+      date: 2024-01-26

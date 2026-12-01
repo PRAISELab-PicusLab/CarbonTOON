@@ -1,0 +1,34 @@
+creature:
+  name: Xylar'thos
+  species: Kryllian Shadow Weaver
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  appearance:
+    height_cm: 183
+    skin_color: Obsidian Black
+    eye_count: 4
+  abilities:
+    - ability_name: Shadow Manipulation
+      power_level: 95
+      cooldown_seconds: 15
+    - ability_name: Telekinetic Blast
+      power_level: 78
+      cooldown_seconds: 8
+    - ability_name: Phase Shifting
+      power_level: 62
+      cooldown_seconds: 20
+  inventory:
+    - item_name: Quantum Disrupter
+      quantity: 2
+      rarity: rare
+    - item_name: Kryllian Energy Cell
+      quantity: 5
+      rarity: uncommon
+  allies:
+    - name: Zorgon
+      relationship: mentor
+    - name: Lyra
+      relationship: friend
+    - name: Vorlag
+      relationship: rival

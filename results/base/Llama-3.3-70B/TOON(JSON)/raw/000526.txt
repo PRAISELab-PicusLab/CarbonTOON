@@ -1,0 +1,23 @@
+museum:
+  name: Art Haven Museum
+  location:
+    city: New York
+    country: USA
+  established_year: 1950
+  director:
+    name: Emily J. Miller
+    tenure_years: 10
+  exhibits[1]:
+    - title: Starry Night
+      artist: Vincent van Gogh
+      year_created: 1889
+      medium: oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_display: true
+      provenance:
+        previous_owners[2]: 
+          - Paul Gauguin
+          - Vincent Willem van Gogh
+        acquisition_date: 1952-07-15T00:00:00.000Z

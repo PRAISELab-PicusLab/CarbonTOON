@@ -1,0 +1,48 @@
+<mythicalCreature>
+  <creature>
+    <name>Luminara</name>
+    <species>Celestial Serpent</species>
+    <habitat>
+      <region>Northern Cloud Peaks</region>
+      <climate>Perpetual Storms</climate>
+    </habitat>
+    <traits>
+      <trait>
+        <traitName>Bioluminescent Scales</traitName>
+        <severity>High</severity>
+        <description>Scales emit a soft glow that intensifies in darkness</description>
+      </trait>
+      <trait>
+        <traitName>Storm Resistance</traitName>
+        <severity>Extreme</severity>
+        <description>Can withstand direct lightning strikes without harm</description>
+      </trait>
+    </traits>
+    <abilities>
+      <ability>
+        <abilityName>Storm Call</abilityName>
+        <cooldownSeconds>300</cooldownSeconds>
+        <effect>Summons a localized thunderstorm</effect>
+      </ability>
+      <ability>
+        <abilityName>Celestial Flight</abilityName>
+        <cooldownSeconds>0</cooldownSeconds>
+        <effect>Can fly at supersonic speeds through clouds</effect>
+      </ability>
+    </abilities>
+    <appearance>
+      <color>
+        <primary>Azure</primary>
+        <secondary>Silver</secondary>
+      </color>
+      <size>
+        <heightCm>1200</heightCm>
+        <weightKg>850</weightKg>
+      </size>
+    </appearance>
+    <discovery>
+      <dateDiscovered>2023-07-15</dateDiscovered>
+      <discoveredBy>Dr. Elara Voss</discoveredBy>
+    </discovery>
+  </creature>
+</mythicalCreature>

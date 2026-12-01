@@ -1,0 +1,28 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+  ingredients:
+    - name: Spaghetti
+      quantity: 250
+      unit: grams
+    - name: Canned Tomatoes
+      quantity: 400
+      unit: grams
+  steps:
+    - description: Bring a large pot of salted water to a boil and cook the spaghetti according to the package instructions until al dente.
+      duration_minutes: 10
+    - description: In a large skillet, heat the olive oil over medium heat, then add the minced garlic and cook for 1 minute until fragrant.
+      duration_minutes: 5
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    tags:
+      - pasta
+      - tomato
+      - creamy
+  nutrition:
+    calories: 550
+    protein_grams: 35

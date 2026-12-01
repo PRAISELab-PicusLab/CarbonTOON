@@ -1,0 +1,26 @@
+creature:
+  name: "Zyx'thul the Voidwalker"
+  species: "Nebulon"
+  origin:
+    planet: "Xyphon-7"
+    galaxy: "Andromeda"
+  abilities:
+    - ability_name: "Void Teleportation"
+      power_level: 85
+      cooldown_seconds: 60
+    - ability_name: "Dark Matter Manipulation"
+      power_level: 72
+      cooldown_seconds: 120
+  appearance:
+    height_cm: 210
+    skin_color: "obsidian"
+    eye_count: 4
+  inventory:
+    - item_name: "Nebula Shard"
+      quantity: 3
+      rarity: "rare"
+  allies:
+    - name: "Vex'ara the Seer"
+      relationship: "mentor"
+    - name: "Kryll the Unseen"
+      relationship: "rival"

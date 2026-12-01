@@ -1,0 +1,34 @@
+mythicalCreature:
+  name: Lumiflora
+  origin:
+    region: Aethelgard Forest
+    era: The Age of Whispers
+  appearance:
+    color: iridescent lavender
+    size: 15ft
+  abilities:
+    - title: Bioluminescence
+      description: Emits a soothing, multicolored light that can heal minor wounds and dispel illusions.
+      powerLevel: 6
+    - title: Root Manipulation
+      description: Controls the growth and movement of roots and vines, creating traps or pathways.
+      powerLevel: 8
+    - title: Spore Cloud
+      description: Releases a cloud of spores that induce vivid, prophetic dreams.
+      powerLevel: 7
+  habitats:
+    - location: The Sunken Glade
+      environment: ancient swamp
+      threatLevel: 4
+  encounters:
+    - date: 1488-03-15
+      witness: Old Man Tiber, local herbalist
+      outcome: Tiber received guidance on a rare herb's location, saving his village from a plague.
+    - date: 1822-11-01
+      witness: Expedition led by Professor Eldrin
+      outcome: The expedition became lost and reported unsettlingly realistic dreams before retreating.
+  relatedLegends:
+    - title: The Guardian of Aethelgard
+      source: "Oral tradition of the Sylvani people"
+    - title: The Lumiflora Prophecies
+      source: Eldrin's Lost Journals, fragments recovered in 1903

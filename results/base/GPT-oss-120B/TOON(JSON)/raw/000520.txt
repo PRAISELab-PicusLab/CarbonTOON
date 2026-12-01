@@ -1,0 +1,25 @@
+artifact:
+  name: Mystic Sun Disk
+  description: A bronze disk with intricate sun motifs, indicating high ceremonial importance.
+  origin:
+    civilization: Minoan
+    era: Bronze Age
+  discovery:
+    date: 2023-07-15
+    location:
+      latitude: 35.1234
+      longitude: 25.6789
+    team[2]:
+      - member_name: Dr. Elena Rossi
+        role: Archaeologist
+      - member_name: Prof. Kai Nakamura
+        role: Conservator
+  materials[2]:
+    - type: bronze
+      percentage: 85
+    - type: gold
+      percentage: 15
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2.0

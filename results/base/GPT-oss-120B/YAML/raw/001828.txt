@@ -1,0 +1,32 @@
+artifact:
+  metadata:
+    name: "Obsidian Sun Disk"
+    discovery_date: "2023-07-15"
+    origin_civilization: "Minoan"
+    current_location: "National Archaeology Museum, Athens"
+  specifications:
+    dimensions:
+      length_cm: 45.2
+      width_cm: 45.2
+      height_cm: 5.0
+    materials:
+      - "Obsidian"
+      - "Gold leaf"
+      - "Lapis lazuli"
+    age_years: 3400
+  analysis:
+    hypotheses:
+      - summary: "Ceremonial solar emblem used in ritualistic rites."
+        confidence_score: 0.78
+      - summary: "Astronomical calendar device for tracking solstices."
+        confidence_score: 0.62
+    researchers:
+      - name: "Dr. Elena Papadopoulos"
+        institution: "University of Athens, Department of Archaeology"
+        contribution: "Lead field archaeologist and artifact documentation."
+      - name: "Prof. Marco Rossi"
+        institution: "Institute of Mediterranean Studies, Rome"
+        contribution: "Material composition analysis and radiocarbon dating."
+  related_artifacts:
+    - "Bronze Age Sun Pendant (Artifact ID: BA-1023)"
+    - "Minoan Fresco Panel (Artifact ID: MF-2045)"

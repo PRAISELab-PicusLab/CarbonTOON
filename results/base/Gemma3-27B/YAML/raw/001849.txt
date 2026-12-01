@@ -1,0 +1,44 @@
+game:
+  title: "Echoes of Aethelgard"
+  release_year: 2023
+  genre: "Fantasy RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-10-27"
+      supported_languages:
+        - "English"
+        - "German"
+        - "French"
+    - name: "PlayStation 5"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "Japanese"
+        - "Korean"
+  developer:
+    name: "Starlight Studios"
+    founded: 2018
+    location:
+      city: "Vancouver"
+      country: "Canada"
+  reviews:
+    - reviewer: "IGN"
+      score: 8.5
+      date: "2023-11-03"
+      comment: "A captivating RPG with a rich world and engaging combat."
+    - reviewer: "GameSpot"
+      score: 7.8
+      date: "2023-11-10"
+      comment: "Solid RPG mechanics, but the story feels a bit predictable."
+    - reviewer: "PC Gamer"
+      score: 9.0
+      date: "2023-11-17"
+      comment: "Stunning visuals and a compelling narrative make this a must-play."
+  expansions:
+    - title: "The Dragon's Legacy"
+      release_year: 2024
+      features:
+        - "New Dragon-themed storyline"
+        - "Expanded crafting system"
+        - "New playable character class: Dragon Knight"
+        - "Increased world size with new regions"

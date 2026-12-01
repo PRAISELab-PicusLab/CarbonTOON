@@ -1,0 +1,20 @@
+exhibit:
+  name: "Impressionist Masterpieces"
+  curator: "Dr. Emily Carter"
+  opening_date: 2025-05-01
+  rooms[1]:
+    - title: "Main Hall"
+      artworks[1]:
+        - artist: "Claude Monet"
+          title: "Water Lilies"
+          year: 1916
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 100
+            width_cm: 200
+            depth_cm: null
+          provenance: "Private collection, 1990-2005"
+          on_loan: true
+          loan_details:
+            lender: "Louvre Museum"
+            return_date: 2025-12-31

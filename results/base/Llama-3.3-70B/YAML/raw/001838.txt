@@ -1,0 +1,32 @@
+artifact:
+  name: Golden Chalice of Tutankhamun
+  origin:
+    culture: Ancient Egyptian
+    era: New Kingdom
+    discovery_date: 1922-11-04
+  dimensions:
+    height_cm: 25
+    width_cm: 15
+  materials:
+    - Gold
+    - Lapis Lazuli
+    - Carnelian
+  condition:
+    status: intact
+    restoration_history:
+      - date: 1950-02-15
+        description: Minor repairs to the handle and reinforcement of the pedastal
+      - date: 1980-08-20
+        description: Cleaning and polishing to remove grime and preserve the gold
+  exhibitions:
+    - location: The Egyptian Museum in Cairo
+      start_date: 1923-01-01
+      end_date: 1923-12-31
+      visitor_count: 100000
+    - location: The British Museum in London
+      start_date: 1972-06-01
+      end_date: 1972-09-30
+      visitor_count: 500000
+  references:
+    - citation: Carter, H. (1923). The Tomb of Tut-Ankh-Amen. London: Cassell & Co.
+    - citation: Reeves, N. (1990). The Complete Tutankhamun. London: Thames & Hudson.

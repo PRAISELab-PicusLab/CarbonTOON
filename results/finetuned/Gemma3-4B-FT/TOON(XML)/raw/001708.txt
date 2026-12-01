@@ -1,0 +1,11 @@
+creature:
+  name: Zylara
+  species: Lumiflora
+  age: 78
+  origin:
+    planet: Xylos Prime
+    galaxy: Andromeda
+  physiology:
+    height: 210
+    weight: 120
+    coloration: Bioluminescent Indigo

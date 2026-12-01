@@ -1,0 +1,35 @@
+ecosystem:
+  name: "Emerald Canopy Reserve"
+  location:
+    region: "Amazon Basin"
+    country: "Brazil"
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27.5
+  flora:
+    - species: "Bertholletia excelsa"
+      population_estimate: 120000
+      conservation_status: "Least Concern"
+    - species: "Euterpe oleracea"
+      population_estimate: 85000
+      conservation_status: "Near Threatened"
+  fauna:
+    - species: "Tapirus terrestris"
+      population_estimate: 3400
+      diet: "herbivore"
+      notable_behaviors:
+        - "nocturnal foraging"
+        - "seasonal migration along riverbanks"
+        - "scent marking for territory"
+    - species: "Ara macao"
+      population_estimate: 15000
+      diet: "omnivore"
+      notable_behaviors:
+        - "bright plumage displays during mating"
+  research_projects:
+    - title: "Carbon Sequestration Dynamics in Lowland Rainforest"
+      lead_scientist: "Dr. Mariana Silva"
+      start_year: 2021
+    - title: "Pollinator Networks and Fruit Yield"
+      lead_scientist: "Prof. Luis Ortega"
+      start_year: 2019

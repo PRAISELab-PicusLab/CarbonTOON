@@ -1,0 +1,29 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  origin: "Xylosian Empire, Southern Continent"
+  year: 1487
+  discoverer: "Dr. Aris Thorne and Expedition Gamma"
+  materials:
+    - "Obsidian"
+    - "Gold"
+    - "Lapis Lazuli"
+    - "Serpentine Resin"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.2
+  features:
+    - type: "Ornamental"
+      description: "A stylized serpent coiled around a central gemstone, believed to represent the god of storms."
+      condition: "Good - Minor surface wear, some discoloration."
+    - type: "Ritualistic"
+      description: "Small indentations suggest it was used to hold incense or oils during ceremonies."
+      condition: "Fragmentary - Several small pieces are missing."
+  provenance:
+    previous_owners:
+      - "Royal Treasury of Xylos"
+      - "Private Collection of Lord Valerius"
+      - "Anonymous Collector (1923-1958)"
+    date: "1958-03-15"
+    price_usd: 75000.00
+    auction_house: "Blackwood & Sons Auctioneers"

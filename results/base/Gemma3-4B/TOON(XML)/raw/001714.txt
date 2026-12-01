@@ -1,0 +1,31 @@
+planet {
+  name: "Xylos"
+  type: "terrestrial"
+  planet.discovery {
+    year: 2342
+    method: "Space-Based Telescopes"
+  }
+  composition: "Nitrogen, Oxygen, Argon"
+  pressure: 105
+  moons[2]{
+    name: "Luna Xylos"
+    diameter: 1733
+    discovery_date: "2077-03-15T12:00:00.000Z"
+    features[1]{
+      type: "Impact Crater"
+      description: "Large impact crater with evidence of ancient volcanic activity."
+    }
+  }
+  moons[2]{
+    name: "Silvanus"
+    diameter: 899
+    discovery_date: "2085-11-22T08:30:00.000Z"
+    features[1]{
+      type: "Ridge System"
+      description: "Extensive ridge system composed of solidified lava flows."
+    }
+  }
+  rings[1]{
+    radius: 25000
+  }
+}

@@ -1,0 +1,30 @@
+creature:
+  name: Luminawing
+  species: Iridescia Aviaria
+  age: 250
+  habitat:
+    type: Forest
+    location: Heartwood Trees
+    features:
+      - Towering canopy
+      - Sparkling waterfalls
+      - Lush underbrush
+  abilities:
+    - name: Bioluminescence
+      description: Emits radiant light from wings to communicate, attract prey, or defend against predators
+      power_level: 8
+    - name: Aeromancy
+      description: Can sense changes in air pressure and predict weather patterns
+      power_level: 6
+  diet:
+    primary_food: Nectar
+    secondary_foods:
+      - Pollen
+      - Small insects
+    feeding_times:
+      - 06:00
+      - 12:00
+      - 18:00
+  social_behavior:
+    group_size: 12
+    hierarchy: Egalitarian

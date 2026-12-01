@@ -1,0 +1,67 @@
+<recipe>
+  <name>Chicken Fettuccine Alfredo</name>
+  <author>John Doe</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>20</prepTime>
+  <cookTime>15</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Fettuccine Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Heavy Cream</name>
+      <quantity>200</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook the fettuccine pasta according to the package instructions until al dente.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Slice the chicken breast into thin strips and season with salt and pepper.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Melt the butter in a large skillet over medium heat and sauté the chicken until cooked through.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Add the heavy cream to the skillet and stir to combine, then bring the mixture to a simmer.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Reduce the cream sauce by half and stir in the Parmesan cheese until melted and smooth.</description>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Combine the cooked fettuccine pasta, chicken, and cream sauce, and toss to coat the pasta evenly.</description>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein>37</protein>
+    <fat>34</fat>
+    <carbohydrates>25</carbohydrates>
+  </nutrition>
+</recipe>

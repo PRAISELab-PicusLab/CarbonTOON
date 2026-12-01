@@ -1,0 +1,36 @@
+creature:
+  name: Luminara
+  species: Bioluminescent Symbiote
+  age: 142
+  habitat:
+    type: Bioluminescent Tundra
+    location: Frostveil Expanse
+    temperature: -12.3
+  appearance:
+    height: 120
+    color: cerulean
+    markings: iridescent polka-dots
+  history:
+    origin: Nascence from the first star's corona
+    majorEvents[3]:
+      - eventName: "Fusion with the First Star"
+        year: 123
+      - eventName: "Cataclysmic Eruption"
+        year: 135
+      - eventName: "Ritual of Luminous Ascension"
+        year: 142
+  relationships[2]:
+    - relationType: kin
+      individual: Zephyr
+    - relationType: ally
+      individual: Virel
+  abilities[3]:
+    - name: "Starweave"
+      level: 8
+      cooldown: 120
+    - name: "Frostspire"
+      level: 6
+      cooldown: 60
+    - name: "Luminous Bloom"
+      level: 7
+      cooldown: 90

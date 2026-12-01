@@ -1,0 +1,39 @@
+artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ancient Egyptian"
+    era: "Ptolemaic Period"
+    discovery_date: "1799-07-15"
+    excavation_site: "Fort Julien, Rosetta"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+    weight_kg: 762
+  materials:
+    - "Granodiorite"
+  condition:
+    status: "Fragmented"
+    restoration_history:
+      - date: "1802-06-01"
+        description: "Initial cleaning and consolidation of the stone's surface."
+        conservator: "Jean-Antoine Letronne"
+      - date: "1926-01-01"
+        description: "Minor repairs to cracks and consolidation of flaking areas."
+        conservator: "Professor H.R. Hall"
+  description: "A fragment of an ancient Egyptian stele inscribed with a decree issued at Memphis in 196 BC on behalf of King Ptolemy V."
+  exhibitions:
+    - location: "British Museum, Great Court"
+      start_date: "1802-01-01"
+      end_date: "2023-12-31"
+      visitor_count: 4000000
+    - location: "Louvre Museum, Salle des États"
+      start_date: "2023-01-01"
+      end_date: "2024-06-30"
+      visitor_count: 1500000
+  references:
+    - citation: "Adkins, Lesley, and Roy Adkins. *The Keys of Egypt: The Race to Read the Hieroglyphs*. HarperCollins, 2000."
+    - citation: "Parkinson, Richard. *The Rosetta Stone*. British Museum Press, 2005."
+    - citation: "Ray, John. *The Rosetta Stone: And the Secret of the Hieroglyphs*. University of Chicago Press, 2007."
+  accession_number: "EA 24"
+  current_repository: "British Museum"

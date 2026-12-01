@@ -1,0 +1,26 @@
+artifact:
+  name: Golden Sun Disk
+  origin:
+    civilization: Minoan
+    era: Late Bronze Age
+  materials:
+    primary: Gold
+    secondary: Electrum
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2
+  features[2]:
+    - type: inscription
+      description: Cuneiform script detailing tribute
+      preservation_state: faded but legible
+    - type: ornamentation
+      description: Intricate geometric patterns around rim
+      preservation_state: well-preserved
+  discovery:
+    date_found: 2023-07-15
+    location:
+      country: Greece
+      coordinates:
+        latitude: 35.24
+        longitude: 24.885

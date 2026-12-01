@@ -1,0 +1,18 @@
+planet:
+  name: "Venus-7"
+  type: "terrestrial"
+  discovery:
+    year: 2023
+    method: "probe"
+  atmosphere:
+    composition: ["nitrogen", "oxygen", "argon"]
+    pressure: 90.5
+    temperature: 300.2
+  moons[1]:
+    - name: "Luna-1"
+      diameter_km: 1000
+      orbital_period_days: 10
+      surface_features[1]:
+        - feature_type: "crater"
+          description: "a large impact crater"
+          coordinates: "45.0, 90.0"

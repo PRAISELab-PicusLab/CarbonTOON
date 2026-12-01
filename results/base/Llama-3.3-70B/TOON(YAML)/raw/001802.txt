@@ -1,0 +1,27 @@
+creature:
+  name: Dragonix
+  species: Draconis Magnificus
+  habitat:
+    region: Mountainous Forests
+    climate: Temperate
+    features[3]: 
+      - Dense foliage
+      - Rocky outcrops
+      - Sparkling waterfalls
+  abilities[2]:
+    - type: Fire Breathing
+      description: Ability to breathe fire from mouth
+      power_level: 8
+    - type: Enhanced Strength
+      description: Ability to lift and move heavy objects
+      power_level: 9
+  appearance:
+    size: Large
+    color: Emerald Green
+    distinctive_marks[2]: 
+      - Scaly skin
+      - Glowing eyes
+  history:
+    discovery_date: 2022-01-01
+    discoverer: Dr. Maria Rodriguez
+    legend: A mythical creature said to possess great power and wisdom

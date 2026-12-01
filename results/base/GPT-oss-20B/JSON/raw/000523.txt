@@ -1,0 +1,33 @@
+{
+  "creature": {
+    "name": "Xenophorax V",
+    "type": "Ectoplasmic Sentient",
+    "origin": {
+      "planet": "Zyphera",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "name": "Quantum Phasing",
+        "power_level": 9.7
+      },
+      {
+        "name": "Thermal Camouflage",
+        "power_level": 7.3
+      }
+    ],
+    "habitat": {
+      "environment": "Subterranean crystal caverns",
+      "temperature_range": "-120C to -80C",
+      "resources": [
+        "Luminescent quartz",
+        "Cryogenic methane"
+      ]
+    },
+    "appearance": {
+      "color": "deep indigo",
+      "size": "3.5 meters",
+      "distinctive_feature": "bioluminescent dorsal ridge"
+    }
+  }
+}

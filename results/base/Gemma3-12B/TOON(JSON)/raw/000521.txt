@@ -1,0 +1,36 @@
+museum:
+  name: "The Grand Historical Archive"
+  location:
+    city: "Veridia"
+    country: "Aethelgard"
+  established_year: 1888
+  director:
+    name: "Dr. Eleanor Vance"
+    tenure_years: 7.5
+  departments[1]{name,head,collections[3]{title,year_acquired,artist,medium,on_display}}:
+    - name: "Ancient Civilizations"
+      head: "Professor Alistair Finch"
+      collections:
+        - title: "Sarcophagus of Thutmose"
+          year_acquired: 1922
+          artist: "Unknown"
+          medium: "Granite"
+          on_display: true
+        - title: "Fragment of the Rosetta Stone"
+          year_acquired: 1898
+          artist: "Unknown"
+          medium: "Granodiorite"
+          on_display: false
+        - title: "Cuneiform Tablet - Code of Hammurabi"
+          year_acquired: 1955
+          artist: "Unknown"
+          medium: "Clay"
+          on_display: true
+        - title: "Bronze Age Axe Head"
+          year_acquired: 1978
+          artist: "Unknown"
+          medium: "Bronze"
+          on_display: true
+  opening_hours:
+    weekdays: "10:00 AM - 5:00 PM"
+    weekends: "11:00 AM - 6:00 PM"

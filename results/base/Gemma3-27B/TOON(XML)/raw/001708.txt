@@ -1,0 +1,30 @@
+creature:
+  name: Xylar
+  species: Kryllian
+  age: 150
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  abilities[3]:
+    - type: Telekinesis
+      level: 8
+      description: "Can move objects with mind. Very powerful."
+    - type: Energy Blast
+      level: 6
+      description: "Projects concentrated energy beams."
+    - type: Shapeshifting
+      level: 4
+      description: "Limited form alteration."
+  companions[2]:
+    - name: Zorgon
+      species: Flitterwing
+      bondStrength: 0.85
+    - name: Lyra
+      species: Stone Golem
+      bondStrength: 0.6
+  physiology:
+    height: 250.5
+    weight: 80.2
+    coloration:
+      primary: Azure
+      secondary: Silver

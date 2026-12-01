@@ -1,0 +1,41 @@
+museum:
+  name: The Grand Art Museum
+  location:
+    city: New York
+    country: USA
+  founded_year: 1920
+  director:
+    full_name: Dr. Eleanor Vance
+    tenure_years: 15
+  galleries[2]:
+    - title: Renaissance Masters
+      floor: 2
+      artworks[3]:
+        - artist: Leonardo da Vinci
+          title: Portrait of a Noblewoman
+          year_created: 1490
+          medium: Oil on canvas
+          on_display: true
+        - artist: Michelangelo
+          title: Study for the Sistine Chapel Ceiling
+          year_created: 1508
+          medium: Charcoal on paper
+          on_display: false
+        - artist: Raphael
+          title: The School of Athens
+          year_created: 1509
+          medium: Fresco
+          on_display: true
+    - title: Modern & Contemporary
+      floor: 3
+      artworks[2]:
+        - artist: Pablo Picasso
+          title: Guernica
+          year_created: 1937
+          medium: Oil on canvas
+          on_display: true
+        - artist: Andy Warhol
+          title: Campbell's Soup Cans
+          year_created: 1962
+          medium: Silkscreen on canvas
+          on_display: false

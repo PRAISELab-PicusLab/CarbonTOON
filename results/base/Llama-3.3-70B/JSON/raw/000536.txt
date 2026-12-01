@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Tropical Rainforest Ecosystem",
+    "location": {
+      "latitude": 10.5,
+      "longitude": -60.2
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 25.1
+    },
+    "dominant_species": "Quercus robur",
+    "plant_species": [
+      {
+        "scientific_name": "Arabidopsis thaliana",
+        "common_name": "Thale Cress",
+        "population_estimate": 1000000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Panthera leo",
+        "conservation_status": "vulnerable",
+        "average_lifespan_years": 15,
+        "diet": "carnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "deforestation",
+        "severity": "high"
+      }
+    ]
+  }
+}

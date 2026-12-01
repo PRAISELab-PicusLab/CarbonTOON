@@ -1,0 +1,19 @@
+<s> planet:
+  name:
+  type:
+  discovery:
+    year:
+    method:
+  atmosphere:
+    composition:
+    pressure:
+  moons:
+    - name:
+      diameter_km:
+      orbital_period_days:
+      features:
+        - type:
+          description:
+  surface:
+    temperature_c:
+    gravity_ms2: [/s]

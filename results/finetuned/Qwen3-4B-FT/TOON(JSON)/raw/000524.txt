@@ -1,0 +1,16 @@
+exhibit.title: Renaissance Masterpieces
+  curator.name: Dr. Eleanor Voss
+  curator.contact.email: curator@museum.edu
+  curator.contact.phone: +14155550198
+  artifacts[1]:
+    id: ART_12345
+    name: "The Lady of the Rose"
+    artist: Leonardo da Vinci
+    year: 1482
+    medium: Oil on canvas
+    provenance.previous_owners[2]: Leonardo da Vinci, The Medicis
+    provenance.acquisition_date: "2019-05-17T10:00:00Z"
+    on_display: true
+    dimensions.height_cm: 120
+    dimensions.width_cm: 90
+    dimensions.depth_cm: 20

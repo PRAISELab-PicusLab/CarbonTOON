@@ -1,0 +1,50 @@
+exhibit:
+  title: "Echoes of the Avant-Garde"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact_email: "eleanor.vance@artinstitute.edu"
+  artworks[3]:
+    - artist: "René Dubois"
+      title: "Chromatic Cascade"
+      year_created: 1958
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 90.2
+      provenance:
+        previous_owners[2]: "Estate of René Dubois", "Galerie Saint-Germain", "Private Collection (Paris)"
+        acquisition_date: "2023-11-15"
+      awards[2]:
+        - name: "Prix de l'Abstraction"
+          year: 1959
+        - name: "Critics' Choice Award"
+          year: 1960
+    - artist: "Seraphina Rossi"
+      title: "Urban Reflections"
+      year_created: 2012
+      medium: "Mixed media sculpture"
+      dimensions:
+        height_cm: 75
+        width_cm: 60
+      provenance:
+        previous_owners[1]: "Rossi Studio", "New York Gallery"
+        acquisition_date: "2024-01-20"
+      awards[1]:
+        - name: "Sculptors Guild Award"
+          year: 2013
+    - artist: "Kenji Tanaka"
+      title: "Ephemeral Bloom"
+      year_created: 2020
+      medium: "Digital projection"
+      dimensions:
+        height_cm: null
+        width_cm: null
+      provenance:
+        previous_owners[1]: "Tanaka Digital Arts"
+        acquisition_date: "2024-03-10"
+      awards[1]:
+        - name: "Digital Arts Innovation Award"
+          year: 2021
+  schedule:
+    opening_date: "2024-05-01"
+    closing_date: "2024-08-31"

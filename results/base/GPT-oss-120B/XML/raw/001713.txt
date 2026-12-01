@@ -1,0 +1,40 @@
+<recipe>
+  <title>Classic Vanilla Cake</title>
+  <author>
+    <id>9876</id>
+    <name>Emily Harper</name>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Combine the flour and sugar in a mixing bowl and whisk thoroughly.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Add the wet ingredients, mix until smooth, and pour into a prepared pan.</description>
+      <duration_minutes>7</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat_grams>6.2</fat_grams>
+    <protein_grams>7</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Dessert</tag>
+    <tag>Vegetarian</tag>
+  </tags>
+</recipe>

@@ -1,0 +1,22 @@
+artifact:
+  name: The Sunstone Tablet
+  origin:
+    civilization: Solarian Empire
+    estimated_age: 3200
+  materials[2]{type,provenance}:
+    bronze,Solarian Mines
+    obsidian,Volcanic Peaks
+    gold,Riverbed Deposits
+  dimensions:
+    height_cm: 25.4
+    width_cm: 17.8
+    depth_cm: 7.6
+  inscriptions[2]{language,text}:
+    Solarian,“By the light of the sun, knowledge shall endure.”
+    Ancient Draconic,“The serpent sleeps, but remembers.”
+  current_location:
+    museum: National Archaeological Museum
+    display_case: Hall of Ancient Civilizations, Case 7
+  discovery:
+    date: "2023-10-27"
+    location: Lost City of Zerzura

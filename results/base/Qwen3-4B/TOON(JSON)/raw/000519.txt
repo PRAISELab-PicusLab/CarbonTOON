@@ -1,0 +1,28 @@
+creature:
+  name: Xyloth
+  species: Chtholit
+  origin:
+    planet: Vorel-7
+    galaxy: Trisystem-3
+  abilities[2]:
+    0:
+      type: Energy Siphon
+      description: Harrows the target's life force, creating a vacuum of energy
+      power_level: 82
+    1:
+      type: Graviton Wave
+      description: Distorts spacetime, creating a localized black hole
+      power_level: 67
+  appearance:
+    height_cm: 2.3
+    skin_color: bioluminescent
+    eye_count: 4
+  history:
+    known_encounters[2]:
+      0:
+        location: Sector-11, Kzinti Expanse
+        date: 2025-01-01T00:00:00.000Z
+      1:
+        location: Gamma-12, Matriarchal Clouds
+        date: 2025-01-02T00:00:00.000Z
+    first_sighting: 2025-01-01T00:00:00.000Z

@@ -1,0 +1,47 @@
+brewery:
+  name: "Stonehaven Brewing Co."
+  city: "Asheville"
+  country: "USA"
+  founded_year: 2008
+  owner: "The Miller Family"
+  beers:
+    - name: "Blackwood Stout"
+      style: "Stout"
+      abv: 6.8
+      ingredients:
+        hops: ["Cascade", "Northern Brewer"]
+        malts: ["Pale Malt", "Roasted Barley"]
+        yeast: "Wyeast 1056 - American Ale"
+      awards:
+        - title: "Best Stout - Regional"
+          year: 2022
+        - title: "Gold Medal - Craft Beer Competition"
+          year: 2021
+    - name: "Sunstone IPA"
+      style: "IPA"
+      abv: 6.2
+      ingredients:
+        hops: ["Simcoe", "Citra", "Mosaic"]
+        malts: ["Golden Promise", "Crystal Malt"]
+        yeast: "White Labs WLP001 - California Ale Yeast"
+      awards:
+        - title: "Silver Medal - IPA Category"
+          year: 2023
+    - name: "Riverbend Lager"
+      style: "Lager"
+      abv: 4.8
+      ingredients:
+        hops: ["Noble hops"]
+        malts: ["Pilsner Malt", "Wheat Malt"]
+        yeast: "Fermentis Saflager W-34/70"
+      awards: []
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "11:00"
+        duration_minutes: 60
+      - day: "Sunday"
+        start_time: "14:00"
+        duration_minutes: 90
+  awards: []

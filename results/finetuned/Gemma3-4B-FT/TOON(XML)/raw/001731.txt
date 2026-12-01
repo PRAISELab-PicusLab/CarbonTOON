@@ -1,0 +1,41 @@
+recipe:
+  title: Vegetarian Chili with Cornbread
+  author:
+    name: Maria Rodriguez
+    email: mariarodriguez@example.com
+    phone: +15551234567
+  ingredients[5]:
+    - name: Diced Tomatoes
+      quantity: 2
+      unit: cans (14.5 oz)
+    - name: Kidney Beans
+      quantity: 1
+      unit: cans (15 oz)
+    - name: Black Beans
+      quantity: 1
+      unit: cans (15 oz)
+    - name: Corn
+      quantity: 2
+      unit: cups
+    - name: Olive Oil
+      quantity: 2
+      unit: tablespoons
+  steps[4]:
+    - instruction: Heat olive oil in a large pot.
+      duration_minutes: 5
+    - instruction: Add diced tomatoes and kidney beans. Bring to a simmer.
+      duration_minutes: 10
+    - instruction: Stir in black beans and corn. Season with chili powder and cumin.
+      duration_minutes: 7
+    - instruction: Cook for 15 minutes, stirring occasionally.
+      duration_minutes: 15
+  metadata:
+    cuisine: Mexican
+    difficulty: Medium
+    servings: 6
+    tags[3]: Vegetarian,Mexican,Comfort Food
+  nutrition:
+    calories: 320
+    fat_grams: 10
+    protein_grams: 18
+    carbs_grams: 42

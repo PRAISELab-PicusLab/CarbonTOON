@@ -1,0 +1,22 @@
+recipe:
+  title: Chocolate Chip Cookies
+  author:
+    name: Jane Doe
+    role: Chef
+  ingredients[3]{name,quantity,unit}:
+    "Chocolate Chips",2,grams
+    Sugar,1,cups
+    Flour,3,cups
+  steps[3]{instruction,duration_minutes,tools}:
+    "Preheat oven to 350°F",10,"Oven, Baking Sheet"
+    "Mix dry ingredients",5,"Bowl, Whisk"
+    "Bake for 12 minutes",12,"Oven, Timer"
+  nutrition:
+    calories: 250
+    protein_grams: 4
+    fat_grams: 12
+    carbohydrates_grams: 35
+  metadata:
+    cuisine: American
+    difficulty: Easy
+    published_date: 2023-08-15

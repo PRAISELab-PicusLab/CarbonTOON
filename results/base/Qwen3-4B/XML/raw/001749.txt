@@ -1,0 +1,33 @@
+<planet>
+  <name>Stellara-7</name>
+  <type>terrestrial</type>
+  <orbitalPeriod>400</orbitalPeriod>
+  <discovery>
+    <year>2023</year>
+    <method>transit</method>
+    <discoverer>STELLA Observatories</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>nitrogen, oxygen, argon</composition>
+    <pressure>0.8</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunara</name>
+      <diameter>1200</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Morrigan</name>
+      <diameter>900</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <hasRings>true</hasRings>
+      <width>500</width>
+      <composition>ice and rock</composition>
+    </ring>
+  </rings>
+</planet>

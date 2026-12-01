@@ -1,0 +1,42 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <author>
+    <name>John Doe</name>
+    <contact>john.doe@example.com</contact>
+  </author>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2026-01-10</lastUpdated>
+  </metadata>
+  <nutrition>
+    <calories>300</calories>
+    <fat>10</fat>
+    <protein>15</protein>
+    <carbohydrates>20</carbohydrates>
+  </nutrition>
+  <ingredients>
+    <item>
+      <name>Tomato</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Onion</name>
+      <quantity>1</quantity>
+      <unit>medium</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Chop the onion and tomatoes into small pieces.</description>
+      <duration>10</duration>
+      <tools>knife, cutting board</tools>
+    </step>
+    <step>
+      <description>Sauté the onion in a pan until soft.</description>
+      <duration>5</duration>
+      <tools>pan, knife</tools>
+    </step>
+  </steps>
+</recipe>

@@ -1,0 +1,56 @@
+<planet>
+  <name>Aethelgard</name>
+  <type>Terrestrial</type>
+  <orbitalPeriod>365.25</orbitalPeriod>
+  <mass>5.972e24</mass>
+  <diameter>12742</diameter>
+  <surfaceGravity>9.807</surfaceGravity>
+  <discovery>
+    <year>2342</year>
+    <method>Transit</method>
+    <discoverer>Dr. Aris Thorne and the Kepler-186f Follow-up Team</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon, Carbon Dioxide</composition>
+    <pressure>1.05</pressure>
+    <temperature>-10</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Minor</name>
+      <diameter>3475</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+      <orbitalPeriod>27.3</orbitalPeriod>
+    </moon>
+    <moon>
+      <name>Silvanus</name>
+      <diameter>4821</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+      <orbitalPeriod>6.3</orbitalPeriod>
+    </moon>
+    <moon>
+      <name>Umbriel Beta</name>
+      <diameter>1500</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+      <orbitalPeriod>1.5</orbitalPeriod>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <name>Epsilon Ring</name>
+      <width>15000</width>
+      <composition>Ice particles, Dust, Silicates</composition>
+    </ring>
+    <ring>
+      <name>Delta Ring</name>
+      <width>8000</width>
+      <composition>Rock fragments, Ice</composition>
+    </ring>
+  </rings>
+  <star>
+    <name>Solara</name>
+    <type>G-type</type>
+    <temperature>5778</temperature>
+  </star>
+</planet>

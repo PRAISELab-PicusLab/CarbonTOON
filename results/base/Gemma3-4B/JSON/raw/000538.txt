@@ -1,0 +1,35 @@
+{
+  "creature": {
+    "name": "Zephyr",
+    "species": "Sky Serpent",
+    "age": 157,
+    "traits": {
+      "color": "Azure",
+      "size": "Large",
+      "abilities": [
+        {
+          "name": "Wind Shear",
+          "power_level": 8
+        },
+        {
+          "name": "Echo Location",
+          "power_level": 6
+        }
+      ]
+    },
+    "habitat": {
+      "region": "Aetherial Peaks",
+      "climate": "Temperate",
+      "features": [
+        {
+          "type": "Cloud River",
+          "description": "A flowing current of condensed cloud vapor, navigable by skilled Sky Serpents."
+        },
+        {
+          "type": "Crystal Spire",
+          "description": "Towering formations of solidified atmospheric energy, emitting a faint hum."
+        }
+      ]
+    }
+  }
+}

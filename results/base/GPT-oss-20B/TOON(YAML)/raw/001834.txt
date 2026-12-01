@@ -1,0 +1,15 @@
+creature:
+  name: "Zorblax the Wanderer"
+  species: Xenomorph
+  origin:
+    planet: Krynn
+    galaxy: Andromeda
+  abilities[2]{type,strength}:
+    Telepathy,8
+    Invisibility,5
+  companions[2]{name,species,bond_level}:
+    Luna,"Lunar Wolf",7
+    Gor,"Stone Golem",9
+  artifacts[2]{name,power_level}:
+    "Orb of Eternity",12
+    "Blade of Dawn",9

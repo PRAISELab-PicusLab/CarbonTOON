@@ -1,0 +1,23 @@
+<s> artifact:
+  name: "Mask of the Sun King"
+  origin:
+    culture: "Moche"
+    period: "Early Moche"
+  materials[2]:
+    - type: "gold"
+      quantity_grams: 500
+    - type: "turquoise"
+      quantity_grams: 20
+  dimensions:
+    height_cm: 15
+    width_cm: 10
+    depth_cm: 5
+  features[2]:
+    - description: "Intricate solar motifs"
+      estimated_age_years: 1800
+    - description: "Burial artifact"
+      estimated_age_years: 1800
+  current_location:
+    museum: "Larco Museum"
+    room: "Gold Room"
+    display_case: "Case 12" [/INST]

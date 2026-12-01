@@ -1,0 +1,23 @@
+artifact:
+  name: Artifact Name
+  origin:
+    culture: Historical Culture
+    period: Bronze Age
+  materials[2]:
+    - type: bronze
+      quantity_grams: 500
+    - type: wood
+      quantity_grams: 200
+  dimensions:
+    height_cm: 20
+    width_cm: 15
+    depth_cm: 10
+  features[2]:
+    - description: Notable characteristic
+      estimated_age_years: 3000
+    - description: Significant attribute
+      estimated_age_years: 2500
+  current_location:
+    museum: Museum Name
+    room: Gallery Room
+    display_case: Case Identifier

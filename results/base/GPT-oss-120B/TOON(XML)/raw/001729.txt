@@ -1,0 +1,21 @@
+creature:
+  name: Xylor
+  species: Zorblaxian
+  origin:
+    planet: Zorblax
+    galaxy: Andromeda
+  physiology:
+    height: 250
+    weight: 180
+    limbs: 6
+  abilities[1]:
+    - name: Plasma Burst
+      powerLevel: 85
+      type: elemental
+      cooldownSeconds: 12.5
+  equipment[1]:
+    - itemName: Quantum Blade
+      rarity: legendary
+      acquiredFrom: Nebula Forge
+      enchantments[1]:
+        - effect: Phase Shift

@@ -1,0 +1,37 @@
+recipe:
+  title: "Spicy Shrimp Tacos"
+  author:
+    name: "Luisa Mendoza"
+    contact:
+      email: "luisa.mendoza@cooking.com"
+  ingredients[3]:
+    - name: "Shrimp"
+      quantity: 400
+      unit: "grams"
+    - name: "Tortillas"
+      quantity: 8
+      unit: "units"
+    - name: "Lime"
+      quantity: 1
+      unit: "cup"
+  steps[3]:
+    - instruction: "Boil shrimp in salted water for 5 minutes"
+      duration: "PT5M"
+      tip: "Add a splash of soy sauce for extra flavor"
+    - instruction: "Grill tortillas on one side"
+      duration: "PT3M"
+      tip: "Use a non-stick griddle for even cooking"
+    - instruction: "Assemble tacos with shrimp, tortilla, and lime"
+      duration: "PT2M"
+      tip: "Serve immediately for best texture"
+  nutrition:
+    calories: 320
+    fat: 12
+    protein: 20
+    carbohydrates: 15
+  metadata:
+    cuisine: "Mexican"
+    difficulty: "medium"
+    tags[2]:
+      - "spicy"
+      - "fast"

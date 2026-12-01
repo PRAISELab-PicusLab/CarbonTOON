@@ -1,0 +1,70 @@
+<recipe>
+  <title>Spicy Shrimp Scampi with Linguine</title>
+  <author>
+    <name>Sofia Rossi</name>
+    <contact>
+      <email>sofia.rossi@email.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>White Wine</name>
+      <quantity>120</quantity>
+      <unit>ml</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook linguine according to package directions. Reserve 1 cup of pasta water before draining.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook for 1 minute.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Add shrimp and cook until pink and opaque, about 3-5 minutes. Pour in white wine and cook for 1 minute more.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Add cooked linguine to the skillet and toss to coat. Add pasta water as needed to create a sauce.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Season with salt and pepper to taste. Garnish with parsley and serve immediately.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Italian-American</cuisine>
+    <prepTime>PT15M</prepTime>
+    <cookTime>PT20M</cookTime>
+    <yield>4 servings</yield>
+    <tags>
+      <tag>Shrimp</tag>
+      <tag>Pasta</tag>
+      <tag>Scampi</tag>
+      <tag>Spicy</tag>
+    </tags>
+  </metadata>
+</recipe>

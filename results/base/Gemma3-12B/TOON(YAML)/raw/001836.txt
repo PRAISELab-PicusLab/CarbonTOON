@@ -1,0 +1,18 @@
+artifact:
+  name: "The Xylos Tablet"
+  origin: "Lost City of Xylos, Southern Azmar Desert"
+  discovery:
+    year: 2347
+    discoverer: "Dr. Aris Thorne Expedition"
+  materials[3]: sandstone, copper, traces of unknown organic compound
+  dimensions:
+    height_cm: 32.5
+    width_cm: 21.8
+    depth_cm: 7.2
+  features[2]{type,description,condition}:
+    Engraving,Intricate glyphs depicting celestial events,Well-preserved
+    Relief,Stylized depiction of a winged serpent,Slightly eroded
+  provenance:
+    previous_owners[3]: Thorne Archaeological Foundation, Private Collector Elias Vance, Estate of Marcus Blackwood
+    auction_history[1]{date,price_usd,auction_house}:
+      "2472-05-15", 1250000, "Blackwood Auctions"

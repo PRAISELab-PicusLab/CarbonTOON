@@ -1,0 +1,40 @@
+{
+  "museum.name": "National Heritage Museum",
+  "museum.location.city": "New York",
+  "museum.location.country": "United States",
+  "museum.established_year": 1920,
+  "museum.director.full_name": "Dr. Emily J. Wilson",
+  "museum.director.tenure_years": 10,
+  "museum.collections": [
+    {
+      "title": "Ancient Civilizations",
+      "category": "Archaeology",
+      "items_count": 500,
+      "curator": "Dr. John Smith",
+      "highlighted_items": [
+        {
+          "name": "Golden Chalice",
+          "origin": "Egypt",
+          "year": "1200 BCE",
+          "description": "A golden chalice from ancient Egyptian royalty"
+        }
+      ]
+    },
+    {
+      "title": "Modern Art",
+      "category": "Painting",
+      "items_count": 200,
+      "curator": "Ms. Jane Doe",
+      "highlighted_items": [
+        {
+          "name": "Starry Night",
+          "origin": "Netherlands",
+          "year": 1889,
+          "description": "A famous post-impressionist painting by Vincent van Gogh"
+        }
+      ]
+    }
+  ],
+  "museum.visitor_statistics.annual_visitors": 1000000,
+  "museum.visitor_statistics.last_updated": "2022-01-01T00:00:00Z"
+}

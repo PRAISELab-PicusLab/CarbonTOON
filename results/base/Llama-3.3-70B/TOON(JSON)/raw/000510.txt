@@ -1,0 +1,41 @@
+museum:
+  name: Imperial Art Museum
+  location:
+    city: New Alexandria
+    country: Eldoria
+  established_year: 1856
+  director:
+    full_name: Emily J. Windsor
+    start_date: 2010-03-01
+  galleries[2]:
+    - title: Masterpieces of the Renaissance
+      theme: European art from the 14th to 17th centuries
+      artworks[3]:
+        - title: The Eldorian Madonna
+          artist: Leonardo Fioravanti
+          year_created: 1510
+          medium: Oil on canvas
+          dimensions: 120x80 cm
+        - title: The Hunt
+          artist: Giovanni di Marco
+          year_created: 1580
+          medium: Tempera on wood
+          dimensions: 90x150 cm
+        - title: Portrait of a Young Noble
+          artist: Alessandro del Rossi
+          year_created: 1620
+          medium: Oil on panel
+          dimensions: 80x60 cm
+    - title: Modern and Contemporary
+      theme: 20th and 21st-century art
+      artworks[2]:
+        - title: No. 61 (Rust and Blue)
+          artist: Mark Rothko
+          year_created: 1953
+          medium: Oil on canvas
+          dimensions: 200x150 cm
+        - title: Untitled
+          artist: Jackson Pollock
+          year_created: 1949
+          medium: Encaustic and oil on canvas
+          dimensions: 150x200 cm

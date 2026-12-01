@@ -1,0 +1,48 @@
+<creature>
+  <name>Zephyr</name>
+  <species>Sylvani</species>
+  <age>347</age>
+  <appearance>
+    <color>Emerald Green</color>
+    <size>Large (10ft tall)</size>
+    <distinctiveMarkings>Bark-like skin, glowing moss patterns</distinctiveMarkings>
+  </appearance>
+  <habitat>
+    <region>Whispering Woods</region>
+    <climate>Temperate, humid</climate>
+    <resources>Ancient trees, magical springs, rare herbs</resources>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Flight</type>
+      <level>8</level>
+      <description>Can soar through the air with great speed and agility.</description>
+    </ability>
+    <ability>
+      <type>Camouflage</type>
+      <level>6</level>
+      <description>Able to blend seamlessly with the forest environment.</description>
+    </ability>
+    <ability>
+      <type>Healing Touch</type>
+      <level>5</level>
+      <description>Can mend wounds and restore vitality with a touch.</description>
+    </ability>
+  </abilities>
+  <history>
+    <origin>The heart of the Whispering Woods</origin>
+    <legend>Said to be born from the first raindrops of spring, Zephyr protects the forest from harm.</legend>
+  </history>
+  <relationships>
+    <relationship>
+      <relatedTo>Elder Rowan</relatedTo>
+      <relationshipType>Mentor</relationshipType>
+      <duration>Centuries</duration>
+    </relationship>
+    <relationship>
+      <relatedTo>Shadow Beasts</relatedTo>
+      <relationshipType>Rival</relationshipType>
+      <duration>Decades</duration>
+    </relationship>
+  </relationships>
+</creature>

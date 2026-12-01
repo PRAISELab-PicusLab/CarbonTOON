@@ -1,0 +1,46 @@
+brewery:
+  name: "Hops & Glory Brewing Co."
+  location:
+    city: "Portland"
+    country: "USA"
+  founded_year: 2015
+  owner: "Alex Johnson"
+  beers:
+    - name: "Citrus Crush IPA"
+      style: "IPA"
+      abv: 6.5
+      awards:
+        - title: "Best IPA"
+          year: 2022
+        - title: "Golden Pint Award"
+          year: 2021
+      ingredients:
+        hops:
+          - "Citra"
+          - "Mosaic"
+        malts:
+          - "Pale Ale"
+          - "Caramel"
+        yeast: "US-05"
+    - name: "Dark Horizon Stout"
+      style: "Stout"
+      abv: 7.2
+      awards:
+        - title: "Best Stout"
+          year: 2023
+      ingredients:
+        hops:
+          - "Chinook"
+        malts:
+          - "Roasted Barley"
+          - "Chocolate Malt"
+        yeast: "SafAle S-04"
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 60
+      - day: "Sunday"
+        start_time: "11:00"
+        duration_minutes: 45

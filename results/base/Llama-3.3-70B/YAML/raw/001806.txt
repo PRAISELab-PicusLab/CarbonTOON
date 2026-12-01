@@ -1,0 +1,47 @@
+brewery:
+  name: Hoppy Delights
+  location:
+    city: Portland
+    country: USA
+  founded_year: 2010
+  owner: Craft Brew Inc.
+  beers:
+    - name: Golden Ale
+      style: Pale Ale
+      abv: 5.2
+      awards:
+        - title: Best Ale
+          year: 2015
+        - title: Gold Medal
+          year: 2018
+      ingredients:
+        hops:
+          - Cascade
+          - Chinook
+        malts:
+          - Pilsner
+          - Wheat
+        yeast: Saccharomyces cerevisiae
+    - name: Dark Roast
+      style: Stout
+      abv: 6.5
+      awards:
+        - title: Best Stout
+          year: 2012
+      ingredients:
+        hops:
+          - Fuggles
+          - Golding
+        malts:
+          - Roasted Barley
+          - Oats
+        yeast: Saccharomyces pastorianus
+  tours:
+    available: true
+    schedule:
+      - day: Saturday
+        start_time: 14:00
+        duration_minutes: 60
+      - day: Sunday
+        start_time: 12:00
+        duration_minutes: 90

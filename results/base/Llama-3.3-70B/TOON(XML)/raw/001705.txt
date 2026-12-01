@@ -1,0 +1,43 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emily Wilson
+    contact: emily.wilson@example.com
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    lastUpdated: 2024-02-20T14:30:00Z
+  nutrition:
+    calories: 420
+    fat: 22
+    protein: 18
+    carbohydrates: 35
+  ingredients[5]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+    - name: Tomato Sauce
+      quantity: 400
+      unit: milliliters
+    - name: Cherry Tomatoes
+      quantity: 200
+      unit: grams
+    - name: Mozzarella Cheese
+      quantity: 150
+      unit: grams
+    - name: Olive Oil
+      quantity: 20
+      unit: milliliters
+  steps[4]:
+    - description: Bring a large pot of salted water to a boil and cook the pasta according to the package instructions until al dente.
+      duration: 10
+      tools: large pot, colander
+    - description: In a large skillet, heat the olive oil over medium heat and sauté the cherry tomatoes until they release their juices.
+      duration: 5
+      tools: large skillet, wooden spoon
+    - description: Add the tomato sauce to the skillet and stir to combine, letting it simmer for a few minutes until heated through.
+      duration: 5
+      tools: large skillet, wooden spoon
+    - description: Drain the pasta, add it to the skillet with the sauce, and toss everything together, topping with mozzarella cheese.
+      duration: 2
+      tools: large skillet, wooden spoon, grater

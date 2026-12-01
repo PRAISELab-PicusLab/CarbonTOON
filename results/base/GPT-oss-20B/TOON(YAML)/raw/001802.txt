@@ -1,0 +1,17 @@
+name: Gorgath
+species: Draconic
+habitat:
+  region: Verdant Vale
+  climate: temperate
+  features[3]: forest,mist,cliffs
+abilities[2]{type,description,power_level}:
+  fire-breath,Unleashes a torrent of flame,8
+  telepathy,Can read minds of nearby creatures,5
+appearance:
+  size: large
+  color: emerald
+  distinctive_marks[2]: scar,spikes
+history:
+  discovery_date: 2023-07-15
+  discoverer: Dr. Liora Finch
+  legend: "The Gorgath is said to guard the ancient ruins of the Verdant Vale, its flames warding off intruders."

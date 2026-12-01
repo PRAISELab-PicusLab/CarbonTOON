@@ -1,0 +1,21 @@
+artifact:
+  name: The Serpent's Eye Amulet
+  civilization: Eldoria
+  era: Late Bronze Age
+materials:
+  primary: Gold
+  secondary[2]: Lapis Lazuli, Carnelian
+dimensions:
+  height_cm: 7.2
+  width_cm: 4.8
+  depth_cm: 2.1
+features[2]{type,description,preservation_state}:
+  - inscription,A complex series of Eldoran glyphs believed to depict a celestial event.,Highly Detailed
+  - ornamentation,Intricate carving of serpentine figures along the amulet’s edges.,Fragmentary
+discovery:
+  date_found: "2023-10-27T10:00:00Z"
+  country: Eldoria
+  location:
+    coordinates:
+      latitude: 34.5678
+      longitude: -88.9012

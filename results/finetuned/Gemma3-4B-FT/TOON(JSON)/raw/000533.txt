@@ -1,0 +1,20 @@
+planetary_system:
+  name: Kepler-186f-System
+  discovery:
+    year: 2014
+    method: Transit
+  planet:
+    name: Kepler-186f
+    type: Terrestrial
+    atmosphere: [Nitrogen,Oxygen,Carbon Dioxide]{}
+    pressure: 35
+    surface:
+      temperature_c: 240
+      gravity_ms2: 9.81
+    moons[1]{name,diameter_km,orbital_period_days,features[2]{type,description}}:
+      Lumina,1100,80,
+        Volcano
+        Active
+      Umbra,550,105,
+        Craters
+        Impact zone

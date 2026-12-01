@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <description>Classic Italian pasta dish with eggs, cheese, pancetta, and black pepper.</description>
+  <cuisine>Italian</cuisine>
+  <servings>2</servings>
+  <prepTime>PT5M</prepTime>
+  <cookTime>PT12M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>5</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cook spaghetti according to package directions.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>While pasta is cooking, dice pancetta and cook in a pan until crispy.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>In a bowl, whisk together eggs, cheese, and black pepper.</instruction>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Drain pasta, reserving some pasta water. Add pasta to the pan with pancetta.</instruction>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Remove from heat and quickly stir in the egg mixture, adding pasta water as needed to create a creamy sauce.</instruction>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Serve immediately with extra cheese and black pepper.</instruction>
+      <duration>PT0M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>600</calories>
+    <protein>25</protein>
+    <fat>35</fat>
+    <carbohydrates>50</carbohydrates>
+  </nutrition>
+</recipe>

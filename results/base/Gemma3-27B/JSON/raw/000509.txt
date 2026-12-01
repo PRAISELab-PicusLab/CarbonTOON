@@ -1,0 +1,65 @@
+{
+  "game": {
+    "title": "Echoes of Aethelgard",
+    "release_year": 2024,
+    "developer": {
+      "name": "Celestial Forge Studios",
+      "founded": 2010
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2024-03-15",
+        "features": [
+          {
+            "feature_name": "Ray Tracing",
+            "is_multiplayer_supported": false
+          },
+          {
+            "feature_name": "Steam Workshop Integration",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation 5",
+        "release_date": "2024-03-15",
+        "features": [
+          {
+            "feature_name": "DualSense Haptics",
+            "is_multiplayer_supported": false
+          }
+        ]
+      }
+    ],
+    "genres": [
+      "Fantasy RPG",
+      "Open World",
+      "Action"
+    ],
+    "ratings": {
+      "ESRB": "T",
+      "PEGI": "16"
+    },
+    "awards": [
+      {
+        "award_name": "Game of the Year - Indie Showcase",
+        "year": 2024
+      },
+      {
+        "award_name": "Best RPG - Golden Joystick Awards",
+        "year": 2024
+      }
+    ],
+    "characters": [
+      {
+        "name": "Lyra Meadowlight",
+        "role": "protagonist"
+      },
+      {
+        "name": "Kael Shadowthorn",
+        "role": "antagonist"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+creature:
+  name: Zephyrus
+  species: Skywyrm
+  age: 342
+  habitat:
+    region: Celestial Peaks
+    climate: Alpine
+    resources: Wind currents, crystal caves
+  abilities[3]{type,level,description}:
+    flight,9,Glides on high-altitude winds
+    invisibility,6,Temporarily vanishes from sight
+    thunderclap,7,Emits a deafening roar that shatters stone
+  appearance:
+    color: Azure
+    size: Large
+    distinctiveMarkings: Silver scales along the spine
+  history:
+    origin: Ancient sky temples
+    legend: Said to guard the sunrise and guide lost travelers
+  relationships[2]{relatedTo,relationshipType,duration}:
+    SunLord,ally,centuries
+    StormGiant,rival,500

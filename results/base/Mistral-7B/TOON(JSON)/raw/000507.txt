@@ -1,0 +1,27 @@
+mysteryBox:
+  name: The Enigmatic Obsidian Casket
+  origin: Crafted by the ancient sorcerer Malgath the Unseen
+  discovery:
+    date: 2023-05-15
+    location: The Forgotten Catacombs of Eldoria
+  contents[1]:
+    - itemName: The Amulet of Eternal Twilight
+      itemType: Arcane Artifact
+      properties:
+        weight: 0.45
+        isMagical: true
+        material: Obsidian and Silver
+      history[3]:
+        - event: Forged in the heart of a dying star
+          year: 1200
+        - event: Stolen by a rogue mage during the Great Conjunction
+          year: 1789
+        - event: Hidden in the catacombs to prevent its power from being misused
+          year: 1923
+  seal:
+    isIntact: false
+    sealedBy: Malgath the Unseen
+    dateSealed: 1500-11-03
+  estimatedValue:
+    currency: Ancient Eldorian Gold Pieces
+    amount: 1000000

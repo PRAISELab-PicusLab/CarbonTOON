@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "name": "Stone Tablet of Nefertari",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "estimated_age": 3500
+    },
+    "materials": {
+      "primary": "granite",
+      "secondary": null,
+      "composition_percentage": 95
+    },
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 80,
+      "depth_cm": 10
+    },
+    "features": [
+      {
+        "type": "engraving",
+        "description": "Hieroglyphic inscription of royal decree",
+        "preservation_state": "intact"
+      },
+      {
+        "type": "damage",
+        "description": "cracked corner due to seismic activity",
+        "preservation_state": "worn"
+      }
+    ]
+  }
+}

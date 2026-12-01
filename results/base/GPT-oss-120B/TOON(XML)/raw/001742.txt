@@ -1,0 +1,21 @@
+planets[1]:
+  - name: Terra
+    type: terrestrial
+    orbitalPeriod: 365
+    atmosphere:
+      composition: "nitrogen,oxygen,argon"
+      pressure: 1
+      temperature: 288
+    moons[1]:
+      - name: Luna
+        diameter: 3474
+        hasWater: false
+        discovery:
+          year: 1610
+          method: telescope
+    lifeforms[1]:
+      - species: "Homo sapiens"
+        population: 8000000000
+        intelligenceLevel: sentient
+        firstObserved:
+          date: "2023-01-01T00:00:00Z"

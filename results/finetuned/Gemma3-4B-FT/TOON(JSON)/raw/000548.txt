@@ -1,0 +1,30 @@
+artifact:
+  name: Venus of Willendorf
+  origin:
+    culture: Willendorf Culture
+    period: Late Gravettian
+    discovery_date: "2009-07-18"
+  materials:
+    primary: Chert
+    secondary: null
+  dimensions:
+    height_cm: 11.5
+    width_cm: 7
+    depth_cm: 4.75
+  features[3]:
+    - description: Small size suggests a representation of fertility.
+      estimated_age_years: 28,000 - 25,000
+      condition: Nearly intact
+    - description: Emphasis on female urogenital area.
+      estimated_age_years: 28,000 - 25,000
+      condition: Nearly intact
+    - description: Possibly a ritual object or a personal icon.
+      estimated_age_years: 28,000 - 25,000
+      condition: Nearly intact
+  exhibition_history[2]:
+    - location: Natural History Museum, Vienna
+      start_date: "1993-03-15"
+      end_date: "1993-10-27"
+    - location: National Archaeological Museum, Athens
+      start_date: "2010-06-01"
+      end_date: "2011-02-28"

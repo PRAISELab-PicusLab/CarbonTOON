@@ -1,0 +1,34 @@
+{
+  "artifact.name": "Rosetta Stone",
+  "artifact.origin.culture": "Ancient Egyptian",
+  "artifact.origin.period": "Ptolemaic Period",
+  "artifact.materials.primary": "Granodiorite",
+  "artifact.materials.secondary": "None",
+  "artifact.dimensions.height_cm": 112.3,
+  "artifact.dimensions.width_cm": 75.7,
+  "artifact.dimensions.depth_cm": 28.4,
+  "artifact.location.current_museum": "British Museum",
+  "artifact.location.room": "Room 4",
+  "artifact.provenance.history": [
+    {
+      "event": "discovered",
+      "date": "1799-07-15",
+      "location": "Rosetta, Egypt"
+    },
+    {
+      "event": "captured by British forces",
+      "date": "1801-09-01",
+      "location": "Alexandria, Egypt"
+    }
+  ],
+  "artifact.images": [
+    {
+      "url": "https://www.britishmuseum.org/sites/default/files/styles/large/public/asset/images/collection_images/object_images/object_20302_l.jpg?itok=W-w-q-9V",
+      "description": "Front view of the Rosetta Stone, showing hieroglyphic, demotic, and Greek inscriptions."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Rosetta_Stone_British_Museum.jpg/1280px-Rosetta_Stone_British_Museum.jpg",
+      "description": "Close-up of the hieroglyphic section of the Rosetta Stone."
+    }
+  ]
+}

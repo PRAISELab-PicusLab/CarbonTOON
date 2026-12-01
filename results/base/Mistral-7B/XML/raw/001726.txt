@@ -1,0 +1,73 @@
+<recipe>
+  <title>Spicy Garlic Shrimp Pasta</title>
+  <author>
+    <name>Maria Rodriguez</name>
+    <contact>
+      <email>maria.rodriguez@foodblog.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>shrimp</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>garlic</name>
+      <quantity>4</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>chili flakes</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>olive oil</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook the spaghetti according to package instructions until al dente.</instruction>
+      <duration>PT10M</duration>
+      <tip>Add a pinch of salt to the boiling water.</tip>
+    </step>
+    <step>
+      <instruction>In a large pan, heat the olive oil over medium heat and sauté the minced garlic until fragrant.</instruction>
+      <duration>PT3M</duration>
+      <tip>Be careful not to burn the garlic.</tip>
+    </step>
+    <step>
+      <instruction>Add the shrimp and chili flakes to the pan and cook until the shrimp turn pink, about 2-3 minutes per side.</instruction>
+      <duration>PT5M</duration>
+      <tip>Do not overcook the shrimp.</tip>
+    </step>
+    <step>
+      <instruction>Drain the spaghetti and add it to the pan with the shrimp, tossing to combine.</instruction>
+      <duration>PT2M</duration>
+      <tip>Add a splash of pasta water if needed to loosen the sauce.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <fat>15</fat>
+    <protein>40</protein>
+    <carbohydrates>80</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <tags>
+      <tag>quick</tag>
+      <tag>spicy</tag>
+      <tag>seafood</tag>
+    </tags>
+  </metadata>
+</recipe>

@@ -1,0 +1,24 @@
+recipe:
+  title: "Spicy Shrimp Scampi with Linguine"
+  author:
+    name: "Chef Isabella Rossi"
+    id: "78901"
+  ingredients[2]:
+    - name: "Shrimp"
+      quantity: 500
+      unit: "grams"
+      optional: false
+    - name: "Linguine"
+      quantity: 200
+      unit: "grams"
+      optional: false
+  instructions[2]:
+    - description: "Sauté shrimp in garlic and butter until pink."
+      duration_minutes: 8
+    - description: "Combine shrimp with cooked linguine and toss with white wine sauce."
+      duration_minutes: 5
+  nutrition:
+    calories: 650
+    fat_grams: 35.0
+    protein_grams: 40.0
+  tags[2]: "seafood", "pasta"

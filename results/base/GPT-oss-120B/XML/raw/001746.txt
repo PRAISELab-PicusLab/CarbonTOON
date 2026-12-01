@@ -1,0 +1,67 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Luigi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water, add salt, and cook spaghetti until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cook pancetta in a pan over medium heat until crisp.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk eggs and Parmesan together in a bowl.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, combine with pancetta, then remove from heat and stir in egg mixture quickly.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Season with black pepper and serve immediately.</description>
+      <duration>PT1M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein>20</protein>
+    <fat>18</fat>
+  </nutrition>
+</recipe>

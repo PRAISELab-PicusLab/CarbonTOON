@@ -1,0 +1,32 @@
+festival:
+  name: "Starlight Festival 2026"
+  location:
+    city: "Venice, Italy"
+    venue: "Piazza San Marco Arena"
+  dates:
+    start: "2026-01-10"
+    end: "2026-01-12"
+  lineup:
+    - artist: "Eminem"
+      set_time: "15:00"
+      stage: "MainStage"
+      special_guests:
+        - "Beyoncé"
+    - artist: "Kendrick Lamar"
+      set_time: "18:30"
+      stage: "DanceStage"
+      special_guests:
+        - "J. Cole"
+  tickets:
+    types:
+      - category: "General Admission"
+        price: 120.00
+        availability: 500
+      - category: "VIP"
+        price: 250.00
+        availability: 100
+  sponsors:
+    main: "Venice City Council"
+    secondary:
+      - "Carnivore"
+      - "Lumos Lighting"

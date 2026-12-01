@@ -1,0 +1,35 @@
+{
+  "creature": {
+    "name": "Luminara",
+    "species": "Luminous Serpent",
+    "age": 120,
+    "traits": {
+      "color": "iridescent blue",
+      "size": "large",
+      "abilities": [
+        {
+          "name": "Bioluminescent Glow",
+          "power_level": 8
+        },
+        {
+          "name": "Venomous Bite",
+          "power_level": 6
+        }
+      ]
+    }
+  },
+  "habitat": {
+    "region": "Northern Crystal Peaks",
+    "climate": "alpine",
+    "features": [
+      {
+        "type": "Glacial Caverns",
+        "description": "Deep ice caves with luminous mineral deposits"
+      },
+      {
+        "type": "Frozen Waterfalls",
+        "description": "Towering ice formations that never fully melt"
+      }
+    ]
+  }
+}

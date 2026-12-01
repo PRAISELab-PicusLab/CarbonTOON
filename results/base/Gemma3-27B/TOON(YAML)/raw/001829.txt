@@ -1,0 +1,18 @@
+exhibit:
+  name: "Echoes of the Past"
+  curator: "Dr. Evelyn Reed"
+  opening_date: "2024-03-15"
+  rooms[1]:
+    - title: "Ancient Civilizations"
+      artworks[1]:
+        - artist: "Unknown"
+          title: "Terracotta Warrior"
+          year: 210
+          medium: "Terracotta"
+          dimensions:
+            height_cm: 183
+            width_cm: 60
+            depth_cm: 45
+          provenance: "Excavated from the Mausoleum of the First Qin Emperor"
+          on_loan: false
+          loan_details:

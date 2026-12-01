@@ -1,0 +1,70 @@
+<recipe>
+  <title>Spicy Shrimp Tacos with Mango Salsa</title>
+  <metadata>
+    <prep_time>20 minutes</prep_time>
+    <cook_time>15 minutes</cook_time>
+    <servings>4</servings>
+  </metadata>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Corn Tortillas</name>
+      <quantity>8</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>1</quantity>
+      <unit>large</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Season shrimp with chili powder, cumin, and salt.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Cook shrimp in a skillet until pink and opaque.</description>
+      <duration_minutes>7</duration_minutes>
+    </step>
+    <step>
+      <description>Dice mango, red onion, and cilantro. Combine with lime juice.</description>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <description>Warm tortillas and fill with shrimp and mango salsa.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>15</fat_grams>
+    <carbohydrates_grams>40</carbohydrates_grams>
+  </nutrition>
+</recipe>

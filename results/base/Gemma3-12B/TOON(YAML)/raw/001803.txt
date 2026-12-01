@@ -1,0 +1,28 @@
+museum:
+  name: The Grand Art Museum
+  location:
+    city: New York
+    country: USA
+  founded_year: 1925
+  director:
+    full_name: Eleanor Vance
+    tenure_years: 8
+  galleries[1]{title,floor,artworks}:
+    - title: Renaissance Masters
+      floor: 2
+      artworks[2]{artist,title,year_created,medium,on_display}:
+        - artist: Leonardo da Vinci
+          title: Mona Lisa
+          year_created: 1503
+          medium: Oil on wood
+          on_display: true
+        - artist: Michelangelo
+          title: David
+          year_created: 1504
+          medium: Marble sculpture
+          on_display: true
+        - artist: Raphael
+          title: The School of Athens
+          year_created: 1510
+          medium: Fresco
+          on_display: true

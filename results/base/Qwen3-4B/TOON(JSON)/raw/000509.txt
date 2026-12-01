@@ -1,0 +1,33 @@
+game:
+  title: "Elden Ring: The Legends"
+  release_year: 2021
+  developer:
+    name: "FromSoftware"
+    founded: 1994
+  platforms[1]:
+    name: PC
+    release_date: 2021-04-20
+    features[3]:
+      feature_name: crossplay
+      is_multiplayer_supported: true
+      feature_name: co-op
+      is_multiplayer_supported: false
+      feature_name: online
+      is_multiplayer_supported: true
+  genres[3]:
+    Action
+    Adventure
+    RPG
+  ratings:
+    ESRB: "Mature"
+    PEGI: "18"
+  awards[2]:
+    award_name: "Best Game of the Year"
+    year: 2021
+    award_name: "Best Design"
+    year: 2022
+  characters[2]:
+    name: Reinhardt
+    role: protagonist
+    name: Gwen
+    role: companion

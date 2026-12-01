@@ -1,0 +1,33 @@
+creature[1]{name,species,habitat,appearance,traits,abilities,discovery}:
+  name: Lumiflora Sylvani
+  species: Arborian Lumina
+  habitat{region,climate}:
+    region: Whispering Woods
+    climate: Temperate, humid
+  appearance{color,size}:
+    color{primary,secondary}:
+      primary: Emerald Green
+      secondary: Silver
+    size{heightCm,weightKg}:
+      heightCm: 180
+      weightKg: 120
+  traits[3]{traitName,severity,description}:
+    - traitName: Bioluminescence
+      severity: 10
+      description: Emits a soft, ethereal glow.
+    - traitName: Photosynthesis
+      severity: 8
+      description: Can sustain itself through sunlight.
+    - traitName: Camouflage
+      severity: 6
+      description: Blends seamlessly with forest foliage.
+  abilities[2]{abilityName,cooldownSeconds,effect}:
+    - abilityName: Lumina Burst
+      cooldownSeconds: 30
+      effect: Releases a blinding flash of light.
+    - abilityName: Root Bind
+      cooldownSeconds: 60
+      effect: Entangles targets with rapidly growing roots.
+  discovery{dateDiscovered,discoveredBy}:
+    dateDiscovered: "2023-10-27T10:00:00Z"
+    discoveredBy: "Dr. Aris Thorne Expedition"

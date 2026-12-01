@@ -1,0 +1,32 @@
+museum:
+  name: "The Art Institute of Chicago"
+  location:
+    city: "Chicago"
+    country: "United States"
+  founded_year: 1860
+  director:
+    name: "Dr. Emily Hart"
+    tenure_years: 12
+  exhibits:
+    - title: "The Scream"
+      artist: "Edvard Munch"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 76.2
+        width_cm: 92.1
+      on_loan: false
+      provenance:
+        previous_owners: ["Munch Family", "Private Collection"]
+        acquisition_date: "1995-03-15"
+    - title: "Starry Night"
+      artist: "Vincent van Gogh"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 76.2
+        width_cm: 92.1
+      on_loan: true
+      provenance:
+        previous_owners: ["Van Gogh Family", "Museum of Modern Art"]
+        acquisition_date: "2001-05-20"

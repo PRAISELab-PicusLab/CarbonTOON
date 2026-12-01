@@ -1,0 +1,21 @@
+artifact:
+  name: Xylos Resonance Disc
+  origin: Lost City of Atheria, Ky'than Prime
+  year: 2347
+  discoverer: Dr. Elara Vance, Xenarchaeological Survey Team 7
+  materials[4]:  Obsidian, Polished Quartz, Rhodium-Plated Bronze, Encrystalline Resin
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.7
+    depth_cm: 5.1
+  features[2]:
+    - type: Gravitic Resonance
+      description: The disc exhibits a measurable distortion in local spacetime, suggesting it was used for sophisticated navigation or communication.
+      condition: Excellent
+    - type: Inscription
+      description: The disc is covered in a complex array of glyphs, currently undeciphered, potentially related to advanced astronomical knowledge.
+      condition: Faded
+  provenance:
+    previous_owners[3]: The Royal Observatory of Xylos (1482-1678), Private Collection of Lord Valerius Thorne (1723-1899), The Geneva Museum of Antiquities (2005-2015)
+    auction_history[1]{date,price_usd,auction_house}:
+      2022-10-27T00:00:00Z,1.25e6,Sterling Auctions

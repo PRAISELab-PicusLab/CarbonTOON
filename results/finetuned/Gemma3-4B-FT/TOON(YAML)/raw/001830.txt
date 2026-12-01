@@ -1,0 +1,23 @@
+artifact:
+  name: "Ceremonial Mask - Mask J12"
+  origin:
+    culture: Olmec
+    period: Early Formative
+    region: Gulf Coast
+  materials:
+    primary: "Jade"
+    secondary[2]: Obsidian,Shell
+  dimensions:
+    height_cm: 32.5
+    width_cm: 21
+    depth_cm: 15
+  inscriptions[2]{language,text,translation}:
+    Nahuatl,Cuauhtli Tlahtoqueh,The Sun God's Face
+  provenance:
+    history[3]{owner,date_acquired,method_of_acquisition}:
+      Hernan Cortez,1521-11-16,The Conquistadors
+      Royal Family of Spain,1884-07-29,Royal Inheritance
+      Museo Nacional de Antropología,2020-03-15,Excavation
+  current_location:
+    museum: Museo Nacional de Antropología
+    room: 304

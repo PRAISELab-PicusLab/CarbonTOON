@@ -1,0 +1,33 @@
+{
+  "artifact": {
+    "name": "Neolithic Ceremonial Blade",
+    "type": "tool",
+    "discovery": {
+      "date": "2023-11-15",
+      "location": {
+        "latitude": 45.3456,
+        "longitude": -75.6789
+      },
+      "team": [
+        {
+          "member_name": "Dr. Emily Carter",
+          "role": "archaeologist",
+          "experience_years": 12
+        }
+      ]
+    },
+    "materials": ["flint", "bone"],
+    "dimensions": {
+      "height_cm": 18.5,
+      "width_cm": 4.2,
+      "depth_cm": 0.8
+    },
+    "hypotheses": [
+      {
+        "theory": "Ritualistic blade used in ceremonial dances",
+        "proposed_by": "Dr. Carter's Research Team",
+        "evidence": "Similar artifacts found in sacred burial sites"
+      }
+    ]
+  }
+}

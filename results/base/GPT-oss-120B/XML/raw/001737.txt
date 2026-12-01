@@ -1,0 +1,51 @@
+<recipe>
+  <title>Classic Chocolate Chip Cookies</title>
+  <metadata>
+    <author>
+      <name>Jane Doe</name>
+      <contact>
+        <email>jane.doe@example.com</email>
+        <phone>+1-555-123-4567</phone>
+      </contact>
+    </author>
+    <servings>24</servings>
+    <prep_time_minutes>15</prep_time_minutes>
+    <cook_time_minutes>12</cook_time_minutes>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate chips</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>115</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat the oven to 180°C and line a baking sheet with parchment paper.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Mix dry ingredients, then fold in butter and chocolate chips before scooping onto sheet.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Bake until golden brown, then cool on a wire rack.</description>
+      <duration_minutes>12</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>2100</calories>
+    <fat_grams>95.5</fat_grams>
+    <carbohydrates_grams>260.2</carbohydrates_grams>
+  </nutrition>
+</recipe>

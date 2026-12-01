@@ -1,0 +1,41 @@
+<book>
+  <title>The Enchanted Forest</title>
+  <author>
+    <name>Alaric Voss</name>
+    <nationality>British</nationality>
+  </author>
+  <publication>
+    <year>2025</year>
+    <publisher>Whimsy Press</publisher>
+  </publication>
+  <metadata>
+    <isbn>978-3-16-148410-0</isbn>
+    <genres>
+      <genre>Fantasy</genre>
+      <genre>Adventure</genre>
+      <genre>Mythology</genre>
+    </genres>
+  </metadata>
+  <chapters>
+    <chapter>
+      <title>Whispers of the Old World</title>
+      <pageCount>120</pageCount>
+      <summary>The chapter delves into the ancient secrets of the Enchanted Forest, exploring the balance between nature and magic.</summary>
+      <section>
+        <heading>The Heart of the Forest</heading>
+        <paragraphCount>4</paragraphCount>
+        <keyConcepts>
+          <keyConcept>Magical equilibrium</keyConcept>
+          <keyConcept>Ancient lore</keyConcept>
+          <keyConcept>Elemental harmony</keyConcept>
+        </keyConcepts>
+      </section>
+    </chapter>
+  </chapters>
+  <appendices>
+    <appendix>
+      <topic>Map of the Enchanted Realms</topic>
+      <pageStart>230</pageStart>
+    </appendix>
+  </appendices>
+</book>

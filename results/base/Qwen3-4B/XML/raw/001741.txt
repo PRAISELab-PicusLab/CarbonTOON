@@ -1,0 +1,27 @@
+<planet>
+  <name>Thalassia-7</name>
+  <mass>5.216375621643112e+24</mass>
+  <orbit>
+    <distance>1.82</distance>
+    <period>412</period>
+  </orbit>
+  <atmosphere>
+    <composition>Nitrogen,Helium,Argon</composition>
+    <pressure>61.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Orin-21</name>
+      <radius>1080.4</radius>
+      <discovered_by>Dr. Lysandra Voss</discovered_by>
+      <discovery_date>2023-04-15</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <inner_radius>120000</inner_radius>
+      <outer_radius>145000</outer_radius>
+      <composition>Ice,Rock,Comet Debris</composition>
+    </ring>
+  </rings>
+</planet>

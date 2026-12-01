@@ -1,0 +1,43 @@
+<book>
+  <title>The Chronicles of Aurora</title>
+  <author>
+    <name>Elena Marlowe</name>
+    <nationality>Canadian</nationality>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Luminous Press</publisher>
+  </publication>
+  <chapters>
+    <chapter>
+      <title>Awakening the Light</title>
+      <pageCount>42</pageCount>
+      <summary>In this opening chapter, the protagonist discovers her hidden powers and sets out on a journey to restore balance.</summary>
+      <sections>
+        <section>
+          <heading>The First Spark</heading>
+          <paragraphCount>7</paragraphCount>
+          <keyConcepts>
+            <concept>Inner Strength</concept>
+            <concept>Destiny</concept>
+            <concept>Elemental Magic</concept>
+          </keyConcepts>
+        </section>
+      </sections>
+    </chapter>
+  </chapters>
+  <appendices>
+    <appendix>
+      <topic>Glossary of Magical Terms</topic>
+      <pageStart>321</pageStart>
+    </appendix>
+  </appendices>
+  <metadata>
+    <isbn>978-3-16-148410-0</isbn>
+    <genres>
+      <genre>Fantasy</genre>
+      <genre>Adventure</genre>
+      <genre>Coming-of-Age</genre>
+    </genres>
+  </metadata>
+</book>

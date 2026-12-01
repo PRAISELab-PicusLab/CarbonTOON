@@ -1,0 +1,77 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2024-02-29T10:00:00Z</lastUpdated>
+  </metadata>
+  <nutrition>
+    <calories>600</calories>
+    <fat>25</fat>
+    <protein>30</protein>
+    <carbohydrates>55</carbohydrates>
+  </nutrition>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>giovanni.rossi@example.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Flour</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>whole</unit>
+    </item>
+    <item>
+      <name>Milk</name>
+      <quantity>200</quantity>
+      <unit>ml</unit>
+    </item>
+    <item>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Pepper</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Preheat oven to 180°C.</description>
+      <duration>5</duration>
+      <tools>Oven</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk together flour, salt, and pepper.</description>
+      <duration>2</duration>
+      <tools>Bowl, Whisk</tools>
+    </step>
+    <step>
+      <description>Add eggs and milk to the dry ingredients and mix until a smooth dough forms.</description>
+      <duration>5</duration>
+      <tools>Bowl, Spatula</tools>
+    </step>
+    <step>
+      <description>Roll out the dough and cut out desired shapes.</description>
+      <duration>7</duration>
+      <tools>Rolling Pin, Cookie Cutter</tools>
+    </step>
+    <step>
+      <description>Place the shapes on a baking sheet and bake for 15-20 minutes, or until golden brown.</description>
+      <duration>20</duration>
+      <tools>Baking Sheet, Oven</tools>
+    </step>
+  </steps>
+  <title>Simple Pasta Shapes</title>
+</recipe>

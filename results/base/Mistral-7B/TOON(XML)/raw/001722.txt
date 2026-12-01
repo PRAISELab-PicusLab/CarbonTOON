@@ -1,0 +1,15 @@
+<s> recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Marco Rossi
+    contact:
+      email: marco.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    Eggs,2,units
+    Pancetta,100,grams
+  instructions[2]{order,description}:
+    1,Cook spaghetti in boiling salted water until al dente.
+    2,In a separate pan, fry pancetta until crispy.
+  metadata:
+    cuisine: Italian
+    prepTime: PT30M

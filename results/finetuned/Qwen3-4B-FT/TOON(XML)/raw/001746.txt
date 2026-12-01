@@ -1,0 +1,16 @@
+recipe.name: Spaghetti Bolognese  
+recipe.author: Alice Johnson  
+recipe.cuisine: Italian  
+recipe.prepTime: PT30M  
+recipe.cookTime: PT45M  
+recipe.servings: 4  
+ingredients[2]{name,quantity,unit}:
+  tomatoes,2,kg
+  pasta,500,g  
+instructions[3]{order,description,duration}:
+  1,Ladle sauce into a saucepan and heat,PT5M
+  2,Simmer for 20 minutes until thickened,PT20M
+  3,Season with salt and pepper to taste,PT3M  
+nutrition.calories: 900  
+nutrition.protein: 20  
+nutrition.fat: 15

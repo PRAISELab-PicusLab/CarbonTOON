@@ -1,0 +1,18 @@
+museum:
+  name: "The Grand Art & History Museum"
+  location:
+    city: "Historic City"
+    country: "United Kingdom"
+  established_year: 2005
+  director:
+    full_name: "Dr. Eleanor Whitmore"
+    tenure_years: 10
+  collections[3]{title,category,items_count,curator}:
+    Ancient Egyptian Relics,Cultural Heritage,45,"Dr. Ahmed Salah"
+    Renaissance Masterpieces,Art & Literature,120,"Dr. Margaret Reynolds"
+    Vintage Automobiles,Historic Vehicles,78,"Dr. Robert Harris"
+    highlighted_items[1]{name,origin,year,description}:
+      "Pharaoh's Golden Mask",Ancient Egypt,3000 BCE,"A remarkable artifact illustrating ancient Egyptian funerary customs."
+  visitor_statistics:
+    annual_visitors: 500000
+    last_updated: "2024-10-26T12:00:00Z"

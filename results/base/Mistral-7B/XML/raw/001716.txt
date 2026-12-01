@@ -1,0 +1,108 @@
+<recipe>
+  <title>Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1 (555) 123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>2.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>large</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate Chips</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Preheat oven to 350°F (175°C).</description>
+      <timer>
+        <duration>PT0M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>In a large bowl, cream together the butter and sugar until smooth.</description>
+      <timer>
+        <duration>PT5M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Beat in the eggs one at a time, then stir in the vanilla.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Blend in the dry ingredients.</description>
+      <timer>
+        <duration>PT3M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Fold in the chocolate chips by hand.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>6</stepNumber>
+      <description>Drop cookie dough onto the prepared cookie sheets.</description>
+      <timer>
+        <duration>PT5M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>7</stepNumber>
+      <description>Bake for 8 to 10 minutes in the preheated oven.</description>
+      <timer>
+        <duration>PT10M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>8</stepNumber>
+      <description>Allow cookies to cool on baking sheet for 2 minutes.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat>15</fat>
+    <protein>4</protein>
+  </nutrition>
+  <tags>
+    <label>Dessert</label>
+    <label>Baking</label>
+    <label>Vegetarian</label>
+  </tags>
+  <metadata>
+    <createdDate>2023-10-15</createdDate>
+  </metadata>
+</recipe>

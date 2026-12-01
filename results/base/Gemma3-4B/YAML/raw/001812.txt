@@ -1,0 +1,40 @@
+brewery:
+  name: "Stonehaven Brewing Co."
+  location:
+    city: "Havenwood"
+    country: "USA"
+  founded_year: 2008
+  owner: "Eleanor Vance"
+  beers:
+    - name: "Northern Lights Stout"
+      style: "Stout"
+      abv: 6.8
+      awards:
+        - title: "Best Stout - Regional"
+          year: 2022
+          organization: "Brewers Guild of the Northwest"
+    - name: "Sunstone IPA"
+      style: "IPA"
+      abv: 7.2
+      awards:
+        - title: "Gold Medal - IPA"
+          year: 2021
+          organization: "National Craft Beer Competition"
+    - name: "Whispering Pines Pale Ale"
+      style: "Pale Ale"
+      abv: 5.5
+      awards:
+        - title: "Silver Medal - Pale Ale"
+          year: 2023
+          organization: "State Brewers Association"
+  tours:
+    available: true
+    schedule:
+      - days: ["Tuesday", "Thursday"]
+      - days: ["Saturday"]
+    times:
+      - "10:00"
+      - "13:00"
+    languages_supported:
+      - "English"
+      - "Spanish"

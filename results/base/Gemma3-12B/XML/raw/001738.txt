@@ -1,0 +1,60 @@
+<planet type="terrestrial">
+  <name>Xylos</name>
+  <diameter>12742</diameter>
+  <gravity>9.81</gravity>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.325</pressure>
+    <habitable>true</habitable>
+  </atmosphere>
+  <temperature>
+    <average>288</average>
+    <min>-50</min>
+    <max>45</max>
+  </temperature>
+  <satellites>
+    <satellite>
+      <name>Luna X</name>
+      <diameter>3474</diameter>
+      <orbit>
+        <period>27.3</period>
+        <distance>384400</distance>
+        <eccentricity>0.0549</eccentricity>
+      </orbit>
+    </satellite>
+    <satellite>
+      <name>Asteria</name>
+      <diameter>1000</diameter>
+      <orbit>
+        <period>15</period>
+        <distance>500000</distance>
+        <eccentricity>0.2</eccentricity>
+      </orbit>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform>
+      <species>Xylossian</species>
+      <population>8000000000</population>
+      <intelligence>sentient</intelligence>
+      <diet>Omnivorous</diet>
+    </lifeform>
+    <lifeform>
+      <species>Flora X</species>
+      <population>Infinite</population>
+      <intelligence>non-sentient</intelligence>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>Water</type>
+      <quantity>1.4e18</quantity>
+      <units>liters</units>
+    </resource>
+    <resource>
+      <type>Xylium Ore</type>
+      <quantity>5e12</quantity>
+      <units>kilograms</units>
+    </resource>
+  </resources>
+</planet>

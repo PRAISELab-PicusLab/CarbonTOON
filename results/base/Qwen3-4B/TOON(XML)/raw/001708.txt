@@ -1,0 +1,21 @@
+creature:
+  name: "Zyloth"
+  species: "Stellara"
+  age: 123
+  origin:
+    planet: "Tatooine"
+    galaxy: "Galactic Center"
+  abilities[1]{type,level,description}:
+    type: "telekinesis"
+    level: 7
+    description: "Can move objects with mind"
+  companions[2]{name,species,bondStrength}:
+    name: "Zylo"
+    species: "Gelatinous"
+    bondStrength: 0.85
+  physiology:
+    height: 250
+    weight: 150
+    coloration:
+      primary: "indigo"
+      secondary: "magenta"

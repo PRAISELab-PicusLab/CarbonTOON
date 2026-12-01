@@ -1,0 +1,40 @@
+{
+  "mysteryBox": {
+    "name": "The Enigmatic Box of Wonders",
+    "origin": "Ancient Civilization of Eldoria",
+    "discovery": {
+      "date": "2022-01-01T00:00:00Z",
+      "location": "Deep within the Forgotten Forest"
+    },
+    "contents": [
+      {
+        "itemName": "The Starlight Crystal",
+        "itemType": "Magical Artifact",
+        "properties": {
+          "weight": 0.5,
+          "isMagical": true,
+          "material": "Rare Crystal"
+        },
+        "history": [
+          {
+            "event": "Used in the Ritual of the Ancients",
+            "year": 1000
+          },
+          {
+            "event": "Hidden away for centuries",
+            "year": 1500
+          }
+        ]
+      }
+    ],
+    "seal": {
+      "isIntact": false,
+      "sealedBy": "The High Priestess of Eldoria",
+      "dateSealed": "2022-01-01T00:00:00Z"
+    },
+    "estimatedValue": {
+      "currency": "Gold Coins",
+      "amount": 10000
+    }
+  }
+}

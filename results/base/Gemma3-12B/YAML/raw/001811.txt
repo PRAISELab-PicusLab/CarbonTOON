@@ -1,0 +1,38 @@
+expedition:
+  name: "Project Nova Genesis"
+  launch_date: "2342-07-15"
+  destination:
+    planet: "Xylos"
+    moons:
+      - "Luna Prime"
+      - "Aethelgard"
+      - "Cygnus Minor"
+  crew:
+    - role: "Commander"
+      name: "Eva Rostova"
+      age: 45
+      skills:
+        - "Astrophysics"
+        - "Navigation"
+        - "Leadership"
+    - role: "Xenobiologist"
+      name: "Kenji Tanaka"
+      skills:
+        - "Biology"
+        - "Geology"
+        - "Data Analysis"
+  cargo:
+    supplies:
+      food_kg: 1500.0
+      water_liters: 8000.0
+    equipment:
+      - type: "Rover"
+        quantity: 2
+      - type: "Drone"
+        quantity: 5
+  mission_objectives:
+    primary: "Search for signs of past or present microbial life."
+    secondary:
+      - "Map the surface topography of Xylos."
+      - "Analyze the atmospheric composition."
+      - "Collect geological samples."

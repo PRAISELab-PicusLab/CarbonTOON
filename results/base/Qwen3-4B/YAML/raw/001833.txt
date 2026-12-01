@@ -1,0 +1,22 @@
+planet:
+  name: Virellion-7
+  type: Terrestrial
+  discovery:
+    year: 2025
+    method: telescope
+  atmosphere:
+    composition:
+      - nitrogen
+      - oxygen
+      - argon
+      - carbon dioxide
+    pressure: 62.3
+    temperature: 285.4
+  moons:
+    - name: Luthen-1
+      diameter_km: 1000
+      orbital_period_days: 2.5
+      surface_features:
+        - feature_type: crater
+          description: ancient impact site with concentric ridges
+          coordinates: "45.123456°N, 00.456789°E"

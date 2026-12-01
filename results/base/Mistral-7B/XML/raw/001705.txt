@@ -1,0 +1,72 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2023-10-15</lastUpdated>
+  </metadata>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <contact>maria.rossi@example.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Guanciale</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Pecorino Romano</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit></unit>
+    </item>
+    <item>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti until al dente.</description>
+      <duration>10</duration>
+      <tools>pot, colander</tools>
+    </step>
+    <step>
+      <description>In a pan, cook the guanciale over medium heat until crispy.</description>
+      <duration>8</duration>
+      <tools>pan, spatula</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk the eggs, grated Pecorino, and black pepper.</description>
+      <duration>3</duration>
+      <tools>bowl, whisk</tools>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserving some pasta water, and add it to the pan with the guanciale.</description>
+      <duration>5</duration>
+      <tools>colander, tongs</tools>
+    </step>
+    <step>
+      <description>Remove the pan from heat and stir in the egg mixture, adding pasta water as needed to create a creamy sauce.</description>
+      <duration>5</duration>
+      <tools>spatula, ladle</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>750</calories>
+    <fat>45</fat>
+    <protein>30</protein>
+    <carbohydrates>65</carbohydrates>
+  </nutrition>
+</recipe>

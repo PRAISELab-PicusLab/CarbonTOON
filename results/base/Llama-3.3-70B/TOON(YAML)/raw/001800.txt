@@ -1,0 +1,22 @@
+creature:
+  given_name: Luminaris
+  species: Celestia_drakonis
+  habitat:
+    type: forest
+    region: Mystic_Mountains
+    climate: tropical
+  abilities[2]:
+    - name: Stellar_Blast
+      description: Emits a blast of luminescent energy to stun enemies
+      cooldown_seconds: 60
+    - name: Shadow_Shift
+      description: Allows the creature to teleport a short distance through shadows
+      cooldown_seconds: 30
+  stats:
+    size_meters: 5.2
+    weight_kg: 1200
+    lifespan_years: 500
+    diet: carnivore
+  discovery:
+    discovered_by: Dr_Eleanor_Wystan
+    discovery_date: 2022-07-25

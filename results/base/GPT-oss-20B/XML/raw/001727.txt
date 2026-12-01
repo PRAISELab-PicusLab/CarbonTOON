@@ -1,0 +1,72 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Mario</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>15</prepTime>
+  <cookTime>20</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Egg yolks</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water in a large pot, add salt, and cook spaghetti until al dente.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>While spaghetti cooks, fry pancetta until crisp.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk eggs and parmesan together in a bowl.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, reserve some pasta water.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Combine spaghetti with pancetta, remove from heat, and quickly stir in egg mixture, adding pasta water as needed to create a creamy sauce.</description>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Season with black pepper, serve immediately.</description>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein>22.5</protein>
+    <fat>18.3</fat>
+    <carbohydrates>65.2</carbohydrates>
+  </nutrition>
+</recipe>

@@ -1,0 +1,19 @@
+artifact:
+  name: "Celestial Scepter of Ur"
+  origin: Sumerian
+  dimensions:
+    height_cm: 45
+    width_cm: 12
+  materials[3]: "gold","lapis lazuli","silver"
+  inscriptions[2]{language,text}:
+    Sumerian,"𒀭𒈹𒂗"
+    Akkadian,"To the heavens, the king offers tribute."
+  discovery:
+    date: "2023-07-15"
+    location: "Excavation site, Ur, Iraq"
+  current_location:
+    museum: "National Museum of Iraq"
+    city: Baghdad
+  restorations[2]{year,description}:
+    2024,"Cleaning and stabilization of surface"
+    2026,"Reconstruction of missing handle"

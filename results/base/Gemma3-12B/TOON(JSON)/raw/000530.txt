@@ -1,0 +1,15 @@
+creature:
+  name: Zephyr
+  species: Gryphon
+  age: 78
+  attributes:
+    height: 185.5
+    color: Gold
+    abilities[3]: Soar, Keen Sight, Magical Resistance, Telepathy
+  habitat:
+    location: Cloudpeak Mountains
+    climate: Alpine
+    resources[3]: Sky Crystals, Rare Herbs, Windstone
+  companions[2]{name,species,bond_level}:
+    Pip,Squirrel,8
+    Rook,Raven,6

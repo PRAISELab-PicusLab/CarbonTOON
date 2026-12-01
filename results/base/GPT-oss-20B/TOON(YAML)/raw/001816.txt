@@ -1,0 +1,19 @@
+recipe:
+  title: Classic Tomato Pasta
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    Tomato,200,grams
+    Olive Oil,2,tablespoons
+  steps[2]{description,duration_minutes}:
+    "Chop the tomatoes finely and set aside.",10
+    "Heat olive oil in a pan, add tomatoes, and simmer for 15 minutes.",15
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    tags[3]: Italian,Easy,GlutenFree
+  nutrition:
+    calories: 450
+    protein_grams: 12

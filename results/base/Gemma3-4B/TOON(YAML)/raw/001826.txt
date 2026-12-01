@@ -1,0 +1,27 @@
+creature:
+  name: Xylar-7
+  species: Kryllian
+  origin:
+    planet: Cygnus Prime
+    galaxy: Andromeda
+  abilities:
+  - ability_name: Bio-luminescence
+    power_level: 85
+    cooldown_seconds: 15
+  - ability_name: Sonic Burst
+    power_level: 92
+    cooldown_seconds: 30
+  - ability_name: Temporal Shift
+    power_level: 60
+    cooldown_seconds: 60
+  appearance:
+    height_cm: 210
+    skin_color: Azure
+    eye_count: 3
+  inventory:
+  - item_name: Phase Shard
+    quantity: 1
+    rarity: uncommon
+  allies:
+  - name: Zorgon
+    relationship: mentor

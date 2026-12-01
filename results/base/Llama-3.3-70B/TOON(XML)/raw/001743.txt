@@ -1,0 +1,33 @@
+creature:
+  name: Luminaris Luxurians
+  species: Celestia Spectra
+  habitat:
+    region: North American Continent
+    climate: Temperate with Frequent Luminescent Storms
+  traits[3]:
+    - traitName: Bioluminescent Scales
+      severity: High
+      description: The creature's scales emit a radiant glow, attracting prey and communicating with other Luminaris.
+    - traitName: Empathic Telepathy
+      severity: Moderate
+      description: Luminaris can sense and manipulate the emotions of those around it, using this ability for both defense and social bonding.
+    - traitName: Adaptive Camouflage
+      severity: Low
+      description: The creature can blend into its surroundings, making it difficult to detect, but this trait is not always reliable.
+  abilities[2]:
+    - abilityName: Stellar Burst
+      cooldownSeconds: 300
+      effect: Releases a burst of luminescent energy, healing allies and damaging enemies within a small radius.
+    - abilityName: Astral Shift
+      cooldownSeconds: 600
+      effect: Temporarily teleports the creature a short distance, avoiding attacks or repositioning for strategic advantage.
+  appearance:
+    color:
+      primary: Iridescent Blue
+      secondary: Glowing Silver
+    size:
+      heightCm: 250
+      weightKg: 120
+  discovery:
+    dateDiscovered: 2024-02-15
+    discoveredBy: Dr. Maria Rodriguez, Cryptozoologist

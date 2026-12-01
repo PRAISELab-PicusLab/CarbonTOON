@@ -1,0 +1,15 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: Ada Lovelace
+    contact:
+      email: ada@example.com
+  ingredients[2]{name,quantity,unit}:
+    Flour,200,grams
+    Sugar,100,grams
+  instructions[2]{order,description}:
+    1,Mix dry ingredients together.
+    2,Bake at 180C for 30 minutes.
+  metadata:
+    cuisine: Italian
+    prepTime: PT30M

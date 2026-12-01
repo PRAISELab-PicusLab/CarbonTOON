@@ -1,0 +1,35 @@
+<creature>
+  <name>Dragon of Eternal Fire</name>
+  <species>Mythical Dragon</species>
+  <age>1000</age>
+  <habitat>
+    <region>Mountain Ranges of Asia</region>
+    <climate>Temperate with Frequent Storms</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Inferno Breath</name>
+      <powerLevel>90</powerLevel>
+      <element>Fire</element>
+    </ability>
+    <ability>
+      <name>Storm Shield</name>
+      <powerLevel>80</powerLevel>
+      <element>Air</element>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>10.5</height>
+    <color>Scarlet Red</color>
+    <features>
+      <feature>
+        <type>Horn</type>
+        <description>A large, spiraling horn protrudes from the forehead, shining with a golden glow.</description>
+      </feature>
+      <feature>
+        <type>Wing</type>
+        <description>Wide, leathery wings with a span of over 20 meters, allowing for swift and agile flight.</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

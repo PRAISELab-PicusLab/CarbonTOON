@@ -1,0 +1,38 @@
+creature:
+  species: "Luminara Nocturna"
+  habitat:
+    region: "Deep Jungles of Eldoria"
+    climate: "Tropical"
+  appearance:
+    color: "Bioluminescent Violet"
+    size: 1.2
+  abilities:
+    primary: "Photosynthetic Bioluminescence"
+    secondary: "Camouflage through color-shifting"
+  diet:
+    type: "Herbivore"
+    frequency: "Every 3 days"
+  behavior:
+    social_structure: "Small Family Groups"
+    active_hours: "Nocturnal"
+  offspring:
+    count: 3
+    list:
+      - name: "Sylph"
+        age: 2
+        traits:
+          - "Brighter luminescence than parents"
+          - "Unusually curious"
+      - name: "Vesper"
+        age: 1
+        traits:
+          - "Faster movement"
+          - "More vocal"
+      - name: "Twilight"
+        age: 0.5
+        traits:
+          - "Weaker luminescence"
+          - "More docile"
+  discovery:
+    year: 2023
+    discoverer: "Dr. Elara Voss and the Eldorian Expedition Team"

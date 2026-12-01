@@ -1,0 +1,25 @@
+artifact:
+  name: Stone Tablet of Aethelred
+  period: 7th Century CE
+  origin:
+    civilization: Anglo-Saxon
+    region: Mercia
+  discovery:
+    date: "2024-03-15T10:30:00Z"
+    location:
+      latitude: 52.7210
+      longitude: -2.1279
+  materials[2]: Stone,Clay
+  dimensions:
+    height_cm: 30.5
+    width_cm: 22.8
+    depth_cm: 12.9
+  inscriptions[2]:
+    - language: Old English
+      text: "Wyrd þæs ealdormances, hwyrflicnes"
+      translation: "The fate of a dying man"
+      condition: Intact
+    - language: Latin
+      text: "Statua regis Aelle"
+      translation: "Statue of King Aelle"
+      condition: Eroded

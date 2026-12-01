@@ -1,0 +1,39 @@
+recipe:
+  title: "Spicy Mango Salsa with Grilled Shrimp"
+  author:
+    name: "Elena Rodriguez"
+    contact:
+      email: "elena.rodriguez@example.com"
+      phone: "+1-555-123-4567"
+  ingredients:
+    - name: "Ripe Mangoes"
+      quantity: 2.0
+      unit: "each"
+    - name: "Red Onion"
+      quantity: 0.5
+      unit: "medium"
+    - name: "Jalapeño Pepper"
+      quantity: 1
+      unit: "each"
+    - name: "Cilantro"
+      quantity: 0.25
+      unit: "cup"
+    - name: "Lime Juice"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "Shrimp"
+      quantity: 1.5
+      unit: "pounds"
+  instructions:
+    - description: "Dice the mangoes, red onion, and jalapeño pepper."
+      duration: "5 minutes"
+    - description: "Chop the cilantro and combine all ingredients in a bowl."
+      duration: "2 minutes"
+    - description: "Grill the shrimp until pink and cooked through."
+      duration: "8-10 minutes"
+    - description: "Serve the salsa with the grilled shrimp."
+      duration: "1 minute"
+  nutrition:
+    calories: 250
+    fat: 10
+    protein: 15

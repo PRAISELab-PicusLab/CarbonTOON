@@ -1,0 +1,28 @@
+recipe[1]{title,author,ingredients,instructions,nutrition}:
+  title: Chicken Stir-Fry
+  author:
+    name: John Smith
+    contact: john.smith@email.com
+  ingredients[3]{name,quantity,unit,optional}:
+    name: Chicken Breast
+    quantity: 1
+    unit: lb
+    optional: false
+    name: Broccoli Florets
+    quantity: 2
+    unit: cups
+    optional: false
+    name: Soy Sauce
+    quantity: 0.25
+    unit: cup
+    optional: false
+  instructions[2]{step,duration}:
+    step: Heat oil in a wok or large skillet over high heat.
+    duration: PT5M
+    step: Add chicken and stir-fry until cooked through.
+    duration: PT3M
+  nutrition:
+    calories: 500
+    protein: 40
+    fat: 20
+    carbohydrates: 30

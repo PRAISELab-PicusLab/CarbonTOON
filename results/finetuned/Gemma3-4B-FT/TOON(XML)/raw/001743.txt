@@ -1,0 +1,42 @@
+tooon
+creature:
+  name: Umbral Wyrm
+  species: Draconid Aberration
+  habitat:
+    region: The Whispering Glades of Veritas
+    climate: Temperate, with frequent mists and twilight conditions
+  discovery:
+    dateDiscovered: "2024-03-15T10:30:00Z"
+    discoveredBy: Veritas Expeditions Team
+  traits[5]:
+    - traitName: Shadow Resonance
+      severity: High
+      description: The Wyrm can manipulate shadows, bending them to its will.
+    - traitName: Temporal Echoes
+      severity: Medium
+      description:  Experiences brief glimpses of possible future timelines.
+    - traitName: Resilience to Magic
+      severity: High
+      description: Possesses a natural resistance to most forms of magical attacks.
+    - traitName: Nocturnal Adaptation
+      severity: Low
+      description: Thrives primarily in darkness and becomes significantly weakened by sunlight.
+    - traitName: Umbral Camouflage
+      severity: Medium
+      description: Able to subtly alter its coloration to blend seamlessly into shadow-filled environments.
+  abilities[3]:
+    - abilityName: Shadow Lance
+      cooldownSeconds: 60
+      effect: Fires a concentrated beam of shadow energy.
+    - abilityName: Temporal Shift
+      cooldownSeconds: 120
+      effect: Briefly accelerates its personal timeline, allowing for rapid movement.
+    - abilityName: Umbral Shield
+      cooldownSeconds: 90
+      effect: Generates a protective barrier of solidified shadow.
+  appearance:
+    primary: Obsidian
+    secondary: Violet
+    size:
+      heightCm: 350
+      weightKg: 250

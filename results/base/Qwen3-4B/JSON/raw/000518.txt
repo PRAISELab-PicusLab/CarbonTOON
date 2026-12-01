@@ -1,0 +1,40 @@
+{
+"artifact": {
+  "name": "Cassiopeia Vase",
+  "period": "5th Century BCE",
+  "origin": {
+    "civilization": "Mycean",
+    "region": "Crete"
+  },
+  "discovery": {
+    "date": "2023-04-15",
+    "location": {
+      "latitude": 35.0,
+      "longitude": 25.0
+    }
+  },
+  "materials": [
+    "bronze",
+    "clay",
+    "stain glass"
+  ],
+  "dimensions": {
+    "height_cm": 120,
+    "width_cm": 80,
+    "depth_cm": 30
+  },
+  "inscriptions": [
+    {
+      "language": "Linear A",
+      "text": "Text of the King",
+      "translation": "The king ruled with justice",
+      "condition": "intact"
+    },
+    {
+      "language": "Mycenaean Greek",
+      "text": "Hymn to the Sea God",
+      "translation": "The sea god brought prosperity",
+      "condition": "eroded"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Fragment of the Sunstone Diadem",
+  "artifact": {
+    "origin": {
+      "period": "Late Bronze Age",
+      "region": "Aegean Islands"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "provenance": "Local alluvial deposits"
+      },
+      {
+        "type": "Lapis Lazuli",
+        "provenance": "Badakhshan, Afghanistan"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 7.2,
+      "width_cm": 11.5,
+      "depth_cm": 1.8
+    },
+    "features": [
+      {
+        "description": "Intricate relief depicting a stylized sunburst.",
+        "condition": "Partially eroded, some detail lost."
+      },
+      {
+        "description": "Small, inset lapis lazuli cabochons.",
+        "condition": "Generally well-preserved, minor surface wear."
+      }
+    ],
+    "discovery": {
+      "location": {
+        "latitude": 37.5432,
+        "longitude": 25.8765
+      },
+      "date_found": "2023-10-27"
+    }
+  }
+}

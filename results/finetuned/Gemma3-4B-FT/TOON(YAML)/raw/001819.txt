@@ -1,0 +1,77 @@
+{
+  "exhibit": {
+    "title": "Chromatic Echoes: A Survey of Abstract Expressionism",
+    "description": "An immersive exhibition exploring the evolution of Abstract Expressionism from its formative years to its dramatic transformations. Showcasing key figures and movements, 'Chromatic Echoes' provides context, insight, and visual delight.",
+    "curator": {
+      "name": "Dr. Evelyn Reed",
+      "contact_email": "evelyn.reed@artinstitute.edu"
+    },
+    "opening_date": "2024-03-15T09:00:00Z",
+    "closing_date": "2024-06-30T17:00:00Z",
+    "artworks[3]{artist,title,year_created,medium,dimensions,provenance,gallery_location,on_loan}": [
+      {
+        "artist": Jackson Pollock",
+        "title": "Convergence",
+        "year_created": 1952,
+        "medium": "Oil on Canvas",
+        "dimensions": {
+          "height_cm": 183,
+          "width_cm": 240
+        },
+        "provenance": {
+          "previous_owners": [
+            "Private Collection - Paris, 1927",
+            "Collection of Gertrude Stein, 1929 - 1934"
+          ],
+          "acquisition_date": "1953-07-22T10:00:00Z"
+        },
+        "gallery_location": {
+          "room_number": "203"
+        },
+        "on_loan": false
+      },
+      {
+        "artist": Mark Rothko",
+        "title": "No. 14 – Orange, Red, Yellow",
+        "year_created": 1961,
+        "medium": "Oil on Canvas",
+        "dimensions": {
+          "height_cm": 183,
+          "width_cm": 183
+        },
+        "provenance": {
+          "previous_owners": [
+            "Estate of Mark Rothko, 1970-1980",
+            "Museum of Modern Art, 1981-2000"
+          ],
+          "acquisition_date": "1981-05-15T14:30:00Z"
+        },
+        "gallery_location": {
+          "room_number": "204"
+        },
+        "on_loan": true
+      },
+      {
+        "artist": Willem de Kooning",
+        "title": "Woman I",
+        "year_created": 1937,
+        "medium": "Oil on Canvas",
+        "dimensions": {
+          "height_cm": 203,
+          "width_cm": 248
+        },
+        "provenance": {
+          "previous_owners": [
+            "Private Collector, Switzerland, 1950-1960",
+            "Galeria Nacional, Madrid, 1961-1987"
+          ],
+          "acquisition_date": "1988-02-10T09:00:00Z"
+        },
+        "gallery_location": {
+          "room_number": "205"
+        },
+        "on_loan": false
+      }
+    ]
+  }
+}

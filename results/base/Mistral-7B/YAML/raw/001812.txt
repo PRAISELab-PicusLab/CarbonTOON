@@ -1,0 +1,28 @@
+brewery:
+  name: "Hops & Barley Brewing Co."
+  location:
+    city: "Portland"
+    country: "United States"
+  founded_year: 2015
+  owner: "Alexandra Thompson"
+  beers:
+    - name: "Golden Ale"
+      style: "Pale Ale"
+      abv: 5.2
+      awards:
+        - title: "Best Pale Ale"
+          year: 2022
+          organization: "National Brewers Association"
+    - name: "Dark Horizon"
+      style: "Stout"
+      abv: 6.8
+      awards:
+        - title: "Best Stout"
+          year: 2021
+          organization: "World Beer Awards"
+  tours:
+    available: true
+    schedule:
+      days: ["Friday", "Saturday", "Sunday"]
+      times: ["11:00", "14:00", "16:00"]
+    languages_supported: ["English", "Spanish"]

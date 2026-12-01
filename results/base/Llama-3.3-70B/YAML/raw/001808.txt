@@ -1,0 +1,23 @@
+creature:
+  name: "Dragonix"
+  species: "Mythical Dragon"
+  age: 500
+  habitat:
+    region: "Mountains of Ancientoria"
+    climate: "Temperate with frequent thunderstorms"
+  abilities:
+    - type: "Fire Breathing"
+      description: "The ability to generate and control intense flames from its mouth"
+      power_level: 8
+    - type: "Shadow Teleportation"
+      description: "The power to instantly transport itself through shadows over short distances"
+      power_level: 9
+  appearance:
+    color: "Scales of iridescent blue"
+    size:
+      height_cm: 400
+      weight_kg: 2000
+  behavior:
+    - patterns: "Nocturnal roaming in search of prey"
+    - patterns: "Solitary creature except during mating seasons"
+    - patterns: "Hoarding of precious gems and metals"

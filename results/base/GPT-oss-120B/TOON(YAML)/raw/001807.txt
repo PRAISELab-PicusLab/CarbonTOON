@@ -1,0 +1,22 @@
+creature:
+  name: Xylaris
+  species: Aetherian Reptiloid
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  abilities[2]{type,description,power_level}:
+    telepathy,Allows mind-to-mind communication across light-years,8
+    plasma_blast,Emits focused plasma bursts from dorsal glands,7
+  physical_traits:
+    height_cm: 250
+    coloration: iridescent teal and silver
+    limbs:
+      count: 6
+      types[3]: arm,leg,fin
+  history:
+    first_sighting:
+      date: 2145-07-12
+      location: Orbit of Zephyria Prime
+    known_encounters[2]{date,description}:
+      2145-07-12,Observed hovering above the planet's ionosphere
+      2146-03-05,Engaged in a brief telepathic exchange with a research vessel

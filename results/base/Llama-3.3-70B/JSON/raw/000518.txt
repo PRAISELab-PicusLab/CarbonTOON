@@ -1,0 +1,41 @@
+{
+  "artifact": {
+    "name": "Golden Chalice of the Ancients",
+    "period": "5th Century BCE",
+    "origin": {
+      "civilization": "Ancient Greek",
+      "region": "Mediterranean"
+    },
+    "discovery": {
+      "date": "2022-07-25",
+      "location": {
+        "latitude": 37.9876,
+        "longitude": 23.7323
+      }
+    },
+    "materials": [
+      "gold",
+      "silver",
+      "precious gems"
+    ],
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 15.2,
+      "depth_cm": 10.8
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Greek",
+        "text": "Χαίρετε,  φίλοι",
+        "translation": "Hail, oh friends",
+        "condition": "intact"
+      },
+      {
+        "language": "Latin",
+        "text": "Vale, amici",
+        "translation": "Farewell, friends",
+        "condition": "partially eroded"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: Golden Sun Disk
+  origin:
+    culture: Minoan
+    period: Late Bronze Age
+  materials:
+    primary: gold
+    secondary: lapis lazuli
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 0
+  location:
+    current_museum: National Archaeological Museum
+    room: Gallery 4
+  provenance:
+    history[1]:
+      - event: discovered
+        date: 2022-07-15
+        location: Santorini, Greece
+  images[1]:
+    - url: "https://example.com/images/golden_sun_disk.jpg"
+      description: Front view of the Golden Sun Disk on display

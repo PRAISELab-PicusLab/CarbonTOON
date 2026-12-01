@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Jane Doe</name>
+    <profileUrl>https://www.example.com/janedoe</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Green curry paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bamboo shoots</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Thai basil</name>
+      <quantity>10</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cut the chicken into bite-sized pieces.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Heat a pan and sauté the curry paste for 1 minute.</instruction>
+      <durationMinutes>1</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Add the chicken and cook until browned.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Pour in the coconut milk and bring to a simmer.</instruction>
+      <durationMinutes>3</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Add the bamboo shoots and simmer for 5 minutes.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Stir in the Thai basil and serve hot.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <fat>45</fat>
+    <protein>30</protein>
+    <carbohydrates>35</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2023-10-15T10:00:00Z</created>
+  </metadata>
+</recipe>

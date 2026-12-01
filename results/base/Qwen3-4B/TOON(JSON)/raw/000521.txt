@@ -1,0 +1,31 @@
+museum:
+  name: "The World's Art & History Museum"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1892
+  director:
+    name: "Dr. Emily Hart"
+    tenure_years: 12.5
+  departments[1]:
+    name: "Art & History"
+    head: "Dr. Alan Rove"
+    collections[3]:
+      title: "The Scream"
+      year_acquired: 1889
+      artist: "Edvard Munch"
+      medium: "Oil on canvas"
+      on_display: true
+      title: "The Birth of Venus"
+      year_acquired: 1485
+      artist: "Sandro Botticelli"
+      medium: "Tempera on panel"
+      on_display: false
+      title: "The Last Supper"
+      year_acquired: 1485
+      artist: "Leonardo da Vinci"
+      medium: "Mural"
+      on_display: true
+  opening_hours:
+    weekdays: "10:00-18:00"
+    weekends: "10:00-16:00"

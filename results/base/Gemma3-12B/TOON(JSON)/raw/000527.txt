@@ -1,0 +1,56 @@
+ecosystem:
+  name: Whispering Dunes
+  location:
+    region: Arid Subtropical
+    coordinates:
+      latitude: 32.5
+      longitude: -115.2
+  climate:
+    type: Arid
+    average_temperature_celsius: 28.7
+    rainfall_mm_per_year: 150
+  species[3]:
+    - common_name: Sand Stalker Scorpion
+      scientific_name: Scorpia arenaria
+      population_estimate: 120000
+      conservation_status: Least Concern
+      diet:
+        primary_foods[3]:
+          - Desert Beetle
+          - Termites
+          - Small Lizards
+      habitat:
+        description: Burrows beneath sand dunes and rocky outcrops.
+        area_sq_km: 15
+      notable_behaviors[2]:
+        - Nocturnal hunting
+        - Elaborate courtship dances
+    - common_name: Dune Bloom Cactus
+      scientific_name: Cactus floridus
+      population_estimate: 50000
+      conservation_status: Near Threatened
+      diet:
+        primary_foods[1]:
+          - Water from infrequent rainfall
+      habitat:
+        description: Scattered across sand dunes, often near washes.
+        area_sq_km: 50
+      notable_behaviors[1]:
+        - Rapid flowering after rain
+    - common_name: Desert Swift Fox
+      scientific_name: Vulpes velox
+      population_estimate: 2500
+      conservation_status: Vulnerable
+      diet:
+        primary_foods[4]:
+          - Sand Stalker Scorpion
+          - Desert Rats
+          - Seeds
+          - Berries
+      habitat:
+        description: Dens in abandoned burrows and rock crevices.
+        area_sq_km: 20
+      notable_behaviors[3]:
+        - Exceptional speed and agility
+        - Cooperative hunting in small packs
+        - Highly adaptable to scarce resources

@@ -1,0 +1,22 @@
+ecosystem:
+  name: Emerald Rainforest
+  location:
+    region: Amazon Basin
+    coordinates:
+      latitude: -3.4653
+      longitude: -62.2159
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+    rainfall_mm_per_year: 2200
+  species[1]:
+    - common_name: "Blue-tailed Macaw"
+      scientific_name: Ara glaucogularis
+      population_estimate: 1200
+      conservation_status: Endangered
+      diet:
+        primary_foods[3]: nuts,fruits,seeds
+      habitat:
+        description: "Canopy layers of mature rainforest"
+        area_sq_km: 150
+      notable_behaviors[2]: "synchronised flight displays","use of tools to crack nuts"

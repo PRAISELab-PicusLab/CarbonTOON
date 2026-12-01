@@ -1,0 +1,32 @@
+ecosystem:
+  name: The Azure Reef
+  location:
+    region: Subtropical Pacific Ocean
+    coordinates:
+      latitude: -22.5
+      longitude: 166.8
+  climate:
+    type: Tropical Marine
+    average_temperature_celsius: 27.5
+    rainfall_mm_per_year: 1500
+  species[2]:
+    - common_name: Azure Coral Grouper
+      scientific_name: Cephalopholis azureus
+      population_estimate: 8500
+      conservation_status: Near Threatened
+      diet:
+        primary_foods[3]: Shrimp,Crab,Small Fish,Squid
+      habitat:
+        description: Lives among the branching azure corals, typically at depths of 10-30 meters.
+        area_sq_km: 12.5
+      notable_behaviors[2]: Color changing,Territorial defense
+    - common_name: Bioluminescent Jellyfish
+      scientific_name: Pelagia noctiluca
+      population_estimate: 250000
+      conservation_status: Least Concern
+      diet:
+        primary_foods[2]: Zooplankton,Small Crustaceans
+      habitat:
+        description: Found in open water, often near the reef's edge, exhibiting vertical migration patterns.
+        area_sq_km: 50.0
+      notable_behaviors[2]: Bioluminescence,Swarming behavior

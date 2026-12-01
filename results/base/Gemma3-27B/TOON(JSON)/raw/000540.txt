@@ -1,0 +1,40 @@
+museum:
+  name: The Grand Antiquity Museum
+  location:
+    city: Alexandria
+    country: Egypt
+  established_year: 1923
+  director:
+    full_name: Dr. Evelyn Reed
+    tenure_years: 12
+  collections[3]:
+    - title: Egyptian Artifacts
+      category: Archaeology
+      items_count: 5421
+      curator: Dr. Omar Hassan
+      highlighted_items[1]:
+        - name: The Rosetta Stone Replica
+          origin: Egypt
+          year: 196
+          description: A detailed replica of the famous Rosetta Stone, aiding in the decipherment of hieroglyphs.
+    - title: Roman Sculptures
+      category: Classical Art
+      items_count: 318
+      curator: Isabella Rossi
+      highlighted_items[1]:
+        - name: Bust of Emperor Hadrian
+          origin: Rome
+          year: 130
+          description: A marble bust depicting the Roman Emperor Hadrian, showcasing intricate detail.
+    - title: Medieval Tapestries
+      category: Textile Arts
+      items_count: 125
+      curator: Jean-Pierre Dubois
+      highlighted_items[1]:
+        - name: The Unicorn Hunt Tapestry
+          origin: France
+          year: 1495
+          description: A vibrant tapestry depicting a mythical unicorn hunt, showcasing medieval artistry.
+  visitor_statistics:
+    annual_visitors: 850000
+    last_updated: 2024-01-26

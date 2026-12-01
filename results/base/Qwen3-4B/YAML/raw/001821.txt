@@ -1,0 +1,25 @@
+expedition:
+    mission_name: "Abyssal Visions"
+    launch_date: "2026-01-15"
+    duration_days: 30
+    crew:
+      - name: "Dr. Elara M. Voss"
+        role: "Lead Biologist"
+        age: 38
+        skills:
+          - "deep-sea sampling"
+          - "data analysis"
+          - "submersible operation"
+      - name: "Mr. Kaito Sato"
+        role: "Submersible Mechanic"
+        age: 32
+        skills:
+          - "submersible maintenance"
+          - "avionics"
+          - "underwater navigation"
+    cargo:
+      manifest_id: "M-2026-001"
+      items:
+        - item_name: "high-resolution sonar array"
+          quantity: 2
+          weight_kg: 1500.0

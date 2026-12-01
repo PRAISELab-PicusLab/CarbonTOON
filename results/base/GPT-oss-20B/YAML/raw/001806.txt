@@ -1,0 +1,30 @@
+brewery:
+  name: "Hearthstone Brewing Co."
+  founded_year: 2015
+  owner: "Lena McKay"
+  location:
+    city: "Portland"
+    country: "USA"
+  beers:
+    - name: "Midnight IPA"
+      style: "IPA"
+      abv: 6.5
+      awards:
+        - title: "Gold Medal"
+          year: 2018
+        - title: "Best IPA"
+          year: 2019
+      ingredients:
+        hops:
+          - "Simcoe"
+          - "Citra"
+        malts:
+          - "Pale Malt"
+          - "Caramel Malt"
+        yeast: "Safale US-05"
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 90

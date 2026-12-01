@@ -1,0 +1,30 @@
+<planet>
+  <name>Xylophia-IV</name>
+  <orbitalPeriod>372.5</orbitalPeriod>
+  <discovery year="2087">
+    <method>Spectroscopic Analysis</method>
+    <telescope>Kepler Space Telescope</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Helium, Hydrogen, Methane</composition>
+    <pressure>120.2</pressure>
+    <temperature>278.15</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Nexarion</name>
+      <diameter>1278</diameter>
+      <orbitalPeriod>3.75</orbitalPeriod>
+      <discoveredBy>Dr. Elara Vex</discoveredBy>
+      <discoveryDate>2090-02-15T14:30:00Z</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>Crater</type>
+        <coordinates>43.7232, 11.4367</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

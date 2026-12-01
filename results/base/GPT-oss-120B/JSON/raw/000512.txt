@@ -1,0 +1,45 @@
+{
+  "puzzle": {
+    "title": "The Midnight Train Logic Puzzle",
+    "description": "Determine the correct order of passengers boarding the midnight train based on given clues.",
+    "difficulty": {
+      "level": "hard",
+      "estimated_time_minutes": 45
+    },
+    "author": {
+      "name": "Alexandra Reed",
+      "contact": {
+        "email": "alex.reed@example.com",
+        "website": "https://alexandra-reed-puzzles.com"
+      }
+    },
+    "hints": [
+      {
+        "text": "Consider the color of each passenger's coat.",
+        "relevance_score": 0.8
+      },
+      {
+        "text": "Remember that the conductor always sits at the front.",
+        "relevance_score": 0.6
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Identify the passenger with the red coat.",
+        "expected_answer": "Emily"
+      },
+      {
+        "instruction": "Place the conductor in the first seat.",
+        "expected_answer": "Conductor John"
+      }
+    ],
+    "metadata": {
+      "tags": [
+        "logic",
+        "train",
+        "deduction"
+      ],
+      "date_created": "2022-11-15"
+    }
+  }
+}

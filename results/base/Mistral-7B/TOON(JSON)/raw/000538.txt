@@ -1,0 +1,20 @@
+creature:
+  name: Zorvath
+  species: Shadowstalker
+  age: 120
+  traits:
+    color: obsidian
+    size: large
+    abilities[2]:
+      - name: Umbral Shift
+        power_level: 8
+      - name: Soul Drain
+        power_level: 6
+  habitat:
+    region: The Veiled Expanse
+    climate: eternal twilight
+    features[2]:
+      - type: Whispering Caves
+        description: Caverns where echoes of forgotten voices linger
+      - type: Obsidian Spires
+        description: Jagged towers of volcanic glass that pierce the sky

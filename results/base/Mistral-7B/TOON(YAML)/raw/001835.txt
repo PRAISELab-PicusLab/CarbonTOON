@@ -1,0 +1,26 @@
+exhibit:
+  title: "Modern Visions: A Century of Artistic Innovation"
+  curator:
+    name: "Dr. Eleanor Hartwell"
+    contact_email: "e.hartwell@artmuseum.org"
+  artworks[1]:
+    - artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      provenance:
+        previous_owners[2]:
+          - "Paul Gauguin"
+          "Roulin Family"
+        acquisition_date: "1941-06-25"
+      awards[2]:
+        - name: "Museum of Modern Art Acquisition Award"
+          year: 1941
+        - name: "Centennial Art Achievement Award"
+          year: 2000
+  schedule:
+    opening_date: "2023-11-15"
+    closing_date: "2024-03-15"

@@ -1,0 +1,29 @@
+{
+  "recipe": {
+    "title": "Spicy Tuna and Avocado Roll",
+    "author": "Alex Smith",
+    "cuisine": "Japanese",
+    "servings": 4,
+    "prep_time_minutes": 15,
+    "cook_time_minutes": 10,
+    "ingredients": [
+      {
+        "name": "Crispy Tuna",
+        "quantity": 2,
+        "unit": "loaves"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Prepare the ingredients and roll the sushi",
+        "duration_minutes": 5
+      }
+    ],
+    "nutrition": {
+      "calories": 200,
+      "fat_grams": 10,
+      "protein_grams": 15,
+      "carbohydrates_grams": 5
+    }
+  }
+}

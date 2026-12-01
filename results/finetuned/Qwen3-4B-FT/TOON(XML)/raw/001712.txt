@@ -1,0 +1,28 @@
+creature:
+  name: Zorblax the Celestial Hunter
+  species: Graviticorporeal
+  origin:
+    planet: Zyraxis-7
+    galaxy: Andromedan Core
+  stats:
+    height: 350
+    weight: 1875
+    age: 1423
+  abilities[2]:
+    - ability:
+        name: Quantum Leaping
+        power_level: 98
+        type: spatial manipulation
+    - ability:
+        name: Gravitic Pulse
+        power_level: 85
+        type: force field generation
+  companions[2]:
+    - companion:
+        name: Thal'xora, the Starborn Guardian
+        species: Astral Nymph
+        role: guardian of Zyraxis-7
+    - companion:
+        name: Krix-9, the Void Dune
+        species: Desolite Wraith
+        role: navigator of the Andromedan Core

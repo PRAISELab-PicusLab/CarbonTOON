@@ -1,0 +1,72 @@
+<recipe>
+  <title>Spicy Shrimp Scampi with Linguine</title>
+  <metadata>
+    <prep_time_minutes>15</prep_time_minutes>
+    <cook_time_minutes>20</cook_time_minutes>
+    <servings>4</servings>
+    <cuisine>Italian-American</cuisine>
+  </metadata>
+  <author>
+    <name>Giada De Laurentiis</name>
+    <contact>
+      <email>giada@example.com</email>
+      <phone>+13105551212</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>White Wine</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook linguine according to package directions.</description>
+      <duration_minutes>8</duration_minutes>
+    </step>
+    <step>
+      <description>Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook for 1 minute.</description>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <description>Add shrimp and cook until pink, about 3-5 minutes. Pour in white wine and simmer for 2 minutes.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Drain linguine and add to skillet with shrimp sauce. Toss to coat.</description>
+      <duration_minutes>1</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <fat_grams>25</fat_grams>
+    <carbohydrates_grams>60</carbohydrates_grams>
+    <protein_grams>30</protein_grams>
+  </nutrition>
+</recipe>

@@ -1,0 +1,20 @@
+artifact:
+  name: "The Sunstone of Xylos"
+  origin: "Xylossian Empire"
+  discovery:
+    date: "2023-10-27"
+    location: "Lost City of Zerzura, Sahara Desert"
+  dimensions:
+    height_cm: 32.5
+    width_cm: 21.8
+  materials: "obsidian, gold, lapis lazuli"
+  inscriptions[2]{language,text}:
+    Xylossian,"By the light of Xylos, may this stone guide our people."
+    Ancient Egyptian,"Gift of Ra, protector of the desert."
+  current_location:
+    museum: "National Museum of Antiquities"
+    city: "Cairo"
+  restorations[3]{year,description}:
+    1928: "Initial cleaning and stabilization."
+    1985: "Repair of minor cracks and re-polishing."
+    2020: "Advanced imaging and conservation analysis."

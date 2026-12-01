@@ -1,0 +1,21 @@
+artifact:
+  name: "Sphinx of Thracian King"
+  origin:
+    civilization: Thracian Civilization
+    era: Late Bronze Age
+  discovery:
+    date: "2025-04-15T10:30:00Z"
+    location:
+      latitude: 41.4965
+      longitude: 25.8931
+  materials[2]{type,percentage}:
+    bronze,70
+    gold,30
+  inscriptions[2]{language,translation}:
+    Linear B,"Royal Hunt of the King’s Hounds"
+    Greek,"The King’s Majesty Rules with Justice"
+  condition:
+    status: "Fragmented; minor cracks in gold section"
+    restoration:
+      last_date: "2025-05-10T14:45:00Z"
+      notes: "Repaired gold fragments using traditional casting techniques"

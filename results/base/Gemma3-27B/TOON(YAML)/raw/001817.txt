@@ -1,0 +1,25 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    civilization: Ancient Egyptian
+    era: Ptolemaic Period
+  composition:
+    materials[2]:
+      - type: Granodiorite
+        percentage: 95
+      - type: Quartz
+        percentage: 5
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  discovery:
+    date: 1799-07-15
+    location:
+      country: Egypt
+      site: Fort Julien, Rosetta
+  features[2]:
+    - description: Three scripts - Hieroglyphic, Demotic, and Ancient Greek - allowing for decipherment of Hieroglyphs.
+      is_unique: true
+    - description: Contains a decree issued at Memphis in 196 BC on behalf of King Ptolemy V.
+      is_unique: false

@@ -1,0 +1,23 @@
+artifact:
+  name: Ancient Statue of Zeus
+  type: statue
+  discovery_date: 1900-01-01
+  origin:
+    civilization: Greek
+    era: Hellenistic
+    location:
+      latitude: 37.9717
+      longitude: 23.7269
+  materials:
+    - name: Marble
+      percentage: 90
+    - name: Bronze
+      percentage: 10
+  dimensions:
+    height_cm: 250
+    width_cm: 100
+  features:
+    - description: Intricate carvings of Greek gods
+      significance: Demonstrates advanced craftsmanship of the Hellenistic period
+    - description: Well-preserved condition
+      significance: Provides valuable insights into the artistic and cultural practices of ancient Greece

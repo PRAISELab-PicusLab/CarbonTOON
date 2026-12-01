@@ -1,0 +1,58 @@
+<recipe>
+  <title>Creamy Tomato Pasta Bake</title>
+  <author>
+    <name>Emily Wilson</name>
+    <contact>emily.wilson@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Penne Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>500</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mozzarella Cheese</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Preheat the oven to 180 degrees Celsius.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>Oven, baking dish</tools>
+    </step>
+    <step>
+      <description>Cook the penne pasta according to package instructions until al dente.</description>
+      <duration_minutes>12</duration_minutes>
+      <tools>Pot, colander</tools>
+    </step>
+    <step>
+      <description>Mix cooked pasta with tomato sauce and place in a baking dish.</description>
+      <duration_minutes>8</duration_minutes>
+      <tools>Baking dish, spoon</tools>
+    </step>
+    <step>
+      <description>Top with mozzarella cheese and bake in the oven for 20 minutes.</description>
+      <duration_minutes>20</duration_minutes>
+      <tools>Oven</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <prep_time>PT00H30M</prep_time>
+    <cook_time>PT00H40M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>420</calories>
+    <fat>22</fat>
+    <protein>25</protein>
+  </nutrition>
+</recipe>

@@ -1,0 +1,31 @@
+expedition:
+  mission_name: Project Nova
+  leader:
+    name: Anya Sharma
+    rank: Commander
+    contact:
+      email: anya.sharma@starfleet.gov
+      phone: +15551234567
+  crew[2]:
+    - name: Jian Li
+      role: Chief Engineer
+      skills[3]: robotics, diagnostics, propulsion, repair
+    - name: Marcus Cole
+      role: Xenobiologist
+      skills[3]: biology, analysis, botany, ecology
+  destination:
+    planet: Kepler-186f
+    coordinates:
+      latitude: 42.5
+      longitude: -73.8
+  supply_list[5]:
+    - item: Nutrient Paste
+      quantity: 100
+    - item: Water Purifiers
+      quantity: 5
+    - item: Medical Kit
+      quantity: 1
+    - item: Repair Tools
+      quantity: 20
+    - item: Data Storage Devices
+      quantity: 10

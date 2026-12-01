@@ -1,0 +1,22 @@
+planet:
+  name: Kepler-452b
+  type: terrestrial
+  discovery:
+    year: 2015
+    method: transit
+  atmosphere:
+    composition[3]: nitrogen,oxygen,argon
+    pressure: 101.3
+  moons[2]:
+    - name: LunaX
+      diameter_km: 3500
+      orbital_period_days: 27.3
+      features[1]:
+        - type: crater
+          description: Large impact basin
+    - name: Selene
+      diameter_km: 1200
+      orbital_period_days: 14.5
+  surface:
+    temperature_c: 15
+    gravity_ms2: 9.8

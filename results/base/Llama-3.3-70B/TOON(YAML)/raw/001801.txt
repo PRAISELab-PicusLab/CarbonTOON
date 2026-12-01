@@ -1,0 +1,43 @@
+museum:
+  name: The Art Museum
+  location:
+    city: New York
+    country: USA
+  founded_year: 1920
+  director:
+    name: Jane Doe
+    tenure_years: 10
+  exhibits[3]:
+    - title: Starry Night
+      artist: Vincent van Gogh
+      year: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_loan: false
+      provenance:
+        previous_owners[2]: Paul Gauguin, Emily Crane
+        acquisition_date: 1941-11-18T00:00:00Z
+    - title: The Scream
+      artist: Edvard Munch
+      year: 1893
+      medium: Tempera and casein on cardboard
+      dimensions:
+        height_cm: 91
+        width_cm: 73.5
+      on_loan: true
+      provenance:
+        previous_owners[1]: Oscar Johan Johansen
+        acquisition_date: 1910-05-20T00:00:00Z
+    - title: Water Lilies
+      artist: Claude Monet
+      year: 1919
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 200
+        width_cm: 300
+      on_loan: false
+      provenance:
+        previous_owners[3]: Georges Clemenceau, Paul Durand-Ruel, Louisine Havemeyer
+        acquisition_date: 1955-02-15T00:00:00Z

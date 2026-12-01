@@ -1,0 +1,17 @@
+creature:
+  name: "Aurelia Skywing"
+  species: Dragon
+  age: 350
+  habitat:
+    region: "Celestial Mountains"
+    climate: Temperate
+  abilities:
+    ability[2]{name,powerLevel,element}:
+      "Flame Breath",95,fire
+      "Wind Surge",80,air
+  appearance:
+    height: 12.5
+    color: emerald
+    features:
+      feature[1]{type,description}:
+        wing,"Massive iridescent wings spanning 30 meters"

@@ -1,0 +1,46 @@
+garden:
+  name: Botanical Garden of Wonder
+  location:
+    city: New York
+    country: USA
+  size_sq_meters: 50000
+  established_year: 1950
+  sections:
+    - section_name: Rose Garden
+      plants:
+        - species: Rosa gallica
+          age_years: 10
+          height_cm: 150
+          is_perennial: true
+          flowering_months:
+            - May
+            - June
+            - July
+          care:
+            last_watered: 2022-07-25
+            fertilizer_type: Organic compost
+    - section_name: Tropical Garden
+      plants:
+        - species: Heliconia psittacorum
+          age_years: 5
+          height_cm: 200
+          is_perennial: true
+          flowering_months:
+            - June
+            - July
+            - August
+          care:
+            last_watered: 2022-08-01
+            fertilizer_type: Balanced fertilizer
+    - section_name: Herb Garden
+      plants:
+        - species: Mentha piperita
+          age_years: 3
+          height_cm: 50
+          is_perennial: true
+          flowering_months:
+            - July
+            - August
+          care:
+            last_watered: 2022-07-20
+            fertilizer_type: Fish emulsion

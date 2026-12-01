@@ -1,0 +1,24 @@
+artifact:
+  name: "Ceramic Vase from Siankai"
+  origin:
+    period: "Neolithic"
+    region: "Mekong Delta"
+  materials:
+    - type: "clay"
+      provenance: "local terracotta"
+    - type: "stained glass"
+      provenance: "reconstituted from 19th-century fragments"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 15.8
+  features:
+    - description: "volute decoration on base"
+      condition: "intact"
+    - description: "cracked glaze on upper third"
+      condition: "fractured"
+  discovery:
+    location:
+      latitude: 11.111111
+      longitude: 100.222222
+    date_found: "2025-01-01T00:00:00.000Z"

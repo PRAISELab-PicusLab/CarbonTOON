@@ -1,0 +1,35 @@
+expedition:
+  name: "Interstellar Survey Vessel 001"
+  team:
+    members[1]:
+      name: "Commander"
+      full_name: "Dr. Elara M. Voss"
+      role: "Pilot-Scientist"
+      skills:
+        - "astrophysics"
+        - "exobiology"
+        - "remote sensing"
+      equipment[1]:
+        item: "Lander Module"
+        quantity: 2
+  destination:
+    planet: "Ganymede-2"
+    coordinates:
+      latitude: 63.4032
+      longitude: 230.2345
+  objectives:
+    primary: "Analyze subterranean ice reserves and potential microbial life"
+    secondary:
+      - "Map geothermal activity"
+      - "Test low-gravity suit compatibility"
+      - "Calibrate interstellar radio beacon"
+  timeline:
+    departure_date: "2026-01-10T08:00:00Z"
+    estimated_arrival: "2026-01-15T12:00:00Z"
+  resources:
+    supplies:
+      food_kg: 1200.5
+      water_liters: 3500
+    vehicles:
+      - "Lander Module 01"
+      - "Terraform Research Unit"

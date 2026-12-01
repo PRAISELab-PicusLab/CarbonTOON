@@ -1,0 +1,44 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+      phone: +1 123-456-7890
+  ingredients[4]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+    - name: Tomato Sauce
+      quantity: 500
+      unit: grams
+    - name: Grana Padano Cheese
+      quantity: 150
+      unit: grams
+    - name: Fresh Basil
+      quantity: 20
+      unit: grams
+  steps[5]:
+    - instruction: Bring a large pot of salted water to a boil
+      duration_minutes: 10
+    - instruction: Cook the pasta according to package instructions
+      duration_minutes: 8
+    - instruction: Prepare the tomato sauce by heating it in a saucepan
+      duration_minutes: 5
+    - instruction: Combine cooked pasta and tomato sauce
+      duration_minutes: 2
+    - instruction: Top with Grana Padano Cheese and Fresh Basil
+      duration_minutes: 1
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    tags[3]:
+      - Pasta
+      - Italian
+      - Vegetarian
+  nutrition:
+    calories: 420
+    fat_grams: 22
+    protein_grams: 18
+    carbs_grams: 35

@@ -1,0 +1,23 @@
+artifact:
+  name: "Ceramic Vase from the Indus Valley"
+  origin:
+    culture: "Indus Valley Civilization"
+    era: "1500–1300 BCE"
+    discovery_date: "1972-04-15"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+  materials: ["clay", "terracotta", "glaze"]
+  condition:
+    status: "intact"
+    restoration_history:
+      - date: "2005-09-12"
+        description: "Restored for display in the National Museum of Archaeology"
+  exhibitions:
+    - location: "Museum of Ancient Art, New York"
+      start_date: "2018-03-01"
+      end_date: "2018-06-30"
+      visitor_count: 12456
+  references:
+    - citation: "Smith, J. (2010). 'The Indus Valley Artifacts: A Guide.' Oxford University Press."
+    - citation: "Dharampal, P. (1992). 'Ceramic Technology in the Indus Valley.' Journal of Archaeological Research, 1(2), 112–134."

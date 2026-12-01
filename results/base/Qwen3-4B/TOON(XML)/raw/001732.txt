@@ -1,0 +1,17 @@
+recipe:
+  title: "Spiced Quinoa Bowl"
+  author:
+    name: "Lena Marquez"
+    contact:
+      email: "lena.marquez@example.com"
+      phone: "+1234567890"
+  ingredients[2]{name,quantity,unit}:
+    flour,1,kg
+    eggs,2,dozen
+  instructions[2]{description,duration}:
+    Mix the ingredients,PT10M
+    Bake for 30 minutes,PT30M
+  nutrition:
+    calories: 200
+    fat: 10
+    protein: 5

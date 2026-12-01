@@ -1,0 +1,87 @@
+<recipe>
+  <title>Spicy Mango Salsa</title>
+  <author>
+    <name>Aisha Khan</name>
+    <contact>
+      <email>aisha.khan@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Dice the mango and red onion into small pieces.</instruction>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Finely chop the jalapeño (remove seeds for less heat).</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Chop the cilantro.</instruction>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Combine all ingredients in a bowl and mix well.</instruction>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>150</calories>
+    <fat>
+      <grams>1</grams>
+    </fat>
+    <protein>
+      <grams>1</grams>
+    </protein>
+    <carbohydrates>
+      <grams>30</grams>
+    </carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>salsa</tag>
+    <tag>vegan</tag>
+    <tag>spicy</tag>
+    <tag>fruit</tag>
+  </tags>
+  <metadata>
+    <created_at>2024-02-29T10:00:00Z</created_at>
+  </metadata>
+</recipe>

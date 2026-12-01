@@ -1,0 +1,32 @@
+<creature>
+  <name>Zylarion the Celestial Wanderer</name>
+  <species>Arcanothian</species>
+  <origin>
+    <planet>Nyxara Prime</planet>
+    <galaxy>Andromeda Spiral</galaxy>
+  </origin>
+  <stats>
+    <height>250</height>
+    <weight>540</weight>
+    <age>120</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Quantum Manipulation</name>
+      <power_level>92</power_level>
+      <type>telepathy</type>
+    </ability>
+    <ability>
+      <name>Graviton Crush</name>
+      <power_level>78</power_level>
+      <type>strength</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Lyra Vex</name>
+      <species>Stellar Wisp</species>
+      <role>Navigator</role>
+    </companion>
+  </companions>
+</creature>

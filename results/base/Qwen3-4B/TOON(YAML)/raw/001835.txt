@@ -1,0 +1,24 @@
+exhibit:
+  title: "Modern Visions: 20th Century Masterpieces"
+  curator:
+    name: "Dr. Elise M. Lang"
+    contact_email: "curator@artmuseum.org"
+  artworks[1]:
+    - artist: "Pietro Rinaldi"
+      title: "Eclipse of the Sun"
+      year_created: 1973
+      medium: "acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 160.2
+      provenance:
+        previous_owners:
+          - "Patrik Collection, 1985-2001"
+          - "Museum of Modern Art, 2001-2015"
+        acquisition_date: "2015-03-15"
+      awards:
+        - name: "Pulitzer Center on Climate Change"
+          year: 2018
+  schedule:
+    opening_date: "2026-01-10"
+    closing_date: "2026-01-12"

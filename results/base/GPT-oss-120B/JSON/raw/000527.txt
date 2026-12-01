@@ -1,0 +1,60 @@
+{
+  "ecosystem": {
+    "name": "Lumina Rainforest",
+    "location": {
+      "region": "Equatorial Belt, Central Continent",
+      "coordinates": {
+        "latitude": 2.3456,
+        "longitude": 45.6789
+      }
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5,
+      "rainfall_mm_per_year": 2800
+    },
+    "species": [
+      {
+        "common_name": "Glowing Treefrog",
+        "scientific_name": "Hyla luminescens",
+        "population_estimate": 120000,
+        "conservation_status": "Near Threatened",
+        "diet": {
+          "primary_foods": [
+            "small insects",
+            "spores"
+          ]
+        },
+        "habitat": {
+          "description": "Lives in the canopy bromeliads near water pools.",
+          "area_sq_km": 150
+        },
+        "notable_behaviors": [
+          "bioluminescent mating displays",
+          "seasonal migration to lower canopy"
+        ]
+      },
+      {
+        "common_name": "Silverleaf Antelope",
+        "scientific_name": "Antilocera argentata",
+        "population_estimate": 8000,
+        "conservation_status": "Vulnerable",
+        "diet": {
+          "primary_foods": [
+            "grass",
+            "fresh leaves",
+            "fruits"
+          ]
+        },
+        "habitat": {
+          "description": "Open glades and riverbanks within the forest.",
+          "area_sq_km": 300
+        },
+        "notable_behaviors": [
+          "herd formation during dry season",
+          "unique horn clashing rituals"
+        ]
+      }
+    ]
+  }
+}

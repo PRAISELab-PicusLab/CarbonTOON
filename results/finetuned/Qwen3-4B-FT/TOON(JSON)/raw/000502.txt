@@ -1,0 +1,20 @@
+artifact:
+  name: "The Heart of Thoth"
+  origin:
+    civilization: Ancient Nubian
+    estimated_age: 3500
+  materials:
+    primary: Granite
+    secondary: "Lapis Lazuli"
+    composition_percentage: 0.85
+  dimensions:
+    height_cm: 75.0
+    width_cm: 45.0
+    depth_cm: 15.0
+  features[2]:
+    - type: Engraving
+      description: "Depicting a solar disk surrounded by hieroglyphs, representing Thoth."
+      preservation_state: Intact
+    - type: Inlay
+      description: "Inlaid with a rare greenstone symbol of fertility."
+      preservation_state: Worn

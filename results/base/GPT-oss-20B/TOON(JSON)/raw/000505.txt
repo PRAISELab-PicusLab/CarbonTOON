@@ -1,0 +1,23 @@
+artifact:
+  name: "Sphinx of Khufu"
+  discovery_date: "2023-07-15"
+  origin:
+    civilization: "Ancient Egypt"
+    era: "Old Kingdom"
+  materials[2]:
+    - type: "Gold"
+      purity: 99.5
+    - type: "Silver"
+      purity: 85.0
+  dimensions:
+    height_cm: 200
+    width_cm: 150
+    depth_cm: 50
+  inscriptions[2]:
+    - language: "Egyptian Hieroglyphs"
+      translation: "The sun is eternal."
+    - language: "Greek"
+      translation: "To the gods."
+  current_location:
+    museum: "The British Museum"
+    display_case: "Room 12, Case 3"

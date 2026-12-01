@@ -1,0 +1,23 @@
+artifact:
+  name: "Rosetta Stone"
+  type: "stone"
+  discovery_date: "1799-07-15"
+  origin:
+    civilization: "Ptolemaic Egypt"
+    era: "Hellenistic"
+    location:
+      latitude: 31.2167
+      longitude: 29.9167
+  materials:
+    - name: "granodiorite"
+      percentage: 95
+    - name: "paint"
+      percentage: 5
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+  features:
+    - description: "Inscribed with three versions of a decree"
+      significance: "Key to deciphering Egyptian hieroglyphs"
+    - description: "Contains parallel texts in Greek, Demotic, and hieroglyphs"
+      significance: "Bridged ancient Egyptian and Greek languages"

@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Modern Art Exhibition",
+    "curator": {
+      "name": "John Doe",
+      "contact": {
+        "email": "johndoe@example.com",
+        "phone": "+1 123-456-7890"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Jane Smith",
+        "title": "Abstract Expression",
+        "year_created": 2020,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 120.0,
+          "width_cm": 100.0,
+          "depth_cm": 5.0
+        },
+        "provenance": [
+          {
+            "owner": "Private Collector",
+            "acquisition_date": "2015-01-01T00:00:00Z"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2024-03-01T10:00:00Z",
+      "closing_date": "2024-05-31T18:00:00Z"
+    }
+  }
+}

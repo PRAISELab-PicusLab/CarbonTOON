@@ -1,0 +1,35 @@
+exhibit:
+  title: "Ephemeral Echoes"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@artinstitute.edu"
+      phone: "+15551234567"
+  artworks[2]:
+    - artist: "Renoir"
+      title: "Dance at Le Moulin de la Galette"
+      year_created: 1876
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 122
+        width_cm: 127
+        depth_cm: 5
+      provenance[2]:
+        - owner: "Paul Durand-Ruel"
+          acquisition_date: "1877-01-01"
+        - owner: "Alfred Conradi"
+          acquisition_date: "1885-05-15"
+    - artist: "Van Gogh"
+      title: "Starry Night"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+        depth_cm: 3
+      provenance[1]:
+        - owner: "Jules Dechetffe"
+          acquisition_date: "1890-06-01"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-07-15"

@@ -1,0 +1,25 @@
+expedition:
+  mission_name: "Abyssal Horizon"
+  launch_date: "2023-11-15"
+  duration_days: 45
+  crew:
+    - name: "Dr. Elena Vasquez"
+      role: "Marine Biologist"
+      age: 38
+      skills:
+        - Deep-sea ecology
+        - Submersible operation
+        - Species identification
+    - name: "Captain Marcus O'Reilly"
+      role: "Submersible Pilot"
+      age: 42
+      skills:
+        - Underwater navigation
+        - Emergency protocols
+        - Mechanical repairs
+  cargo:
+    manifest_id: "ABY-2023-001"
+    items:
+      - item_name: "Hydrothermal vent samplers"
+        quantity: 12
+        weight_kg: 45.3

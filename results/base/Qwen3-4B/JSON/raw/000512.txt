@@ -1,0 +1,41 @@
+{
+  "puzzle": {
+    "title": "The Enchanted Grid",
+    "description": "A logic puzzle where you must deduce the correct arrangement of symbols in a 3x3 grid based on given clues.",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 15
+    },
+    "author": {
+      "name": "Mina Sorel",
+      "contact": {
+        "email": "minasorel@puzzlemag.com",
+        "website": "https://puzzlemag.com/author/minasorel"
+      }
+    },
+    "hints": [
+      {
+        "text": "The center cell must be a star symbol.",
+        "relevance_score": 0.85
+      },
+      {
+        "text": "All corner cells contain different symbols.",
+        "relevance_score": 0.72
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Start by placing the star symbol in the center cell based on the first hint.",
+        "expected_answer": "Center cell = star"
+      },
+      {
+        "instruction": "Use the second hint to ensure all corner cells have unique symbols.",
+        "expected_answer": "Corners = circle, square, triangle"
+      }
+    ],
+    "metadata": {
+      "tags": ["logic", "grid", "deduction"],
+      "date_created": "2026-01-09"
+    }
+  }
+}

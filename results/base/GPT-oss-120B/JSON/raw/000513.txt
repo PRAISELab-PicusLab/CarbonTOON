@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disc",
+    "discovery_date": "2023-07-15",
+    "origin": {
+      "civilization": "Minoan",
+      "location": "Knossos Palace, Crete"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 98.5
+      },
+      {
+        "type": "Electrum",
+        "purity": 85.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.3,
+      "width_cm": 12.3,
+      "depth_cm": 2.0
+    },
+    "features": [
+      {
+        "description": "Intricate sunburst pattern engraved on the front face",
+        "estimated_age_years": 3500
+      },
+      {
+        "description": "Inlaid lapis lazuli forming a central eye motif",
+        "estimated_age_years": 3500
+      }
+    ],
+    "current_location": {
+      "museum": "National Archaeological Museum of Athens",
+      "display_case": "Case A-12"
+    },
+    "historical_significance": {
+      "summary": "The disc provides insight into Minoan religious symbolism and trade networks, indicating high-status ceremonial use.",
+      "references": [
+        "Smith, J. (2024). 'Minoan Goldwork and Its Socioeconomic Context.' Journal of Aegean Archaeology, 58(2), 101-119."
+      ]
+    }
+  }
+}

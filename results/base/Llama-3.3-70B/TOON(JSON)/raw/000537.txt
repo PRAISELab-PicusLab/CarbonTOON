@@ -1,0 +1,33 @@
+creatureProfile:
+  name: Dragon of Eternity
+  species: Draconis Aeternum
+  age: 500
+  habitat:
+    region: Transylvanian Mountains
+    climate: Alpine
+    features[1]:
+      - type: Cave
+        description: A deep, ancient cave system
+  abilities[3]:
+    - name: Breath of Fire
+      level: 8
+      cooldownSeconds: 60
+    - name: Shadow Teleport
+      level: 6
+      cooldownSeconds: 120
+    - name: Earthquake Stomp
+      level: 9
+      cooldownSeconds: 180
+  appearance:
+    color: Emerald Green
+    size: Large
+    distinctiveMarks[2]:
+      - location: Forehead
+        markType: Horn
+      - location: Spine
+        markType: Ridge
+  diet:
+    primaryFood: Fresh Fish
+    secondaryFoods[2]: 
+      - Berries
+      - Small Mammals

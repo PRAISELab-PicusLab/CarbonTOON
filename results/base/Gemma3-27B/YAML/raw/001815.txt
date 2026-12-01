@@ -1,0 +1,20 @@
+museum:
+  name: "The Grand Antiquarian"
+  location:
+    city: "Veridia"
+    country: "Eldoria"
+  established_year: 1888
+  director:
+    name: "Dr. Aris Thorne"
+    tenure_years: 15
+  galleries:
+    - title: "Ancient Civilizations"
+      theme: "Artifacts from lost empires"
+      artworks:
+        - title: "The Sunstone Tablet"
+          artist: "Lysandra Vael"
+          year_created: 1242
+          medium: "Engraved Obsidian"
+          dimensions:
+            height_cm: 60.5
+            width_cm: 45.2

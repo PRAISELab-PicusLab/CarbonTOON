@@ -1,0 +1,50 @@
+museum {
+  name: "The Grand Historical Museum"
+  location {
+    city: "London"
+    country: "United Kingdom"
+  }
+  established_year: 1888
+  director {
+    name: "Eleanor Vance"
+    tenure_years: 15
+  }
+  galleries[1]{
+    title: "Ancient Civilizations"
+    theme: "History and Culture of Ancient Societies"
+    artworks[1]{
+      title: "The Rosetta Stone Replica"
+      artist: "Unknown"
+      year_created: 1950
+      medium: "Granite"
+      dimensions {
+        height_cm: 1.8
+        width_cm: 0.75
+      }
+    }
+    artworks[2]{
+      title: "Sarcophagus of Amenhotep"
+      artist: "Hyperechis"
+      year_created: 1300
+      medium: "Limestone"
+      dimensions {
+        height_cm: 2.2
+        width_cm: 1.0
+      }
+    }
+  }
+  galleries[2]{
+    title: "Renaissance Masters"
+    theme: "Art and Culture of the Italian Renaissance"
+    artworks[1]{
+      title: "Portrait of a Noblewoman"
+      artist: "Leonardo da Vinci"
+      year_created: 1503
+      medium: "Oil on Canvas"
+      dimensions {
+        height_cm: 0.8
+        width_cm: 0.6
+      }
+    }
+  }
+}

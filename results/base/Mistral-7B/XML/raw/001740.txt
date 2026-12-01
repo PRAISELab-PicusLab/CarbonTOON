@@ -1,0 +1,50 @@
+<creature>
+  <name>Zorvath the Eternal</name>
+  <species>Elder Wyrm</species>
+  <age>1200</age>
+  <habitat>
+    <type>Volcanic Caverns</type>
+    <location>Molten Depths of Vorthax</location>
+    <temperature>450</temperature>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Inferno Breath</name>
+      <level>9</level>
+      <cooldown>60</cooldown>
+    </ability>
+    <ability>
+      <name>Earthquake Roar</name>
+      <level>8</level>
+      <cooldown>120</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>1200</height>
+    <color>Crimson</color>
+    <markings>Charred Scales with Golden Veins</markings>
+  </appearance>
+  <history>
+    <origin>Forge of the First Flame</origin>
+    <majorEvents>
+      <event>
+        <eventName>The Great Sundering</eventName>
+        <year>-500</year>
+      </event>
+      <event>
+        <eventName>Battle of Ember Peaks</eventName>
+        <year>300</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>Rival</relationType>
+      <individual>Ignar the Unbroken</individual>
+    </relationship>
+    <relationship>
+      <relationType>Offspring</relationType>
+      <individual>Vexis the Young</individual>
+    </relationship>
+  </relationships>
+</creature>

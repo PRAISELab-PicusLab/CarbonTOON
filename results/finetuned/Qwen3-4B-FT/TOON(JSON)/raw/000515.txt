@@ -1,0 +1,26 @@
+artifact:
+  name: "Tutankhamun's Golden Mask"
+  origin:
+    civilization: Egyptian
+    era: Late Bronze Age
+  materials:
+    primary: "Gold"
+    secondary: "Iris"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 18.5
+    depth_cm: 2.2
+  features[2]:
+    - type: "inscription"
+      description: "Hieratic writing of Tutankhamun's name and titles"
+      preservation_state: "Moderate (some erosion)"
+    - type: "ornamentation"
+      description: "Detailed eye of Horus design on the forehead"
+      preservation_state: "Excellent"
+  discovery:
+    date_found: "2002-11-27T10:30:00Z"
+    location:
+      country: Egypt
+      coordinates:
+        latitude: 25.3332
+        longitude: 32.4545

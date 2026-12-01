@@ -1,0 +1,28 @@
+creature:
+  name: Zorblax
+  species: Xenonidoid
+  origin:
+    planet: Kryptor-9
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      description: Emits a focused beam of pure energy capable of disrupting electronic systems.
+      power_level: 7
+    - type: Adhesive Tentacle Manipulation
+      description: Uses its elongated tentacles to grasp and manipulate objects, creating temporary gravitational fields.
+      power_level: 5
+  physical_traits:
+    height_cm: 3.2
+    coloration: iridescent violet and deep blue
+    limbs:
+      count: 8
+      types[3]: arm,tentacle,claw
+  history:
+    first_sighting:
+      date: "2025-04-27T09:30:00Z"
+      location: Amazon Rainforest, Brazil
+    known_encounters[2]:
+      - date: "2026-11-15T14:17:00Z"
+        description: Zorblax attempted to communicate through bioluminescent patterns but was unable to be understood.
+      - date: "2027-03-31T07:42:00Z"
+        description: Encrypted data from Zorblax was recovered, hinting at advanced interstellar travel capabilities.

@@ -1,0 +1,25 @@
+artifact:
+  name: "The Celestial Scepter of Nebu"
+  origin:
+    civilization: "Nebu"
+    era: "Bronze Age"
+  description: "A ceremonial scepter adorned with intricate celestial motifs, believed to have been used in religious rituals."
+  discovery:
+    date: "2023-05-15"
+    location:
+      latitude: 31.2001
+      longitude: 29.9187
+    team[2]:
+      - member_name: "Dr. Amina El-Sayed"
+        role: "Archaeologist"
+      - member_name: "Prof. Karim Hassan"
+        role: "Egyptologist"
+  materials[2]:
+    - type: "Bronze"
+      percentage: 85
+    - type: "Lapis Lazuli"
+      percentage: 15
+  dimensions:
+    height_cm: 45
+    width_cm: 8
+    depth_cm: 3

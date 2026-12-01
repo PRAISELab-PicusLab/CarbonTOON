@@ -1,0 +1,27 @@
+artifact:
+  name: Pharaoh's Crown
+  origin:
+    civilization: Ancient Egypt
+    era: Old Kingdom, Dynasty III (ca. 2650–2600 BCE)
+  materials[2]:
+    - type: gold
+      provenance: Nubia
+    - type: lapis lazuli
+      provenance: Afghanistan
+  dimensions:
+    height_cm: 38.5
+    width_cm: 22.0
+    depth_cm: 15.0
+  inscriptions[2]:
+    - language: Hieroglyphic
+      translation: "Great is the sun"
+      position: top edge
+    - language: Demotic
+      translation: "Beloved of the gods"
+      position: inner base
+  current_location:
+    museum: British Museum
+    display_case: "Case 123: Egyptian Artifacts"
+  discovery:
+    date: "2010-11-15T10:30:00Z"
+    discoverer: Dr. Emily Carter, Archaeological Society of Egypt

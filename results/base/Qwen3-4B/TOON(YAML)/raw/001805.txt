@@ -1,0 +1,28 @@
+brewery:
+  name: "Cask & Cask"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1987
+  specialties: [ "schnapps", "kombucha", "sour" ]
+  master_brewer:
+    name: "Luisa M. Cipriani"
+    experience_years: 32
+    awards:
+      - title: "Brewer of the Year"
+        year: 2022
+  beers[2]:
+    - name: "Cask A"
+      style: "schnapps"
+      abv: 12.5
+      ingredients:
+        malts: [ "malt extract", "oatmeal" ]
+        hops: [ "Fuggi", "Nugget" ]
+      release_dates: [ "2023-03-15" ]
+    - name: "Cask B"
+      style: "kombucha"
+      abv: 3.2
+      ingredients:
+        malts: [ "base malt" ]
+        hops: [ "Columbus" ]
+      release_dates: [ "2023-04-01" ]

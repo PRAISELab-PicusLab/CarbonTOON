@@ -1,0 +1,21 @@
+title: "Chocolate Cake"
+author:
+  name: "Jane Doe"
+  contact:
+    email: chef@example.com
+ingredients[1]:
+  - name: Flour
+    quantity: 200
+    unit: grams
+    optional: false
+instructions[1]:
+  - description: "Mix flour with sugar and eggs."
+    duration_minutes: 10
+    tools[1]:
+      - name: Bowl
+        required: true
+nutrition:
+  calories: 2500
+  fat_grams: 120.5
+  protein_grams: 80
+tags[1]: dessert

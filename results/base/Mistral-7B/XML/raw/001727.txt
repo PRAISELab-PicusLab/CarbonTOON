@@ -1,0 +1,67 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Mario</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>15</prepTime>
+  <cookTime>20</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti until al dente. Reserve some pasta water.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a pan, cook the pancetta over medium heat until crispy. Remove from heat and set aside.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>In a bowl, whisk together eggs, grated parmesan, and black pepper.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain the spaghetti, reserving some pasta water, and add it to the pan with the pancetta. Toss well.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Remove the pan from heat and quickly stir in the egg mixture, adding a splash of pasta water to create a creamy sauce.</description>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Serve immediately with additional parmesan and black pepper.</description>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein>25</protein>
+    <fat>35</fat>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+</recipe>

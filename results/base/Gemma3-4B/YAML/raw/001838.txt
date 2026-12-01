@@ -1,0 +1,30 @@
+artifact:
+  name: "Terracotta Warrior Fragment"
+  origin:
+    culture: "Qin Dynasty"
+    era: "221-206 BC"
+    discovery_date: "1974-03-29"
+  dimensions:
+    height_cm: 35.2
+    width_cm: 18.7
+  materials:
+    - "Terracotta"
+    - "Clay"
+    - "Pigments"
+  condition:
+    status: "Fragmented"
+    restoration_history:
+      - date: "1980-05-12"
+        description: "Stabilization and consolidation of fragmented pieces."
+  exhibitions:
+    - location: "The Metropolitan Museum of Art, New York"
+      start_date: "1975-09-15"
+      end_date: "1975-12-31"
+      visitor_count: 150000
+    - location: "The British Museum, London"
+      start_date: "1982-06-01"
+      end_date: "1983-09-01"
+      visitor_count: 80000
+  references:
+    - "High, Anthony. *The Art of the Chinese Terracotta Army*. Harry N. Abrams, 1999."
+    - "Rawson, Jessica. *Qin Terracotta Warriors*. Yale University Press, 2002."

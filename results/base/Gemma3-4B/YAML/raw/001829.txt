@@ -1,0 +1,57 @@
+exhibit:
+  name: "Ancient Civilizations: Echoes of the Past"
+  curator: "Dr. Evelyn Reed"
+  opening_date: "2024-03-15"
+  rooms:
+    - title: "Mesopotamia: Cradle of Civilization"
+      artworks:
+        - artist: "Hammurabi"
+          title: "Stele of Hammurabi"
+          year: 2154
+          medium: "Basalt"
+          dimensions:
+            height_cm: 170
+            width_cm: 55
+            depth_cm: 30
+          provenance: "Royal Collection of Babylon"
+          on_loan: false
+          lender: null
+          return_date: null
+        - artist: "Enlil"
+          title: "Tablet of Enlil"
+          year: 1800
+          medium: "Clay"
+          dimensions:
+            height_cm: 25
+            width_cm: 40
+            depth_cm: 15
+          provenance: "Uruk Archives"
+          on_loan: true
+          lender: "University of Chicago"
+          return_date: "2025-07-01"
+    - title: "Ancient Egypt: Land of the Pharaohs"
+      artworks:
+        - artist: "Thutmose"
+          title: "Golden Mask of Tutankhamun"
+          year: 1327
+          medium: "Gold, Lapis Lazuli, Carnelian"
+          dimensions:
+            height_cm: 54
+            width_cm: 39
+            depth_cm: 14
+          provenance: "Valley of the Kings"
+          on_loan: false
+          lender: null
+          return_date: null
+        - artist: "Akhenaten"
+          title: "Palette of Narmer"
+          year: 3100
+          medium: "Slate"
+          dimensions:
+            height_cm: 60
+            width_cm: 45
+            depth_cm: 10
+          provenance: "Abydos Temple"
+          on_loan: true
+          lender: "British Museum"
+          return_date: "2026-01-15"

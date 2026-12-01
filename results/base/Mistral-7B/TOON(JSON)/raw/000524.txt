@@ -1,0 +1,34 @@
+exhibit:
+  title: "Ancient Civilizations: Art and Culture"
+  curator:
+    name: "Dr. Emily Carter"
+    contact:
+      email: "emily.carter@museum.org"
+      phone: "+1 555-123-4567"
+  artifacts[1]:
+    - id: "ART-001"
+      name: "The Golden Mask of Pharaoh Tutankhamun"
+      artist: "Unknown"
+      year: 1323
+      medium: "Gold, lapis lazuli, quartz, obsidian"
+      provenance:
+        previous_owners[3]: "Tutankhamun","Egyptian Priests","Howard Carter"
+        acquisition_date: "1922-11-04"
+      on_display: true
+      dimensions:
+        height_cm: 58.5
+        width_cm: 30.0
+        depth_cm: 15.0
+    - id: "ART-002"
+      name: "Terracotta Warrior"
+      artist: "Unknown"
+      year: 210
+      medium: "Terracotta"
+      provenance:
+        previous_owners[2]: "Qin Shi Huang","Archaeological Team"
+        acquisition_date: "1974-03-29"
+      on_display: true
+      dimensions:
+        height_cm: 180.0
+        width_cm: 60.0
+        depth_cm: 40.0

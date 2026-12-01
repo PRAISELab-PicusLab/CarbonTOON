@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "Golden Chalice of the Ancients",
+    "origin": {
+      "civilization": "Egyptian",
+      "era": "Bronze Age"
+    },
+    "description": "A golden chalice with intricate hieroglyphics, symbolizing the wealth and power of the ancient Egyptian pharaohs.",
+    "discovery": {
+      "date": "2022-01-01T00:00:00Z",
+      "location": {
+        "latitude": 29.9792,
+        "longitude": 31.1343
+      },
+      "team": [
+        {
+          "member_name": "Dr. Maria Rodriguez",
+          "role": "Lead Archaeologist"
+        },
+        {
+          "member_name": "Dr. John Taylor",
+          "role": "Historian"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "percentage": 80
+      },
+      {
+        "type": "copper",
+        "percentage": 15
+      },
+      {
+        "type": "silver",
+        "percentage": 5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 25,
+      "width_cm": 15,
+      "depth_cm": 10
+    }
+  }
+}

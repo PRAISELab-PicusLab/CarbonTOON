@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Designation-Alpha7",
+    "discovery_date": "2024-03-15",
+    "origin": {
+      "civilization": "Eldoria",
+      "era": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "Bronze",
+        "purity": 88.5
+      },
+      {
+        "type": "Obsidian",
+        "purity": 92.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 18.0,
+      "depth_cm": 7.2
+    },
+    "inscriptions": [
+      {
+        "language": "Eldorian Script",
+        "translation": "The Sun King's Decree"
+      },
+      {
+        "language": "Ancient Common",
+        "translation": "A gift to the Gods"
+      }
+    ],
+    "current_location": {
+      "museum": "National Archaeological Museum",
+      "display_case": "Hall of Eldorian Antiquities, Case 3"
+    }
+  }
+}

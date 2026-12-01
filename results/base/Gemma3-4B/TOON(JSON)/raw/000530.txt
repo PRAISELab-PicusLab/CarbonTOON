@@ -1,0 +1,25 @@
+creature {
+  name: "Grimfang"
+  species: "Shadow Wolf"
+  age: 7
+  attributes {
+    height: 180
+    color: "Midnight Black"
+    abilities[3]: "Shadow Blend", "Enhanced Senses", "Night Vision"
+  }
+  habitat {
+    location: "The Obsidian Peaks"
+    climate: "Arctic"
+    resources[3]: "Rare Minerals", "Frozen Berries", "Cave Systems"
+  }
+  companions[2]{
+    name: "Silas"
+    species: "Snow Leopard"
+    bond_level: 8
+  }
+  companions[2]{
+    name: "Luna"
+    species: "Arctic Fox"
+    bond_level: 6
+  }
+}

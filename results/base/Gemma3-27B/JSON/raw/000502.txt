@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone Replica",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "estimated_age": 2200
+    },
+    "materials": {
+      "primary": "Granodiorite",
+      "secondary": null,
+      "composition_percentage": 95.0
+    },
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "type": "Hieroglyphic Inscription",
+        "description": "Formal hieroglyphic text, detailing a decree issued at Memphis.",
+        "preservation_state": "intact"
+      },
+      {
+        "type": "Demotic Script",
+        "description": "Demotic script section representing the everyday Egyptian language.",
+        "preservation_state": "worn"
+      }
+    ]
+  }
+}

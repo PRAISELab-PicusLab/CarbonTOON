@@ -1,0 +1,24 @@
+recipe:
+  title: Chicken Parmesan
+  author:
+    name: "Alice Johnson"
+    id: 12345
+  ingredients[2]:
+    - name: Chicken Breast
+      quantity: 2
+      unit: kg
+      optional: false
+    - name: Carrots
+      quantity: 1
+      unit: kg
+      optional: true
+  instructions[2]:
+    - description: "Cook chicken breast in a pan until golden brown."
+      duration_minutes: 15
+    - description: "Add carrots and cook until tender."
+      duration_minutes: 10
+  nutrition:
+    calories: 300
+    fat_grams: 5
+    protein_grams: 20
+  tags[2]: chicken,carrots,parmesan

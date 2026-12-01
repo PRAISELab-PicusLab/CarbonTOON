@@ -1,0 +1,73 @@
+<recipe>
+  <title>Spicy Shrimp Scampi with Linguine</title>
+  <author>
+    <name>Giada De Laurentiis</name>
+    <profileUrl>https://www.giadadeLaurentiis.com</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cook linguine according to package directions.</instruction>
+      <timer>
+        <seconds>600</seconds>
+      </timer>
+      <notes>Salt the water generously.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Sauté garlic and red pepper flakes in olive oil until fragrant.</instruction>
+      <timer>
+        <seconds>30</seconds>
+      </timer>
+      <notes>Do not burn the garlic.</notes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Add shrimp and cook until pink and opaque.</instruction>
+      <timer>
+        <seconds>180</seconds>
+      </timer>
+      <notes>Ensure shrimp is fully cooked.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTimeMinutes>20</prepTimeMinutes>
+    <tags>
+      <tag>seafood</tag>
+      <tag>pasta</tag>
+      <tag>spicy</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>550</calories>
+    <fat>25</fat>
+    <protein>40</protein>
+  </nutrition>
+</recipe>

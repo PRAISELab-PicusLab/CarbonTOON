@@ -1,0 +1,28 @@
+expedition:
+  name: Ares VI
+  team:
+    members[1]:
+      - full_name: Dr. Aris Thorne
+        role: Astrobiologist
+        skills[3]: Lead Researcher, Xenobiology, Data Analysis, Fieldwork
+        equipment[2]{item,quantity}:
+          Spectrometer,1
+          Sample Containers,10
+          Protective Suit,1
+    designation: Exploration Team Alpha
+  destination:
+    planet: Kepler-186f
+    coordinates:
+      latitude: 23.5
+      longitude: -110.2
+  objectives:
+    primary: Search for evidence of extraterrestrial life
+    secondary[2]: Analyze atmospheric composition, Map geological features
+  timeline:
+    departure_date: 2024-03-15
+    estimated_arrival: 2025-01-20
+  resources:
+    supplies:
+      food_kg: 500.0
+      water_liters: 800.0
+    vehicles[2]: Lander,Rover,Drone

@@ -1,0 +1,31 @@
+<planet>
+  <name>Zyphera</name>
+  <mass>5.2</mass>
+  <orbital_period>400</orbital_period>
+  <distance_from_star>1.5</distance_from_star>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>1.2</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>15</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunara</name>
+      <diameter>3000</diameter>
+      <discovered_by>Dr. A. Smith</discovered_by>
+      <discovery_date>2023-07-15</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <composition>Ice particles</composition>
+      <radius>50000</radius>
+    </ring>
+  </rings>
+</planet>

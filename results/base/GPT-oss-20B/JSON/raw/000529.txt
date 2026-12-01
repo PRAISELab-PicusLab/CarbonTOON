@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Zylox",
+    "species": "Luminoid",
+    "origin": {
+      "planet": "Elysium Prime",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Photon Burst",
+        "strength": 85,
+        "cooldown_seconds": 12
+      },
+      {
+        "type": "Quantum Cloak",
+        "strength": 72,
+        "cooldown_seconds": 20
+      }
+    ],
+    "appearance": {
+      "color": "emerald",
+      "size_meters": 3.5,
+      "features": [
+        "bioluminescent wings",
+        "six segmented limbs"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Kira",
+        "species": "Nebulite",
+        "role": "guardian"
+      },
+      {
+        "name": "Thrax",
+        "species": "Voidwalker",
+        "role": "navigator"
+      }
+    ]
+  }
+}

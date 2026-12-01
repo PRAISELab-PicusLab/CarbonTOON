@@ -1,0 +1,50 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <profileUrl>https://example.com/giovanni-rossi</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil the spaghetti in salted water until al dente.</instruction>
+      <timer>
+        <seconds>600</seconds>
+      </timer>
+      <notes>Keep a cup of pasta water for later.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Whisk eggs with grated Parmesan and pepper.</instruction>
+      <timer>
+        <seconds>0</seconds>
+      </timer>
+      <notes>Use fresh Parmesan for best flavor.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTimeMinutes>30</prepTimeMinutes>
+    <tags>
+      <tag>vegetarian</tag>
+      <tag>quick</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>650</calories>
+  </nutrition>
+</recipe>

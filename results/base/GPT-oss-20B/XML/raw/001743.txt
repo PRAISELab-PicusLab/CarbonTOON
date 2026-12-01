@@ -1,0 +1,46 @@
+<creature>
+  <name>Drakosauris Luminis</name>
+  <species>Draconic Amphibian</species>
+  <habitat>
+    <region>Verdant Isles of Zephyria</region>
+    <climate>Temperate rainforest</climate>
+  </habitat>
+  <traits>
+    <trait>
+      <traitName>Bioluminescent Veins</traitName>
+      <severity>High</severity>
+      <description>Glowing veins emit a soft blue light, used for communication.</description>
+    </trait>
+    <trait>
+      <traitName>Regenerative Scales</traitName>
+      <severity>Medium</severity>
+      <description>Scales can regenerate within 24 hours after injury.</description>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <abilityName>Temporal Echo</abilityName>
+      <cooldownSeconds>120</cooldownSeconds>
+      <effect>Creates a brief echo of the creature's past actions, confusing predators.</effect>
+    </ability>
+    <ability>
+      <abilityName>Mist Cloak</abilityName>
+      <cooldownSeconds>90</cooldownSeconds>
+      <effect>Generates a dense mist that obscures vision.</effect>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>
+      <primary>Emerald Green</primary>
+      <secondary>Silver</secondary>
+    </color>
+    <size>
+      <heightCm>250</heightCm>
+      <weightKg>180</weightKg>
+    </size>
+  </appearance>
+  <discovery>
+    <dateDiscovered>2025-07-14</dateDiscovered>
+    <discoveredBy>Dr. Elara Myles, Mythic Research Institute</discoveredBy>
+  </discovery>
+</creature>

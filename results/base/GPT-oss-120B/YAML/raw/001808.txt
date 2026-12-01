@@ -1,0 +1,23 @@
+creature:
+  name: "Luminaris"
+  species: "Aetherial Drake"
+  age: 127
+  habitat:
+    region: "Celestial Peaks"
+    climate: "Temperate mist"
+  abilities:
+    - type: "Photon Breath"
+      description: "Emits a concentrated beam of blinding light that can disorient prey."
+      power_level: 9
+    - type: "Gravity Shift"
+      description: "Temporarily alters local gravity, allowing it to float or crush objects."
+      power_level: 7
+  appearance:
+    color: "Iridescent silver"
+    size:
+      height_cm: 250
+      weight_kg: 340
+  behavior:
+    - patterns: "Soars at dawn to absorb solar energy"
+    - patterns: "Creates luminous circles in the sky during mating rituals"
+    - patterns: "Hides in cloud formations when threatened"

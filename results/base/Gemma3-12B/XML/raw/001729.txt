@@ -1,0 +1,39 @@
+<creature>
+  <name>Xylar-7</name>
+  <species>Silicoid</species>
+  <origin>
+    <planet>Ky'than Prime</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <physiology>
+    <height>250</height>
+    <weight>180</weight>
+    <limbs>6</limbs>
+  </physiology>
+  <abilities>
+    <ability>
+      <name>Crystalline Blast</name>
+      <powerLevel>75</powerLevel>
+      <type>Elemental</type>
+      <cooldownSeconds>15.5</cooldownSeconds>
+    </ability>
+    <ability>
+      <name>Phase Shift</name>
+      <powerLevel>60</powerLevel>
+      <type>Physical</type>
+      <cooldownSeconds>8.2</cooldownSeconds>
+    </ability>
+  </abilities>
+  <equipment>
+    <item>
+      <itemName>Resonance Amplifier</itemName>
+      <rarity>Rare</rarity>
+      <acquiredFrom>Ky'than Ruins</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Increases Crystalline Blast damage by 20%</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+  </equipment>
+</creature>

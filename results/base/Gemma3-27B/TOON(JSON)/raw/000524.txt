@@ -1,0 +1,21 @@
+exhibit:
+  title: "Ancient Egyptian Treasures"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "evelyn.reed@museum.org"
+      phone: "+15551234567"
+  artifacts[1]:
+    - id: "AE-101"
+      name: "Sarcophagus of Amenhotep"
+      artist: "Unknown"
+      year: 1350
+      medium: "Painted Wood"
+      provenance:
+        previous_owners[2]: "Lord Carnarvon","Howard Carter"
+        acquisition_date: "1922-11-26"
+      on_display: true
+      dimensions:
+        height_cm: 220.0
+        width_cm: 80.0
+        depth_cm: 90.0

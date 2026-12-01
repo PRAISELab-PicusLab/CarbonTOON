@@ -1,0 +1,23 @@
+artifact:
+  name: "Temple of the Sun"
+  type: "statue"
+  discovery_date: "2023-04-05T14:30:00Z"
+  origin:
+    civilization: "Mycan"
+    era: "Bronze Age"
+    location:
+      latitude: 34.0522
+      longitude: -118.2437
+  materials:
+    - name: "lapis lazuli"
+      percentage: 72.5
+    - name: "mica"
+      percentage: 27.5
+  dimensions:
+    height_cm: 120.5
+    width_cm: 85.3
+  features:
+    - description: "Graffiti inscriptions in ancient Mycan script"
+      significance: "Records of a solar festival"
+    - description: "Inlaid gold filigree on the base"
+      significance: "Indicates high status of the worshiper"

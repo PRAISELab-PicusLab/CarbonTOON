@@ -1,0 +1,25 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "Lena Marini"
+    contact:
+      email: "lena.marini@example.com"
+  ingredients[2]:
+    0:
+      name: "Spaghetti"
+      quantity: 200
+      unit: "grams"
+    1:
+      name: "Bolognese sauce"
+      quantity: 400
+      unit: "grams"
+  instructions[2]:
+    0:
+      order: 1
+      description: "Sauté garlic and onion in butter until fragrant."
+    1:
+      order: 2
+      description: "Add cooked spaghetti and bolognese sauce, mix well."
+  metadata:
+    cuisine: "Italian"
+    prepTime: "PT30M"

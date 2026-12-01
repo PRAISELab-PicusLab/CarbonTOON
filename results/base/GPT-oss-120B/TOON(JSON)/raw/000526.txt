@@ -1,0 +1,21 @@
+museum:
+  name: Imaginary Art Museum
+  location:
+    city: Fictionville
+    country: Utopia
+  established_year: 1920
+  director:
+    name: Dr. Aurelia Finch
+    tenure_years: 5
+  exhibits[1]:
+    - title: Dreamscape
+      artist: Luna Selene
+      year_created: 1888
+      medium: oil on canvas
+      dimensions:
+        height_cm: 120.5
+        width_cm: 80.2
+      on_display: true
+      provenance:
+        previous_owners[2]: Collector A, Collector B
+        acquisition_date: 2022-09-15

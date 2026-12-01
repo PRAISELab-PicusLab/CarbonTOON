@@ -1,0 +1,44 @@
+<creature>
+  <name>Xylar-7</name>
+  <species>Silvanian Shifter</species>
+  <origin>
+    <planet>Aethel</planet>
+    <galaxy>Andromeda Prime</galaxy>
+  </origin>
+  <physiology>
+    <height>2.15</height>
+    <weight>110.5</weight>
+    <limbs>6</limbs>
+  </physiology>
+  <abilities>
+    <ability>
+      <name>Phase Shift</name>
+      <powerLevel>78</powerLevel>
+      <type>Psychic</type>
+      <cooldownSeconds>15.2</cooldownSeconds>
+    </ability>
+    <ability>
+      <name>Bio-Regeneration</name>
+      <powerLevel>45</powerLevel>
+      <type>Physical</type>
+      <cooldownSeconds>60</cooldownSeconds>
+    </ability>
+  </abilities>
+  <equipment>
+    <item>
+      <itemName>Aethelian Resonance Blade</itemName>
+      <rarity>Rare</rarity>
+      <acquiredFrom>Ancient Ruins of Xylar</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Amplified Energy Projection</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+    <item>
+      <itemName>Silvanian Camouflage Cloak</itemName>
+      <rarity>Common</rarity>
+      <acquiredFrom>Forest Floor</acquiredFrom>
+    </item>
+  </equipment>
+</creature>

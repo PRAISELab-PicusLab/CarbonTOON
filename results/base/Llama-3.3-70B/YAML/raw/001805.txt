@@ -1,0 +1,53 @@
+brewery:
+  name: Golden Tap Brewery
+  location:
+    city: Portland
+    country: USA
+  established_year: 2010
+  specialties:
+    - IPA
+    - Stout
+    - Sour
+  master_brewer:
+    name: Emily J. Miller
+    experience_years: 15
+    awards:
+      - title: Master Brewer of the Year
+        year: 2018
+  beers:
+    - name: Sunset IPA
+      style: India Pale Ale
+      abv: 6.5
+      ingredients:
+        malts:
+          - Pale Malt
+          - Wheat Malt
+        hops:
+          - Cascade
+          - Simcoe
+      release_dates:
+        - 2015-06-01
+    - name: Midnight Eclipse
+      style: Imperial Stout
+      abv: 10.2
+      ingredients:
+        malts:
+          - Roasted Barley
+          - Chocolate Malt
+        hops:
+          - Centennial
+          - Columbus
+      release_dates:
+        - 2012-11-15
+    - name: Berry Burst Sour
+      style: Fruit Sour
+      abv: 5.8
+      ingredients:
+        malts:
+          - Pilsner Malt
+          - Acidulated Malt
+        hops:
+          - Hallertau
+          - Saaz
+      release_dates:
+        - 2018-03-20

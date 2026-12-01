@@ -1,0 +1,51 @@
+recipe:
+  title: "Grandma's Apple Pie"
+  author:
+    name: "Eleanor Ainsworth"
+    profileUrl: "https://example.com/author/eleanor-a"
+  tags[6]: dessert,pie,apple,fall,baking,traditional
+  ingredients[5]:
+    - name: All-purpose Flour
+      quantity: 2.5
+      unit: cups
+    - name: Granulated Sugar
+      quantity: 1.25
+      unit: cups
+    - name: Salt
+      quantity: 0.5
+      unit: tsp
+    - name: Unsalted Butter
+      quantity: 1
+      unit: cup
+      state: cubed
+    - name: Apples (Granny Smith)
+      quantity: 6
+      unit: medium
+      state: peeled and sliced
+  instructions[4]:
+    - stepNumber: 1
+      description: Preheat oven to 375°F (190°C).
+      timer:
+        durationMinutes: 10
+        optional: false
+    - stepNumber: 2
+      description: Line a 9-inch pie plate with pastry.
+      timer:
+        durationMinutes: 5
+        optional: false
+    - stepNumber: 3
+      description: Mix flour, sugar, and salt. Cut in butter until mixture resembles meal dough.
+      timer:
+        durationMinutes: 8
+        optional: false
+    - stepNumber: 4
+      description: Add ice water and mix until just combined.
+      timer:
+        durationMinutes: 3
+        optional: false
+  nutrition:
+    calories: 350
+    fat: 10
+    carbohydrates: 50
+    protein: 5
+    servingSize: 8

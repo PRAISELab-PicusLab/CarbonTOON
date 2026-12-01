@@ -1,0 +1,32 @@
+artifact{
+  name: "Ceremonial Bronze Mask"
+  culture: "Mayan"
+  period: "Late Classic"
+  type: "bronze"
+  materials[0]{
+    quantity_grams: 185
+    type: "gold"
+  }
+  materials[1]{
+    quantity_grams: 75
+    type: "obsidian"
+  }
+  dimensions{
+    height_cm: 22
+    width_cm: 15
+    depth_cm: 10
+  }
+  features[0]{
+    description: "Intricately carved with depictions of deities and glyphs."
+    estimated_age_years: 600
+  }
+  features[1]{
+    description: "The mask exhibits signs of ritual use and wear."
+    estimated_age_years: 580
+  }
+  current_location{
+    museum: "National Museum of Anthropology, Mexico City"
+    room: "Mayan Art"
+    display_case: "MNA-123"
+  }
+}

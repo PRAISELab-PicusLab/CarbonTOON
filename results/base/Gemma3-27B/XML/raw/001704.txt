@@ -1,0 +1,97 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Maria Rodriguez</name>
+    <contact>
+      <email>maria.rodriguez@example.com</email>
+    </contact>
+  </author>
+  <prep_time_minutes>15</prep_time_minutes>
+  <cook_time_minutes>30</cook_time_minutes>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeno</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Prepare the mango salsa. Dice the mango, red onion, and jalapeno.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>
+          <name>Cutting Board</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Knife</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Season chicken breasts with salt and pepper. Grill or bake until cooked through.</description>
+      <duration_minutes>20</duration_minutes>
+      <tools>
+        <tool>
+          <name>Grill or Oven</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Tongs</name>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Top the cooked chicken with the fresh mango salsa. Serve immediately.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>
+          <name>Spoon</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <fat_grams>15</fat_grams>
+    <protein_grams>40</protein_grams>
+    <carbohydrates_grams>30</carbohydrates_grams>
+  </nutrition>
+  <tags>
+    <tag>Chicken</tag>
+    <tag>Salsa</tag>
+    <tag>Mango</tag>
+    <tag>Spicy</tag>
+    <tag>Healthy</tag>
+  </tags>
+</recipe>

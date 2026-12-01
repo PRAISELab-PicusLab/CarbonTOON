@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "name": "",
+    "origin": {
+      "civilization": "",
+      "estimated_age": 0
+    },
+    "materials": {
+      "primary": "",
+      "secondary": null,
+      "composition_percentage": 0
+    },
+    "dimensions": {
+      "height_cm": 0,
+      "width_cm": 0,
+      "depth_cm": 0
+    },
+    "features": [
+      {
+        "type": "",
+        "description": "",
+        "preservation_state": ""
+      },
+      {
+        "type": "",
+        "description": "",
+        "preservation_state": ""
+      }
+    ]
+  }
+}

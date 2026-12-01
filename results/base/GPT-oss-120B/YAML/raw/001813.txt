@@ -1,0 +1,32 @@
+ecosystem:
+  name: "Celestia Rift Forest"
+  location:
+    latitude: -12.3456
+    longitude: 98.7654
+  climate:
+    type: "temperate"
+    average_temperature_celsius: 16.3
+  flora:
+    - species: "Lumina Orchid"
+      population_estimate: 12400
+      notable_features:
+        - "bioluminescent petals that glow at night"
+        - "roots filter heavy metals from soil"
+    - species: "Silverleaf Fern"
+      population_estimate: 56000
+  fauna:
+    - species: "Azure Skyfox"
+      diet: "omnivore"
+      population_estimate: 320
+      conservation_status: "vulnerable"
+    - species: "Crimson River Turtle"
+      diet: "herbivore"
+      population_estimate: 1500
+      conservation_status: "least concern"
+  events:
+    - event_name: "Great Bloom"
+      date: "2023-04-22"
+      impact_summary: "Mass flowering increased pollinator activity, boosting seed dispersal."
+    - event_name: "River Flood"
+      date: "2024-09-10"
+      impact_summary: "Overflow reshaped riverbanks, creating new wetlands and displacing some fauna."

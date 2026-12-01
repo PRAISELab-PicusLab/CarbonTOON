@@ -1,0 +1,68 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <description>A classic Italian pasta dish made with eggs, cheese, pancetta, and pepper.</description>
+  <cuisine>Italian</cuisine>
+  <servings>4</servings>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1.0</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil water in a large pot, add salt, and cook spaghetti until al dente.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>In a pan, cook pancetta until crisp. Remove from heat.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Whisk eggs and Parmesan together in a bowl.</instruction>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Drain spaghetti, combine with pancetta and egg mixture, toss quickly, and season with pepper.</instruction>
+      <duration>PT3M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>500</calories>
+    <protein>20.0</protein>
+    <fat>15.0</fat>
+    <carbohydrates>60.0</carbohydrates>
+  </nutrition>
+</recipe>

@@ -1,0 +1,44 @@
+<planet>
+  <name>Kepler-452b</name>
+  <type>terrestrial</type>
+  <discovery date="2015-07-23">
+    <method>transit</method>
+    <telescope>Kepler Space Telescope</telescope>
+  </discovery>
+  <orbit>
+    <period>385.0</period>
+    <eccentricity>0.02</eccentricity>
+    <semi_major_axis>1.05</semi_major_axis>
+  </orbit>
+  <atmosphere>
+    <composition>CO2, N2, H2O</composition>
+    <pressure>1.2</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Kepler-452b I</name>
+      <diameter>1200</diameter>
+      <discovery year="2020"/>
+      <composition>rocky</composition>
+    </moon>
+    <moon>
+      <name>Kepler-452b II</name>
+      <diameter>950</diameter>
+      <discovery year="2021"/>
+      <composition>icy</composition>
+    </moon>
+  </moons>
+  <rings present="true">
+    <count>3</count>
+    <details>
+      <ring>
+        <material>ice</material>
+        <width>500</width>
+      </ring>
+      <ring>
+        <material>rock</material>
+        <width>300</width>
+      </ring>
+    </details>
+  </rings>
+</planet>

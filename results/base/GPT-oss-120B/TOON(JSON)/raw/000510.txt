@@ -1,0 +1,18 @@
+museum:
+  name: "Imaginary Art Museum"
+  location:
+    city: Fictionopolis
+    country: Utopia
+  established_year: 1995
+  director:
+    full_name: "Alexandra Muse"
+    start_date: 2020-01-15
+  galleries[1]:
+    - title: "Modern Visions"
+      theme: "Contemporary abstract art"
+      artworks[1]:
+        - title: Dreamscape
+          artist: "Liam Aurora"
+          year_created: 2018
+          medium: "Oil on canvas"
+          dimensions: "150x100 cm"

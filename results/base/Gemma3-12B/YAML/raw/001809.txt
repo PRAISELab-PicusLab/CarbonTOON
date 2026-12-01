@@ -1,0 +1,36 @@
+artifact:
+  name: "The Sunstone Diadem"
+  origin: "Solarian Empire"
+  discovery:
+    date: "2023-10-27"
+    location: "Valley of Whispers, Xylos"
+  dimensions:
+    height_cm: 18.5
+    width_cm: 25.2
+  materials:
+    - "Gold"
+    - "Lapis Lazuli"
+    - "Obsidian"
+    - "Quartz"
+  inscriptions:
+    - language: "Ancient Solarian"
+      text: "By the light of Sol, may the wearer be blessed."
+    - language: "Common Xylossian"
+      text: "A relic of forgotten kings, a beacon of lost power."
+  current_location:
+    museum: "Xylos National Museum"
+    city: "Aethelburg"
+  restorations:
+    - year: 1987
+      description: "Cleaning and stabilization of lapis lazuli inlays."
+    - year: 2015
+      description: "Repair of minor cracks in obsidian frame."
+    - year: 2023
+      description: "Full conservation assessment and protective coating application."
+  history:
+    - era: "Solarian Zenith"
+      description: "Believed to have been worn by the Sun-King Theron during the annual Solstice Festival."
+    - era: "The Great Collapse"
+      description: "Lost during the empire's downfall, buried with the royal family."
+    - era: "Rediscovery"
+      description: "Unearthed by archaeologists during excavations in the Valley of Whispers."

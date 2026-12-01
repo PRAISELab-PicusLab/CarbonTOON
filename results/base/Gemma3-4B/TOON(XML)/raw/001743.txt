@@ -1,0 +1,42 @@
+creature {
+  name: "Nyxshade"
+  species: "Umbral Sylph"
+  habitat {
+    region: "Shadowfen Marshes"
+    climate: "Perpetual Twilight"
+  }
+  traits[2]{
+    traitName: "Shadow Mimicry"
+    severity: "High"
+    description: "Can perfectly mimic the appearance and sounds of its surroundings."
+  }
+  traits[2]{
+    traitName: "Ethereal Resilience"
+    severity: "Medium"
+    description: "Highly resistant to physical damage and most forms of magic."
+  }
+  abilities[2]{
+    abilityName: "Shadow Bolt"
+    cooldownSeconds: 5
+    effect: "Fires a bolt of condensed shadow energy."
+  }
+  abilities[2]{
+    abilityName: "Umbral Shift"
+    cooldownSeconds: 10
+    effect: "Briefly becomes intangible, allowing it to pass through solid objects."
+  }
+  appearance {
+    color {
+      primary: "Obsidian Black"
+      secondary: "Violet"
+    }
+    size {
+      heightCm: 250
+      weightKg: 80
+    }
+  }
+  discovery {
+    dateDiscovered: "2024-10-27T14:30:00.000Z"
+    discoveredBy: "Professor Eldrin Blackwood"
+  }
+}

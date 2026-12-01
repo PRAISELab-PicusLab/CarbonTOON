@@ -1,0 +1,28 @@
+museum:
+  name: "Artifex Central Museum"
+  location:
+    city: "Neon City"
+    country: "The United States of Aetheria"
+  established_year: 1887
+  director:
+    name: Dr. Elara Voss
+    tenure_years: 15
+  departments[2]{name,head}:
+    - name: Modern Art
+      head: Professor Mira Dorne
+    - name: Ancient Civilizations
+      head: Dr. Orion Kael
+  departments[0].collections[2]:
+    - title: "The Clockwork Phoenix"
+      year_acquired: 2013
+      artist: Aetherius Valt
+      medium: brass and clockwork
+      on_display: true
+    - title: "The Mirror of Lost Tongues"
+      year_acquired: 2005
+      artist: Lyra Sol
+      medium: polished obsidian
+      on_display: false
+  opening_hours:
+    weekdays: "10:00 AM – 6:00 PM"
+    weekends: "10:00 AM – 8:00 PM"

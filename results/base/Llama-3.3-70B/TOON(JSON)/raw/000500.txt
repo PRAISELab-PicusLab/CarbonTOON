@@ -1,0 +1,36 @@
+novel:
+  title: A Tale of Two Cities
+  author:
+    name: Charles Dickens
+    birth_year: 1812
+  publication:
+    year: 1859
+    publisher: Chapman and Hall
+  genres[3]: 
+    - Historical Fiction
+    - Drama
+    - Adventure
+  characters[2]:
+    - name: Charles Darnay
+      role: Protagonist
+      traits[3]: 
+        - Courageous
+        - Loyal
+        - Intelligent
+    - name: Sydney Carton
+      role: Antagonist
+      traits[2]: 
+        - Brooding
+        - Sacrificial
+  chapters[2]:
+    - title: Chapter 1 - The Period
+      word_count: 2500
+      events[3]: 
+        - Introduction to London and Paris
+        - The storming of the Bastille
+        - Meeting of the main characters
+    - title: Chapter 2 - The Mail
+      word_count: 2000
+      events[2]: 
+        - The journey to Dover
+        - The introduction of the mysterious stranger

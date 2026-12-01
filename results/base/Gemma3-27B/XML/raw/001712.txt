@@ -1,0 +1,39 @@
+<intergalactic_creature>
+  <creature>
+    <name>Xylar'thos the Void Wanderer</name>
+    <species>Aetherian Serpent</species>
+    <origin>
+      <planet>Ky'than</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <stats>
+      <height>350</height>
+      <weight>180.5</weight>
+      <age>237</age>
+    </stats>
+    <abilities>
+      <ability>
+        <name>Void Manipulation</name>
+        <power_level>95</power_level>
+        <type>Dimensional</type>
+      </ability>
+      <ability>
+        <name>Energy Absorption</name>
+        <power_level>78</power_level>
+        <type>Defensive</type>
+      </ability>
+    </abilities>
+    <companions>
+      <companion>
+        <name>Zylara</name>
+        <species>Ky'thanian Lumiflora</species>
+        <role>Symbiotic Partner</role>
+      </companion>
+      <companion>
+        <name>Rorgon-7</name>
+        <species>Grolak Battle Automaton</species>
+        <role>Guardian</role>
+      </companion>
+    </companions>
+  </creature>
+</intergalactic_creature>

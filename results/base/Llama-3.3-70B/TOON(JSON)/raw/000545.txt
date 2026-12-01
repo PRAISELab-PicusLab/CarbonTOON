@@ -1,0 +1,21 @@
+artifact:
+  name: Artifact Name
+  origin:
+    civilization: Ancient Civilization
+    epoch: Bronze Age
+  materials[2]:
+    - type: Primary Material
+      provenance: Material Source
+    - type: Additional Material
+      provenance: Additional Material Source
+  dimensions:
+    height_cm: 10.5
+    width_cm: 5.2
+    depth_cm: 2.8
+  features[1]:
+    - description: Notable Feature
+      estimated_age_years: 2000
+  inscriptions:
+    language: Latin
+    text: Original Inscription
+    translation: English Translation

@@ -1,0 +1,25 @@
+artifact:
+  name: "Ritual Vessel from the Indus Valley"
+  origin:
+    civilization: "Harappan Culture"
+    epoch: "Late Bronze Age"
+  materials[2]:
+    - type: "ceramic"
+      provenance: "local clay deposits in Mohenjo-Daro"
+    - type: "gold"
+      provenance: "mining sites in Kutch"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 15.8
+  features[3]:
+    - description: "incised symbolic designs on the base"
+      estimated_age_years: 3400
+    - description: "stratified layering with mineral pigments"
+      estimated_age_years: 3350
+    - description: "inscribed hieroglyphic sequence"
+      estimated_age_years: 3300
+  inscriptions:
+    language: "Indus Script"
+    text: "DIKAN"
+    translation: "Royal decree of the king"

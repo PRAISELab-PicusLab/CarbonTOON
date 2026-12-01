@@ -1,0 +1,37 @@
+expedition:
+  name: Aurora Mission
+  launch_date: 2050-03-15
+  destination:
+    planet: Mars
+    moons:
+      - Phobos
+      - Deimos
+  crew:
+    - role: Commander
+      name: Sarah Jenkins
+      age: 35
+      skills:
+        - Leadership
+        - Navigation
+        - Emergency Response
+    - role: Engineer
+      name: Michael Patel
+      skills:
+        - Mechanical Repair
+        - Electronics
+        - Robotics
+  cargo:
+    supplies:
+      food_kg: 500.0
+      water_liters: 2000.0
+    equipment:
+      - type: Communication Devices
+        quantity: 5
+      - type: Medical Kits
+        quantity: 3
+  mission_objectives:
+    primary: To search for signs of life on Mars
+    secondary:
+      - Conduct geological surveys of Martian terrain
+      - Test new propulsion technologies
+      - Evaluate the psychological effects of long-term space travel on crew members

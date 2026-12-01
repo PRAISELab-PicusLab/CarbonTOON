@@ -1,0 +1,20 @@
+planet:
+  name: Xandar
+  mass: 1.23
+  orbital_period: 365.25
+  distance_from_star: 1.0
+  atmosphere:
+    composition: nitrogen,oxygen,argon
+    pressure: 1
+    layers[1]:
+      - name: Troposphere
+        altitude_range: 0-12
+        temperature: 15
+  moons[1]:
+    - name: Luna
+      diameter: 3474
+      discovered_by: Galileo
+      discovery_date: 1610-01-07
+  rings[1]:
+    - composition: ice
+      radius: 70000

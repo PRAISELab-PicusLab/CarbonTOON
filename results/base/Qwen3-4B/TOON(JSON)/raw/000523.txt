@@ -1,0 +1,23 @@
+creature:
+  name: Xyloth
+  type: Chitinous Exo-arche
+  origin:
+    planet: Virellion-7
+    galaxy: Trisolar
+  abilities[2]:
+    0:
+      name: Bioluminescent Symbiosis
+      power_level: 9.2
+    1:
+      name: Gravitic Tendrils
+      power_level: 7.8
+  habitat:
+    environment: Tidally Fluctuating Biomes
+    temperature_range: -120C to 220C
+    resources[2]:
+      0: Quantum Symbiont
+      1: Nematic Resin
+  appearance:
+    color: Prismatic
+    size: 3.4 meters
+    distinctive_feature: Adaptive Exoskeleton

@@ -1,0 +1,39 @@
+{
+  "name": "Stone Tablet of Uruk",
+  "origin": {
+    "period": "Early Dynastic Period",
+    "region": "Mesopotamia"
+  },
+  "materials": [
+    {
+      "type": "Stone",
+      "provenance": "Local limestone quarry"
+    },
+    {
+      "type": "Cuneiform script",
+      "provenance": "Handcrafted by Sumerian scribes"
+    }
+  ],
+  "dimensions": {
+    "height_cm": 30,
+    "width_cm": 45,
+    "depth_cm": 5
+  },
+  "features": [
+    {
+      "description": "Carved cuneiform inscriptions",
+      "condition": "well-preserved"
+    },
+    {
+      "description": "Edge wear indicating handling",
+      "condition": "moderately eroded"
+    }
+  ],
+  "discovery": {
+    "location": {
+      "latitude": 32.5,
+      "longitude": 44.4
+    },
+    "date_found": "2023-07-15"
+  }
+}

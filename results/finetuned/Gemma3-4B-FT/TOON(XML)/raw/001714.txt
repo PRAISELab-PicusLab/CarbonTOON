@@ -1,0 +1,26 @@
+planet:
+  name: Xylos
+  type: terrestrial
+  discovery:
+    year: 2347
+    method: Space-based Telescope Array
+  atmosphere:
+    composition: Nitrogen,Oxygen,Argon
+    pressure: 110
+  moons[2]:
+    - name: Luna Prime
+      diameter: 1500
+      discovery_date: "2075-03-15T10:30:00Z"
+      features[2]:
+        - type: Mountain Range
+          description: "A massive chain of jagged peaks covering a large section of the surface."
+        - type: Lava Fields
+          description: "Extensive regions of cooled lava flows, indicating recent volcanic activity."
+    - name: Umbra Minor
+      diameter: 800
+      discovery_date: "2120-09-22T14:00:00Z"
+      features[1]:
+        - type: Impact Crater
+          description: A significant impact crater with remnants of ejected material.
+  rings:
+    - radius: 5000000

@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "The Golden Chalice",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "era": "Late Bronze Age"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Lapis Lazuli, Carnelian"
+    },
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 15.2,
+      "depth_cm": 10.8
+    },
+    "features": [
+      {
+        "type": "inscription",
+        "description": "Hieroglyphic text describing the chalice's purpose",
+        "preservation_state": "Well-preserved"
+      },
+      {
+        "type": "ornamentation",
+        "description": "Intricate patterns of gods and goddesses",
+        "preservation_state": "Partially worn"
+      }
+    ],
+    "discovery": {
+      "date_found": "1922-03-01",
+      "location": {
+        "country": "Egypt",
+        "coordinates": {
+          "latitude": 29.9792,
+          "longitude": 31.1343
+        }
+      }
+    }
+  }
+}

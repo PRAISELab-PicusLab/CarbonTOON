@@ -1,0 +1,50 @@
+{
+  "mythicalCreature": {
+    "name": "Aetherwyrm",
+    "origin": {
+      "region": "Highlands of Eldoria",
+      "era": "Age of the First Storms"
+    },
+    "appearance": {
+      "color": "emerald-green",
+      "size": "30 meters"
+    },
+    "abilities": [
+      {
+        "title": "Storm Summoning",
+        "description": "Can call forth violent storms that strike the land.",
+        "powerLevel": 9
+      },
+      {
+        "title": "Ethereal Shift",
+        "description": "Can phase through solid matter.",
+        "powerLevel": 7
+      },
+      {
+        "title": "Echoing Roar",
+        "description": "A roar that can shatter stone and disorient foes.",
+        "powerLevel": 6
+      }
+    ],
+    "habitats": [
+      {
+        "location": "Crystal Caverns of Thalor",
+        "environment": "cave",
+        "threatLevel": "high"
+      }
+    ],
+    "encounters": [
+      {
+        "date": "2023-07-14",
+        "witness": "Dr. Liora Venn, expedition team",
+        "outcome": "The creature escaped after a brief skirmish, leaving behind a trail of shattered crystals."
+      }
+    ],
+    "relatedLegends": [
+      {
+        "title": "The Dawn of the Aetherwyrm",
+        "source": "Chronicles of Eldoria, Volume I"
+      }
+    ]
+  }
+}

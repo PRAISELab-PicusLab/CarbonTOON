@@ -1,0 +1,33 @@
+yml
+festival:
+  name: Summer Music Festival
+  location:
+    city: New York
+    venue: Central Park
+  dates:
+    start: 2024-06-15
+    end: 2024-06-17
+  lineup:
+    - artist: The Headliners
+      set_time: 20:00
+      stage: Main Stage
+      special_guests: []
+    - artist: The Openers
+      set_time: 18:00
+      stage: Side Stage
+      special_guests:
+        - Guest Vocalist
+        - Special Drummer
+  tickets:
+    types:
+      - category: General Admission
+        price: 100.0
+        availability: 5000
+      - category: VIP
+        price: 250.0
+        availability: 1000
+  sponsors:
+    main: MusicCorp
+    secondary:
+      - Sound Systems Inc.
+      - Festival Foods

@@ -1,0 +1,77 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2024-02-29T12:00:00Z</lastUpdated>
+  </metadata>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Marco Rossi</name>
+    <contact>marco.rossi@email.com</contact>
+  </author>
+  <nutrition>
+    <calories>600</calories>
+    <fat>25</fat>
+    <protein>20</protein>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+  <ingredients>
+    <item>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Guanciale</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Egg Yolks</name>
+      <quantity>3</quantity>
+      <unit>count</unit>
+    </item>
+    <item>
+      <name>Pecorino Romano Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Bring a large pot of salted water to a boil. Add spaghetti and cook according to package directions.</description>
+      <duration>8</duration>
+      <tools>Pot, Stove</tools>
+    </step>
+    <step>
+      <description>While pasta is cooking, dice the guanciale and cook in a pan over medium heat until crispy.</description>
+      <duration>10</duration>
+      <tools>Pan, Stove, Knife</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk together egg yolks, pecorino romano cheese, and black pepper.</description>
+      <duration>2</duration>
+      <tools>Bowl, Whisk</tools>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserving some pasta water. Add spaghetti to the pan with guanciale and toss.</description>
+      <duration>3</duration>
+      <tools>Pan, Colander</tools>
+    </step>
+    <step>
+      <description>Remove from heat and quickly add the egg yolk mixture, tossing constantly to create a creamy sauce. Add pasta water if needed.</description>
+      <duration>2</duration>
+      <tools>Pan, Tongs</tools>
+    </step>
+    <step>
+      <description>Serve immediately, garnished with extra pecorino romano cheese and black pepper.</description>
+      <duration>1</duration>
+      <tools>Plate</tools>
+    </step>
+  </steps>
+</recipe>

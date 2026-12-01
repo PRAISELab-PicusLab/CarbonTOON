@@ -1,0 +1,22 @@
+artifact:
+  name: Golden Sarcophagus
+  origin:
+    civilization: Egyptian
+    era: Late Bronze Age
+  materials:
+    primary: Gold
+    secondary: Lapis Lazuli
+  dimensions:
+    height_cm: 120
+    width_cm: 60
+    depth_cm: 30
+  features[2]{type,description,preservation_state}:
+    inscription,"Hieroglyphic text on the lid",well-preserved
+    ornamentation,"Carved lotus motifs",partially eroded
+  discovery:
+    date_found: 2023-07-15
+    location:
+      country: Egypt
+      coordinates:
+        latitude: 29.9792
+        longitude: 31.1342

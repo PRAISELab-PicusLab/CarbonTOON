@@ -1,0 +1,25 @@
+expedition:
+  mission_name: "Abyssal Frontier 2026"
+  launch_date: "2026-03-15"
+  duration_days: 45
+  crew:
+    - name: "Dr. Elena Marquez"
+      role: "Chief Oceanographer"
+      age: 38
+      skills:
+        - "Marine Biology"
+        - "Deep-sea Navigation"
+        - "Data Analysis"
+    - name: "Lt. Kai Nakamura"
+      role: "Submersible Pilot"
+      age: 32
+      skills:
+        - "Submersible Operations"
+        - "Mechanical Engineering"
+        - "Emergency Procedures"
+  cargo:
+    manifest_id: "CSM-2026-07"
+    items:
+      - item_name: "High-Pressure Sample Containers"
+        quantity: 120
+        weight_kg: 540.5

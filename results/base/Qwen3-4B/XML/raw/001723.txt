@@ -1,0 +1,63 @@
+<recipe>
+  <title>Spicy Garlic Butter Shrimp</title>
+  <author>
+    <name>Marie Delgado</name>
+    <profileUrl>https://www.veniceai.com/author/mariedelgado</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>12</quantity>
+      <unit>oz</unit>
+    </ingredient>
+    <ingredient>
+      <name>Unsalted butter</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>4</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red pepper flakes</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil shrimp in salted water for 2-3 minutes until bright red.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>In a large pot, melt butter over medium heat. Add minced garlic and sauté for 1 minute.</instruction>
+      <durationMinutes>3</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Add shrimp to the pot and cook for 2-3 minutes, stirring occasionally.</instruction>
+      <durationMinutes>4</durationMinutes>
+    </step>
+    <step>
+      <order>4</orden>
+      <instruction>Stir in red pepper flakes and cook for 1 more minute. Remove from heat.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>220</calories>
+    <fat>12.5</fat>
+    <protein>14.2</protein>
+    <carbohydrates>1.8</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Spanish</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2026-01-10</created>
+  </metadata>
+</recipe>

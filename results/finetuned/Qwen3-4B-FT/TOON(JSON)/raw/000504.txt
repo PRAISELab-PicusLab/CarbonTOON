@@ -1,0 +1,24 @@
+species: Lumina Serpent
+creature:
+  habitat:
+    region: Whispering Veil Mountains
+    climate: Alpine
+    features[2]: "Opalescent scale pattern", "Bioluminescent markings"
+  appearance:
+    size: 3
+    color:
+      primary: Celestial Silver
+      secondary: Deep Indigo
+  abilities[2]{name,power_level,cooldown_seconds}:
+    Shadowweaving,9,50
+    Starward,8,75
+  behavior:
+    diet:
+      type: Carnivore
+      favorite_foods[2]: Moonfruit,Pearlshade Beetles
+    social:
+      is_social: true
+      group_size: 5
+  discovery:
+    date: "2024-04-15"
+    discoverer: Dr. Elara Voss & The Whispering Vale Expedition Team

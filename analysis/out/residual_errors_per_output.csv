@@ -1,0 +1,600 @@
+model,subset,task_id,parsed,render_csv,syntax,gcs,failure_category,file
+Gemma 3 4B (base),TOON(JSON),000500,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(JSON)/raw/000500.txt
+Gemma 3 4B (base),TOON(JSON),000501,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000501.txt
+Gemma 3 4B (base),TOON(JSON),000502,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000502.txt
+Gemma 3 4B (base),TOON(JSON),000503,1,1,0.67,0.73,,results/base/Gemma3-4B/TOON(JSON)/raw/000503.txt
+Gemma 3 4B (base),TOON(JSON),000504,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(JSON)/raw/000504.txt
+Gemma 3 4B (base),TOON(JSON),000505,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000505.txt
+Gemma 3 4B (base),TOON(JSON),000506,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000506.txt
+Gemma 3 4B (base),TOON(JSON),000507,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000507.txt
+Gemma 3 4B (base),TOON(JSON),000508,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000508.txt
+Gemma 3 4B (base),TOON(JSON),000509,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000509.txt
+Gemma 3 4B (base),TOON(JSON),000510,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000510.txt
+Gemma 3 4B (base),TOON(JSON),000511,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000511.txt
+Gemma 3 4B (base),TOON(JSON),000512,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000512.txt
+Gemma 3 4B (base),TOON(JSON),000513,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000513.txt
+Gemma 3 4B (base),TOON(JSON),000514,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000514.txt
+Gemma 3 4B (base),TOON(JSON),000515,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000515.txt
+Gemma 3 4B (base),TOON(JSON),000516,1,1,0.4,0.52,,results/base/Gemma3-4B/TOON(JSON)/raw/000516.txt
+Gemma 3 4B (base),TOON(JSON),000517,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000517.txt
+Gemma 3 4B (base),TOON(JSON),000518,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000518.txt
+Gemma 3 4B (base),TOON(JSON),000519,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000519.txt
+Gemma 3 4B (base),TOON(JSON),000520,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000520.txt
+Gemma 3 4B (base),TOON(JSON),000521,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000521.txt
+Gemma 3 4B (base),TOON(JSON),000522,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000522.txt
+Gemma 3 4B (base),TOON(JSON),000523,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000523.txt
+Gemma 3 4B (base),TOON(JSON),000524,1,1,0.27,0.41,,results/base/Gemma3-4B/TOON(JSON)/raw/000524.txt
+Gemma 3 4B (base),TOON(JSON),000525,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000525.txt
+Gemma 3 4B (base),TOON(JSON),000526,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000526.txt
+Gemma 3 4B (base),TOON(JSON),000527,1,1,0.47,0.57,,results/base/Gemma3-4B/TOON(JSON)/raw/000527.txt
+Gemma 3 4B (base),TOON(JSON),000528,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000528.txt
+Gemma 3 4B (base),TOON(JSON),000529,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000529.txt
+Gemma 3 4B (base),TOON(JSON),000530,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000530.txt
+Gemma 3 4B (base),TOON(JSON),000531,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000531.txt
+Gemma 3 4B (base),TOON(JSON),000532,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000532.txt
+Gemma 3 4B (base),TOON(JSON),000533,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000533.txt
+Gemma 3 4B (base),TOON(JSON),000534,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000534.txt
+Gemma 3 4B (base),TOON(JSON),000535,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000535.txt
+Gemma 3 4B (base),TOON(JSON),000536,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000536.txt
+Gemma 3 4B (base),TOON(JSON),000537,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(JSON)/raw/000537.txt
+Gemma 3 4B (base),TOON(JSON),000538,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000538.txt
+Gemma 3 4B (base),TOON(JSON),000539,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000539.txt
+Gemma 3 4B (base),TOON(JSON),000540,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000540.txt
+Gemma 3 4B (base),TOON(JSON),000541,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000541.txt
+Gemma 3 4B (base),TOON(JSON),000542,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(JSON)/raw/000542.txt
+Gemma 3 4B (base),TOON(JSON),000543,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000543.txt
+Gemma 3 4B (base),TOON(JSON),000544,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000544.txt
+Gemma 3 4B (base),TOON(JSON),000545,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000545.txt
+Gemma 3 4B (base),TOON(JSON),000546,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000546.txt
+Gemma 3 4B (base),TOON(JSON),000547,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(JSON)/raw/000547.txt
+Gemma 3 4B (base),TOON(JSON),000548,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000548.txt
+Gemma 3 4B (base),TOON(JSON),000549,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(JSON)/raw/000549.txt
+Gemma 3 4B (base),TOON(XML),001700,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(XML)/raw/001700.txt
+Gemma 3 4B (base),TOON(XML),001701,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001701.txt
+Gemma 3 4B (base),TOON(XML),001702,1,1,0.65,0.72,,results/base/Gemma3-4B/TOON(XML)/raw/001702.txt
+Gemma 3 4B (base),TOON(XML),001703,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001703.txt
+Gemma 3 4B (base),TOON(XML),001704,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001704.txt
+Gemma 3 4B (base),TOON(XML),001705,1,1,0.62,0.7,,results/base/Gemma3-4B/TOON(XML)/raw/001705.txt
+Gemma 3 4B (base),TOON(XML),001706,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001706.txt
+Gemma 3 4B (base),TOON(XML),001707,1,1,0.47,0.57,,results/base/Gemma3-4B/TOON(XML)/raw/001707.txt
+Gemma 3 4B (base),TOON(XML),001708,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001708.txt
+Gemma 3 4B (base),TOON(XML),001709,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001709.txt
+Gemma 3 4B (base),TOON(XML),001710,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001710.txt
+Gemma 3 4B (base),TOON(XML),001711,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001711.txt
+Gemma 3 4B (base),TOON(XML),001712,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001712.txt
+Gemma 3 4B (base),TOON(XML),001713,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001713.txt
+Gemma 3 4B (base),TOON(XML),001714,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001714.txt
+Gemma 3 4B (base),TOON(XML),001715,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001715.txt
+Gemma 3 4B (base),TOON(XML),001716,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001716.txt
+Gemma 3 4B (base),TOON(XML),001717,1,1,0.59,0.67,,results/base/Gemma3-4B/TOON(XML)/raw/001717.txt
+Gemma 3 4B (base),TOON(XML),001718,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001718.txt
+Gemma 3 4B (base),TOON(XML),001719,0,0,0.0,0.0,Other syntax error,results/base/Gemma3-4B/TOON(XML)/raw/001719.txt
+Gemma 3 4B (base),TOON(XML),001720,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001720.txt
+Gemma 3 4B (base),TOON(XML),001721,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001721.txt
+Gemma 3 4B (base),TOON(XML),001722,1,1,0.33,0.47,,results/base/Gemma3-4B/TOON(XML)/raw/001722.txt
+Gemma 3 4B (base),TOON(XML),001723,0,0,0.0,0.0,Other syntax error,results/base/Gemma3-4B/TOON(XML)/raw/001723.txt
+Gemma 3 4B (base),TOON(XML),001724,1,1,0.59,0.67,,results/base/Gemma3-4B/TOON(XML)/raw/001724.txt
+Gemma 3 4B (base),TOON(XML),001725,1,1,0.19,0.35,,results/base/Gemma3-4B/TOON(XML)/raw/001725.txt
+Gemma 3 4B (base),TOON(XML),001726,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(XML)/raw/001726.txt
+Gemma 3 4B (base),TOON(XML),001727,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001727.txt
+Gemma 3 4B (base),TOON(XML),001728,1,1,0.62,0.7,,results/base/Gemma3-4B/TOON(XML)/raw/001728.txt
+Gemma 3 4B (base),TOON(XML),001729,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001729.txt
+Gemma 3 4B (base),TOON(XML),001730,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001730.txt
+Gemma 3 4B (base),TOON(XML),001731,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001731.txt
+Gemma 3 4B (base),TOON(XML),001732,1,1,0.41,0.53,,results/base/Gemma3-4B/TOON(XML)/raw/001732.txt
+Gemma 3 4B (base),TOON(XML),001733,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001733.txt
+Gemma 3 4B (base),TOON(XML),001734,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001734.txt
+Gemma 3 4B (base),TOON(XML),001735,1,1,0.44,0.55,,results/base/Gemma3-4B/TOON(XML)/raw/001735.txt
+Gemma 3 4B (base),TOON(XML),001736,1,1,0.44,0.55,,results/base/Gemma3-4B/TOON(XML)/raw/001736.txt
+Gemma 3 4B (base),TOON(XML),001737,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(XML)/raw/001737.txt
+Gemma 3 4B (base),TOON(XML),001738,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001738.txt
+Gemma 3 4B (base),TOON(XML),001739,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(XML)/raw/001739.txt
+Gemma 3 4B (base),TOON(XML),001740,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001740.txt
+Gemma 3 4B (base),TOON(XML),001741,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001741.txt
+Gemma 3 4B (base),TOON(XML),001742,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001742.txt
+Gemma 3 4B (base),TOON(XML),001743,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001743.txt
+Gemma 3 4B (base),TOON(XML),001744,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001744.txt
+Gemma 3 4B (base),TOON(XML),001745,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001745.txt
+Gemma 3 4B (base),TOON(XML),001746,1,1,0.6,0.68,,results/base/Gemma3-4B/TOON(XML)/raw/001746.txt
+Gemma 3 4B (base),TOON(XML),001747,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001747.txt
+Gemma 3 4B (base),TOON(XML),001748,1,1,0.6,0.68,,results/base/Gemma3-4B/TOON(XML)/raw/001748.txt
+Gemma 3 4B (base),TOON(XML),001749,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(XML)/raw/001749.txt
+Gemma 3 4B (base),TOON(YAML),001800,1,1,0.0,0.2,,results/base/Gemma3-4B/TOON(YAML)/raw/001800.txt
+Gemma 3 4B (base),TOON(YAML),001801,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001801.txt
+Gemma 3 4B (base),TOON(YAML),001802,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(YAML)/raw/001802.txt
+Gemma 3 4B (base),TOON(YAML),001803,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001803.txt
+Gemma 3 4B (base),TOON(YAML),001804,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001804.txt
+Gemma 3 4B (base),TOON(YAML),001805,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001805.txt
+Gemma 3 4B (base),TOON(YAML),001806,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001806.txt
+Gemma 3 4B (base),TOON(YAML),001807,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001807.txt
+Gemma 3 4B (base),TOON(YAML),001808,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(YAML)/raw/001808.txt
+Gemma 3 4B (base),TOON(YAML),001809,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001809.txt
+Gemma 3 4B (base),TOON(YAML),001810,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001810.txt
+Gemma 3 4B (base),TOON(YAML),001811,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001811.txt
+Gemma 3 4B (base),TOON(YAML),001812,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(YAML)/raw/001812.txt
+Gemma 3 4B (base),TOON(YAML),001813,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001813.txt
+Gemma 3 4B (base),TOON(YAML),001814,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001814.txt
+Gemma 3 4B (base),TOON(YAML),001815,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001815.txt
+Gemma 3 4B (base),TOON(YAML),001816,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(YAML)/raw/001816.txt
+Gemma 3 4B (base),TOON(YAML),001817,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001817.txt
+Gemma 3 4B (base),TOON(YAML),001818,1,1,0.56,0.64,,results/base/Gemma3-4B/TOON(YAML)/raw/001818.txt
+Gemma 3 4B (base),TOON(YAML),001819,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001819.txt
+Gemma 3 4B (base),TOON(YAML),001820,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001820.txt
+Gemma 3 4B (base),TOON(YAML),001821,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001821.txt
+Gemma 3 4B (base),TOON(YAML),001822,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001822.txt
+Gemma 3 4B (base),TOON(YAML),001823,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001823.txt
+Gemma 3 4B (base),TOON(YAML),001824,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001824.txt
+Gemma 3 4B (base),TOON(YAML),001825,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001825.txt
+Gemma 3 4B (base),TOON(YAML),001826,1,1,0.47,0.57,,results/base/Gemma3-4B/TOON(YAML)/raw/001826.txt
+Gemma 3 4B (base),TOON(YAML),001827,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001827.txt
+Gemma 3 4B (base),TOON(YAML),001828,0,0,0.0,0.0,YAML-style list syntax,results/base/Gemma3-4B/TOON(YAML)/raw/001828.txt
+Gemma 3 4B (base),TOON(YAML),001829,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001829.txt
+Gemma 3 4B (base),TOON(YAML),001830,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001830.txt
+Gemma 3 4B (base),TOON(YAML),001831,0,0,0.0,0.0,Declared array length mismatch,results/base/Gemma3-4B/TOON(YAML)/raw/001831.txt
+Gemma 3 4B (base),TOON(YAML),001832,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001832.txt
+Gemma 3 4B (base),TOON(YAML),001833,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001833.txt
+Gemma 3 4B (base),TOON(YAML),001834,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001834.txt
+Gemma 3 4B (base),TOON(YAML),001835,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001835.txt
+Gemma 3 4B (base),TOON(YAML),001836,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001836.txt
+Gemma 3 4B (base),TOON(YAML),001837,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001837.txt
+Gemma 3 4B (base),TOON(YAML),001838,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001838.txt
+Gemma 3 4B (base),TOON(YAML),001839,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001839.txt
+Gemma 3 4B (base),TOON(YAML),001840,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001840.txt
+Gemma 3 4B (base),TOON(YAML),001841,1,1,0.6,0.68,,results/base/Gemma3-4B/TOON(YAML)/raw/001841.txt
+Gemma 3 4B (base),TOON(YAML),001842,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001842.txt
+Gemma 3 4B (base),TOON(YAML),001843,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001843.txt
+Gemma 3 4B (base),TOON(YAML),001844,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001844.txt
+Gemma 3 4B (base),TOON(YAML),001845,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001845.txt
+Gemma 3 4B (base),TOON(YAML),001846,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001846.txt
+Gemma 3 4B (base),TOON(YAML),001847,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001847.txt
+Gemma 3 4B (base),TOON(YAML),001848,0,0,0.0,0.0,Brace-delimited nesting,results/base/Gemma3-4B/TOON(YAML)/raw/001848.txt
+Gemma 3 4B (base),TOON(YAML),001849,1,1,0.29,0.44,,results/base/Gemma3-4B/TOON(YAML)/raw/001849.txt
+Gemma 3 4B (FT),TOON(JSON),000500,1,1,0.88,0.91,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000500.txt
+Gemma 3 4B (FT),TOON(JSON),000501,1,1,0.27,0.41,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000501.txt
+Gemma 3 4B (FT),TOON(JSON),000502,1,1,0.4,0.52,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000502.txt
+Gemma 3 4B (FT),TOON(JSON),000503,1,1,0.13,0.31,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000503.txt
+Gemma 3 4B (FT),TOON(JSON),000504,1,1,0.76,0.81,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000504.txt
+Gemma 3 4B (FT),TOON(JSON),000505,1,1,0.87,0.89,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000505.txt
+Gemma 3 4B (FT),TOON(JSON),000506,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000506.txt
+Gemma 3 4B (FT),TOON(JSON),000507,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000507.txt
+Gemma 3 4B (FT),TOON(JSON),000508,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000508.txt
+Gemma 3 4B (FT),TOON(JSON),000509,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000509.txt
+Gemma 3 4B (FT),TOON(JSON),000510,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000510.txt
+Gemma 3 4B (FT),TOON(JSON),000511,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000511.txt
+Gemma 3 4B (FT),TOON(JSON),000512,1,1,0.88,0.9,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000512.txt
+Gemma 3 4B (FT),TOON(JSON),000513,1,1,0.76,0.81,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000513.txt
+Gemma 3 4B (FT),TOON(JSON),000514,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000514.txt
+Gemma 3 4B (FT),TOON(JSON),000515,1,1,0.06,0.24,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000515.txt
+Gemma 3 4B (FT),TOON(JSON),000516,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000516.txt
+Gemma 3 4B (FT),TOON(JSON),000517,0,0,0.0,0.0,Stray text before the object,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000517.txt
+Gemma 3 4B (FT),TOON(JSON),000518,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000518.txt
+Gemma 3 4B (FT),TOON(JSON),000519,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000519.txt
+Gemma 3 4B (FT),TOON(JSON),000520,1,1,0.31,0.45,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000520.txt
+Gemma 3 4B (FT),TOON(JSON),000521,0,0,0.0,0.0,Stray text before the object,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000521.txt
+Gemma 3 4B (FT),TOON(JSON),000522,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000522.txt
+Gemma 3 4B (FT),TOON(JSON),000523,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000523.txt
+Gemma 3 4B (FT),TOON(JSON),000524,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000524.txt
+Gemma 3 4B (FT),TOON(JSON),000525,1,1,0.88,0.91,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000525.txt
+Gemma 3 4B (FT),TOON(JSON),000526,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000526.txt
+Gemma 3 4B (FT),TOON(JSON),000527,1,1,0.73,0.79,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000527.txt
+Gemma 3 4B (FT),TOON(JSON),000528,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000528.txt
+Gemma 3 4B (FT),TOON(JSON),000529,1,1,0.82,0.86,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000529.txt
+Gemma 3 4B (FT),TOON(JSON),000530,1,1,0.6,0.68,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000530.txt
+Gemma 3 4B (FT),TOON(JSON),000531,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000531.txt
+Gemma 3 4B (FT),TOON(JSON),000532,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000532.txt
+Gemma 3 4B (FT),TOON(JSON),000533,0,0,0.0,0.0,Other syntax error,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000533.txt
+Gemma 3 4B (FT),TOON(JSON),000534,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000534.txt
+Gemma 3 4B (FT),TOON(JSON),000535,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000535.txt
+Gemma 3 4B (FT),TOON(JSON),000536,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000536.txt
+Gemma 3 4B (FT),TOON(JSON),000537,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000537.txt
+Gemma 3 4B (FT),TOON(JSON),000538,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000538.txt
+Gemma 3 4B (FT),TOON(JSON),000539,1,1,0.82,0.86,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000539.txt
+Gemma 3 4B (FT),TOON(JSON),000540,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000540.txt
+Gemma 3 4B (FT),TOON(JSON),000541,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000541.txt
+Gemma 3 4B (FT),TOON(JSON),000542,1,1,0.73,0.79,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000542.txt
+Gemma 3 4B (FT),TOON(JSON),000543,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000543.txt
+Gemma 3 4B (FT),TOON(JSON),000544,1,1,0.94,0.96,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000544.txt
+Gemma 3 4B (FT),TOON(JSON),000545,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000545.txt
+Gemma 3 4B (FT),TOON(JSON),000546,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000546.txt
+Gemma 3 4B (FT),TOON(JSON),000547,1,1,0.93,0.95,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000547.txt
+Gemma 3 4B (FT),TOON(JSON),000548,1,1,0.8,0.84,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000548.txt
+Gemma 3 4B (FT),TOON(JSON),000549,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(JSON)/raw/000549.txt
+Gemma 3 4B (FT),TOON(XML),001700,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001700.txt
+Gemma 3 4B (FT),TOON(XML),001701,1,1,0.5,0.6,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001701.txt
+Gemma 3 4B (FT),TOON(XML),001702,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001702.txt
+Gemma 3 4B (FT),TOON(XML),001703,1,1,0.53,0.63,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001703.txt
+Gemma 3 4B (FT),TOON(XML),001704,1,1,0.33,0.47,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001704.txt
+Gemma 3 4B (FT),TOON(XML),001705,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001705.txt
+Gemma 3 4B (FT),TOON(XML),001706,1,1,0.38,0.5,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001706.txt
+Gemma 3 4B (FT),TOON(XML),001707,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001707.txt
+Gemma 3 4B (FT),TOON(XML),001708,1,1,0.47,0.57,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001708.txt
+Gemma 3 4B (FT),TOON(XML),001709,0,0,0.0,0.0,Stray text before the object,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001709.txt
+Gemma 3 4B (FT),TOON(XML),001710,1,1,0.27,0.41,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001710.txt
+Gemma 3 4B (FT),TOON(XML),001711,0,0,0.0,0.0,Stray text before the object,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001711.txt
+Gemma 3 4B (FT),TOON(XML),001712,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001712.txt
+Gemma 3 4B (FT),TOON(XML),001713,1,1,0.28,0.42,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001713.txt
+Gemma 3 4B (FT),TOON(XML),001714,1,1,0.93,0.95,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001714.txt
+Gemma 3 4B (FT),TOON(XML),001715,0,0,0.0,0.0,Stray text before the object,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001715.txt
+Gemma 3 4B (FT),TOON(XML),001716,1,1,0.47,0.57,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001716.txt
+Gemma 3 4B (FT),TOON(XML),001717,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001717.txt
+Gemma 3 4B (FT),TOON(XML),001718,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001718.txt
+Gemma 3 4B (FT),TOON(XML),001719,1,1,0.33,0.47,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001719.txt
+Gemma 3 4B (FT),TOON(XML),001720,1,1,0.26,0.41,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001720.txt
+Gemma 3 4B (FT),TOON(XML),001721,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001721.txt
+Gemma 3 4B (FT),TOON(XML),001722,1,1,0.27,0.41,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001722.txt
+Gemma 3 4B (FT),TOON(XML),001723,1,1,0.41,0.53,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001723.txt
+Gemma 3 4B (FT),TOON(XML),001724,1,1,0.59,0.67,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001724.txt
+Gemma 3 4B (FT),TOON(XML),001725,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001725.txt
+Gemma 3 4B (FT),TOON(XML),001726,1,1,0.5,0.6,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001726.txt
+Gemma 3 4B (FT),TOON(XML),001727,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001727.txt
+Gemma 3 4B (FT),TOON(XML),001728,1,1,0.62,0.7,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001728.txt
+Gemma 3 4B (FT),TOON(XML),001729,1,1,0.47,0.57,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001729.txt
+Gemma 3 4B (FT),TOON(XML),001730,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001730.txt
+Gemma 3 4B (FT),TOON(XML),001731,1,1,0.53,0.62,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001731.txt
+Gemma 3 4B (FT),TOON(XML),001732,1,1,0.41,0.53,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001732.txt
+Gemma 3 4B (FT),TOON(XML),001733,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001733.txt
+Gemma 3 4B (FT),TOON(XML),001734,1,1,0.5,0.6,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001734.txt
+Gemma 3 4B (FT),TOON(XML),001735,1,1,0.38,0.5,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001735.txt
+Gemma 3 4B (FT),TOON(XML),001736,1,1,0.44,0.55,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001736.txt
+Gemma 3 4B (FT),TOON(XML),001737,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001737.txt
+Gemma 3 4B (FT),TOON(XML),001738,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001738.txt
+Gemma 3 4B (FT),TOON(XML),001739,1,1,0.4,0.52,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001739.txt
+Gemma 3 4B (FT),TOON(XML),001740,1,1,0.53,0.62,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001740.txt
+Gemma 3 4B (FT),TOON(XML),001741,1,1,0.53,0.63,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001741.txt
+Gemma 3 4B (FT),TOON(XML),001742,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001742.txt
+Gemma 3 4B (FT),TOON(XML),001743,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001743.txt
+Gemma 3 4B (FT),TOON(XML),001744,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001744.txt
+Gemma 3 4B (FT),TOON(XML),001745,1,1,0.47,0.57,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001745.txt
+Gemma 3 4B (FT),TOON(XML),001746,1,1,0.4,0.52,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001746.txt
+Gemma 3 4B (FT),TOON(XML),001747,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001747.txt
+Gemma 3 4B (FT),TOON(XML),001748,1,1,0.6,0.68,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001748.txt
+Gemma 3 4B (FT),TOON(XML),001749,1,1,0.59,0.67,,results/finetuned/Gemma3-4B-FT/TOON(XML)/raw/001749.txt
+Gemma 3 4B (FT),TOON(YAML),001800,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001800.txt
+Gemma 3 4B (FT),TOON(YAML),001801,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001801.txt
+Gemma 3 4B (FT),TOON(YAML),001802,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001802.txt
+Gemma 3 4B (FT),TOON(YAML),001803,1,1,0.27,0.41,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001803.txt
+Gemma 3 4B (FT),TOON(YAML),001804,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001804.txt
+Gemma 3 4B (FT),TOON(YAML),001805,0,0,0.0,0.0,Other syntax error,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001805.txt
+Gemma 3 4B (FT),TOON(YAML),001806,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001806.txt
+Gemma 3 4B (FT),TOON(YAML),001807,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001807.txt
+Gemma 3 4B (FT),TOON(YAML),001808,1,1,0.88,0.9,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001808.txt
+Gemma 3 4B (FT),TOON(YAML),001809,1,1,0.73,0.79,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001809.txt
+Gemma 3 4B (FT),TOON(YAML),001810,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001810.txt
+Gemma 3 4B (FT),TOON(YAML),001811,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001811.txt
+Gemma 3 4B (FT),TOON(YAML),001812,1,1,0.4,0.52,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001812.txt
+Gemma 3 4B (FT),TOON(YAML),001813,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001813.txt
+Gemma 3 4B (FT),TOON(YAML),001814,1,1,0.87,0.89,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001814.txt
+Gemma 3 4B (FT),TOON(YAML),001815,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001815.txt
+Gemma 3 4B (FT),TOON(YAML),001816,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001816.txt
+Gemma 3 4B (FT),TOON(YAML),001817,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001817.txt
+Gemma 3 4B (FT),TOON(YAML),001818,1,1,0.72,0.78,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001818.txt
+Gemma 3 4B (FT),TOON(YAML),001819,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001819.txt
+Gemma 3 4B (FT),TOON(YAML),001820,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001820.txt
+Gemma 3 4B (FT),TOON(YAML),001821,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001821.txt
+Gemma 3 4B (FT),TOON(YAML),001822,1,1,0.87,0.89,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001822.txt
+Gemma 3 4B (FT),TOON(YAML),001823,1,1,0.6,0.68,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001823.txt
+Gemma 3 4B (FT),TOON(YAML),001824,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001824.txt
+Gemma 3 4B (FT),TOON(YAML),001825,1,1,0.71,0.76,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001825.txt
+Gemma 3 4B (FT),TOON(YAML),001826,1,1,0.67,0.73,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001826.txt
+Gemma 3 4B (FT),TOON(YAML),001827,1,1,0.88,0.9,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001827.txt
+Gemma 3 4B (FT),TOON(YAML),001828,1,1,0.59,0.67,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001828.txt
+Gemma 3 4B (FT),TOON(YAML),001829,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001829.txt
+Gemma 3 4B (FT),TOON(YAML),001830,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001830.txt
+Gemma 3 4B (FT),TOON(YAML),001831,1,1,0.2,0.36,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001831.txt
+Gemma 3 4B (FT),TOON(YAML),001832,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001832.txt
+Gemma 3 4B (FT),TOON(YAML),001833,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001833.txt
+Gemma 3 4B (FT),TOON(YAML),001834,1,1,0.8,0.84,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001834.txt
+Gemma 3 4B (FT),TOON(YAML),001835,1,1,0.33,0.47,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001835.txt
+Gemma 3 4B (FT),TOON(YAML),001836,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001836.txt
+Gemma 3 4B (FT),TOON(YAML),001837,1,1,0.4,0.52,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001837.txt
+Gemma 3 4B (FT),TOON(YAML),001838,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001838.txt
+Gemma 3 4B (FT),TOON(YAML),001839,1,1,0.18,0.34,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001839.txt
+Gemma 3 4B (FT),TOON(YAML),001840,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001840.txt
+Gemma 3 4B (FT),TOON(YAML),001841,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001841.txt
+Gemma 3 4B (FT),TOON(YAML),001842,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001842.txt
+Gemma 3 4B (FT),TOON(YAML),001843,1,1,0.0,0.2,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001843.txt
+Gemma 3 4B (FT),TOON(YAML),001844,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001844.txt
+Gemma 3 4B (FT),TOON(YAML),001845,1,1,0.44,0.55,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001845.txt
+Gemma 3 4B (FT),TOON(YAML),001846,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001846.txt
+Gemma 3 4B (FT),TOON(YAML),001847,1,1,0.2,0.36,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001847.txt
+Gemma 3 4B (FT),TOON(YAML),001848,1,1,1.0,1.0,,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001848.txt
+Gemma 3 4B (FT),TOON(YAML),001849,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Gemma3-4B-FT/TOON(YAML)/raw/001849.txt
+Qwen 3 4B (base),TOON(JSON),000500,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000500.txt
+Qwen 3 4B (base),TOON(JSON),000501,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000501.txt
+Qwen 3 4B (base),TOON(JSON),000502,1,1,0.6,0.68,,results/base/Qwen3-4B/TOON(JSON)/raw/000502.txt
+Qwen 3 4B (base),TOON(JSON),000503,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000503.txt
+Qwen 3 4B (base),TOON(JSON),000504,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000504.txt
+Qwen 3 4B (base),TOON(JSON),000505,1,1,0.87,0.89,,results/base/Qwen3-4B/TOON(JSON)/raw/000505.txt
+Qwen 3 4B (base),TOON(JSON),000506,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000506.txt
+Qwen 3 4B (base),TOON(JSON),000507,1,1,0.53,0.63,,results/base/Qwen3-4B/TOON(JSON)/raw/000507.txt
+Qwen 3 4B (base),TOON(JSON),000508,1,1,0.82,0.86,,results/base/Qwen3-4B/TOON(JSON)/raw/000508.txt
+Qwen 3 4B (base),TOON(JSON),000509,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000509.txt
+Qwen 3 4B (base),TOON(JSON),000510,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(JSON)/raw/000510.txt
+Qwen 3 4B (base),TOON(JSON),000512,1,1,0.94,0.95,,results/base/Qwen3-4B/TOON(JSON)/raw/000512.txt
+Qwen 3 4B (base),TOON(JSON),000513,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000513.txt
+Qwen 3 4B (base),TOON(JSON),000514,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(JSON)/raw/000514.txt
+Qwen 3 4B (base),TOON(JSON),000515,1,1,0.67,0.73,,results/base/Qwen3-4B/TOON(JSON)/raw/000515.txt
+Qwen 3 4B (base),TOON(JSON),000516,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000516.txt
+Qwen 3 4B (base),TOON(JSON),000517,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000517.txt
+Qwen 3 4B (base),TOON(JSON),000518,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000518.txt
+Qwen 3 4B (base),TOON(JSON),000519,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000519.txt
+Qwen 3 4B (base),TOON(JSON),000520,1,1,0.62,0.7,,results/base/Qwen3-4B/TOON(JSON)/raw/000520.txt
+Qwen 3 4B (base),TOON(JSON),000521,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000521.txt
+Qwen 3 4B (base),TOON(JSON),000522,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000522.txt
+Qwen 3 4B (base),TOON(JSON),000523,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000523.txt
+Qwen 3 4B (base),TOON(JSON),000524,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000524.txt
+Qwen 3 4B (base),TOON(JSON),000525,1,1,0.53,0.62,,results/base/Qwen3-4B/TOON(JSON)/raw/000525.txt
+Qwen 3 4B (base),TOON(JSON),000526,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000526.txt
+Qwen 3 4B (base),TOON(JSON),000527,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000527.txt
+Qwen 3 4B (base),TOON(JSON),000528,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000528.txt
+Qwen 3 4B (base),TOON(JSON),000529,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000529.txt
+Qwen 3 4B (base),TOON(JSON),000530,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000530.txt
+Qwen 3 4B (base),TOON(JSON),000531,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000531.txt
+Qwen 3 4B (base),TOON(JSON),000532,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000532.txt
+Qwen 3 4B (base),TOON(JSON),000533,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000533.txt
+Qwen 3 4B (base),TOON(JSON),000534,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000534.txt
+Qwen 3 4B (base),TOON(JSON),000535,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000535.txt
+Qwen 3 4B (base),TOON(JSON),000536,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000536.txt
+Qwen 3 4B (base),TOON(JSON),000537,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000537.txt
+Qwen 3 4B (base),TOON(JSON),000538,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(JSON)/raw/000538.txt
+Qwen 3 4B (base),TOON(JSON),000539,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000539.txt
+Qwen 3 4B (base),TOON(JSON),000540,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000540.txt
+Qwen 3 4B (base),TOON(JSON),000541,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000541.txt
+Qwen 3 4B (base),TOON(JSON),000542,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(JSON)/raw/000542.txt
+Qwen 3 4B (base),TOON(JSON),000543,1,1,0.53,0.62,,results/base/Qwen3-4B/TOON(JSON)/raw/000543.txt
+Qwen 3 4B (base),TOON(JSON),000544,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000544.txt
+Qwen 3 4B (base),TOON(JSON),000545,1,1,0.87,0.89,,results/base/Qwen3-4B/TOON(JSON)/raw/000545.txt
+Qwen 3 4B (base),TOON(JSON),000546,1,1,0.81,0.85,,results/base/Qwen3-4B/TOON(JSON)/raw/000546.txt
+Qwen 3 4B (base),TOON(JSON),000547,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(JSON)/raw/000547.txt
+Qwen 3 4B (base),TOON(JSON),000548,1,1,0.6,0.68,,results/base/Qwen3-4B/TOON(JSON)/raw/000548.txt
+Qwen 3 4B (base),TOON(JSON),000549,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(JSON)/raw/000549.txt
+Qwen 3 4B (base),TOON(XML),001700,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001700.txt
+Qwen 3 4B (base),TOON(XML),001701,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001701.txt
+Qwen 3 4B (base),TOON(XML),001702,1,1,0.0,0.2,,results/base/Qwen3-4B/TOON(XML)/raw/001702.txt
+Qwen 3 4B (base),TOON(XML),001703,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001703.txt
+Qwen 3 4B (base),TOON(XML),001704,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001704.txt
+Qwen 3 4B (base),TOON(XML),001705,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001705.txt
+Qwen 3 4B (base),TOON(XML),001706,1,1,0.5,0.6,,results/base/Qwen3-4B/TOON(XML)/raw/001706.txt
+Qwen 3 4B (base),TOON(XML),001707,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(XML)/raw/001707.txt
+Qwen 3 4B (base),TOON(XML),001708,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001708.txt
+Qwen 3 4B (base),TOON(XML),001709,1,1,0.93,0.95,,results/base/Qwen3-4B/TOON(XML)/raw/001709.txt
+Qwen 3 4B (base),TOON(XML),001710,1,1,0.4,0.52,,results/base/Qwen3-4B/TOON(XML)/raw/001710.txt
+Qwen 3 4B (base),TOON(XML),001711,1,1,0.65,0.72,,results/base/Qwen3-4B/TOON(XML)/raw/001711.txt
+Qwen 3 4B (base),TOON(XML),001712,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(XML)/raw/001712.txt
+Qwen 3 4B (base),TOON(XML),001713,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(XML)/raw/001713.txt
+Qwen 3 4B (base),TOON(XML),001714,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001714.txt
+Qwen 3 4B (base),TOON(XML),001715,1,1,0.62,0.7,,results/base/Qwen3-4B/TOON(XML)/raw/001715.txt
+Qwen 3 4B (base),TOON(XML),001716,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001716.txt
+Qwen 3 4B (base),TOON(XML),001717,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001717.txt
+Qwen 3 4B (base),TOON(XML),001718,1,1,0.67,0.73,,results/base/Qwen3-4B/TOON(XML)/raw/001718.txt
+Qwen 3 4B (base),TOON(XML),001719,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001719.txt
+Qwen 3 4B (base),TOON(XML),001720,1,1,0.21,0.37,,results/base/Qwen3-4B/TOON(XML)/raw/001720.txt
+Qwen 3 4B (base),TOON(XML),001721,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(XML)/raw/001721.txt
+Qwen 3 4B (base),TOON(XML),001722,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001722.txt
+Qwen 3 4B (base),TOON(XML),001723,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001723.txt
+Qwen 3 4B (base),TOON(XML),001724,1,1,0.59,0.67,,results/base/Qwen3-4B/TOON(XML)/raw/001724.txt
+Qwen 3 4B (base),TOON(XML),001725,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001725.txt
+Qwen 3 4B (base),TOON(XML),001726,1,1,0.56,0.65,,results/base/Qwen3-4B/TOON(XML)/raw/001726.txt
+Qwen 3 4B (base),TOON(XML),001727,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001727.txt
+Qwen 3 4B (base),TOON(XML),001728,1,1,0.62,0.7,,results/base/Qwen3-4B/TOON(XML)/raw/001728.txt
+Qwen 3 4B (base),TOON(XML),001729,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(XML)/raw/001729.txt
+Qwen 3 4B (base),TOON(XML),001730,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(XML)/raw/001730.txt
+Qwen 3 4B (base),TOON(XML),001731,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(XML)/raw/001731.txt
+Qwen 3 4B (base),TOON(XML),001732,1,1,0.41,0.53,,results/base/Qwen3-4B/TOON(XML)/raw/001732.txt
+Qwen 3 4B (base),TOON(XML),001733,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001733.txt
+Qwen 3 4B (base),TOON(XML),001734,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001734.txt
+Qwen 3 4B (base),TOON(XML),001735,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001735.txt
+Qwen 3 4B (base),TOON(XML),001736,1,1,0.44,0.55,,results/base/Qwen3-4B/TOON(XML)/raw/001736.txt
+Qwen 3 4B (base),TOON(XML),001737,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001737.txt
+Qwen 3 4B (base),TOON(XML),001738,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001738.txt
+Qwen 3 4B (base),TOON(XML),001739,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001739.txt
+Qwen 3 4B (base),TOON(XML),001740,1,1,0.59,0.67,,results/base/Qwen3-4B/TOON(XML)/raw/001740.txt
+Qwen 3 4B (base),TOON(XML),001741,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001741.txt
+Qwen 3 4B (base),TOON(XML),001742,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001742.txt
+Qwen 3 4B (base),TOON(XML),001743,1,1,0.62,0.7,,results/base/Qwen3-4B/TOON(XML)/raw/001743.txt
+Qwen 3 4B (base),TOON(XML),001744,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(XML)/raw/001744.txt
+Qwen 3 4B (base),TOON(XML),001745,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001745.txt
+Qwen 3 4B (base),TOON(XML),001746,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001746.txt
+Qwen 3 4B (base),TOON(XML),001747,1,1,0.0,0.2,,results/base/Qwen3-4B/TOON(XML)/raw/001747.txt
+Qwen 3 4B (base),TOON(XML),001748,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001748.txt
+Qwen 3 4B (base),TOON(XML),001749,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(XML)/raw/001749.txt
+Qwen 3 4B (base),TOON(YAML),001800,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001800.txt
+Qwen 3 4B (base),TOON(YAML),001801,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001801.txt
+Qwen 3 4B (base),TOON(YAML),001802,1,1,0.65,0.72,,results/base/Qwen3-4B/TOON(YAML)/raw/001802.txt
+Qwen 3 4B (base),TOON(YAML),001803,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001803.txt
+Qwen 3 4B (base),TOON(YAML),001804,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001804.txt
+Qwen 3 4B (base),TOON(YAML),001805,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(YAML)/raw/001805.txt
+Qwen 3 4B (base),TOON(YAML),001806,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001806.txt
+Qwen 3 4B (base),TOON(YAML),001807,1,1,0.56,0.64,,results/base/Qwen3-4B/TOON(YAML)/raw/001807.txt
+Qwen 3 4B (base),TOON(YAML),001808,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(YAML)/raw/001808.txt
+Qwen 3 4B (base),TOON(YAML),001809,1,1,0.6,0.68,,results/base/Qwen3-4B/TOON(YAML)/raw/001809.txt
+Qwen 3 4B (base),TOON(YAML),001810,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001810.txt
+Qwen 3 4B (base),TOON(YAML),001811,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(YAML)/raw/001811.txt
+Qwen 3 4B (base),TOON(YAML),001812,1,1,0.6,0.68,,results/base/Qwen3-4B/TOON(YAML)/raw/001812.txt
+Qwen 3 4B (base),TOON(YAML),001813,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(YAML)/raw/001813.txt
+Qwen 3 4B (base),TOON(YAML),001814,1,1,0.87,0.89,,results/base/Qwen3-4B/TOON(YAML)/raw/001814.txt
+Qwen 3 4B (base),TOON(YAML),001815,1,1,0.44,0.55,,results/base/Qwen3-4B/TOON(YAML)/raw/001815.txt
+Qwen 3 4B (base),TOON(YAML),001816,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001816.txt
+Qwen 3 4B (base),TOON(YAML),001817,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001817.txt
+Qwen 3 4B (base),TOON(YAML),001818,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001818.txt
+Qwen 3 4B (base),TOON(YAML),001819,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(YAML)/raw/001819.txt
+Qwen 3 4B (base),TOON(YAML),001820,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(YAML)/raw/001820.txt
+Qwen 3 4B (base),TOON(YAML),001821,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001821.txt
+Qwen 3 4B (base),TOON(YAML),001822,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001822.txt
+Qwen 3 4B (base),TOON(YAML),001823,1,1,0.67,0.73,,results/base/Qwen3-4B/TOON(YAML)/raw/001823.txt
+Qwen 3 4B (base),TOON(YAML),001824,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001824.txt
+Qwen 3 4B (base),TOON(YAML),001825,1,1,0.82,0.86,,results/base/Qwen3-4B/TOON(YAML)/raw/001825.txt
+Qwen 3 4B (base),TOON(YAML),001826,1,1,0.47,0.57,,results/base/Qwen3-4B/TOON(YAML)/raw/001826.txt
+Qwen 3 4B (base),TOON(YAML),001827,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001827.txt
+Qwen 3 4B (base),TOON(YAML),001828,1,1,0.53,0.62,,results/base/Qwen3-4B/TOON(YAML)/raw/001828.txt
+Qwen 3 4B (base),TOON(YAML),001829,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001829.txt
+Qwen 3 4B (base),TOON(YAML),001830,1,1,0.65,0.72,,results/base/Qwen3-4B/TOON(YAML)/raw/001830.txt
+Qwen 3 4B (base),TOON(YAML),001831,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001831.txt
+Qwen 3 4B (base),TOON(YAML),001832,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001832.txt
+Qwen 3 4B (base),TOON(YAML),001833,1,1,1.0,1.0,,results/base/Qwen3-4B/TOON(YAML)/raw/001833.txt
+Qwen 3 4B (base),TOON(YAML),001834,1,1,0.27,0.41,,results/base/Qwen3-4B/TOON(YAML)/raw/001834.txt
+Qwen 3 4B (base),TOON(YAML),001835,1,1,0.73,0.79,,results/base/Qwen3-4B/TOON(YAML)/raw/001835.txt
+Qwen 3 4B (base),TOON(YAML),001836,1,1,0.53,0.62,,results/base/Qwen3-4B/TOON(YAML)/raw/001836.txt
+Qwen 3 4B (base),TOON(YAML),001837,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(YAML)/raw/001837.txt
+Qwen 3 4B (base),TOON(YAML),001838,1,1,0.53,0.63,,results/base/Qwen3-4B/TOON(YAML)/raw/001838.txt
+Qwen 3 4B (base),TOON(YAML),001839,0,0,0.0,0.0,YAML-style list syntax,results/base/Qwen3-4B/TOON(YAML)/raw/001839.txt
+Qwen 3 4B (base),TOON(YAML),001840,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001840.txt
+Qwen 3 4B (base),TOON(YAML),001841,1,1,0.6,0.68,,results/base/Qwen3-4B/TOON(YAML)/raw/001841.txt
+Qwen 3 4B (base),TOON(YAML),001842,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001842.txt
+Qwen 3 4B (base),TOON(YAML),001843,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001843.txt
+Qwen 3 4B (base),TOON(YAML),001844,1,1,0.47,0.58,,results/base/Qwen3-4B/TOON(YAML)/raw/001844.txt
+Qwen 3 4B (base),TOON(YAML),001845,1,1,0.44,0.55,,results/base/Qwen3-4B/TOON(YAML)/raw/001845.txt
+Qwen 3 4B (base),TOON(YAML),001846,1,1,0.62,0.7,,results/base/Qwen3-4B/TOON(YAML)/raw/001846.txt
+Qwen 3 4B (base),TOON(YAML),001847,1,1,0.33,0.47,,results/base/Qwen3-4B/TOON(YAML)/raw/001847.txt
+Qwen 3 4B (base),TOON(YAML),001848,0,0,0.0,0.0,Declared array length mismatch,results/base/Qwen3-4B/TOON(YAML)/raw/001848.txt
+Qwen 3 4B (base),TOON(YAML),001849,1,1,0.41,0.53,,results/base/Qwen3-4B/TOON(YAML)/raw/001849.txt
+Qwen 3 4B (FT),TOON(JSON),000500,1,1,0.88,0.91,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000500.txt
+Qwen 3 4B (FT),TOON(JSON),000501,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000501.txt
+Qwen 3 4B (FT),TOON(JSON),000502,1,1,0.6,0.68,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000502.txt
+Qwen 3 4B (FT),TOON(JSON),000503,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000503.txt
+Qwen 3 4B (FT),TOON(JSON),000504,1,1,0.71,0.76,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000504.txt
+Qwen 3 4B (FT),TOON(JSON),000505,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000505.txt
+Qwen 3 4B (FT),TOON(JSON),000506,1,1,0.5,0.6,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000506.txt
+Qwen 3 4B (FT),TOON(JSON),000507,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000507.txt
+Qwen 3 4B (FT),TOON(JSON),000508,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000508.txt
+Qwen 3 4B (FT),TOON(JSON),000509,0,0,0.0,0.0,Other syntax error,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000509.txt
+Qwen 3 4B (FT),TOON(JSON),000510,0,0,0.0,0.0,Stray text before the object,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000510.txt
+Qwen 3 4B (FT),TOON(JSON),000511,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000511.txt
+Qwen 3 4B (FT),TOON(JSON),000512,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000512.txt
+Qwen 3 4B (FT),TOON(JSON),000513,1,1,0.88,0.91,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000513.txt
+Qwen 3 4B (FT),TOON(JSON),000514,1,1,0.8,0.84,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000514.txt
+Qwen 3 4B (FT),TOON(JSON),000515,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000515.txt
+Qwen 3 4B (FT),TOON(JSON),000516,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000516.txt
+Qwen 3 4B (FT),TOON(JSON),000517,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000517.txt
+Qwen 3 4B (FT),TOON(JSON),000518,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000518.txt
+Qwen 3 4B (FT),TOON(JSON),000519,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000519.txt
+Qwen 3 4B (FT),TOON(JSON),000520,1,1,0.88,0.9,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000520.txt
+Qwen 3 4B (FT),TOON(JSON),000521,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000521.txt
+Qwen 3 4B (FT),TOON(JSON),000522,1,1,0.88,0.9,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000522.txt
+Qwen 3 4B (FT),TOON(JSON),000523,1,1,0.93,0.95,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000523.txt
+Qwen 3 4B (FT),TOON(JSON),000524,1,1,0.07,0.25,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000524.txt
+Qwen 3 4B (FT),TOON(JSON),000525,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000525.txt
+Qwen 3 4B (FT),TOON(JSON),000526,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000526.txt
+Qwen 3 4B (FT),TOON(JSON),000527,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000527.txt
+Qwen 3 4B (FT),TOON(JSON),000528,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000528.txt
+Qwen 3 4B (FT),TOON(JSON),000529,1,1,0.82,0.86,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000529.txt
+Qwen 3 4B (FT),TOON(JSON),000530,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000530.txt
+Qwen 3 4B (FT),TOON(JSON),000531,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000531.txt
+Qwen 3 4B (FT),TOON(JSON),000532,1,1,0.53,0.63,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000532.txt
+Qwen 3 4B (FT),TOON(JSON),000533,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000533.txt
+Qwen 3 4B (FT),TOON(JSON),000534,1,1,0.93,0.95,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000534.txt
+Qwen 3 4B (FT),TOON(JSON),000535,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000535.txt
+Qwen 3 4B (FT),TOON(JSON),000536,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000536.txt
+Qwen 3 4B (FT),TOON(JSON),000537,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000537.txt
+Qwen 3 4B (FT),TOON(JSON),000538,1,1,0.0,0.2,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000538.txt
+Qwen 3 4B (FT),TOON(JSON),000539,1,1,0.82,0.86,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000539.txt
+Qwen 3 4B (FT),TOON(JSON),000540,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000540.txt
+Qwen 3 4B (FT),TOON(JSON),000541,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000541.txt
+Qwen 3 4B (FT),TOON(JSON),000542,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000542.txt
+Qwen 3 4B (FT),TOON(JSON),000543,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000543.txt
+Qwen 3 4B (FT),TOON(JSON),000544,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000544.txt
+Qwen 3 4B (FT),TOON(JSON),000545,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000545.txt
+Qwen 3 4B (FT),TOON(JSON),000546,1,1,0.81,0.85,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000546.txt
+Qwen 3 4B (FT),TOON(JSON),000547,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000547.txt
+Qwen 3 4B (FT),TOON(JSON),000548,1,1,0.8,0.84,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000548.txt
+Qwen 3 4B (FT),TOON(JSON),000549,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(JSON)/raw/000549.txt
+Qwen 3 4B (FT),TOON(XML),001700,1,1,0.53,0.63,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001700.txt
+Qwen 3 4B (FT),TOON(XML),001701,1,1,0.5,0.6,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001701.txt
+Qwen 3 4B (FT),TOON(XML),001702,1,1,0.65,0.72,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001702.txt
+Qwen 3 4B (FT),TOON(XML),001703,1,1,0.53,0.63,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001703.txt
+Qwen 3 4B (FT),TOON(XML),001704,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001704.txt
+Qwen 3 4B (FT),TOON(XML),001705,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001705.txt
+Qwen 3 4B (FT),TOON(XML),001706,0,0,0.0,0.0,YAML-style list syntax,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001706.txt
+Qwen 3 4B (FT),TOON(XML),001707,1,1,0.47,0.57,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001707.txt
+Qwen 3 4B (FT),TOON(XML),001708,1,1,0.6,0.68,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001708.txt
+Qwen 3 4B (FT),TOON(XML),001709,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001709.txt
+Qwen 3 4B (FT),TOON(XML),001710,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001710.txt
+Qwen 3 4B (FT),TOON(XML),001711,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001711.txt
+Qwen 3 4B (FT),TOON(XML),001712,1,1,0.44,0.55,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001712.txt
+Qwen 3 4B (FT),TOON(XML),001713,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001713.txt
+Qwen 3 4B (FT),TOON(XML),001714,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001714.txt
+Qwen 3 4B (FT),TOON(XML),001715,1,1,0.62,0.7,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001715.txt
+Qwen 3 4B (FT),TOON(XML),001716,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001716.txt
+Qwen 3 4B (FT),TOON(XML),001717,1,1,0.59,0.67,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001717.txt
+Qwen 3 4B (FT),TOON(XML),001718,1,1,0.67,0.73,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001718.txt
+Qwen 3 4B (FT),TOON(XML),001719,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001719.txt
+Qwen 3 4B (FT),TOON(XML),001720,1,1,0.26,0.41,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001720.txt
+Qwen 3 4B (FT),TOON(XML),001721,1,1,0.53,0.63,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001721.txt
+Qwen 3 4B (FT),TOON(XML),001722,1,1,0.33,0.47,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001722.txt
+Qwen 3 4B (FT),TOON(XML),001723,1,1,0.65,0.72,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001723.txt
+Qwen 3 4B (FT),TOON(XML),001724,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001724.txt
+Qwen 3 4B (FT),TOON(XML),001725,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001725.txt
+Qwen 3 4B (FT),TOON(XML),001726,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001726.txt
+Qwen 3 4B (FT),TOON(XML),001727,1,1,0.67,0.73,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001727.txt
+Qwen 3 4B (FT),TOON(XML),001728,1,1,0.62,0.7,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001728.txt
+Qwen 3 4B (FT),TOON(XML),001729,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001729.txt
+Qwen 3 4B (FT),TOON(XML),001730,1,1,0.59,0.67,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001730.txt
+Qwen 3 4B (FT),TOON(XML),001731,1,1,0.65,0.72,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001731.txt
+Qwen 3 4B (FT),TOON(XML),001732,1,1,0.41,0.53,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001732.txt
+Qwen 3 4B (FT),TOON(XML),001733,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001733.txt
+Qwen 3 4B (FT),TOON(XML),001734,1,1,0.62,0.7,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001734.txt
+Qwen 3 4B (FT),TOON(XML),001735,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001735.txt
+Qwen 3 4B (FT),TOON(XML),001736,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001736.txt
+Qwen 3 4B (FT),TOON(XML),001737,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001737.txt
+Qwen 3 4B (FT),TOON(XML),001738,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001738.txt
+Qwen 3 4B (FT),TOON(XML),001739,1,1,0.4,0.52,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001739.txt
+Qwen 3 4B (FT),TOON(XML),001740,1,1,0.59,0.67,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001740.txt
+Qwen 3 4B (FT),TOON(XML),001741,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001741.txt
+Qwen 3 4B (FT),TOON(XML),001742,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001742.txt
+Qwen 3 4B (FT),TOON(XML),001743,1,1,0.62,0.7,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001743.txt
+Qwen 3 4B (FT),TOON(XML),001744,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001744.txt
+Qwen 3 4B (FT),TOON(XML),001745,0,0,0.0,0.0,Brace-delimited nesting,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001745.txt
+Qwen 3 4B (FT),TOON(XML),001746,1,1,0.4,0.52,,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001746.txt
+Qwen 3 4B (FT),TOON(XML),001747,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001747.txt
+Qwen 3 4B (FT),TOON(XML),001748,0,0,0.0,0.0,Brace-delimited nesting,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001748.txt
+Qwen 3 4B (FT),TOON(XML),001749,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(XML)/raw/001749.txt
+Qwen 3 4B (FT),TOON(YAML),001800,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001800.txt
+Qwen 3 4B (FT),TOON(YAML),001801,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001801.txt
+Qwen 3 4B (FT),TOON(YAML),001802,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001802.txt
+Qwen 3 4B (FT),TOON(YAML),001803,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001803.txt
+Qwen 3 4B (FT),TOON(YAML),001804,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001804.txt
+Qwen 3 4B (FT),TOON(YAML),001805,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001805.txt
+Qwen 3 4B (FT),TOON(YAML),001806,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001806.txt
+Qwen 3 4B (FT),TOON(YAML),001807,1,1,0.89,0.91,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001807.txt
+Qwen 3 4B (FT),TOON(YAML),001808,1,1,0.88,0.9,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001808.txt
+Qwen 3 4B (FT),TOON(YAML),001809,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001809.txt
+Qwen 3 4B (FT),TOON(YAML),001810,1,1,0.53,0.63,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001810.txt
+Qwen 3 4B (FT),TOON(YAML),001811,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001811.txt
+Qwen 3 4B (FT),TOON(YAML),001812,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001812.txt
+Qwen 3 4B (FT),TOON(YAML),001813,1,1,0.8,0.84,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001813.txt
+Qwen 3 4B (FT),TOON(YAML),001814,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001814.txt
+Qwen 3 4B (FT),TOON(YAML),001815,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001815.txt
+Qwen 3 4B (FT),TOON(YAML),001816,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001816.txt
+Qwen 3 4B (FT),TOON(YAML),001817,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001817.txt
+Qwen 3 4B (FT),TOON(YAML),001818,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001818.txt
+Qwen 3 4B (FT),TOON(YAML),001819,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001819.txt
+Qwen 3 4B (FT),TOON(YAML),001820,1,1,0.0,0.2,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001820.txt
+Qwen 3 4B (FT),TOON(YAML),001821,1,1,0.0,0.2,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001821.txt
+Qwen 3 4B (FT),TOON(YAML),001822,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001822.txt
+Qwen 3 4B (FT),TOON(YAML),001823,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001823.txt
+Qwen 3 4B (FT),TOON(YAML),001824,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001824.txt
+Qwen 3 4B (FT),TOON(YAML),001825,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001825.txt
+Qwen 3 4B (FT),TOON(YAML),001826,1,1,0.67,0.73,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001826.txt
+Qwen 3 4B (FT),TOON(YAML),001827,1,1,0.69,0.75,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001827.txt
+Qwen 3 4B (FT),TOON(YAML),001828,1,1,0.76,0.81,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001828.txt
+Qwen 3 4B (FT),TOON(YAML),001829,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001829.txt
+Qwen 3 4B (FT),TOON(YAML),001830,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001830.txt
+Qwen 3 4B (FT),TOON(YAML),001831,1,1,0.4,0.52,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001831.txt
+Qwen 3 4B (FT),TOON(YAML),001832,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001832.txt
+Qwen 3 4B (FT),TOON(YAML),001833,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001833.txt
+Qwen 3 4B (FT),TOON(YAML),001834,1,1,0.8,0.84,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001834.txt
+Qwen 3 4B (FT),TOON(YAML),001835,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001835.txt
+Qwen 3 4B (FT),TOON(YAML),001836,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001836.txt
+Qwen 3 4B (FT),TOON(YAML),001837,0,0,0.0,0.0,Other format (JSON/XML),results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001837.txt
+Qwen 3 4B (FT),TOON(YAML),001838,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001838.txt
+Qwen 3 4B (FT),TOON(YAML),001839,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001839.txt
+Qwen 3 4B (FT),TOON(YAML),001840,1,1,0.73,0.79,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001840.txt
+Qwen 3 4B (FT),TOON(YAML),001841,1,1,0.87,0.89,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001841.txt
+Qwen 3 4B (FT),TOON(YAML),001842,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001842.txt
+Qwen 3 4B (FT),TOON(YAML),001843,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001843.txt
+Qwen 3 4B (FT),TOON(YAML),001844,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001844.txt
+Qwen 3 4B (FT),TOON(YAML),001845,1,1,0.5,0.6,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001845.txt
+Qwen 3 4B (FT),TOON(YAML),001846,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001846.txt
+Qwen 3 4B (FT),TOON(YAML),001847,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001847.txt
+Qwen 3 4B (FT),TOON(YAML),001848,1,1,1.0,1.0,,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001848.txt
+Qwen 3 4B (FT),TOON(YAML),001849,0,0,0.0,0.0,Declared array length mismatch,results/finetuned/Qwen3-4B-FT/TOON(YAML)/raw/001849.txt

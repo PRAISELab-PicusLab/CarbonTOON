@@ -1,0 +1,78 @@
+<recipe>
+  <title>Spicy Shrimp Tacos</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>lb</unit>
+    </ingredient>
+    <ingredient>
+      <name>Corn Tortillas</name>
+      <quantity>8</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Shredded Cabbage</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime</name>
+      <quantity>2</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>1</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salsa</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook shrimp in a skillet with chili powder, cumin, and garlic.</description>
+      <duration>
+        <minutes>8</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Warm tortillas.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Assemble tacos with shrimp, cabbage, lime, avocado, and salsa.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>
+      <grams>15</grams>
+      <type>Mixed</type>
+    </fat>
+    <carbohydrates>
+      <grams>40</grams>
+    </carbohydrates>
+    <protein>
+      <grams>25</grams>
+    </protein>
+  </nutrition>
+</recipe>

@@ -1,0 +1,34 @@
+game:
+  title: "Eclipse of the Void"
+  release_year: 2023
+  genre: "Action RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-07-15"
+      supported_languages:
+        - "English"
+        - "Japanese"
+        - "Spanish"
+        - "German"
+  developer:
+    name: "Stellar Forge Studios"
+    founded: 2010
+    location:
+      city: "Tokyo"
+      country: "Japan"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 8.5
+      date: "2023-07-20"
+      comment: "A thrilling blend of deep lore and fast-paced combat."
+    - reviewer: "IGN"
+      score: 9.0
+      date: "2023-07-22"
+      comment: "Polished gameplay and stunning visuals make this a must-play."
+  expansions:
+    - title: "Shadows of the Abyss"
+      release_year: 2024
+      features:
+        - "New open-world region"
+        - "Additional playable classes"
+        - "Co-op multiplayer mode"

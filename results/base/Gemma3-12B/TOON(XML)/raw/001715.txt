@@ -1,0 +1,32 @@
+creature:
+  name: Xylar-7 of the Zargonian Collective
+  species: Zargonian
+  origin:
+    planet: Kryll
+    galaxy: Andromeda
+  abilities[3]:
+    - type: Telepathy
+      description: Can communicate and influence thoughts.
+      level: 8
+    - type: Energy Projection
+      description: Emits concentrated bursts of energy.
+      level: 6
+    - type: Shapeshifting
+      description: Can alter physical form.
+      level: 4
+  physical_traits:
+    height: 2.5
+    weight: 110.5
+    eye_color: Violet
+    limbs:
+      count: 4
+      type: Tentacle
+  history:
+    birth_date: "2347-08-15T12:00:00Z"
+    events[2]:
+      - title: First Contact
+        year: 2370
+        impact: Established communication with Earth.
+      - title: Kryllian Uprising
+        year: 2385
+        impact: Led to significant political reforms.

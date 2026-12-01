@@ -1,0 +1,27 @@
+exhibit:
+  title: "Modern Visions"
+  curator:
+    name: "Dr. Elena Ruiz"
+    contact_email: elena.ruiz@example.com
+  schedule:
+    opening_date: "2025-06-01"
+    closing_date: "2025-09-30"
+  artworks[1]:
+    - artist: "Liam O'Connor"
+      title: "Ethereal Dawn"
+      year_created: 2020
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85.0
+      provenance:
+        previous_owners[3]:
+          - "Private Collector A"
+          - "Gallery B"
+          - "Museum C"
+        acquisition_date: "2021-03-15"
+      awards[2]:
+        - name: "Best Contemporary Piece"
+          year: 2021
+        - name: "International Art Prize"
+          year: 2022

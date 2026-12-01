@@ -1,0 +1,48 @@
+{
+  "title": "Spiced Lavender Duck with Cherry Reduction",
+  "cuisine": "French Fusion",
+  "difficulty": "medium",
+  "prep_time_minutes": 45,
+  "cook_time_minutes": 60,
+  "ingredients": [
+    {
+      "name": "Duck Breast",
+      "quantity": 2,
+      "unit": "pieces"
+    },
+    {
+      "name": "Dried Lavender",
+      "quantity": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "name": "Cherries",
+      "quantity": 1,
+      "unit": "cup"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Score the duck skin in a crosshatch pattern and season generously with salt, pepper, and lavender.",
+      "duration_minutes": 15,
+      "tools": [
+        "Sharp Knife",
+        "Cutting Board"
+      ]
+    },
+    {
+      "instruction": "Sear duck skin-side down until crispy, then flip and cook to medium-rare.",
+      "duration_minutes": 20,
+      "tools": [
+        "Skillet",
+        "Spatula"
+      ]
+    }
+  ],
+  "nutrition": {
+    "calories": 850,
+    "protein_grams": 45,
+    "carbs_grams": 30,
+    "fat_grams": 60
+  }
+}

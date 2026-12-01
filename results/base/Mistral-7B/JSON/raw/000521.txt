@@ -1,0 +1,40 @@
+{
+  "museum": {
+    "name": "The Celestial Art Museum",
+    "location": {
+      "city": "Luminara",
+      "country": "Astraea"
+    },
+    "established_year": 1897,
+    "director": {
+      "name": "Dr. Elara Voss",
+      "tenure_years": 8
+    },
+    "departments": [
+      {
+        "name": "Ancient Celestial Artifacts",
+        "head": "Prof. Orion Kael",
+        "collections": [
+          {
+            "title": "The Nebula Tapestry",
+            "year_acquired": 1923,
+            "artist": "Unknown",
+            "medium": "Silk and Gold Thread",
+            "on_display": true
+          },
+          {
+            "title": "The Comet Chariot",
+            "year_acquired": 1985,
+            "artist": "Master Stellar",
+            "medium": "Bronze and Lapis",
+            "on_display": false
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "9:00 AM - 6:00 PM",
+      "weekends": "10:00 AM - 5:00 PM"
+    }
+  }
+}

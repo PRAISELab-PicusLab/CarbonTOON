@@ -1,0 +1,74 @@
+<recipe>
+  <title>Chicken Fajitas</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1 123 456 7890</phone>
+    </contact>
+  </author>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>30</prep_time_minutes>
+    <tags>
+      <tag>chicken</tag>
+      <tag>fajitas</tag>
+      <tag>mexican</tag>
+      <tag>spicy</tag>
+    </tags>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>boneless chicken breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>bell peppers</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>onion</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>sour cream</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Prepare the chicken by cutting it into thin strips.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>knife, cutting board</tools>
+    </step>
+    <step>
+      <description>Cook the chicken in a pan with some oil until it's browned.</description>
+      <duration_minutes>15</duration_minutes>
+      <tools>pan, stove</tools>
+    </step>
+    <step>
+      <description>Add the bell peppers and onion to the pan and cook until they're tender.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>pan, stove</tools>
+    </step>
+    <step>
+      <description>Warm the tortillas by wrapping them in a damp paper towel and microwaving for 20-30 seconds.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>microwave</tools>
+    </step>
+    <step>
+      <description>Assemble the fajitas by placing the chicken and vegetables onto the tortillas and serving with sour cream and any other desired toppings.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>none</tools>
+    </step>
+  </steps>
+</recipe>

@@ -1,0 +1,30 @@
+creature:
+  name: "Lunarius"
+  species: "Crystalline Symbiote"
+  age: 123
+  habitat:
+    type: "ocean"
+    location: "Coral Reefs"
+    features:
+      - "bioluminescent filaments"
+      - "tectonic pressure resistance"
+      - "symbiotic coral growth"
+  abilities:
+    - name: "Luminous Symbiosis"
+      description: "emits high-intensity light to disorient predators and attract prey"
+      power_level: 8
+    - name: "Tectonic Tendrils"
+      description: "entwines in crustacean shells to extract minerals and nutrients"
+      power_level: 6
+  diet:
+    primary_food: "crustaceans"
+    secondary_foods:
+      - "planktonic bioluminescent organisms"
+      - "silt-buried trace elements"
+    feeding_times:
+      - "06:00"
+      - "12:00"
+      - "18:00"
+  social_behavior:
+    group_size: 15
+    hierarchy: "alpha-led"

@@ -1,0 +1,24 @@
+exhibit:
+  title: Modern Art Exhibition
+  curator:
+    name: John Doe
+    contact:
+      email: johndoe@example.com
+      phone: +1 123 456 7890
+  artworks[1]:
+    - artist: Jane Smith
+      title: Abstract Painting
+      year_created: 2020
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 100
+        width_cm: 150
+        depth_cm: 5
+      provenance[2]:
+        - owner: Private Collector
+          acquisition_date: 2020-01-01
+        - owner: Art Gallery
+          acquisition_date: 2019-06-01
+  schedule:
+    opening_date: 2024-03-01
+    closing_date: 2024-05-31

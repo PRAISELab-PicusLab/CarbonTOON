@@ -1,0 +1,31 @@
+ecosystem:
+  name: Xylos Prime Bloom
+  location:
+    planet: Aethelgard
+    region: The Verdant Basin
+  climate:
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 1200
+  flora[2]:
+    - name: Luminaflora Prime
+      population_estimate: 5000000
+      conservation_status: least concern
+    - name: Shadow Moss
+      population_estimate: 10000
+      conservation_status: endangered
+  fauna[2]:
+    - name: Sky-Serpent
+      average_weight_kg: 85
+      diet_type: carnivore
+      conservation_status: vulnerable
+    - name: Root-Striders
+      average_weight_kg: 2.7
+      diet_type: herbivore
+      conservation_status: least concern
+researchers[2]:
+  - name: Dr. Aris Thorne
+    specialization: Xylophyte Biology
+    years_active: 21
+  - name: Professor Lyra Vance
+    specialization: Xenobiogeography
+    years_active: 38

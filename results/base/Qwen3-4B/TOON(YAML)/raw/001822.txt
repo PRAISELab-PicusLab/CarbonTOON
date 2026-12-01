@@ -1,0 +1,24 @@
+creature:
+  name: Xyphorion
+  species: Chitinous Symbiote
+  origin:
+    planet: Virellis-7
+    galaxy: Trisular
+  abilities[2]:
+    type: Bioluminescent
+    description: Emits a spectrum of light to disorient predators and communicate
+    energy_cost: 12.5
+    type: Viscous
+    description: Secretes a thick, gel-like substance to trap and immobilize prey
+    energy_cost: 8.2
+  appearance:
+    height_cm: 142
+    skin_color: iridescent blue
+    eye_count: 6
+  inventory[3]:
+    item_name: Bio-Resonance Crystals
+    quantity: 12
+    item_name: Symbiotic Vessels
+    quantity: 3
+    item_name: Adaptive Suits
+    quantity: 5

@@ -1,0 +1,33 @@
+creatureProfile:
+  name: Lumina Sylvani
+  species: Sylvani
+  age: 347
+  habitat:
+    region: Whisperwind Forest
+    climate: Temperate
+    features[2]:
+      - type: Ancient Tree
+        description: A colossal tree with glowing leaves.
+      - type: Crystal Cave
+        description: A cave filled with shimmering crystals.
+  abilities[3]:
+    - name: Luminescence
+      level: 9
+      cooldownSeconds: 15
+    - name: Root Binding
+      level: 6
+      cooldownSeconds: 30
+    - name: Healing Bloom
+      level: 7
+      cooldownSeconds: 45
+  appearance:
+    color: Silver-White
+    size: Medium
+    distinctiveMarks[2]:
+      - location: Forehead
+        markType: Glowing Mark
+      - location: Tail
+        markType: Silver Stripe
+  diet:
+    primaryFood: Moonberries
+    secondaryFoods: [Sunflowers, Starfruit, Dewdrops]

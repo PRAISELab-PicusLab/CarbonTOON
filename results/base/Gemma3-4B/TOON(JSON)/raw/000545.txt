@@ -1,0 +1,37 @@
+artifact {
+  name: "Ceremonial Mask of the Serpent God"
+  origin {
+    civilization: "Mayan"
+    epoch: "Late Classic Period"
+  }
+  materials {
+    - {
+      type: "Jade"
+      provenance: "Semuc Champeccote Quarry"
+    }
+    - {
+      type: "Obsidian"
+      provenance: "Lake Petén Itzá"
+    }
+  }
+  dimensions {
+    height_cm: 32
+    width_cm: 21
+    depth_cm: 15
+  }
+  features {
+    - {
+      description: "Depicts a stylized serpent head with intricate featherwork."
+      estimated_age_years: 600
+    }
+    - {
+      description: "Features a central eye inlaid with turquoise."
+      estimated_age_years: 600
+    }
+  }
+  inscriptions {
+    language: "Maya Hieroglyphs"
+    text: "Ix Ujol Uamit"
+    translation: "Serpent God"
+  }
+}

@@ -1,0 +1,19 @@
+creature:
+  name: Luminox
+  species: Aetherwing
+  age: 42
+  habitat:
+    region: Elderglen
+    climate: temperate
+  abilities[2|]{type|description|power_level}:
+    Flight of Light|Can emit a blinding flash to disorient enemies|8
+    Shadowmeld|Can blend into darkness, becoming nearly invisible|7
+  appearance:
+    color: iridescent silver
+    size:
+      height_cm: 250
+      weight_kg: 120
+  behavior[3]:
+    - Forages at dawn, gathering luminous nectar
+    - Patrols the canopy, guarding the elder trees
+    - Communicates through harmonic chirps that resonate with the wind

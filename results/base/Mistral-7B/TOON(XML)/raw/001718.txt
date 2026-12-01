@@ -1,0 +1,21 @@
+creature:
+  name: "Luminara"
+  species: "Celestial Spirit"
+  age: 350
+  habitat:
+    region: "Northern Skyrealms"
+    climate: "Ethereal"
+  abilities[3]{type,power_level,description}:
+    Flight,8,"Capable of traversing celestial planes with unmatched speed"
+    Illumination,7,"Emits radiant light that can dispel darkness and heal minor wounds"
+    Astral Projection,6,"Can project a spectral form to interact with the physical world from a distance"
+  appearance:
+    color: "Silver with iridescent blue accents"
+    size: "Large"
+    distinctive_markings: "Glowing runes along the wings and a crescent-shaped mark on the forehead"
+  history:
+    origin_story: "Born from the convergence of a dying star and a forgotten deity's essence, Luminara was the first of her kind to manifest in the mortal realm. She serves as a bridge between the celestial and earthly dimensions, guiding lost souls to their final rest."
+    discovery_date: "2023-05-15"
+  relationships[2]{related_creature,relationship_type}:
+    "Stellar Guardian",ally
+    "Shadow Weaver",rival

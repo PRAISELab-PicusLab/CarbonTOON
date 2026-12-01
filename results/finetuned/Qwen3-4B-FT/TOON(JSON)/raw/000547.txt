@@ -1,0 +1,19 @@
+creature:
+  name: Zephyrion
+  species: Glowspirex lumnara
+  age: 75
+  habitat:
+    region: Mistweald Forest
+    climate: Humid and misty with frequent rain showers
+  abilities[2]{type,power_level}:
+    Thorned Spines:7
+    Luminous Flicker:5
+  appearance:
+    size: large
+    color_pattern: Bioluminescent patterns
+  diet:
+    primary_foods[2]: Mistblossom Flowers,Glowspirex Larvae
+    hunting_methods[2]: Stealthy Swoop,Light Disorientation
+  social_behavior:
+    group_size: 12
+    hierarchy_level: alpha

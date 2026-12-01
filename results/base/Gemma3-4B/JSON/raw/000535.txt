@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Ceremonial Obsidian Knife",
+    "type": "weapon",
+    "materials": [
+      "obsidian",
+      "bone",
+      "copper"
+    ],
+    "height_cm": 25.5,
+    "width_cm": 8.2,
+    "depth_cm": 3.1,
+    "discovery": {
+      "date": "2023-11-15",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "team": [
+        {
+          "member_name": "Dr. Evelyn Reed",
+          "role": "archaeologist",
+          "experience_years": 15
+        },
+        {
+          "member_name": "Ben Carter",
+          "role": "geologist",
+          "experience_years": 8
+        }
+      ]
+    },
+    "hypotheses": [
+      {
+        "theory": "Ritualistic Offering",
+        "proposed_by": "Dr. Evelyn Reed",
+        "evidence": "Obsidian blade found alongside animal bones and pottery fragments, suggesting a ceremonial purpose."
+      }
+    ]
+  }
+}

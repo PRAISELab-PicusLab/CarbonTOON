@@ -1,0 +1,63 @@
+<recipe>
+  <title>Chicken Fajitas</title>
+  <author>
+    <name>Maria Rodriguez</name>
+    <contact>
+      <email>maria.rodriguez@example.com</email>
+      <phone>+1 123 456 7890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name_Onion</name>Onion</name>
+      <quantity>1</quantity>
+      <unit>unit</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Prepare the ingredients by slicing the chicken and bell peppers.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cook the chicken in a pan with some oil until it's browned.</description>
+      <duration>
+        <minutes>15</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Add the sliced bell peppers and cook until they're tender.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>800</calories>
+    <fat>
+      <grams>20</grams>
+      <type>unsaturated</type>
+    </fat>
+    <carbohydrates>
+      <grams>60</grams>
+    </carbohydrates>
+    <protein>
+      <grams>50</grams>
+    </protein>
+  </nutrition>
+</recipe>

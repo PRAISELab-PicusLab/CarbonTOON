@@ -1,0 +1,59 @@
+<planet_system>
+  <planet>
+    <name>Xylos</name>
+    <mass>1.2e25</mass>
+    <radius>6371</radius>
+    <orbit>
+      <distance>1.5</distance>
+      <period>450</period>
+      <eccentricity>0.1</eccentricity>
+    </orbit>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>101.3</pressure>
+      <temperature>288.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna-X</name>
+        <radius>1737.4</radius>
+        <orbital_period>27.3</orbital_period>
+        <discovered_by>Dr. Aris Thorne</discovered_by>
+        <discovery_date>2342-05-15</discovery_date>
+      </moon>
+      <moon>
+        <name>Selene-X</name>
+        <radius>2600</radius>
+        <orbital_period>7.0</orbital_period>
+        <discovered_by>Jana Novak</discovered_by>
+        <discovery_date>2345-11-01</discovery_date>
+      </moon>
+    </moons>
+    <rings>
+      <ring>
+        <inner_radius>70000</inner_radius>
+        <outer_radius>150000</outer_radius>
+        <composition>Ice particles, Dust</composition>
+        <density>0.05</density>
+      </ring>
+      <ring>
+        <inner_radius>200000</inner_radius>
+        <outer_radius>300000</outer_radius>
+        <composition>Rocky debris</composition>
+        <density>0.1</density>
+      </ring>
+    </rings>
+    <surface_features>
+      <feature>
+        <name>Great Canyon</name>
+        <type>Canyon</type>
+        <depth>5000</depth>
+      </feature>
+      <feature>
+        <name>Volcanic Plains</name>
+        <type>Plains</type>
+        <area>1000000</area>
+      </feature>
+    </surface_features>
+  </planet>
+</planet_system>

@@ -1,0 +1,26 @@
+artifact:
+  name: Golden Chalice of Tutankhamun
+  origin:
+    civilization: Egyptian
+    era: New Kingdom
+  materials:
+    primary: Gold
+    secondary: Lapis lazuli, Carnelian
+  dimensions:
+    height_cm: 25.5
+    width_cm: 15.2
+    depth_cm: 10.8
+  features[2]:
+    - type: Inscription
+      description: Hieroglyphic text describing the pharaoh's reign
+      preservation_state: Well-preserved
+    - type: Ornamentation
+      description: Intricate patterns of lapis lazuli and carnelian
+      preservation_state: Partially damaged
+  discovery:
+    date_found: 1922-11-04
+    location:
+      country: Egypt
+      coordinates:
+        latitude: 25.7406
+        longitude: 32.6025

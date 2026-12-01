@@ -1,0 +1,30 @@
+game:
+  title: Galactic Odyssey
+  release_year: 2025
+  developer:
+    name: NovaSpire Entertainment
+    founded: 2010
+  platforms[1]:
+    - name: PC
+      release_date: 2025-03-15
+      features[2]:
+        - feature_name: crossplay
+          is_multiplayer_supported: true
+        - feature_name: cloud_saves
+          is_multiplayer_supported: false
+  genres[2]: 
+    - RPG
+    - Adventure
+  ratings:
+    ESRB: T
+    PEGI: 12
+  awards[2]:
+    - award_name: Best Narrative
+      year: 2025
+    - award_name: Outstanding Visuals
+      year: 2026
+  characters[2]:
+    - name: Captain Zara Blackwood
+      role: protagonist
+    - name: Arcturus Rahl
+      role: antagonist

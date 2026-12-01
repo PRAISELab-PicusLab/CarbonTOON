@@ -1,0 +1,74 @@
+<recipe>
+  <name>Spicy Thai Green Curry</name>
+  <author>Chef Anya Sharma</author>
+  <cuisine>Thai</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT30M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Green Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>g</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bamboo Shoots</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Thai Basil</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Sauté the green curry paste in coconut milk until fragrant.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Add the chicken breast and cook until browned.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Stir in the bamboo shoots and Thai basil.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Finish with lime juice and serve hot.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>20</fat>
+    <protein>30</protein>
+    <carbohydrates>25</carbohydrates>
+  </nutrition>
+</recipe>

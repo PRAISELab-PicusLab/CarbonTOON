@@ -1,0 +1,22 @@
+novel:
+  title: The Epic Tale
+  author:
+    name: John Doe
+    birth_year: 1970
+  publication:
+    year: 2020
+    publisher: Fiction House
+  genres[2]: fantasy,adventure
+  characters[2]:
+    - name: Alice
+      role: protagonist
+      traits[2]: brave,curious
+    - name: Bob
+      role: antagonist
+      traits[2]: cunning,merciless
+  chapters[2]:
+    - title: Beginnings
+      word_count: 3500
+      events[3]: Alice meets mentor,Village attacked,Alice vows revenge
+    - title: Confrontation
+      word_count: 4200

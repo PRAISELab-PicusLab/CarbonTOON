@@ -1,0 +1,46 @@
+brewery {
+  name: "Stonehaven Brewery"
+  city: "Asheville"
+  country: "USA"
+  founded_year: 2008
+  owner: "The Miller Family"
+  beers {
+    - name: "Hazy IPA"
+      style: "IPA"
+      abv: 6.8
+      awards {
+        - title: "Best IPA"
+          year: 2022
+        - title: "Gold Medal"
+          year: 2023
+      }
+      ingredients {
+        hops: ["Cascade", "Citra", "Mosaic"]
+        malts: ["Pale Malt", "Crystal Malt"]
+        yeast: "Wyeast 1056"
+      }
+    - name: "Dark Stout"
+      style: "Stout"
+      abv: 7.2
+      awards {
+        - title: "Silver Medal"
+          year: 2022
+      }
+      ingredients {
+        hops: ["Noble hops"]
+        malts: ["Roasted Barley", "Chocolate Malt"]
+        yeast: "Wyeast 1028"
+      }
+  }
+  tours {
+    available: true
+    schedule {
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 90
+      - day: "Sunday"
+        start_time: "13:00"
+        duration_minutes: 60
+    }
+  }
+}

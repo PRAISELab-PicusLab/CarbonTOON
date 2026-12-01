@@ -1,0 +1,20 @@
+planet:
+  name: Virellion
+  mass: 12.3
+  atmosphere:
+    composition: nitrogen, oxygen, argon
+    pressure: 1200
+    layers[1]:
+      - name: Troposphere
+        altitude_range: 0-12
+        temperature: -20
+  moons[1]:
+    - name: Lunara
+      diameter: 1500
+      discovered_by: Astronomer E. Virell
+      discovery_date: 2023-04-15
+  rings[1]:
+    - composition: ice and rock
+      radius: 100000
+  orbital_period: 220
+  distance_from_star: 1.5

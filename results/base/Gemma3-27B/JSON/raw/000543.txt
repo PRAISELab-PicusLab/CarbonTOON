@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone Replica",
+    "origin": {
+      "civilization": "Egyptian",
+      "era": "Ptolemaic Period"
+    },
+    "discovery": {
+      "date": "1799-07-15",
+      "location": {
+        "latitude": 31.6883,
+        "longitude": 32.5333
+      }
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "percentage": 98
+      },
+      {
+        "type": "Quartz",
+        "percentage": 2
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Ancient Greek",
+        "translation": "Decree honoring Ptolemy V"
+      },
+      {
+        "language": "Demotic",
+        "translation": "Similar decree to the Greek version"
+      }
+    ],
+    "condition": {
+      "status": "Fragmentary, but largely intact",
+      "restoration": {
+        "last_date": "2023-11-10",
+        "notes": "Minor cleaning and consolidation of surface cracks."
+      }
+    }
+  }
+}

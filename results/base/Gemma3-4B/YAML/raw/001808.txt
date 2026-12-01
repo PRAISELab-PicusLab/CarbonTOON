@@ -1,0 +1,24 @@
+creature:
+  name: "Zephyr"
+  species: "Sky Serpent"
+  age: 147
+  habitat:
+    region: "The Azure Peaks"
+    climate: "Temperate, with frequent high winds"
+  abilities:
+    - type: "Aerokinesis"
+      description: "Can manipulate air currents to fly and create gusts of wind."
+      power_level: 8
+    - type: "Sonic Shriek"
+      description: "Emits a piercing shriek that can disorient and damage opponents."
+      power_level: 9
+  appearance:
+    color: "Cerulean Blue"
+    size:
+      height_cm: 250
+      weight_kg: 85
+  behavior:
+    - "Solitary hunter"
+    - "Territorial"
+    - "Obsessive collector of shiny objects"
+    - "Communicates through melodic whistles"

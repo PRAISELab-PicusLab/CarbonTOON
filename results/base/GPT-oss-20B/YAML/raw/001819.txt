@@ -1,0 +1,23 @@
+exhibit:
+  title: "Echoes of the 20th Century"
+  curator:
+    name: "Dr. Amelia Hartmann"
+    contact_email: "amelia.hartmann@artmuseum.org"
+  opening_date: "2026-02-15"
+  closing_date: "2026-08-30"
+  artworks:
+    - artist: "Pablo Picasso"
+      title: "Guernica"
+      year_created: 1937
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 349
+        width_cm: 776
+      provenance:
+        previous_owners:
+          - "Museum of Modern Art, New York"
+          - "The Picasso Collection, Paris"
+        acquisition_date: "2025-11-20"
+      on_loan: false
+      gallery_location:
+        room_number: "A12"

@@ -1,0 +1,36 @@
+{
+  "creature": {
+    "name": "Luminara",
+    "species": "Aetheris Nocturna",
+    "stats": {
+      "height_cm": 180,
+      "weight_kg": 75,
+      "lifespan_years": 120
+    },
+    "habitat": {
+      "type": "forest",
+      "location": "Eldermere",
+      "climate": "temperate"
+    },
+    "abilities": [
+      {
+        "name": "Luminous Aura",
+        "description": "Emits a radiant glow that can illuminate dark areas and disorient predators.",
+        "power_level": 8
+      },
+      {
+        "name": "Shadow Leap",
+        "description": "Can teleport short distances by phasing through shadows.",
+        "power_level": 6
+      }
+    ],
+    "diet": {
+      "primary_foods": ["bioluminescent fungi", "glowing insects", "rare herbs"],
+      "is_carnivorous": false
+    },
+    "social_behavior": {
+      "group_size": 5,
+      "hierarchy": "pack"
+    }
+  }
+}

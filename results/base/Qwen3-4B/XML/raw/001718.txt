@@ -1,0 +1,42 @@
+<creature>
+  <name>Thalassan Warden</name>
+  <species>Mythical Deep-Sea Entity</species>
+  <age>123</age>
+  <habitat>
+    <region>Abyssal Trenches of the Mariana</region>
+    <climate>Permanently Frigid with High Salinity</climate>
+  </habitat>
+  <appearance>
+    <color>Jet Black with Glowing Blue Veins</color>
+    <size>Colossal (150+ feet in height)</size>
+    <distinctive_markings>Bioluminescent Scales and a Central Orb of Light</distinctive_markings>
+  </appearance>
+  <history>
+    <origin_story>
+      Born from the primordial storm that split the sea, the Thalassan Warden is a guardian of the deep, its existence a myth until the 2024 undersea exploration mission discovered its bioluminescent sigil on the seafloor.
+    </origin_story>
+    <discovery_date>2026-01-10</discovery_date>
+  </history>
+  <abilities>
+    <ability>
+      <type>Depth Manipulation</type>
+      <power_level>9</power_level>
+      <description>Can create localized magnetic fields to control water flow and disorient prey.</description>
+    </ability>
+    <ability>
+      <type>Light Generation</type>
+      <power_level>8</powerLevel>
+      <description>Emits a blinding light that can temporarily paralyze marine life within 100 feet.</description>
+    </ability>
+  </abilities>
+  <relationships>
+    <relationship>
+      <related_creature>Leviathan of the Mariana</related_creature>
+      <relationship_type>Ally</relationship_type>
+    </relationship>
+    <relationship>
+      <related_creature>Crab-Whale</related_creature>
+      <relationship_type>Offspring</relationship_type>
+    </relationship>
+  </relationships>
+</creature>

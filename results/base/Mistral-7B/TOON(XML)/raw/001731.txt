@@ -1,0 +1,41 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+      phone: +39 333 1234567
+  ingredients[4]:
+    - name: Spaghetti
+      quantity: 400
+      unit: grams
+    - name: Eggs
+      quantity: 3
+      unit: units
+    - name: Guanciale
+      quantity: 150
+      unit: grams
+    - name: Pecorino Romano
+      quantity: 50
+      unit: grams
+  steps[4]:
+    - instruction: Boil the spaghetti in salted water until al dente.
+      duration_minutes: 10
+    - instruction: In a pan, cook the guanciale until crispy.
+      duration_minutes: 5
+    - instruction: Whisk the eggs and grated Pecorino Romano in a bowl.
+      duration_minutes: 3
+    - instruction: Drain the spaghetti, mix with the guanciale, and then add the egg mixture.
+      duration_minutes: 5
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    tags[2]:
+      - Vegan
+      - Gluten-Free
+  nutrition:
+    calories: 650
+    fat_grams: 30
+    protein_grams: 25
+    carbs_grams: 70

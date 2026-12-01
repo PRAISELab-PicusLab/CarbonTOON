@@ -1,0 +1,17 @@
+{
+  "artifact.name": "The Serpent's Eye Amulet",
+  "artifact.origin.culture": "Minoan",
+  "artifact.origin.period": "Late Bronze Age",
+  "artifact.materials.primary": "Lapis Lazuli",
+  "artifact.materials.secondary": "Gold",
+  "artifact.dimensions.height_cm": 5.2,
+  "artifact.dimensions.width_cm": 3.8,
+  "artifact.dimensions.depth_cm": 0.7,
+  "artifact.location.current_museum": "Heraklion Archaeological Museum",
+  "artifact.location.room": "Room 12",
+  "artifact.provenance.history[0].event": "discovered",
+  "artifact.provenance.history[0].date": "1903-07-01",
+  "artifact.provenance.history[0].location": "Knossos, Crete",
+  "artifact.images[0].url": "https://example.com/images/amulet_1.jpg",
+  "artifact.images[0].description": "Front view of the amulet showing intricate carvings."
+}

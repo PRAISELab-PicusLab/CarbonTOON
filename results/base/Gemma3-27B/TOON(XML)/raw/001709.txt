@@ -1,0 +1,22 @@
+creature:
+  species: "Sylvani"
+  anatomy:
+    limbs[2]{count,type}:
+      4,legs
+    senses[1]{name,range}:
+      vision,50m
+    features:
+      - bioluminescence
+      - chitinous_exoskeleton
+  habitat:
+    region: "Amazon Rainforest"
+    climate: "Tropical, humid"
+    features: "Dense canopy, high biodiversity, frequent rainfall"
+  behavior:
+    diet: "Herbivore"
+    activity_cycle: "Diurnal"
+    social_structure: "Small family groups"
+  abilities[1]{name,description,rarity}:
+    "Camouflage", "Can alter skin coloration to blend seamlessly with surrounding foliage.", "rare"
+  discovery:
+    discovery_date: "2023-10-27"

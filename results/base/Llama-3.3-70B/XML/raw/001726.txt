@@ -1,0 +1,79 @@
+<recipe>
+  <title>Chicken Fettuccine Alfredo</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <contact>
+      <email>emily.miller@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Fettuccine Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Heavy Cream</name>
+      <quantity>200</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook the fettuccine pasta according to the package instructions.</instruction>
+      <duration>PT10M</duration>
+      <tip>Stir occasionally to prevent the pasta from sticking together.</tip>
+    </step>
+    <step>
+      <instruction>Sauté the chicken breast in butter until it's cooked through.</instruction>
+      <duration>PT15M</duration>
+      <tip>Make sure the chicken is cooked to an internal temperature of 74°C (165°F).</tip>
+    </step>
+    <step>
+      <instruction>Mix the heavy cream and Parmesan cheese in a saucepan.</instruction>
+      <duration>PT5M</duration>
+      <tip>Whisk constantly to avoid lumps.</tip>
+    </step>
+    <step>
+      <instruction>Combine the cooked pasta, chicken, and cream sauce.</instruction>
+      <duration>PT5M</duration>
+      <tip>Season with salt and pepper to taste.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>750</calories>
+    <fat>35</fat>
+    <protein>40</protein>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <tags>
+      <tag>
+        <label>pasta</label>
+      </tag>
+      <tag>
+        <label>chicken</label>
+      </tag>
+      <tag>
+        <label>cream sauce</label>
+      </tag>
+    </tags>
+  </metadata>
+</recipe>

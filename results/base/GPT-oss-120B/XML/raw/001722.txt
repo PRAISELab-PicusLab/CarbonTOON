@@ -1,0 +1,35 @@
+<recipe>
+  <title>Spicy Mango Salsa</title>
+  <author>
+    <name>Lena Rivera</name>
+    <contact>
+      <email>lena.rivera@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Chili</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Dice the mango and place in a bowl.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Add chopped red chili and stir gently.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <prepTime>PT15M</prepTime>
+  </metadata>
+</recipe>

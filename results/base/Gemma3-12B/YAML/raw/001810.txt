@@ -1,0 +1,48 @@
+exhibit:
+  title: "Chromatic Explorations"
+  curator:
+    name: "Dr. Anya Sharma"
+    contact:
+      email: "anya.sharma@artinstitute.org"
+      phone: "+15551234567"
+  opening_date: "2024-03-15"
+  closing_date: "2024-07-20"
+  rooms:
+    - name: "The Abstract Realm"
+      theme: "Non-representational forms and color theory"
+      artworks:
+        - artist: "Jackson Pollock"
+          title: "Convergence"
+          year: 1952
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 203
+            width_cm: 186
+          provenance: "Private Collection, New York"
+        - artist: "Wassily Kandinsky"
+          title: "Composition VII"
+          year: 1913
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 207
+            width_cm: 197
+          provenance: "Russian Museum, St. Petersburg"
+        - artist: "Mark Rothko"
+          title: "Orange, Red, Yellow"
+          year: 1961
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 162
+            width_cm: 152
+          provenance: "Tate Modern, London"
+    - name: "Sculptural Visions"
+      theme: "Three-dimensional forms and spatial relationships"
+      artworks:
+        - artist: "Louise Bourgeois"
+          title: "Maman"
+          year: 1999
+          medium: "Steel, marble, and light"
+          dimensions:
+            height_cm: 820
+            width_cm: 1800
+          provenance: "Museum of Modern Art, New York"

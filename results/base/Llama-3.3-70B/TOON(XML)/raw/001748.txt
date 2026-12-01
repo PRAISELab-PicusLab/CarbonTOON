@@ -1,0 +1,40 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Maria Rodriguez
+    contact: maria.rodriguez@example.com
+  ingredients[3]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+    - name: Canned Tomatoes
+      quantity: 400
+      unit: grams
+    - name: Olive Oil
+      quantity: 30
+      unit: milliliters
+  instructions[4]:
+    - stepNumber: 1
+      description: Boil water and cook the pasta according to the package instructions
+      timer:
+        seconds: 480
+    - stepNumber: 2
+      description: Heat olive oil in a large skillet over medium heat
+      timer:
+        seconds: 60
+    - stepNumber: 3
+      description: Add canned tomatoes and stir well
+      timer:
+        seconds: 120
+    - stepNumber: 4
+      description: Combine cooked pasta and tomato sauce, then serve
+      timer:
+        seconds: 120
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+  nutrition:
+    calories: 420
+    fat: 20
+    carbohydrates: 55

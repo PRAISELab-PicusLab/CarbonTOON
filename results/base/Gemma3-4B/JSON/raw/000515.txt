@@ -1,0 +1,38 @@
+{
+  "artifact": {
+    "name": "Serpent's Eye Amulet",
+    "civilization": "Aztec",
+    "era": "Post-Classic Period",
+    "materials": {
+      "primary": "Jade",
+      "secondary": "Gold, Obsidian"
+    },
+    "dimensions": {
+      "height_cm": 7.5,
+      "width_cm": 5.0,
+      "depth_cm": 2.0
+    },
+    "features": [
+      {
+        "type": "Inscription",
+        "description": "Depicts a stylized serpent with outstretched wings.",
+        "preservation_state": "Excellent"
+      },
+      {
+        "type": "Ornamentation",
+        "description": "Features intricate gold filigree around the serpent's head.",
+        "preservation_state": "Good"
+      }
+    ]
+  },
+  "discovery": {
+    "date_found": "1923-11-15",
+    "country": "Mexico",
+    "location": {
+      "coordinates": {
+        "latitude": 19.4326,
+        "longitude": -99.1332
+      }
+    }
+  }
+}

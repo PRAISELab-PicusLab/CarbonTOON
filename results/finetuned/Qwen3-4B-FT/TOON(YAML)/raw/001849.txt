@@ -1,0 +1,27 @@
+game:
+  title: Epic Quest
+  release_year: 2023
+  genre: RPG
+  platforms[1]:
+    - name: PC
+      release_date: "2023-10-25"
+      supported_languages[3]: en,es,fr
+  developer:
+    name: Aether Interactive
+    founded: 2010
+    location:
+      city: New York
+      country: United States
+  reviews[2]:
+    - reviewer: GameSpot
+      score: 9.5
+      date: "2024-01-15"
+      comment: "Epic Quest delivers a deeply immersive RPG experience with stunning graphics and a rich story."
+    - reviewer: IGN
+      score: 8.2
+      date: "2024-01-20"
+      comment: "A polished RPG with great world-building, though the combat can feel a bit sluggish."
+  expansions[1]:
+    title: Epic Quest: Dominion
+    release_year: 2024
+    features[3]: New Location: Shadow Wastes,New Quest Line: The Eclipse Saga,Enhanced Character Classes

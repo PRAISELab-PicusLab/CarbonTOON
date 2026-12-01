@@ -1,0 +1,12 @@
+title: "Renaissance Masters: A Masterpiece in Motion"  
+curator:  
+  name: "Dr. Olivia Hartman"  
+  email: "olivia.hartman@museum.org"  
+artworks[1]{artist,title,year_created,medium,":dimension.height_cm,dimension.width_cm,dimension.depth_cm"}:  
+  "Leonardo da Vinci","The Last Supper",1498,"oil on plaster",3.7,m,0.3  
+provenance:  
+  previous_owners: "The Medici Family",John Smith  
+  acquisition_date: "2020-11-18"  
+on_display: true  
+tags[2]: "Renaissance","Dramatic lighting"  
+opening_date: "2025-06-15"

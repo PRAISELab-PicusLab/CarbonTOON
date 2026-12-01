@@ -1,0 +1,50 @@
+{
+  "species": {
+    "name": "Azure Skywhale",
+    "habitat": {
+      "type": "mountainous plateau",
+      "climate": "temperate",
+      "continents": [
+        "Asia",
+        "South America"
+      ]
+    },
+    "lifespan": {
+      "average_years": 45,
+      "max_recorded": 78
+    },
+    "diet": {
+      "primary": "high‑altitude lichens",
+      "secondary": [
+        "alpine moss",
+        "small insects"
+      ]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 320,
+        "weight_kg": 210
+      },
+      "coloration": {
+        "primary_colors": [
+          "cerulean blue",
+          "silver"
+        ]
+      }
+    },
+    "behavior": {
+      "migration_patterns": "seasonal north‑south glide between the Andes and the Himalayas",
+      "social_structure": "small family pods"
+    },
+    "discovery": {
+      "discovery_date": "1923-07-14",
+      "discoverers": [
+        {
+          "name": "Dr. Elena Marquez",
+          "affiliation": "Royal Geographical Society",
+          "contribution": "Led the expedition that first photographed and documented the species in the Andes"
+        }
+      ]
+    }
+  }
+}

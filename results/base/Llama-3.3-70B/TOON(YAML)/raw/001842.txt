@@ -1,0 +1,12 @@
+museum:
+  name: Art Haven Museum
+  location:
+    city: New York
+    country: USA
+  founding_year: 1950
+  director:
+    full_name: Emily J. Miller
+    tenure_years: 10
+  exhibits[2]{title,artist,year_created,medium,dimensions.height_cm,dimensions.width_cm,on_display,provenance.previous_owners,provenance.acquisition_date}:
+    The Starry Night,Vincent van Gogh,1889,Oil on Canvas,73.7,91.3,true,"John Smith,Mary Johnson","2010-02-15"
+    Water Lilies,Claude Monet,1919,Oil on Canvas,100,200,false,"Private Collector,Public Auction","2015-08-20"

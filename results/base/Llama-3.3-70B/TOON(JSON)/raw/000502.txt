@@ -1,0 +1,20 @@
+artifact:
+  name: Golden Chalice
+  origin:
+    civilization: Ancient Egyptian
+    estimated_age: 3000
+  materials:
+    primary: Gold
+    secondary: Copper
+    composition_percentage: 80
+  dimensions:
+    height_cm: 25
+    width_cm: 15
+    depth_cm: 10
+  features[2]:
+    - type: Engraving
+      description: Hieroglyphic patterns depicting gods
+      preservation_state: Intact
+    - type: Inlay
+      description: Lapis lazuli stones forming a decorative border
+      preservation_state: Worn

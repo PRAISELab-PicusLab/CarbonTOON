@@ -1,0 +1,28 @@
+recipe:
+  title: Spaghetti Bolognese
+  author:
+    name: Mario Rossi
+    contact:
+      email: mario.rossi@example.com
+      phone: +1-555-123-4567
+  ingredients[3]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Ground Beef,250,grams
+    Tomato Sauce,150,ml
+  instructions[2]:
+    - stepNumber: 1
+      description: Cook spaghetti according to package instructions.
+      timer:
+        duration: PT10M
+    - stepNumber: 2
+      description: Simmer sauce with beef and tomatoes.
+      timer:
+        duration: PT30M
+  nutrition:
+    calories: 650
+    fat: 20.5
+    protein: 35
+  tags[3]:
+    vegetarian,quick,gluten-free
+  metadata:
+    createdDate: 2023-08-15

@@ -1,0 +1,19 @@
+creature:
+  name: Xylarion
+  species: Zephyrian
+  age: 342
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  abilities[2]{type,power_level}:
+    telekinesis,85
+    plasma_blast,70
+  appearance:
+    color: iridescent
+    size: large
+    limbs:
+      count: 6
+      types[3]: claw,wing,antenna
+  companions[2]{name,species,role}:
+    Quill,Quillian,Scout
+    Vora,Vorax,Guardian

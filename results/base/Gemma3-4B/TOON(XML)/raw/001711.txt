@@ -1,0 +1,44 @@
+creature {
+  name: "Zephyrwing"
+  species: "Sylvani"
+  age: 347
+  appearance {
+    color: "Emerald Green"
+    size: "Large (10ft wingspan)"
+    distinctiveMarkings: "Feather patterns resembling swirling winds"
+  }
+  abilities[3]{
+    type: "Flight"
+    level: 8
+    description: "Capable of sustained flight at high speeds"
+  }
+  abilities[2]{
+    type: "Camouflage"
+    level: 6
+    description: "Can blend seamlessly with forest foliage"
+  }
+  abilities[1]{
+    type: "Wind Manipulation"
+    level: 7
+    description: "Controls gusts of wind and creates small vortexes"
+  }
+  habitat {
+    region: "Whispering Woods"
+    climate: "Temperate, humid"
+    resources: "Abundant moss, ancient trees, clear streams"
+  }
+  history {
+    origin: "The Heartwood Glade"
+    legend: "Said to be born from the first breeze that touched the forest floor"
+  }
+  relationships[2]{
+    relatedTo: "Elderwood"
+    relationshipType: "Guardian"
+    duration: "Millennia"
+  }
+  relationships[1]{
+    relatedTo: "Shadow Beasts"
+    relationshipType: "Rival"
+    duration: "Centuries"
+  }
+}

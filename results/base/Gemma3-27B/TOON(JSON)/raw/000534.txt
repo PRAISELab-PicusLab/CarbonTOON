@@ -1,0 +1,29 @@
+artifact:
+  name: Golden Mask of Tutankhamun
+  origin:
+    culture: Ancient Egyptian
+    estimated_period: New Kingdom, 18th Dynasty
+  materials:
+    - gold
+    - lapis lazuli
+    - glass
+    - obsidian
+    - carnelian
+  dimensions:
+    height_cm: 54.0
+    width_cm: 39.3
+    depth_cm: 49.0
+  provenance:
+    previous_owners:
+      - name: Howard Carter
+        acquisition_year: 1922
+      - name: Lord Carnarvon
+        acquisition_year: 1922
+  restoration_history:
+    - date: "1925-11-04"
+      description: Cleaning and minor repairs to the gold surface.
+      restorer: Harry Burton
+  exhibition_records:
+    - venue: Egyptian Museum, Cairo
+    - venue: British Museum, London
+    - venue: Metropolitan Museum of Art, New York

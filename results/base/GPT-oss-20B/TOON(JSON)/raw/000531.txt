@@ -1,0 +1,30 @@
+creature:
+  name: Drakolisk
+  habitat:
+    region: Eldermist Peaks
+    climate: perpetual mist and cold
+    terrain: rocky highlands with jagged cliffs
+  appearance:
+    color: emerald-green scales with silver veins
+    size: 12.5
+    distinctive_features:
+      - luminescent dorsal fin that glows at night
+      - bioluminescent eye orbs that change color
+      - long, prehensile tail tipped with a crystal
+  abilities:
+    primary: phase-shift through solid matter
+    secondary: emit sonic roar that can shatter stone
+    limitations: cannot maintain phase-shift in water or when exposed to moonlight
+  behavior:
+    patterns: nocturnal, migrates in small packs during solstice
+    social_structure: hierarchical matriarchal clans led by the eldest female
+  diet:
+    type: carnivore
+    favorite_foods:
+      - glowing fungi
+      - crystalline fish
+  lore:
+    origin_story: Legend says the Drakolisk was born from the collision of a comet's core with the mountain's heart, forging a creature of both fire and ice.
+    legends:
+      - title: The Night of the Shattered Peaks
+        summary: A tale of how a Drakolisk's roar split a mountain, creating the twin valleys that now house the species.

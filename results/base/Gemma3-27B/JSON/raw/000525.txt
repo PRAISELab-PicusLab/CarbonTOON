@@ -1,0 +1,41 @@
+{
+  "name": "Artifact XJ-42",
+  "artifact": {
+    "origin": {
+      "period": "Late Bronze Age",
+      "region": "Aegean Sea"
+    },
+    "materials": [
+      {
+        "type": "Ceramic",
+        "provenance": "Miletus"
+      },
+      {
+        "type": "Bronze",
+        "provenance": "Cyprus"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 15.2,
+      "width_cm": 8.5,
+      "depth_cm": 6.1
+    },
+    "features": [
+      {
+        "description": "Intricate geometric patterns etched onto the surface",
+        "condition": "Well-preserved, minor surface wear"
+      },
+      {
+        "description": "Handle is broken but reattached with adhesive",
+        "condition": "Fragmentary, restored"
+      }
+    ],
+    "discovery": {
+      "location": {
+        "latitude": 37.5667,
+        "longitude": 27.3500
+      },
+      "date_found": "2023-10-27"
+    }
+  }
+}

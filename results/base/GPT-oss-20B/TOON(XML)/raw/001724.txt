@@ -1,0 +1,16 @@
+recipe:
+  name: Classic Pancakes
+  author: Jane Doe
+  cuisine: American
+  prepTime: PT10M
+  cookTime: PT20M
+  servings: 4
+  ingredients[1]{name,quantity,unit,optional}:
+    Flour,200,grams,false
+  instructions[1]{order,description,duration}:
+    1,Mix dry ingredients,PT5M
+  nutrition:
+    calories: 350
+    fat: 10
+    protein: 8
+    carbohydrates: 55

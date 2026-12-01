@@ -1,0 +1,17 @@
+recipe:
+  title: "Chicken Parmesan"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+      phone: "+1234567890"
+  ingredients[2]{name,quantity,unit}:
+    Chicken breasts,4,pieces
+    Parmesan cheese,200,grams
+  instructions[2]{description, duration_minutes}:
+    Preheat oven to 375°F (190°C).,15
+    Mix breadcrumbs, Parmesan cheese, and spices.,10
+  nutrition:
+    calories: 450
+    fat_grams: 25.5
+    carbohydrates_grams: 60

@@ -1,0 +1,41 @@
+planets[2]:
+  - name: Xylos
+    type: Terrestrial
+    orbitalPeriod: 365.25
+    atmosphere:
+      composition: Nitrogen, Oxygen, Argon
+      pressure: 1.2
+      temperature: 290.15
+    moons[1]:
+      - name: Luna-X
+        diameter: 2500
+        hasWater: true
+        discovery:
+          year: 2242
+          method: Telescopic
+    lifeforms[1]:
+      - species: Sylvans
+        population: 1200000000
+        intelligenceLevel: Sentient
+        firstObserved:
+          date: "2077-05-10T12:00:00Z"
+  - name: K'tharr
+    type: Gas Giant
+    orbitalPeriod: 12.75
+    atmosphere:
+      composition: Hydrogen, Helium
+      pressure: 50
+      temperature: 150
+    moons[1]:
+      - name: Vorlag
+        diameter: 5000
+        hasWater: false
+        discovery:
+          year: 1988
+          method: Radio Signals
+    lifeforms[1]:
+      - species: Aeravores
+        population: 1000000
+        intelligenceLevel: Non-sentient
+        firstObserved:
+          date: "2100-11-22T08:30:00Z"

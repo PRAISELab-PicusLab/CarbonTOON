@@ -1,0 +1,25 @@
+artifact:
+  name: "The Amulet of Isis"
+  origin:
+    civilization: "Ancient Egyptian"
+    era: "Late Period"
+  discovery:
+    date: "1892-05-15"
+    location:
+      latitude: 26.1833
+      longitude: 31.3833
+  materials[2]:
+    - type: "Gold"
+      percentage: 75
+    - type: "Lapis Lazuli"
+      percentage: 25
+  inscriptions[2]:
+    - language: "Hieroglyphic"
+      translation: "By the power of Isis, may the wearer be protected from all harm"
+    - language: "Demotic"
+      translation: "A gift from the gods to the chosen one"
+  condition:
+    status: "Good"
+    restoration:
+      last_date: "2015-03-10"
+      notes: "Minor cleaning and stabilization of the lapis lazuli inlays"

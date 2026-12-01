@@ -1,0 +1,50 @@
+<exoplanet>
+  <planet>
+    <name>Kepler-186f</name>
+    <type>terrestrial</type>
+    <discovery date="2014-04-17">
+      <method>transit</method>
+      <telescope>Kepler Space Telescope</telescope>
+    </discovery>
+    <orbit>
+      <period>129.9</period>
+      <eccentricity>0.04</eccentricity>
+      <semi_major_axis>0.40</semi_major_axis>
+    </orbit>
+    <atmosphere>
+      <composition>nitrogen, carbon dioxide, water vapor</composition>
+      <pressure>1.2</pressure>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna-1</name>
+        <diameter>1500</diameter>
+        <discovery year="2025"/>
+        <composition>rock and ice</composition>
+      </moon>
+      <moon>
+        <name>Luna-2</name>
+        <diameter>800</diameter>
+        <discovery year="2027"/>
+        <composition>ice and dust</composition>
+      </moon>
+    </moons>
+    <rings present="true">
+      <count>3</count>
+      <details>
+        <ring>
+          <material>ice particles</material>
+          <width>5000</width>
+        </ring>
+        <ring>
+          <material>dust</material>
+          <width>2000</width>
+        </ring>
+        <ring>
+          <material>rock fragments</material>
+          <width>1000</width>
+        </ring>
+      </details>
+    </rings>
+  </planet>
+</exoplanet>

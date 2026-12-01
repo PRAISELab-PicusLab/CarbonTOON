@@ -1,0 +1,16 @@
+book:
+  author:
+    name: "J.K. Rowling"
+    birthYear: 1965
+  publication:
+    year: 2001
+    publisher: "HarperCollins"
+  genres[2]{name,popularity}:
+    "Fiction",85
+    "Mystery",70
+  chapters[2]{title, pages}:
+    "Chapter 1",200
+    "Chapter 2",150
+  reviews[2]{reviewer, rating, date}:
+    "Alice Smith",4,"2020-03-15T10:00:00Z"
+    "Bob Johnson",3,"2020-03-16T11:00:00Z"

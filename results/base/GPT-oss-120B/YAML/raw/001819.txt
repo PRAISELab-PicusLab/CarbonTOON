@@ -1,0 +1,23 @@
+exhibit:
+  title: "Echoes of Light"
+  curator:
+    name: "Dr. Amelia Hart"
+    contact_email: "amelia.hart@example.org"
+  opening_date: "2026-03-15"
+  closing_date: "2026-06-30"
+  artworks:
+    - artist: "Luca Marini"
+      title: "Luminescent Dawn"
+      year_created: 2019
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85.0
+      provenance:
+        previous_owners:
+          - "Private Collection, Milan"
+          - "Galerie Lumière, Paris"
+        acquisition_date: "2025-11-20"
+      on_loan: false
+      gallery_location:
+        room_number: "Gallery 3A"

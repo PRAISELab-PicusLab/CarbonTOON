@@ -1,0 +1,43 @@
+<creature>
+  <species>Sylvanius Umbra</species>
+  <discovery>
+    <discovery_date>2024-01-15</discovery_date>
+    <discoverer>Dr. Aris Thorne</discoverer>
+    <location>Veridian Peaks, Eldoria</location>
+  </discovery>
+  <anatomy>
+    <height>2.5 meters</height>
+    <weight>180 kilograms</weight>
+    <limbs>
+      <count>6</count>
+      <type>Legs with retractable claws</type>
+    </limbs>
+    <skin>Dark grey, moss-like texture</skin>
+    <eyes>Large, reflective eyes</eyes>
+  </anatomy>
+  <senses>
+    <sense>
+      <name>Echolocation</name>
+      <range>150 meters</range>
+    </sense>
+    <sense>
+      <name>Vision</name>
+      <range>80 meters</range>
+    </sense>
+  </senses>
+  <habitat>
+    <region>Veridian Peaks</region>
+    <climate>Temperate, high-altitude</climate>
+    <features>Dense fungal forests, subterranean caves</features>
+  </habitat>
+  <behavior>
+    <diet>Carnivore</diet>
+    <activity_cycle>Nocturnal</activity_cycle>
+    <social_structure>Solitary</social_structure>
+  </behavior>
+  <abilities>
+    <ability>Shadow Blend</ability>
+    <description>The creature can manipulate shadows to become nearly invisible in low-light conditions.</description>
+    <rarity>Rare</rarity>
+  </abilities>
+</creature>

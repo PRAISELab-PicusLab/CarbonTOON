@@ -1,0 +1,15 @@
+creature:
+  name: Drakos
+  species: Dragon
+  age: 350
+  attributes:
+    height: 450
+    color: emerald
+    abilities[3]: fire,flight,telepathy
+  habitat:
+    location: "Misty Mountains"
+    climate: temperate
+    resources[2]: crystal,herbs
+  companions[2]{name,species,bond_level}:
+    Ember,Wyvern,8
+    Luna,Wolf,6

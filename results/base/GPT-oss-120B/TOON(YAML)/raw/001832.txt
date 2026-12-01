@@ -1,0 +1,21 @@
+title: Ancient Civilizations
+opening_date: 2025-06-01
+closing_date: 2025-09-30
+curator:
+  name: Dr. Emily Rivera
+  contact:
+    email: emily.rivera@example.org
+    phone: +1-555-123-4567
+artifacts[1]:
+  - name: Golden Mask
+    origin: Egypt
+    year: -1323
+    materials[3]: gold,lapis lazuli,glass
+    dimensions:
+      height_cm: 24.5
+      width_cm: 18.2
+      depth_cm: 12.0
+    on_loan: true
+    loan_info:
+      institution: British Museum
+      return_date: 2026-01-15

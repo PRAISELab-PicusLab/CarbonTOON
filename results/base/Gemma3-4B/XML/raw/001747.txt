@@ -1,0 +1,54 @@
+<exoplanet>
+  <name>GJ 1214 b</name>
+  <type>Hot Jupiter</type>
+  <discovery>
+    <date>2009-07-19</date>
+    <method>Transit</method>
+    <telescope>Kepler</telescope>
+  </discovery>
+  <orbit>
+    <period>2.24</period>
+    <eccentricity>0.12</eccentricity>
+    <semi_major_axis>0.085</semi_major_axis>
+  </orbit>
+  <atmosphere>
+    <composition>H2, He</composition>
+    <pressure>1.2</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Moon 1</name>
+      <diameter>1000</diameter>
+      <discovery>
+        <year>2020</year>
+      </discovery>
+      <composition>Ice, Rock</composition>
+    </moon>
+    <moon>
+      <name>Moon 2</name>
+      <diameter>500</diameter>
+      <discovery>
+        <year>2021</year>
+      </discovery>
+      <composition>Rock</composition>
+    </moon>
+  </moons>
+  <rings>
+    <present>true</present>
+    <count>3</count>
+    <rings>
+      <details>
+        <material>Ice</material>
+        <width>100</width>
+      </details>
+      <details>
+        <material>Dust</material>
+        <width>50</width>
+      </details>
+      <details>
+        <material>Ice</material>
+        <width>20</width>
+      </details>
+    </rings>
+  </rings>
+</exoplanet>

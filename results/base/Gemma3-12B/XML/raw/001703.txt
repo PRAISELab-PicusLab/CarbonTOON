@@ -1,0 +1,81 @@
+<recipe>
+  <title>Spiced Apple Crumble</title>
+  <author>
+    <name>Eleanor Vance</name>
+    <contact>
+      <email>eleanor.vance@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Apples</name>
+      <quantity>6</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>80</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cinnamon</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Nutmeg</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Peel, core, and slice the apples.</instruction>
+      <minutes>10</minutes>
+      <tools>Knife, Cutting Board</tools>
+    </step>
+    <step>
+      <instruction>In a bowl, rub the butter into the flour until it resembles breadcrumbs.</instruction>
+      <minutes>5</minutes>
+      <tools>Bowl, Fork</tools>
+    </step>
+    <step>
+      <instruction>Stir in the sugar, cinnamon, and nutmeg.</instruction>
+      <minutes>2</minutes>
+      <tools>Bowl, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Place the apples in a baking dish and sprinkle with the crumble mixture.</instruction>
+      <minutes>3</minutes>
+      <tools>Baking Dish, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Bake at 180°C for 30-40 minutes, or until golden brown.</instruction>
+      <minutes>35</minutes>
+      <tools>Oven</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15</fat>
+    <protein>5</protein>
+    <carbohydrates>50</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>dessert</tag>
+    <tag>apple</tag>
+    <tag>crumble</tag>
+    <tag>baking</tag>
+  </tags>
+</recipe>

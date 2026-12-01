@@ -1,0 +1,19 @@
+recipe:
+  title: "Spicy Tomato Soup"
+  author:
+    name: "Jane Doe"
+    profileUrl: "https://example.com/janedoe"
+  ingredients[1]{name,quantity,unit,optional}:
+    Tomato,200,grams,false
+  steps[1]:
+    - order: 1
+      instruction: "Chop the tomatoes"
+      timer:
+        seconds: 120
+      notes: "Use fresh tomatoes for best flavor"
+  metadata:
+    cuisine: Italian
+    prepTimeMinutes: 30
+    tags[1]: vegetarian
+  nutrition:
+    calories: 250

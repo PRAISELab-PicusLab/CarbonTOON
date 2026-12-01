@@ -1,0 +1,64 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Wonderland</name>
+    <profileUrl>https://www.example.com/alice</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat oven to 200°C.</instruction>
+      <timer>
+        <seconds>0</seconds>
+      </timer>
+      <notes>Ensure the oven is fully heated before placing the chicken.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Season chicken with salt, pepper, and chili powder.</instruction>
+      <timer>
+        <seconds>0</seconds>
+      </timer>
+      <notes>Adjust chili powder to your spice preference.</notes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Bake for 25-30 minutes, or until cooked through.</instruction>
+      <timer>
+        <seconds>2540</seconds>
+      </timer>
+      <notes>Use a meat thermometer to ensure the chicken reaches a safe internal temperature.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <prepTimeMinutes>15</prepTimeMinutes>
+    <tags>
+      <tag>quick</tag>
+      <tag>easy</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+  </nutrition>
+</recipe>

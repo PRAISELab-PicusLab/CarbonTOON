@@ -1,0 +1,20 @@
+creature:
+  name: Drakolith
+  species: Draconid
+  age: 1200
+  habitat:
+    region: Mountains of Eldoria
+    climate: Temperate
+  abilities[2]{type,power_level,description}:
+    Fire Breath,9,Emits a torrent of flame
+    Stone Skin,7,Hardens skin to granite-like toughness
+  appearance:
+    color: Emerald Green
+    size: large
+    distinctive_markings: Glowing runes on wings
+  history:
+    origin_story: Born from a meteorite that struck the ancient forest, infused with elemental magic.
+    discovery_date: 2023-07-15
+  relationships[2]{related_creature,relationship_type}:
+    Sky Serpent,ally
+    Ember Phoenix,rival

@@ -1,0 +1,50 @@
+<planet>
+  <name>Xylos</name>
+  <type>terrestrial</type>
+  <diameter>14000</diameter>
+  <mass>6.8e24</mass>
+  <gravity>9.8</gravity>
+  <year>2342</year>
+  <discovery>
+    <method>Telescopic Observation</method>
+    <year>2342</year>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Xylos</name>
+      <diameter>3000</diameter>
+      <discovery_date>2023-10-27T10:00:00Z</discovery_date>
+      <features>
+        <feature>
+          <type>Crater</type>
+          <description>Large impact crater with visible ejecta.</description>
+        </feature>
+        <feature>
+          <type>Ridge</type>
+          <description>Volcanic ridge system.</description>
+        </feature>
+      </features>
+    </moon>
+    <moon>
+      <name>Selene Xylos</name>
+      <diameter>1500</diameter>
+      <discovery_date>2024-03-15T14:30:00Z</discovery_date>
+      <features>
+        <feature>
+          <type>Ocean</type>
+          <description>Subsurface ocean detected by radar.</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>2000</radius>
+      <composition>Ice and Dust</composition>
+    </ring>
+  </rings>
+</planet>

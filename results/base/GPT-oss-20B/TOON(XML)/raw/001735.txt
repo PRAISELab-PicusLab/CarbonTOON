@@ -1,0 +1,16 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: Jane Doe
+    contact: jane@example.com
+  ingredients[2]{name,quantity,unit,optional}:
+    Flour,2,cups,false
+    Sugar,1.5,cups,true
+  instructions[2]{description,duration}:
+    Preheat the oven to 350°F.,PT10M
+    Mix ingredients and bake for 30 minutes.,PT30M
+  nutrition:
+    calories: 500
+    protein: 8
+    fat: 20
+    carbohydrates: 60

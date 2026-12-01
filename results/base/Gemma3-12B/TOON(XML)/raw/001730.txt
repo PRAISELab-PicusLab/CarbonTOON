@@ -1,0 +1,38 @@
+recipe:
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+    tags[3]: pasta,dinner,vegetarian
+  author:
+    name: John Smith
+    role: chef
+  ingredients[4]:
+    name: Pasta
+    quantity: 200
+    unit: grams
+    - name: Tomato Sauce
+      quantity: 400
+      unit: grams
+    - name: Mozzarella Cheese
+      quantity: 100
+      unit: grams
+    - name: Basil
+      quantity: 10
+      unit: grams
+  steps[3]:
+    instruction: Cook pasta according to package directions.
+    duration_minutes: 10
+    tools: pot, strainer
+    - instruction: Heat tomato sauce in a saucepan.
+      duration_minutes: 5
+      tools: saucepan
+    - instruction: Combine pasta, sauce, and cheese. Garnish with basil.
+      duration_minutes: 2
+      tools: bowl
+  nutrition:
+    calories: 450
+    macros:
+      protein: 15
+      carbohydrates: 60
+      fat: 10

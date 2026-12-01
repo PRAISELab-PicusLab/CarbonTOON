@@ -1,0 +1,53 @@
+{
+  "museum": {
+    "name": "The Grand Art Gallery",
+    "location": {
+      "city": "Paris",
+      "country": "France"
+    },
+    "established_year": 1888,
+    "director": {
+      "name": "Isabelle Moreau",
+      "tenure_years": 7
+    },
+    "exhibits": [
+      {
+        "title": "Starry Night Over the Seine",
+        "artist": "Vincent van Gogh",
+        "year_created": 1890,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 73.7,
+          "width_cm": 92.1
+        },
+        "on_display": true,
+        "provenance": {
+          "previous_owners": [
+            "Paul Gachet",
+            "J.B. Stern",
+            "Albright-Knox Art Gallery"
+          ],
+          "acquisition_date": "2005-11-15"
+        }
+      },
+      {
+        "title": "Water Lilies",
+        "artist": "Claude Monet",
+        "year_created": 1915,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 120.0,
+          "width_cm": 180.0
+        },
+        "on_display": false,
+        "provenance": {
+          "previous_owners": [
+            "Georges de Launay",
+            "Alice Hoschedé Monet"
+          ],
+          "acquisition_date": "1928-03-01"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+<s> ecosystem:
+  name: Verdant Expanse
+  location:
+    planet: Elysium-9
+    region: The Emerald Belt
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns[2]:
+      - Monsoon season (6 months)
+      - Dry season (6 months)
+  flora[3]:
+    - species: Solaris Vine
+      population_estimate: 5000000
+      dominant_color: emerald
+    - species: Skybloom Tree
+      population_estimate: 200000
+      dominant_color: sapphire
+    - species: Luminous Moss
+      population_estimate: 10000000
+      dominant_color: amethyst
+  fauna[4]:
+    - species: Crystalwing Raptor
+      population_estimate: 15000
+      diet_type: carnivore
+      notable_behavior: Migrates in massive flocks during monsoon season
+    - species: Bioluminescent Stag
+      population_estimate: 30000
+      diet_type: herbivore
+      notable_behavior: Glows brighter when threatened
+    - species: Sandstrider
+      population_estimate: 80000
+      diet_type: omnivore
+      notable_behavior: Burrows underground during dry season
+    - species: Skywhale
+      population_estimate: 500
+      diet_type: filter feeder
+      notable_behavior: Produces harmonic calls audible across the region
+  human_impact:
+    pollution_level: 3.8
+    conservation_status: vulnerable
+    projects[1]:
+      - project_name: The Emerald Initiative
+        start_year: 2145

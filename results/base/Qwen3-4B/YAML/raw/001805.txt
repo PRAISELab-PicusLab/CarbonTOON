@@ -1,0 +1,39 @@
+brewery:
+  name: "Ombra Ales & Cider"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1987
+  specialties:
+    - "craft ales"
+    - "cider distillation"
+    - "sour beer innovation"
+  master_brewer:
+    name: "Livia Conti"
+    experience_years: 34
+    awards:
+      - title: "Brewer of the Year"
+        year: 2023
+  beers:
+    - name: "Ombra Dark Ale"
+      style: "stout"
+      abv: 6.2
+      ingredients:
+        malts: ["rye malt", "oat malt"]
+        hops: ["Fuggue", "Nugget"]
+      release_dates:
+        - "2021-04-15"
+    - name: "Luna Cider"
+      style: "cider"
+      abv: 5.8
+      ingredients:
+        malts: ["wheat malt"]
+        hops: ["Eagle"
+    - name: "Aurora Pale Ale"
+      style: "pale ale"
+      abv: 5.1
+      ingredients:
+        malts: ["pale malt", "maltose"]
+        hops: ["Columbus", "Willamaline"]
+      release_dates:
+        - "2022-06-22"

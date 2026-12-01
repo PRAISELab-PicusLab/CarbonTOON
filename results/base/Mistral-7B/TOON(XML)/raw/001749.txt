@@ -1,0 +1,31 @@
+<planet>
+  <name>Xyphos</name>
+  <type>gas giant</type>
+  <orbitalPeriod>182.3</orbitalPeriod>
+  <discovery year="2015">
+    <method>transit</method>
+    <discoverer>Kepler Space Telescope Team</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>hydrogen, helium, methane, ammonia</composition>
+    <pressure>1.2</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Talis</name>
+      <diameter>1200</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Kael</name>
+      <diameter>850</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings hasRings="true">
+    <ring>
+      <width>50000</width>
+      <composition>ice, dust</composition>
+    </ring>
+  </rings>
+</planet>

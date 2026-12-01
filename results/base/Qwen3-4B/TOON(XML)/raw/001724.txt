@@ -1,0 +1,31 @@
+recipe:
+  name: "Spiced Roast Chicken"
+  author: "Mia Thompson"
+  cuisine: "American"
+  prepTime: "PT15M"
+  cookTime: "PT1H30M"
+  servings: 4
+  ingredients[2]:
+    - name: "boneless skinless chicken breast"
+      quantity: 4
+      unit: "lb"
+      optional: false
+    - name: "spices"
+      quantity: 1
+      unit: "tsp"
+      optional: true
+  instructions[3]:
+    - order: 1
+      description: "Preheat oven to 375°F (190°C)."
+      duration: "PT10M"
+    - order: 2
+      description: "Season chicken with salt, pepper, and spices."
+      duration: "PT5M"
+    - order: 3
+      description: "Roast chicken for 1 hour 15 minutes."
+      duration: "PT75M"
+  nutrition:
+    calories: 300
+    fat: 10
+    protein: 20
+    carbohydrates: 5

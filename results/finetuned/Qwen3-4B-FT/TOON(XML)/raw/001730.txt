@@ -1,0 +1,36 @@
+recipe:
+  title: "Pasta Carbonara"
+  author:
+    name: "Michele Rossi"
+    role: "Professional Chef"
+  ingredients[3]:
+    - name: "Spaghetti"
+      quantity: 400
+      unit: grams
+    - name: "Pancetta"
+      quantity: 200
+      unit: grams
+    - name: "Eggs"
+      quantity: 4
+      unit: pieces
+  steps[3]:
+    - instruction: "Saute pancetta over medium heat until crisp"
+      duration_minutes: 5
+      tools: "non-stick pan, spatula"
+    - instruction: "Add cooked spaghetti to the pan and stir to coat in pancetta fat"
+      duration_minutes: 3
+      tools: "wooden spoon"
+    - instruction: "Beat 3 eggs in a bowl, then gradually stir them into the spaghetti while tossing to create an egg sauce"
+      duration_minutes: 2
+      tools: "whisk, large bowl"
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    tags[3]: carbonara,Italian,Pasta
+  nutrition:
+    calories: 340
+    macros:
+      protein: 25
+      carbohydrates: 30
+      fat: 10

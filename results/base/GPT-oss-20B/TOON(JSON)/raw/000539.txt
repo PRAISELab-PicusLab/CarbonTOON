@@ -1,0 +1,21 @@
+artifact:
+  name: Sarcophagus of the Pharaoh
+  origin:
+    civilization: Ancient Egypt
+    era: New Kingdom
+  materials[2]{type,provenance}:
+    Gold, Egypt
+    Bronze, Egypt
+  dimensions:
+    height_cm: 250
+    width_cm: 120
+    depth_cm: 80
+  inscriptions[2]{language,translation,position}:
+    Egyptian, The king's decree, front
+    Greek, To the gods, back
+  current_location:
+    museum: British Museum
+    display_case: Case 12B
+  discovery:
+    date: 1922-05-15
+    discoverer: Howard Carter

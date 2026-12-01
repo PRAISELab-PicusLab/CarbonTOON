@@ -1,0 +1,25 @@
+artifact:
+  name: The Serpent's Eye Amulet
+  era: Bronze Age
+  origin:
+    civilization: Minoan
+    culture: Minoan
+  materials:
+    primary: Bronze
+    secondary: Gold, Lapis Lazuli
+  dimensions:
+    height_cm: 12.5
+    width_cm: 7.8
+    depth_cm: 3.2
+  features[2]{description,type}:
+    Depicts a coiled serpent with inlaid eyes.  Intricate details suggest high artistry.","Engraving"
+    Features a small, unrefined opening, likely for suspension.,mechanism
+  discovery:
+    provenance:
+      name: Private Collection of Elias Stone
+      acquisition_year: 1927
+      location: Crete, Greece
+    date: 1927-03-15
+previous_owners:
+  - name: Archaeological Society of Athens
+    acquisition_year: 1930

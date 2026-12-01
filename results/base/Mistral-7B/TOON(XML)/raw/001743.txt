@@ -1,0 +1,46 @@
+<creature>
+    <name>Luminara</name>
+    <species>Celestial Spirit</species>
+    <habitat>
+        <region>Northern Sky</region>
+        <climate>Ethereal</climate>
+    </habitat>
+    <traits>
+        <trait>
+            <traitName>Bioluminescence</traitName>
+            <severity>High</severity>
+            <description>Emits a soft, pulsating light from its body.</description>
+        </trait>
+        <trait>
+            <traitName>Weightlessness</traitName>
+            <severity>5</severity>
+            <description>Capable of floating effortlessly in zero-gravity environments.</description>
+        </trait>
+    </traits>
+    <abilities>
+        <ability>
+            <abilityName>Stellar Beam</abilityName>
+            <cooldownSeconds>300</cooldownSeconds>
+            <effect>Projects a concentrated beam of celestial energy.</effect>
+        </ability>
+        <ability>
+            <abilityName>Gravity Shift</abilityName>
+            <cooldownSeconds>600</cooldownSeconds>
+            <effect>Alters local gravitational forces for a short duration.</effect>
+        </ability>
+    </abilities>
+    <appearance>
+        <color>
+            <primary>Azure</primary>
+            <secondary>Silver</secondary>
+        </color>
+        <size>
+            <heightCm>180</heightCm>
+            <weightKg>0.5</weightKg>
+        </size>
+    </appearance>
+    <discovery>
+        <dateDiscovered>2023-11-15</dateDiscovered>
+        <discoveredBy>Dr. Elara Voss</discoveredBy>
+    </discovery>
+</creature>[/INST]

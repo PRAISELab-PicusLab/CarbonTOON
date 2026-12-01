@@ -1,0 +1,26 @@
+creature:
+  name: Zorgon the Magnificent
+  species: Xylarion
+  origin:
+    planet: Xylos
+    galaxy: Andromeda
+  stats:
+    height: 2.5
+    weight: 150.75
+    age: 342
+  abilities:
+    ability[2]:
+      - name: Telekinetic Blast
+        power_level: 95
+        type: telekinesis
+      - name: Energy Shield
+        power_level: 78
+        type: defense
+  companions:
+    companion[2]:
+      - name: Pip
+        species: Floopian
+        role: Navigator
+      - name: Grok
+        species: Rockian
+        role: Guardian

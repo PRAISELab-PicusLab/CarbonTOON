@@ -1,0 +1,43 @@
+ecosystem:
+  name: Xylophia-IV Ecosystem
+  location:
+    planet: Xylophia-IV
+    region: The Great Aetherean Plains
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns[2]:
+      - Wet Season
+      - Dry Season
+  flora[3]:
+    - species: Xylophian Bloom
+      population_estimate: 1000000
+      dominant_color: Violet
+    - species: Aetherean Grass
+      population_estimate: 5000000
+      dominant_color: Green
+    - species: Skypetal
+      population_estimate: 200000
+      dominant_color: Blue
+  fauna[4]:
+    - species: Skywhale
+      population_estimate: 500
+      diet_type: Filter Feeder
+      notable_behavior: Bioluminescent Migration
+    - species: Aethersprite
+      population_estimate: 2000
+      diet_type: Omnivore
+      notable_behavior: Intelligence and Tool Use
+    - species: Grassstalker
+      population_estimate: 1000
+      diet_type: Carnivore
+      notable_behavior: Pack Hunting
+    - species: Petalwing
+      population_estimate: 5000
+      diet_type: Herbivore
+      notable_behavior: Complex Social Structure
+  human_impact:
+    pollution_level: 0.6
+    conservation_status: Endangered
+    projects[1]:
+      - project_name: Aetherean Plains Revitalization
+        start_year: 2050

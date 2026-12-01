@@ -1,0 +1,34 @@
+recipe[1]{name,author,cuisine,prepTime,cookTime,servings,ingredients,instructions,nutrition}:
+  - name: "Spaghetti Carbonara"
+    author: "Ada Lovelace"
+    cuisine: Italian
+    prepTime: "PT10M"
+    cookTime: "PT15M"
+    servings: 2
+    ingredients[3]{name,quantity,unit}:
+      - name: "Spaghetti"
+        quantity: 200
+        unit: "grams"
+      - name: "Guanciale"
+        quantity: 100
+        unit: "grams"
+      - name: "Egg Yolks"
+        quantity: 3
+        unit: null
+    instructions[4]{order,description,duration}:
+      - order: 1
+        description: "Cook spaghetti according to package directions."
+        duration: "PT8M"
+      - order: 2
+        description: "While pasta cooks, dice guanciale and cook until crispy."
+        duration: "PT5M"
+      - order: 3
+        description: "In a bowl, whisk together egg yolks, grated Pecorino Romano cheese, and black pepper."
+        duration: "PT1M"
+      - order: 4
+        description: "Drain pasta, reserving some pasta water. Add pasta to the pan with guanciale. Remove from heat and add egg mixture, tossing quickly to coat. Add pasta water if needed to create a creamy sauce."
+        duration: "PT1M"
+    nutrition:
+      calories: 600
+      protein: 25
+      fat: 35

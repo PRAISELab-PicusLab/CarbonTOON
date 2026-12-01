@@ -1,0 +1,18 @@
+creature:
+  name: Xylar
+  species: Kryllian
+  origin:
+    planet: Zylthos
+    galaxy: Andromeda
+  physiology:
+    height: 210
+    weight: 150
+    limbs: 6
+  abilities[2]{name,powerLevel,type,cooldownSeconds}:
+    - Telekinesis,75,psychic,5.0
+    - Energy Blast,90,elemental,8.0
+  equipment:
+    items[1]{itemName,rarity,acquiredFrom,enchantments}:
+      - Plasma Rifle,rare,Kryllian Ruins:
+        enchantments:
+          effect: Increased damage and accuracy

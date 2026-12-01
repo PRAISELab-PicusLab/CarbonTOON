@@ -1,0 +1,22 @@
+exhibit:
+  title: "Echoes of the Past: A Retrospective of Modern Art"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@artinstitute.org"
+      phone: "+1-555-123-4567"
+  artworks[1]:
+    - artist: "Jackson Pollock"
+      title: "Convergence"
+      year_created: 1952
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 228.6
+        width_cm: 304.8
+        depth_cm: 5.08
+      provenance[1]:
+        - owner: "Peggy Guggenheim"
+          acquisition_date: "1952-01-01"
+  schedule:
+    opening_date: "2024-09-15"
+    closing_date: "2025-01-20"

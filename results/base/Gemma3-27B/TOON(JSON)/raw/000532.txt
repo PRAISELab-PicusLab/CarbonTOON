@@ -1,0 +1,52 @@
+museum:
+  name: "The Grand Antiquity Museum"
+  location:
+    city: "London"
+    country: "United Kingdom"
+  founded_year: 1888
+  director:
+    name: "Dr. Eleanor Vance"
+    tenure_years: 5
+  collections[3]:
+    - title: "Ancient Egypt"
+      era: "3100 BC - 30 BC"
+      items[1]:
+        - name: "Sarcophagus of Amenhotep"
+          type: "Stone Sarcophagus"
+          origin_country: "Egypt"
+          year_acquired: 1922
+          on_display: true
+        - name: "Canopic Jars"
+          type: "Ceramic Vessels"
+          origin_country: "Egypt"
+          year_acquired: 1922
+          on_display: true
+    - title: "Roman Empire"
+      era: "27 BC - 476 AD"
+      items[1]:
+        - name: "Bust of Emperor Augustus"
+          type: "Marble Sculpture"
+          origin_country: "Italy"
+          year_acquired: 1903
+          on_display: true
+        - name: "Roman Coin Collection"
+          type: "Numismatics"
+          origin_country: "Italy"
+          year_acquired: 1903
+          on_display: false
+    - title: "Renaissance Art"
+      era: "14th - 16th Century"
+      items[1]:
+        - name: "Portrait of a Noblewoman"
+          type: "Oil Painting"
+          origin_country: "Florence"
+          year_acquired: 1955
+          on_display: true
+        - name: "Sculptural Studies"
+          type: "Sketchbook"
+          origin_country: "Florence"
+          year_acquired: 1955
+          on_display: false
+  visitor_stats:
+    annual_visitors: 850000
+    most_popular_collection: "Ancient Egypt"

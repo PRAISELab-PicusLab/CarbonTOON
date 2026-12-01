@@ -1,0 +1,23 @@
+The artifact is known as the "Sphinx of Thebes." It was created by the ancient Theban civilization around 1200 BCE, making it approximately 3,200 years old. The primary material is limestone, with a small amount of granite used for decorative elements. The limestone constitutes 95% of the artifact's composition. The Sphinx stands 1.8 meters tall, 1.2 meters wide, and 0.9 meters deep. Notable features include intricate engravings on its base, which depict scenes from Theban mythology, and a significant crack running along its left side. The engravings are well-preserved, while the crack shows signs of wear and some missing pieces. Additionally, there is evidence of a bronze inlay that has mostly deteriorated over time. [/INST] artifact:
+  name: Sphinx of Thebes
+  origin:
+    civilization: Theban
+    estimated_age: 3200
+  materials:
+    primary: limestone
+    secondary: granite
+    composition_percentage: 95
+  dimensions:
+    height_cm: 180
+    width_cm: 120
+    depth_cm: 90
+  features[3]:
+    - type: engraving
+      description: depicts scenes from Theban mythology
+      preservation_state: intact
+    - type: crack
+      description: running along its left side
+      preservation_state: worn
+    - type: inlay
+      description: bronze inlay
+      preservation_state: deteriorated

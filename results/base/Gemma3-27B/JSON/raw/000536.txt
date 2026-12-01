@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Amazonian Rainforest",
+    "location": {
+      "latitude": -3.4667,
+      "longitude": -62.2000
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.0
+    },
+    "dominant_species": "Brazil Nut Tree",
+    "plant_species": [
+      {
+        "scientific_name": "Bertholletia excelsa",
+        "common_name": "Brazil Nut Tree",
+        "population_estimate": 25000000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Panthera onca",
+        "conservation_status": "vulnerable",
+        "average_lifespan_years": 12,
+        "diet": "carnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "deforestation",
+        "severity": "high"
+      }
+    ]
+  }
+}

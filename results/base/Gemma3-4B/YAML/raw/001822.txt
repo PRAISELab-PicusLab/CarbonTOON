@@ -1,0 +1,23 @@
+creature:
+  name: "Xylar-7"
+  species: "Silicate Sentient"
+  origin:
+    planet: "Kryll Prime"
+    galaxy: "Andromeda-Theta"
+  abilities:
+    - type: "Phase Shift"
+      description: "Allows the creature to briefly become intangible, passing through solid objects."
+      energy_cost: 15
+    - type: "Sonic Resonance"
+      description: "Emits a focused sonic wave capable of disrupting machinery and causing disorientation."
+      energy_cost: 28
+  height_cm: 210
+  skin_color: "Iridescent Grey"
+  eye_count: 3
+  inventory:
+    - item_name: "Kryllite Shard"
+      quantity: 5
+    - item_name: "Resonance Amplifier"
+      quantity: 1
+    - item_name: "Phase Stabilizer"
+      quantity: 2

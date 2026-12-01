@@ -1,0 +1,84 @@
+<recipe>
+  <name>Spicy Thai Basil Chicken</name>
+  <author>Pim Techamuanvivit</author>
+  <cuisine>Thai</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Thighs</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Thai Basil</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Chilies</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Soy Sauce</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Fish Sauce</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Mince the garlic and red chilies.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cut the chicken thighs into bite-sized pieces.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Heat oil in a wok or large skillet over medium-high heat. Add the chicken and stir-fry until browned.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Add the garlic and chilies to the wok and stir-fry for another minute until fragrant.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Pour in the soy sauce and fish sauce. Stir to combine.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Add the Thai basil and stir-fry until wilted.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15</fat>
+    <protein>25</protein>
+    <carbohydrates>10</carbohydrates>
+  </nutrition>
+</recipe>

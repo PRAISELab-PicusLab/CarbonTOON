@@ -1,0 +1,22 @@
+creature:
+  name: Glimmerwing
+  species: Aerilith
+  age: 150
+  habitat:
+    type: Forest
+    location: Verdant Vale
+    features[2]: Luminescent scales,Talks to other creatures via bioluminescence
+  abilities[2]:
+    - name: Shadowweaving
+      description: Manipulates darkness to create temporary illusions and evade predators.
+      power_level: 8
+    - name: Skydancing
+      description: Soars effortlessly through the air using membranous wings.
+      power_level: 6
+  diet:
+    primary_food: Nectar from glow-vine blooms
+    secondary_foods[2]: Insects,Pinecone sap
+    feeding_times[2]: 05:00,19:00
+  social_behavior:
+    group_size: 25
+    hierarchy: alpha-led

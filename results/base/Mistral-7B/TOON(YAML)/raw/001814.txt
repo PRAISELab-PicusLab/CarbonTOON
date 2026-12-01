@@ -1,0 +1,23 @@
+<s> artifact:
+  name: "The Celestial Scepter of Zorath"
+  discovery_date: "1937-05-15"
+  origin:
+    civilization: "Zorathian"
+    era: "Late Zorathian Dynasty (c. 1200–900 BCE)"
+  materials:
+    - type: "Electrum"
+      provenance: "Mined in the Zorathian highlands"
+    - type: "Lapis Lazuli"
+      provenance: "Imported from the distant Lapis Mountains"
+  dimensions:
+    height_cm: 45.7
+    width_cm: 8.2
+    depth_cm: 3.5
+  features:
+    - description: "Intricate celestial engravings depicting constellations"
+      condition: "Minor wear on some finer details"
+    - description: "Smooth, polished surface with a golden sheen"
+      condition: "Excellent, with only slight tarnishing"
+  current_location:
+    museum: "National Museum of Ancient Artifacts"
+    display_case: "Gallery 7, Case 12"

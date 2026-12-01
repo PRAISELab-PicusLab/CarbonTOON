@@ -1,0 +1,64 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Alice Smith</name>
+    <role>Home Cook</role>
+  </author>
+  <ingredients>
+    <item>
+      <name>Penne Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Fresh Tomatoes</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Grated Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Olive Oil</name>
+      <quantity>20</quantity>
+      <unit>milliliters</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Boil a large pot of salted water and cook the penne pasta according to the package instructions.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>Large Pot, Colander</tools>
+    </step>
+    <step>
+      <instruction>In a separate pan, heat the olive oil over medium heat and sauté the diced tomatoes until they're soft.</instruction>
+      <duration_minutes>15</duration_minutes>
+      <tools>Frying Pan, Wooden Spoon</tools>
+    </step>
+    <step>
+      <instruction>Mix the cooked pasta with the tomato sauce and top with grated parmesan cheese.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>Serving Spoon, Cheese Grater</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Pasta</tag>
+      <tag>Vegetarian</tag>
+      <tag>Quick Meal</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>420</calories>
+    <macros>
+      <protein>20</protein>
+      <carbohydrates>60</carbohydrates>
+      <fat>15</fat>
+    </macros>
+  </nutrition>
+</recipe>

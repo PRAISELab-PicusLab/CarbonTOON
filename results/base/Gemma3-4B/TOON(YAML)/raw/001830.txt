@@ -1,0 +1,31 @@
+artifact{
+  name: "Ceremonial Mask"
+  origin{
+    culture: "Yoruba"
+    period: "19th Century"
+  }
+  materials{
+    primary: "Wood"
+    secondary: ["Bronze", "Red Pigment"]
+  }
+  dimensions{
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 15
+  }
+  current_location{
+    museum: "National Museum of Antiquities"
+    room: "West Africa"
+    display_case: "3B"
+  }
+  inscriptions{
+    language: "Yoruba"
+    text: "Ọ̀rọ̀kọ̀ àwọn ìṣẹ̀ẹ́"
+    translation: "Words of the ancestors"
+  }
+  history{
+    owner: "Chief Adebayo"
+    date_acquired: "1888-05-12"
+    method_of_acquisition: "Inheritance"
+  }
+}

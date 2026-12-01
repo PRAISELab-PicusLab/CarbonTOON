@@ -1,0 +1,19 @@
+planet:
+  name: Kepler-186f
+  type: terrestrial
+  discovery:
+    year: 2014
+    method: transit
+  atmosphere:
+    composition: nitrogen,carbon dioxide,argon
+    pressure: 101.3
+  moons:
+    - name: Luna-186f-A
+      diameter_km: 1200.0
+      orbital_period_days: 7.5
+      features:
+        - type: crater
+          description: Large impact crater with central peak
+  surface:
+    temperature_c: -85.0
+    gravity_ms2: 9.8

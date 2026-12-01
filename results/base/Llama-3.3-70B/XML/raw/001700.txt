@@ -1,0 +1,69 @@
+<recipe>
+  <title>Creamy Tomato Pasta Bake</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <contact>
+      <email>emily.miller@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Penne Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Canned Tomatoes</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mozzarella Cheese</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat the oven to 180°C (350°F).</instruction>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Cook the penne pasta according to package instructions until al dente.</instruction>
+      <duration>
+        <minutes>8</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Mix cooked pasta with canned tomatoes and mozzarella cheese.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>520</calories>
+    <fat>
+      <grams>24</grams>
+    </fat>
+    <protein>
+      <grams>35</grams>
+    </protein>
+    <carbohydrates>
+      <grams>60</grams>
+    </carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>pasta</tag>
+    <tag>bake</tag>
+    <tag>italian</tag>
+  </tags>
+  <metadata>
+    <created_at>2022-01-01T12:00:00Z</created_at>
+  </metadata>
+</recipe>

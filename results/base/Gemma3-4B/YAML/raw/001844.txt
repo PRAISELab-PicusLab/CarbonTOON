@@ -1,0 +1,38 @@
+creature:
+  name: "Xylar-7"
+  species: "Chronomite"
+  age: 347
+  origin:
+    planet: "Aethelgard"
+    galaxy: "Andromeda-Prime"
+  appearance:
+    color: "Iridescent Azure"
+    size: "Large"
+    limbs:
+      count: 6
+      types:
+        - "Quadrupedal"
+        - "Prehensile Tentacles"
+        - "Gravitic Stabilizers"
+    eyes:
+      count: 2
+      color: "Amber"
+      vision_type: "Temporal"
+  abilities:
+    - type: "Temporal Manipulation"
+      power_level: 85
+    - type: "Phase Shifting"
+      power_level: 62
+  communication:
+    method: "Bio-luminescent pulses"
+    range: "1000 light-years"
+  weaknesses:
+    - "Chroniton radiation"
+    - "Sonic resonance"
+  companions:
+    - name: "Rix"
+      species: "Silicate Drone"
+      role: "Guardian and Analyzer"
+    - name: "Lyra"
+      species: "Nebula Sprite"
+      role: "Navigator and Messenger"

@@ -1,0 +1,18 @@
+planet:
+  name: Zypher
+  type: gas giant
+  discovery:
+    year: 2145
+    method: space telescope
+  atmosphere:
+    composition[3]: H2,He,CH4
+    pressure: 200
+    temperature: 150
+  moons[1]:
+    - name: Luna
+      diameter_km: 5000
+      orbital_period_days: 10
+      surface_features[1]:
+        - feature_type: crater
+          description: A large impact crater
+          coordinates: 12.34,56.78

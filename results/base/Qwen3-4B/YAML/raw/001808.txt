@@ -1,0 +1,23 @@
+creature:
+  name: "Virellis"
+  species: "Aetherial Symbiote"
+  age: 143
+  habitat:
+    region: "Ecliptic Tundras"
+    climate: "Frigid, with periodic solar flares"
+  abilities:
+    - type: "Luminal Resonance"
+      description: "Emits a bioluminescent field that disorients predators and amplifies the host's senses"
+      power_level: 8
+    - type: "Symbiotic Shifting"
+      description: "Mimics the environment's molecular structure to create temporary physical duplicates"
+      power_level: 7
+  appearance:
+    color: "Violet-tinged indigo"
+    size:
+      height_cm: 210
+      weight_kg: 135
+  behavior:
+    - "Cyclical bioluminescent communication with host organisms"
+    - "Erodes metallic objects in contact to create temporary shelters"
+    - "Forms temporary alliances with other symbiotes to share energy reserves"

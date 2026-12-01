@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Cleopatra's Chair",
+    "origin": {
+      "civilization": "Roman Empire",
+      "era": "1st century BCE"
+    },
+    "materials": [
+      {
+        "type": "lapis lazuli",
+        "provenance": "Egyptian Desert"
+      },
+      {
+        "type": "gold",
+        "provenance": "Herculean Mine"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 1.2,
+      "width_cm": 0.8,
+      "depth_cm": 0.5
+    },
+    "inscriptions": [
+      {
+        "language": "Latin",
+        "translation": "Aeternum regem",
+        "position": "Back of armrest"
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Antique Relics Gallery"
+    },
+    "discovery": {
+      "date": "1923-04-15",
+      "discoverer": "Archaeologist A. B. Lepidus"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+exhibit:
+  title: Ancient Civilizations
+  curator:
+    name: Dr. Maria Rodriguez
+    contact:
+      email: maria.rodriguez@museum.org
+      phone: +1 123-456-7890
+  artifacts[1]:
+    - name: Golden Chalice
+      origin: Ancient Egypt
+      year: 1200
+      materials[2]: gold, silver, precious stones
+      dimensions:
+        height_cm: 25.5
+        width_cm: 15.2
+        depth_cm: 8.1
+      on_loan: true
+      loan_info:
+        institution: The British Museum
+        return_date: 2025-06-30T00:00:00Z
+  opening_date: 2024-03-01T00:00:00Z
+  closing_date: 2024-08-31T00:00:00Z

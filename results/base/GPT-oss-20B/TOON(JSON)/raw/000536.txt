@@ -1,0 +1,15 @@
+ecosystem:
+  name: Verdant Expanse
+  location:
+    latitude: 12.345
+    longitude: 67.890
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+  dominant_species: Giant Fern
+  plant_species[1]{scientific_name,common_name,population_estimate}:
+    Quercus magnifica,Magnificent Oak,500000
+  animal_species[1]{scientific_name,conservation_status,average_lifespan_years,diet}:
+    Pseudoplatystoma,endangered,12,carnivore
+  environmental_threats[1]{type,severity}:
+    pollution,high

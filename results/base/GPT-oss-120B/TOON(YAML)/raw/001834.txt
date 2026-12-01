@@ -1,0 +1,15 @@
+creature:
+  name: Zorblax the Eternal
+  species: XelNaga
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  abilities[2]{type,strength}:
+    Quantum Manipulation,9
+    Temporal Shift,7
+  companions[2]{name,species,bond_level}:
+    Kira,Synth,8
+    Rex,Gorax,6
+  artifacts[2]{name,power_level}:
+    Starblade,10
+    Nebula Crown,8

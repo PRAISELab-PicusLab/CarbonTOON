@@ -1,0 +1,19 @@
+artifact:
+  name: The Starlight Obelisk
+  origin: The Starborne Empire
+  discovery:
+    date: "2023-10-25T14:30:00Z"
+    location: Nubia
+  dimensions:
+    height_cm: 150
+    width_cm: 75
+  materials[3]: gold,lapis lazuli,obsidian
+  inscriptions[2]{language,text}:
+    Starborne Hieroglyphs: "The Starlight Obelisk, forged in the Age of Eternity, guides the path of the Star-Born."
+    Elarish: "Hear the whisper of the stars, for the Starlight Obelisk is the guardian of the First Flame."
+  current_location:
+    museum: The Museum of Starborne Heritage
+    city: Alexandria
+  restorations[2]{year,description}:
+    2020: Initial cleaning and cataloging
+    2022: Reinforced structural support using traditional techniques

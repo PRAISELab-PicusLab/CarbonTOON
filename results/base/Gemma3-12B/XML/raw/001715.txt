@@ -1,0 +1,54 @@
+<creature>
+  <name>Xylar-7 Zorgon</name>
+  <species>Zorgonian</species>
+  <origin>
+    <planet>Kryll</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telepathy</type>
+      <description>Can communicate and influence thoughts.</description>
+      <level>8</level>
+    </ability>
+    <ability>
+      <type>Energy Projection</type>
+      <description>Projects blasts of concentrated energy.</description>
+      <level>6</level>
+    </ability>
+    <ability>
+      <type>Shapeshifting</type>
+      <description>Can alter physical form to a limited extent.</description>
+      <level>4</level>
+    </ability>
+  </abilities>
+  <physical_traits>
+    <height>250</height>
+    <weight>180</weight>
+    <eye_color>Crimson</eye_color>
+    <limbs>
+      <count>4</count>
+      <type>Tentacle</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <birth_date>2347-08-15</birth_date>
+    <events>
+      <event>
+        <title>First Contact</title>
+        <year>2365</year>
+        <impact>Established diplomatic relations with the Galactic Federation.</impact>
+      </event>
+      <event>
+        <title>Kryllian Civil War</title>
+        <year>2378</year>
+        <impact>Led to a period of political instability on Kryll.</impact>
+      </event>
+      <event>
+        <title>Exploration of Xantus</title>
+        <year>2389</year>
+        <impact>Discovered valuable mineral resources.</impact>
+      </event>
+    </events>
+  </history>
+</creature>

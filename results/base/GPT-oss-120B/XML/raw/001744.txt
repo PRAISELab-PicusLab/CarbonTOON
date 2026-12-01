@@ -1,0 +1,30 @@
+<planet>
+  <name>Azura Prime</name>
+  <orbitalPeriod>487.3</orbitalPeriod>
+  <discovery year="2154">
+    <method>Transit Photometry</method>
+    <telescope>James Webb Space Telescope</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen,Oxygen,Argon,Carbon Dioxide</composition>
+    <pressure>101.3</pressure>
+    <temperature>288</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunara</name>
+      <diameter>3420</diameter>
+      <orbitalPeriod>27.4</orbitalPeriod>
+      <discoveredBy>Dr. Elena Voss</discoveredBy>
+      <discoveryDate>2155-03-12</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>crater</type>
+        <coordinates>45.2N, 123.5E</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

@@ -1,0 +1,19 @@
+creature:
+  name: Zorblax Prime
+  species: Xel'Naga
+  origin:
+    planet: Krynn
+    galaxy: Andromeda
+  abilities[3]{ability_name,power_level,cooldown_seconds}:
+    Telepathy,85,120
+    Energy Shield,70,300
+    Quantum Leap,95,600
+  appearance:
+    height_cm: 210
+    skin_color: emerald green
+    eye_count: 3
+  inventory[1]{item_name,quantity,rarity}:
+    Cosmic Crystal,5,legendary
+  allies[2]{name,relationship}:
+    Arcturus,friend
+    Lyra,mentor

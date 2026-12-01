@@ -1,0 +1,23 @@
+puzzle:
+  title: Logic Puzzle 1
+  description: A simple logic puzzle to test deduction skills.
+  difficulty:
+    level: medium
+    estimated_time_minutes: 15
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      website: http://janedoe.com
+  hints[2]:
+    - text: Consider the clues relating to the time constraints.
+      relevance_score: 0.8
+    - text: The location provides a direct link to the answer.
+      relevance_score: 0.9
+  steps[2]:
+    - instruction: Deduce where the answer lies in relation to the time constraints.
+      expected_answer: The clock is in the center of the room.
+    - instruction: Confirm the solution by checking for internal dependencies.
+      expected_answer: The clock's hands match the position of a specific object near it.
+  metadata:
+    tags[3]: logic,deduction,puzzle

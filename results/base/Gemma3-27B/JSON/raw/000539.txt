@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "era": "Ptolemaic Period"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "provenance": "Aswan, Egypt"
+      },
+      {
+        "type": "Pigment",
+        "provenance": "Various, Egypt"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "inscriptions": [
+      {
+        "language": "Hieroglyphic",
+        "translation": "Praise to the gods and the king.",
+        "position": "Top register"
+      },
+      {
+        "language": "Demotic",
+        "translation": "Decree issued by priests in honor of the king.",
+        "position": "Middle register"
+      },
+      {
+        "language": "Ancient Greek",
+        "translation": "Same decree as above, in Greek.",
+        "position": "Bottom register"
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Room 4"
+    },
+    "discovery": {
+      "date": "1799-07-15",
+      "discoverer": "Pierre-François Bouchard"
+    }
+  }
+}

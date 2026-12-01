@@ -1,0 +1,76 @@
+recipe{
+  title: "Spicy Shrimp Tacos with Mango Salsa"
+  author{
+    name: "Maria Rodriguez"
+    profileUrl: "https://example.com/maria-rodriguez"
+  }
+  ingredients[3]{
+    name: "Shrimp"
+    quantity: 16
+    unit: "ounces"
+  }
+  ingredients[3]{
+    name: "Corn Tortillas"
+    quantity: 8
+    unit: "count"
+  }
+  ingredients[3]{
+    name: "Mango"
+    quantity: 1
+    unit: "large"
+  }
+  ingredients[3]{
+    name: "Red Onion"
+    quantity: 0.5
+    unit: "medium"
+  }
+  ingredients[3]{
+    name: "Cilantro"
+    quantity: 1/2
+    unit: "bunch"
+  }
+  ingredients[3]{
+    name: "Lime"
+    quantity: 2
+    unit: "count"
+  }
+  instructions[5]{
+    stepNumber: 1
+    description: "Cook the shrimp. Sauté in a pan with olive oil, chili powder, cumin, and salt until pink."
+    timer{
+      durationMinutes: 8
+      optional: false
+    }
+  }
+  instructions[5]{
+    stepNumber: 2
+    description: "Dice the mango, red onion, and cilantro. Mix with lime juice and a pinch of salt."
+    timer{
+      durationMinutes: 5
+      optional: true
+    }
+  }
+  instructions[5]{
+    stepNumber: 3
+    description: "Warm the tortillas."
+    timer{
+      durationMinutes: 2
+      optional: true
+    }
+  }
+  instructions[5]{
+    stepNumber: 4
+    description: "Assemble the tacos: Fill tortillas with shrimp, mango salsa, and cilantro."
+    timer{
+      durationMinutes: 1
+      optional: false
+    }
+  }
+  nutrition{
+    calories: 350
+    fat: 15
+    carbohydrates: 30
+    protein: 20
+  }
+  tags[3]: "tacos", "shrimp", "mexican", "spicy"
+}

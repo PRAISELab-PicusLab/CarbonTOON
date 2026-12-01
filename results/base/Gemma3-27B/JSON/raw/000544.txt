@@ -1,0 +1,41 @@
+{
+  "planet.name": "Kepler-186f",
+  "planet.discovery.year": 2014,
+  "planet.discovery.method": "transit",
+  "planet.orbital_parameters.semi_major_axis": 0.357,
+  "planet.orbital_parameters.eccentricity": 0.04,
+  "planet.orbital_parameters.inclination": 2.5,
+  "planet.atmosphere.composition.primary_gas": "nitrogen",
+  "planet.atmosphere.composition.trace_gases": [
+    "oxygen",
+    "argon",
+    "carbon dioxide"
+  ],
+  "planet.atmosphere.pressure": 1.2,
+  "planet.moons": [
+    {
+      "name": "Luna-186f-A",
+      "diameter_km": 1200,
+      "orbit.period_days": 7.5,
+      "orbit.distance_km": 350000
+    },
+    {
+      "name": "Luna-186f-B",
+      "diameter_km": 800,
+      "orbit.period_days": 15.2,
+      "orbit.distance_km": 620000
+    }
+  ],
+  "planet.rings": [
+    {
+      "name": "The Seraph Rings",
+      "radius_inner_km": 80000,
+      "radius_outer_km": 120000
+    },
+    {
+      "name": "The Ember Band",
+      "radius_inner_km": 150000,
+      "radius_outer_km": 180000
+    }
+  ]
+}

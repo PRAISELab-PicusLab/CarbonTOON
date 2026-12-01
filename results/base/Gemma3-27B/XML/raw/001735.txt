@@ -1,0 +1,70 @@
+<recipe>
+  <metadata>
+    <title>Spicy Shrimp Scampi with Linguine</title>
+    <cuisine>Italian-American</cuisine>
+    <prep_time>PT15M</prep_time>
+    <cook_time>PT20M</cook_time>
+    <total_time>PT35M</total_time>
+    <servings>4</servings>
+  </metadata>
+  <author>
+    <name>Chef Isabella Rossi</name>
+    <contact>isabella.rossi@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1.5</quantity>
+      <unit>pounds</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Dry White Wine</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook linguine according to package directions.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <description>Sauté garlic and red pepper flakes in olive oil until fragrant. Add shrimp and cook until pink.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <description>Deglaze the pan with white wine. Add cooked linguine and toss to coat.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <description>Serve immediately, garnished with parsley.</description>
+      <duration>PT0S</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein>55</protein>
+    <fat>25</fat>
+    <carbohydrates>70</carbohydrates>
+  </nutrition>
+</recipe>

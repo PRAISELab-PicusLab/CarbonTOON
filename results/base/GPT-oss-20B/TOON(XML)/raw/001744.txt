@@ -1,0 +1,17 @@
+planet:
+  name: Kepler-442b
+  orbitalPeriod: 112.5
+  discovery:
+    year: 2015
+    method: Transit photometry
+    telescope: Kepler Space Telescope
+  atmosphere:
+    composition: H2,He,CH4
+    pressure: 101.3
+    temperature: 250
+  moons[2]{name,diameter,orbitalPeriod,discoveredBy,discoveryDate}:
+    Kepler-442b I, 1200, 3.5, Dr. Jane Doe, 2016-07-12
+    Kepler-442b II, 800, 5.2, Dr. John Smith, 2017-03-08
+  surface:
+    features[1]{type,coordinates}:
+      crater, "12.34°N, 56.78°E"

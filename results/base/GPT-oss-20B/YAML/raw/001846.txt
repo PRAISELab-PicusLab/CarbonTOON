@@ -1,0 +1,24 @@
+artifact:
+  name: "Golden Mask of Tutankhamun"
+  origin:
+    civilization: "Ancient Egypt"
+    era: "18th Dynasty"
+  materials:
+    primary: "Gold"
+    secondary: "Lapis Lazuli, carnelian, glass"
+  dimensions:
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 5
+  features:
+    - type: "engraving"
+      description: "Intricate hieroglyphic inscriptions on the forehead."
+    - type: "mechanism"
+      description: "Hidden hinges allowing the mask to be opened."
+  provenance:
+    previous_owners:
+      - name: "Howard Carter"
+        acquisition_year: 1925
+    discovery:
+      location: "Valley of the Kings, Luxor"
+      date: "1922-11-02"

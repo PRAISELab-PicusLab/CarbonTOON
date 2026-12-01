@@ -1,0 +1,34 @@
+creature:
+  name: Sylvani
+  species: Arborian
+  age: 250
+  abilities[3]:
+    - name: Photosynthesis
+      level: 8
+      cooldown: 0
+    - name: Root Binding
+      level: 6
+      cooldown: 15
+    - name: Spore Cloud
+      level: 4
+      cooldown: 30
+  habitat:
+    type: Ancient Forest
+    location: Whisperwind Glade
+    temperature: 18.5
+  appearance:
+    height: 280
+    color: Emerald Green
+    markings: Bioluminescent Vines
+  history:
+    origin: Seed of the Elder Tree
+    majorEvents[2]:
+      - eventName: Great Bloom
+        year: 120
+      - eventName: Shadow Blight
+        year: 200
+  relationships[2]:
+    - relationType: Protector
+      individual: Elder Rowan
+    - relationType: Rival
+      individual: Grimfang the Hunter

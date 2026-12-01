@@ -1,0 +1,39 @@
+recipe:
+  name: Pasta alla Carbonara
+  author: Maria Rossi
+  cuisine: Italian
+  prepTime: 15
+  cookTime: 20
+  servings: 4
+  ingredients[5]:
+    - name: Spaghetti
+      quantity: 300
+      unit: grams
+    - name: Guanciale
+      quantity: 150
+      unit: grams
+    - name: Eggs
+      quantity: 4
+      unit: whole
+    - name: Pecorino Romano Cheese
+      quantity: 100
+      unit: grams
+    - name: Black Pepper
+      quantity: 2
+      unit: tablespoons
+  instructions[5]:
+    - order: 1
+      description: "Cook spaghetti according to package directions."
+    - order: 2
+      description: "While pasta is cooking, dice guanciale and render it in a pan until crispy."
+    - order: 3
+      description: "Whisk together eggs, pecorino romano cheese, and black pepper in a bowl."
+    - order: 4
+      description: "Drain pasta, reserving some pasta water."
+    - order: 5
+      description: "Add pasta to pan with guanciale, pour egg mixture over pasta, and quickly toss to coat. Add pasta water as needed to create a creamy sauce."
+  nutrition:
+    calories: 650
+    protein: 30
+    fat: 40
+    carbohydrates: 60

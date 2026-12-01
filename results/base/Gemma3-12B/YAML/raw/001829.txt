@@ -1,0 +1,42 @@
+exhibit:
+  name: "Echoes of the Past"
+  curator: "Dr. Eleanor Vance"
+  opening_date: "2024-03-15"
+  rooms:
+    - title: "Origins"
+      artworks:
+        - title: "The Wanderer"
+          artist: "Amelia Stone"
+          year: 1928
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 120.5
+            width_cm: 90.2
+            depth_cm: 3.0
+          provenance: "Private Collection, Paris"
+          on_loan: true
+          loan_details:
+            lender: "Musée d'Art Moderne, Paris"
+            return_date: "2025-06-30"
+        - title: "Silent Bloom"
+          artist: "Julian Bellweather"
+          year: 1955
+          medium: "Watercolor on Paper"
+          dimensions:
+            height_cm: 45.8
+            width_cm: 30.5
+            depth_cm: null
+          provenance: "Acquired at Auction, London"
+          on_loan: false
+    - title: "Transformation"
+      artworks:
+        - title: "Fractured Light"
+          artist: "Seraphina Grey"
+          year: 2001
+          medium: "Mixed Media Sculpture"
+          dimensions:
+            height_cm: 180.0
+            width_cm: 80.0
+            depth_cm: 60.0
+          provenance: "Gallery Exhibition, New York"
+          on_loan: false

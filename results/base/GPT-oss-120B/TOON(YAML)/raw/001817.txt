@@ -1,0 +1,20 @@
+name: "Sun Disk of Ur"
+origin:
+  civilization: Sumerian
+  era: "Early Bronze Age"
+composition:
+  materials[2]{type,percentage}:
+    Gold,85
+    Electrum,15
+dimensions:
+  height_cm: 12.5
+  width_cm: 12.5
+  depth_cm: 2
+discovery:
+  date: 2023-07-15
+  location:
+    country: Iraq
+    site: "Tell al-Ubaid"
+features[2]{description,is_unique}:
+  "Intricate lapis inlay pattern",true
+  "Inscribed cuneiform legend",false

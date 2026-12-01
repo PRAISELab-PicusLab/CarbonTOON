@@ -1,0 +1,25 @@
+artifact:
+  name: "The Sunstone Diadem"
+  discovery_date: "2023-10-27"
+  origin:
+    civilization: "Solarian Empire"
+    era: "Golden Age of Radiance"
+  materials:
+    - type: "Orichalcum"
+      provenance: "Lost City of Aethel"
+    - type: "Obsidian"
+      provenance: "Volcanic Peaks of Xylos"
+  dimensions:
+    height_cm: 15.2
+    width_cm: 22.9
+    depth_cm: 7.6
+  features:
+    - description: "Intricate carvings depicting celestial constellations."
+      condition: "Slight wear on some carvings, otherwise excellent."
+    - description: "Central Sunstone gem exhibiting faint luminescence."
+      condition: "Gem intact, luminescence diminished over time."
+    - description: "Elaborate filigree work along the diadem's edges."
+      condition: "Minor corrosion present in several areas."
+  current_location:
+    museum: "The Grand Athenaeum of Antiquities"
+    display_case: "Exhibit 7B - Solarian Relics"

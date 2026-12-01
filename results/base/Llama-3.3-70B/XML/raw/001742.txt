@@ -1,0 +1,60 @@
+<planets>
+  <planet>
+    <name>Earth</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>365.25</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>1.0</pressure>
+      <temperature>288.15</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Moon</name>
+        <diameter>3474.8</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="1610" method="Telescope"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Homo Sapiens</species>
+        <population>7900000000</population>
+        <intelligenceLevel>Sentient</intelligenceLevel>
+        <firstObserved date="2023-01-01T00:00:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Mars</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>687.0</orbitalPeriod>
+    <atmosphere>
+      <composition>Carbon Dioxide, Nitrogen, Argon</composition>
+      <pressure>0.006</pressure>
+      <temperature>210.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Phobos</name>
+        <diameter>22.2</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="1877" method="Telescope"/>
+      </moon>
+      <moon>
+        <name>Deimos</name>
+        <diameter>12.6</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="1877" method="Telescope"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>None</species>
+        <population>0</population>
+        <intelligenceLevel>Non-Sentient</intelligenceLevel>
+        <firstObserved date="1965-07-14T00:00:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</planets>

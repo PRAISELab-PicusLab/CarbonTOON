@@ -1,0 +1,35 @@
+museum:
+  name: "The Grandview Museum of Art"
+  location:
+    city: "Willow Creek"
+    country: "Eldoria"
+  founding_year: 1888
+  director:
+    full_name: "Eleanor Vance"
+    tenure_years: 15
+  exhibits:
+    - title: "Crimson Bloom"
+      artist: "Seraphina Moreau"
+      year_created: 1922
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 90.2
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Lord Ashworth"
+          - "The Sterling Estate"
+        acquisition_date: "2005-11-12"
+    - title: "Echoes of the Past"
+      artist: "Kaelen Rhys"
+      year_created: 1978
+      medium: "Bronze Sculpture"
+      dimensions:
+        height_cm: 45.8
+        width_cm: 30.1
+      on_display: false
+      provenance:
+        previous_owners:
+          - "Private Collection"
+        acquisition_date: "1985-03-01"

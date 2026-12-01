@@ -1,0 +1,25 @@
+artifact:
+  name: Scepter of Veridian
+  origin:
+    civilization: The Sunstone Dynasty
+    era: Late Bronze Age
+  composition:
+    materials[2]{type,percentage}:
+      Obsidian,100
+      Jade,70
+      Gold,10
+      Azurite,20
+  dimensions:
+    height_cm: 35.2
+    width_cm: 12.1
+    depth_cm: 5.8
+  discovery:
+    location:
+      country: Egypt
+      site: Valley of the Kings, Tomb KV62
+    date: "2024-10-26T10:30:00Z"
+  features[2]:
+    - description: Intricate carvings depicting the sun god Ra astride a falcon. The hieroglyphs narrate a tale of the Pharaoh's journey to the underworld.
+      is_unique: true
+    - description: The scepter is inlaid with polished lapis lazuli, creating a mesmerizing shimmering effect. Microscopic analysis reveals the use of advanced polishing techniques.
+      is_unique: false

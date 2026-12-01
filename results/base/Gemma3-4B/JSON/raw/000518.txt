@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "name": "Serpent's Eye Amulet",
+    "period": "Bronze Age",
+    "origin": {
+      "civilization": "Mycenaean",
+      "region": "Argos, Peloponnese"
+    },
+    "date": "2023-10-27",
+    "discovery": {
+      "location": {
+        "latitude": 37.6327,
+        "longitude": 22.6763
+      },
+      "method": "Excavation"
+    },
+    "materials": [
+      "bronze",
+      "lapis lazuli",
+      "gold"
+    ],
+    "dimensions": {
+      "height_cm": 7.5,
+      "width_cm": 5.2,
+      "depth_cm": 2.8
+    },
+    "inscriptions": [
+      {
+        "language": "Linear B",
+        "text": "ΔIΣKΩΣ ṮΛOS",
+        "translation": "Disc of Zeus",
+        "condition": "intact"
+      },
+      {
+        "language": "Greek",
+        "text": "Επιθυμητος για την θεία προστασία",
+        "translation": "Desirable for divine protection",
+        "condition": "slightly eroded"
+      }
+    ]
+  }
+}

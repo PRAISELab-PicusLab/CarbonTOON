@@ -1,0 +1,35 @@
+<planet>
+  <name>Xylophia-IV</name>
+  <type>gas giant</type>
+  <discovery year="2087">
+    <method>space probe</method>
+    <observer>Dr. Maria Rodriguez</observer>
+  </discovery>
+  <moons>
+    <moon>
+      <name>Nexar</name>
+      <diameter>3478</diameter>
+      <orbit_period>12.5</orbit_period>
+    </moon>
+    <moon>
+      <name>Vylonia</name>
+      <diameter>2190</diameter>
+      <orbit_period>25.1</orbit_period>
+    </moon>
+  </moons>
+  <atmosphere>
+    <composition>hydrogen, helium, methane</composition>
+    <pressure>101325</pressure>
+    <temperature>-178</temperature>
+  </atmosphere>
+  <rings>
+    <ring>
+      <width>2500</width>
+      <composition>ice, rock</composition>
+    </ring>
+    <ring>
+      <width>500</width>
+      <composition>dust, debris</composition>
+    </ring>
+  </rings>
+</planet>

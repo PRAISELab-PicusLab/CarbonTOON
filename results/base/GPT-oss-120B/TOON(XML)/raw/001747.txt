@@ -1,0 +1,31 @@
+planet:
+  name: Kepler-22b
+  type: terrestrial
+  discovery:
+    date: 2011-12-05
+    method: transit
+    telescope: "Kepler Space Telescope"
+  orbit:
+    period: 289.9
+    eccentricity: 0.02
+    semi_major_axis: 0.85
+  atmosphere:
+    composition: "nitrogen,oxygen,argon"
+    pressure: 1
+  moons[2]:
+    - name: Luna
+      diameter: 3474.8
+      discovery:
+        year: 2005
+      composition: silicate
+    - name: Selene
+      diameter: 3000
+      discovery:
+        year: 2010
+      composition: ice
+  rings:
+    present: false
+    count: 0
+    details[1]:
+      - material: ice
+        width: 5000

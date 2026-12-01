@@ -1,0 +1,27 @@
+{
+  "title": "Spicy Tofu and Vegetable Stir-Fry",
+  "cuisine": "Asian",
+  "difficulty": "medium",
+  "prep_time_minutes": 15,
+  "cook_time_minutes": 20,
+  "ingredients": [
+    {
+      "name": "tofu",
+      "quantity": 1.5,
+      "unit": "cups"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Stir-fry the vegetables and tofu in a wok with soy sauce.",
+      "duration_minutes": 5,
+      "tools": ["wok", "stir-fry pan"]
+    }
+  ],
+  "nutrition": {
+    "calories": 200,
+    "protein_grams": 20,
+    "carbs_grams": 10,
+    "fat_grams": 10
+  }
+}

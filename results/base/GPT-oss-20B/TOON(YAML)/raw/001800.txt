@@ -1,0 +1,18 @@
+creature:
+  name: Aetherwing
+  species: Draconid
+  habitat:
+    type: sky
+    region: Ethereal Plains
+    climate: temperate
+  abilities[2|]{name|description|cooldown_seconds}:
+    Aether Pulse|Releases a burst of energy that stuns nearby enemies.|30
+    Cloud Shift|Transports the creature to a nearby cloud, evading attacks.|45
+  stats:
+    size_meters: 12.5
+    weight_kg: 3500
+    lifespan_years: 200
+    diet: carnivore
+  discovery:
+    discovered_by: Dr. Liora Vance
+    discovery_date: 2023-07-15

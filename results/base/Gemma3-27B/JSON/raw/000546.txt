@@ -1,0 +1,45 @@
+{
+  "ecosystem": {
+    "name": "Amazon Rainforest",
+    "location": {
+      "latitude": -3.4667,
+      "longitude": -62.2000
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5
+    },
+    "flora": [
+      {
+        "species": "Victoria amazonica",
+        "population_estimate": 50000,
+        "is_endangered": false
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Panthera onca",
+        "population_estimate": 15000,
+        "is_nocturnal": false
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Jane Goodall",
+        "field_of_study": "Primatology",
+        "years_active": 30
+      },
+      {
+        "name": "Dr. David Attenborough",
+        "field_of_study": "Natural History",
+        "years_active": 60
+      }
+    ],
+    "historical_events": [
+      {
+        "year": 1500,
+        "description": "First European contact with the Amazon basin."
+      }
+    ]
+  }
+}

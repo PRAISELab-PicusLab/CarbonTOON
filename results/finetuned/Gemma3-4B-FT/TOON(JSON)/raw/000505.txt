@@ -1,0 +1,20 @@
+artifact:
+  name: AR-1987-0042
+  discovery_date: "2024-03-08T14:32:15Z"
+  origin:
+    civilization: Mycenaean
+    era: Late Bronze Age
+  materials[2]:
+    - type: Terracotta
+      purity: 92.5
+    - type: Gold
+      purity: 75.2
+  dimensions:
+    height_cm: 35.7
+    width_cm: 21.3
+    depth_cm: 10.8
+  inscriptions[1]{language,translation}:
+    Ancient Greek,Fragmentary dedication to the god Poseidon.
+  current_location:
+    museum: National Archaeological Museum of Athens
+    display_case: Poseidon_007

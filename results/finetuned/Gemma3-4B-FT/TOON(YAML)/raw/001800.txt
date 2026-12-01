@@ -1,0 +1,16 @@
+creature: Lumina Serpent
+species: Bioluminescent Draco Serpentis
+habitat.type: Caverns
+habitat.region: Shadowpeak Mountains
+habitat.climate: Subterranean, cool
+abilities[2]{name,description,cooldown_seconds}:
+  Lumina Burst,Releases a focused beam of light from its scales, temporarily blinding opponents.  Cooldown: 15
+  Crystal Shard Projectile,Projects crystalline shards from its mouth, dealing damage. Cooldown: 30
+stats:
+  size_meters: 3.5
+  weight_kg: 120
+  lifespan_years: 150
+diet: Cave Fungi,Rare Insects
+discovery:
+  discovered_by:  Dr. Evelyn Reed,Paleontological Research Institute
+  discovery_date: "2023-07-12"

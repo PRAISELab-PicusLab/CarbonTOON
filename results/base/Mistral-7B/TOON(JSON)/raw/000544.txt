@@ -1,0 +1,35 @@
+<s> planet:
+  name: Kepler-442b
+  discovery:
+    year: 2015
+    method: transit
+  orbital_parameters:
+    semi_major_axis: 0.409
+    eccentricity: 0.11
+    inclination: 89.6
+  atmosphere:
+    composition:
+      primary_gas: nitrogen
+      trace_gases:
+        - oxygen
+        - argon
+        - carbon dioxide
+    pressure: 1.01
+  moons:
+    - name: Kepler-442b I
+      diameter_km: 1200
+      orbit:
+        period_days: 12.5
+        distance_km: 350000
+    - name: Kepler-442b II
+      diameter_km: 800
+      orbit:
+        period_days: 25.3
+        distance_km: 520000
+  rings:
+    - name: Kepler-442b A
+      radius_inner_km: 15000
+      radius_outer_km: 30000
+    - name: Kepler-442b B
+      radius_inner_km: 35000
+      radius_outer_km: 50000

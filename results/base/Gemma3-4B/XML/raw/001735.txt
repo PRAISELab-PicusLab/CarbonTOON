@@ -1,0 +1,63 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Marco Rossi</name>
+    <contact>marco.rossi@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>300</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Bring a large pot of salted water to a boil. Add the spaghetti and cook according to package directions.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <description>While the pasta is cooking, dice the pancetta and cook in a skillet over medium heat until crispy.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <description>In a bowl, whisk together the eggs, Parmesan cheese, and black pepper.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserving about 1/2 cup of pasta water. Add the spaghetti to the skillet with the pancetta. Remove from heat and quickly pour the egg mixture over the spaghetti, tossing constantly to create a creamy sauce. Add a little pasta water if needed to adjust the consistency.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>500</calories>
+    <protein>25</protein>
+    <fat>30</fat>
+    <carbohydrates>50</carbohydrates>
+  </nutrition>
+</recipe>

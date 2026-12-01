@@ -1,0 +1,24 @@
+ecosystem:
+  name: Elysian Forest
+  location:
+    planet: Zephyria
+    region: Northern Glacial Belt
+  climate:
+    average_temperature_celsius: -5
+    rainfall_mm_per_year: 1200
+  flora[1]:
+    - species: Cryofern
+      population_estimate: 500000
+      conservation_status: vulnerable
+  fauna[1]:
+    - species: Frostbite Lizard
+      average_weight_kg: 12.5
+      diet_type: herbivore
+      conservation_status: least concern
+  researchers[2]:
+    - name: Dr. Liora Kestrel
+      specialization: Cryobiology
+      years_active: 12
+    - name: Prof. Jax Morrow
+      specialization: Ecosystem Dynamics
+      years_active: 8

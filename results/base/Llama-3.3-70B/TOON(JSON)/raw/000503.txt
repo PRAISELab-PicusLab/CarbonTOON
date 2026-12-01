@@ -1,0 +1,19 @@
+recipe:
+  title: Creative Delight
+  author: John Doe
+  cuisine: Fusion
+  servings: 4
+  prep_time_minutes: 30
+  cook_time_minutes: 45
+  ingredients[2]{name,quantity,unit}:
+    Flour,200,grams
+    Eggs,4,units
+  steps[3]{description,duration_minutes}:
+    Preheat the oven to 180°C,10
+    Mix the ingredients together,15
+    Bake for 30 minutes,30
+  nutrition:
+    calories: 520
+    fat_grams: 25
+    protein_grams: 35
+    carbohydrates_grams: 40

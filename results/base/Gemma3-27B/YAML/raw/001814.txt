@@ -1,0 +1,25 @@
+artifact:
+  name: "The Sunstone of Xylos"
+  discovery_date: "1938-07-15"
+  origin:
+    civilization: "Xylossian Empire"
+    era: "Late Zenith Period"
+  materials:
+    - type: "Obsidian"
+      provenance: "Volcanic peaks of Mount Cinder"
+    - type: "Gold"
+      provenance: "River of Whispers alluvial deposits"
+  dimensions:
+    height_cm: 25.5
+    width_cm: 18.2
+    depth_cm: 7.8
+  features:
+    - description: "Intricate carvings depicting celestial events"
+      condition: "Excellent, minor surface wear"
+    - description: "Central sunstone gem with internal luminescence"
+      condition: "Pristine, no visible flaws"
+    - description: "Hieroglyphic inscriptions along the base"
+      condition: "Partially eroded, some characters illegible"
+  current_location:
+    museum: "National Museum of Antiquities"
+    display_case: "Hall of Lost Civilizations, Case 7B"

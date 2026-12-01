@@ -1,0 +1,29 @@
+exhibit{
+  title: "Modern Visions"
+  curator{
+    name: "Dr. Evelyn Reed"
+    contact_email: "evelyn.reed@artgallery.com"
+  }
+  artworks[2]{
+    artist: "Jean-Pierre Dubois"
+    title: "Chromatic Echoes"
+    year_created: 2022
+    medium: "Acrylic on Canvas"
+    height_cm: 120
+    width_cm: 180
+    provenance{
+      previous_owners[2]:
+        - "Private Collection, Paris"
+        - "Smith Gallery, London"
+      acquisition_date: "2023-03-15"
+    }
+    awards[2]{
+      name: "Prix de la Couleur"
+      year: 2023
+    }
+  }
+  schedule{
+    opening_date: "2024-07-20"
+    closing_date: "2024-09-22"
+  }
+}

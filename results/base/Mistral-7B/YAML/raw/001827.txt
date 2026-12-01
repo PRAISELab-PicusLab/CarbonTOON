@@ -1,0 +1,45 @@
+expedition:
+  team:
+    name: "Ares-7"
+    members:
+      - full_name: "Dr. Elara Voss"
+        role: "Mission Commander"
+        skills:
+          - "Exobiology"
+          - "Pilot Training"
+          - "Emergency Medicine"
+        equipment:
+          - item: "Oxygen Regulator"
+            quantity: 1
+          - item: "Geological Scanner"
+            quantity: 2
+      - full_name: "Captain Orion Kane"
+        role: "Pilot"
+        skills:
+          - "Aerospace Engineering"
+          - "Navigation"
+          - "Mechanical Repair"
+        equipment:
+          - item: "Thrust Stabilizer"
+            quantity: 3
+  destination:
+    planet: "Mars"
+    coordinates:
+      latitude: 18.65
+      longitude: 77.80
+  objectives:
+    primary: "Search for microbial life in Martian soil samples"
+    secondary:
+      - "Test new propulsion systems in low-gravity conditions"
+      - "Establish a communication relay network"
+  timeline:
+    departure_date: "2045-03-15"
+    estimated_arrival: "2045-06-20"
+  resources:
+    supplies:
+      food_kg: 1200
+      water_liters: 1500
+    vehicles:
+      - "Ares-7 Lander"
+      - "Mars Rover X-9"
+      - "Supply Drone"

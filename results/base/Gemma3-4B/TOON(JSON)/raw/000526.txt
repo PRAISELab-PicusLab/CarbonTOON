@@ -1,0 +1,29 @@
+museum {
+  name: "The Grand Art Museum"
+  location {
+    city: "New York"
+    country: "USA"
+  }
+  established_year: 1888
+  director {
+    name: "Eleanor Vance"
+    tenure_years: 15
+  }
+  exhibits[N]{
+    title: "Impressionist Masterpieces"
+    artist: "Claude Monet"
+    year_created: 1874
+    medium: "Oil on Canvas"
+    dimensions {
+      height_cm: 75
+      width_cm: 100
+    }
+    on_display: true
+    provenance {
+      previous_owners[N]:
+        - "Private Collection, Paris"
+        - "Auction House, London"
+      acquisition_date: "2005-03-15"
+    }
+  }
+}

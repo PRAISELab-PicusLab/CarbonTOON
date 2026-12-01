@@ -1,0 +1,52 @@
+recipe:
+  title: Spicy Thai Green Curry
+  author:
+    name: Chef Anya Sharma
+    role: chef
+  ingredients[4]:
+    name: Chicken Breast
+    quantity: 500
+    unit: grams
+  ingredients[4]:
+    name: Green Curry Paste
+    quantity: 2
+    unit: tablespoons
+  ingredients[4]:
+    name: Coconut Milk
+    quantity: 400
+    unit: ml
+  ingredients[4]:
+    name: Bamboo Shoots
+    quantity: 200
+    unit: grams
+  steps[5]:
+    instruction: Marinate chicken with 1 tbsp curry paste for 30 minutes.
+    duration_minutes: 30
+    tools: bowl, knife
+  steps[5]:
+    instruction: Heat oil in a wok, add remaining curry paste and stir-fry until fragrant.
+    duration_minutes: 2
+    tools: wok, spatula
+  steps[5]:
+    instruction: Add chicken and cook until browned.
+    duration_minutes: 5
+    tools: wok, spatula
+  steps[5]:
+    instruction: Pour in coconut milk and bring to a simmer. Add bamboo shoots.
+    duration_minutes: 10
+    tools: wok, spatula
+  steps[5]:
+    instruction: Simmer for 15 minutes, or until chicken is cooked through.
+    duration_minutes: 15
+    tools: wok
+  metadata:
+    cuisine: Thai
+    difficulty: medium
+    servings: 4
+    tags[3]: Thai,Curry,Spicy,Chicken
+  nutrition:
+    calories: 450
+    macros:
+      protein: 30
+      carbohydrates: 40
+      fat: 20

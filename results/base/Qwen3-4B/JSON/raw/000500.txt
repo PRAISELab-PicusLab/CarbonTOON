@@ -1,0 +1,55 @@
+{
+"novel": {
+  "title": "The Shifting Veil",
+  "author": {
+    "name": "Elena Voss",
+    "birth_year": 1973
+  },
+  "publication": {
+    "year": 2024,
+    "publisher": "Dusklight Press"
+  },
+  "genres": [
+    "speculative fiction",
+    "post-apocalyptic",
+    "philosophical allegory"
+  ],
+  "characters": [
+    {
+      "name": "Kael Vrynn",
+      "role": "protagonist",
+      "traits": [
+        "cynical",
+        "intuitive",
+        "mystic"
+      ]
+    },
+    {
+      "name": "Lysandra Torek",
+      "role": "antagonist",
+      "traits": [
+        "calculating",
+        "fate-determined",
+        "marginalized"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "Prologue",
+      "word_count": 1234,
+      "events": [
+        "The last lighthouse is struck by a storm of unnameable origin",
+        "A child's shadow becomes a living entity"
+      ]
+    },
+    {
+      "title": "The Crossroads",
+      "word_count": 2456,
+      "events": [
+        "A cult leader is found in a field of blackened flowers",
+        "A time-fade occurs during a solar eclipse"
+      ]
+    }
+  ]
+}

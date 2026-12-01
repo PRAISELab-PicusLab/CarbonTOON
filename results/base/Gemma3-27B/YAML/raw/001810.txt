@@ -1,0 +1,57 @@
+exhibition:
+  title: "Ephemeral Echoes"
+  curator:
+    name: "Dr. Anya Sharma"
+    contact:
+      email: "anya.sharma@artinstitute.org"
+      phone: "+1-555-123-4567"
+  exhibit_dates:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-22"
+  rooms:
+    - name: "Chromatic Landscapes"
+      theme: "Exploration of color and form in abstract expressionism"
+      artworks:
+        - artist: "Jackson Pollock"
+          title: "Convergence"
+          year: 1952
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 76.2
+            width_cm: 127
+          provenance: "Private Collection, New York"
+        - artist: "Mark Rothko"
+          title: "Orange, Red, Yellow"
+          year: 1961
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 208.3
+            width_cm: 208.3
+          provenance: "The Phillips Collection, Washington D.C."
+        - artist: "Helen Frankenthaler"
+          title: "Mountains and Sea"
+          year: 1952
+          medium: "Oil and acrylic on canvas"
+          dimensions:
+            height_cm: 165.1
+            width_cm: 203.2
+          provenance: "Museum of Modern Art, New York"
+    - name: "Sculptural Dialogues"
+      theme: "Interplay between form, space, and material"
+      artworks:
+        - artist: "Constantin Brancusi"
+          title: "Bird in Space"
+          year: 1923
+          medium: "Bronze"
+          dimensions:
+            height_cm: 54.8
+            width_cm: 18.4
+          provenance: "The Museum of Modern Art, New York"
+        - artist: "Henry Moore"
+          title: "Reclining Figure: Festival"
+          year: 1951
+          medium: "Bronze"
+          dimensions:
+            height_cm: 152.4
+            width_cm: 241.3
+          provenance: "Art Gallery of Ontario, Toronto"

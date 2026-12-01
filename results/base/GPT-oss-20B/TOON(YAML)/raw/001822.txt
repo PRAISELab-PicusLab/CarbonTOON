@@ -1,0 +1,24 @@
+creature:
+  name: Zylox
+  species: Luminoid
+  origin:
+    planet: Epsilon-9
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Telepathy
+      description: Can read minds of nearby beings
+      energy_cost: 120
+    - type: Phase Shift
+      description: Can phase through solid matter
+      energy_cost: 200
+  appearance:
+    height_cm: 210
+    skin_color: emerald green
+    eye_count: 3
+  inventory[3]:
+    - item_name: Quantum Compass
+      quantity: 1
+    - item_name: Nano-Toolkit
+      quantity: 5
+    - item_name: Stellar Map
+      quantity: 2

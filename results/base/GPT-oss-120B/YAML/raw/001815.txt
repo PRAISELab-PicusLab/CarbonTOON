@@ -1,0 +1,20 @@
+museum:
+  name: "Arcadia Museum of Art"
+  established_year: 1925
+  location:
+    city: "Luminara"
+    country: "Eldoria"
+  director:
+    name: "Dr. Selene Voss"
+    tenure_years: 12
+  galleries:
+    - title: "Gallery of Light"
+      theme: "Illumination in Modern Art"
+      artworks:
+        - title: "Radiant Dawn"
+          artist: "Liora Hart"
+          year_created: 2018
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 120.5
+            width_cm: 85.0

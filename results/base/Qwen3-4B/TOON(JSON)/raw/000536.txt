@@ -1,0 +1,21 @@
+ecosystem:
+  name: "Crimson Tundra Ecosystem"
+  location:
+    latitude: 72.345
+    longitude: -110.678
+  climate:
+    type: "Arid"
+    average_temperature_celsius: 12.5
+  dominant_species: "Lavender Sable"
+  plant_species[1]:
+    scientific_name: "Aconitum Virens"
+    common_name: "Mistflower"
+    population_estimate: 14500
+  animal_species[1]:
+    scientific_name: "Manticore Lurk"
+    conservation_status: "Vulnerable"
+    average_lifespan_years: 22
+    diet: "Carnivore"
+  environmental_threats[1]:
+    type: "Habitat Fragmentation"
+    severity: "High"

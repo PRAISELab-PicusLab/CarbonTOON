@@ -1,0 +1,26 @@
+ecosystem:
+  name: Azurean Forest
+  location:
+    latitude: 12.456
+    longitude: -78.901
+  climate:
+    type: tropical
+    average_temperature_celsius: 25.5
+  flora[1]:
+    - species: Luminbloom
+      population_estimate: 10000
+      notable_features[2]:
+        - Bioluminescent petals
+        - Adaptive root system
+  fauna[1]:
+    - species: Skydancer
+      diet: herbivore
+      population_estimate: 500
+      conservation_status: vulnerable
+  events[2]:
+    - event_name: The Great Bloom
+      date: 2022-03-15
+      impact_summary: A rare alignment of celestial bodies triggered an extraordinary blooming event, attracting numerous pollinators and boosting the ecosystem's biodiversity.
+    - event_name: The Azurean Storm
+      date: 2020-08-20
+      impact_summary: A severe storm caused widespread damage to the forest canopy, leading to increased sunlight penetration and altered habitat conditions for various species.

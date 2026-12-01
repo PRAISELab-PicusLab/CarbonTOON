@@ -1,0 +1,43 @@
+museum {
+  name: "The Grand Historical Museum"
+  location {
+    city: "London"
+    country: "United Kingdom"
+  }
+  founded_year: 1888
+  curators {
+    - name: "Dr. Eleanor Vance"
+      specialty: "Ancient Civilizations"
+      years_of_experience: 35
+  }
+  exhibits {
+    - title: "Treasures of Egypt"
+      artist: "Unknown"
+      year_created: 1323
+      medium: "Stone, Gold, Hieroglyphics"
+      dimensions {
+        height_cm: 250
+        width_cm: 180
+      }
+      on_display: true
+      provenance {
+        - "Royal Collection, 1800"
+        - "Private Collection, 1950"
+        - "The Grand Historical Museum, 1985"
+      }
+    - title: "Renaissance Masters"
+      artist: "Leonardo da Vinci"
+      year_created: 1503
+      medium: "Oil on Canvas"
+      dimensions {
+        height_cm: 175
+        width_cm: 250
+      }
+      on_display: false
+      provenance {
+        - "Medici Family, 1503"
+        - "French Royal Collection, 1792"
+        - "The Grand Historical Museum, 1920"
+      }
+  }
+}

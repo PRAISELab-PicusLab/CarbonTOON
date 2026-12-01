@@ -1,0 +1,64 @@
+expedition:
+  name: 'Project Nova'
+  team:
+    name: 'Ares VI'
+    members:
+      - full_name: 'Dr. Aris Thorne'
+        role: 'Lead Biologist'
+        skills:
+          - 'Xenobotany'
+          - 'Microbial Analysis'
+          - 'Field Research'
+        equipment:
+          - item: 'Bio-Sampler'
+            quantity: 5
+          - item: 'Protective Suit'
+            quantity: 1
+      - full_name: 'Captain Eva Rostova'
+        role: 'Pilot'
+        skills:
+          - 'Interplanetary Navigation'
+          - 'Emergency Protocols'
+          - 'Ship Systems'
+        equipment:
+          - item: 'Navigation Console Access Key'
+            quantity: 1
+  destination:
+    planet: 'Kepler-186f'
+    coordinates:
+      latitude: 23.45
+      longitude: -112.87
+    surface_conditions:
+      atmosphere: 'Nitrogen-Oxygen mix, trace Argon'
+      temperature: '-30C average'
+      gravity: '0.95g'
+  objectives:
+    primary: 'Search for evidence of extant or extinct life.'
+    secondary:
+      - 'Analyze atmospheric composition.'
+      - 'Map geological features.'
+      - 'Assess potential for future colonization.'
+  timeline:
+    departure_date: '2077-03-15'
+    estimated_arrival: '2078-01-20'
+    mission_duration: '500 Earth days'
+    key_milestones:
+      - date: '2078-02-01'
+        description: 'Initial surface survey complete'
+      - date: '2078-04-10'
+        description: 'Sample collection at designated site'
+  resources:
+    supplies:
+      food_kg: 500.0
+      water_liters: 800.0
+      oxygen_tanks: 10
+    energy:
+      primary_source: 'Fusion Reactor'
+      backup_source: 'Solar Panels'
+    vehicles:
+      - 'Rover-Alpha'
+      - 'Atmospheric Drone'
+      - 'Emergency Escape Pod'
+    communication:
+      - 'Deep Space Transceiver'
+      - 'Satellite Uplink Array'

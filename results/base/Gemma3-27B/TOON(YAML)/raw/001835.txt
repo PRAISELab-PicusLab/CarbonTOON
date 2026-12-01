@@ -1,0 +1,24 @@
+exhibit:
+  title: "Echoes of the Avant-Garde"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact_email: "eleanor.vance@artinstitute.org"
+  artworks[1]:
+    - artist: "Frida Kahlo"
+      title: "The Two Fridas"
+      year_created: 1939
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 139.0
+        width_cm: 130.0
+      provenance:
+        previous_owners[2]: "Diego Rivera, Jacques and Natasha Gelman"
+        acquisition_date: "1990-05-15"
+      awards[1]:
+        - name: "National Prize for Painting"
+          year: 1946
+        - name: "Order of the Aztec Eagle"
+          year: 1954
+  schedule:
+    opening_date: "2024-09-20"
+    closing_date: "2025-01-12"

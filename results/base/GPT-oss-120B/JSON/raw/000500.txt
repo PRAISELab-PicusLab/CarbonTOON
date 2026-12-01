@@ -1,0 +1,49 @@
+{
+  "novel": {
+    "title": "Example Novel Title",
+    "author": {
+      "name": "Author Name",
+      "birth_year": 1970
+    },
+    "publication": {
+      "year": 2020,
+      "publisher": "Publishing House"
+    },
+    "genres": [
+      "Genre1",
+      "Genre2"
+    ],
+    "characters": [
+      {
+        "name": "Primary Character",
+        "role": "protagonist",
+        "traits": [
+          "Trait1",
+          "Trait2"
+        ]
+      },
+      {
+        "name": "Secondary Character",
+        "role": "antagonist",
+        "traits": [
+          "TraitA",
+          "TraitB"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "title": "Chapter One Title",
+        "word_count": 3500,
+        "events": [
+          "Event 1",
+          "Event 2"
+        ]
+      },
+      {
+        "title": "Chapter Two Title",
+        "word_count": 4200
+      }
+    ]
+  }
+}

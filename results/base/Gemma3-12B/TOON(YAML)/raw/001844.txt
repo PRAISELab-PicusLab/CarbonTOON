@@ -1,0 +1,25 @@
+creature:
+  name: Xylar-7
+  species: Lumiflora
+  age: 347
+  origin:
+    planet: Aethelgard
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Bioluminescence
+      power_level: 92
+    - type: Telepathic Communication
+      power_level: 68
+  appearance:
+    color: Iridescent Blue
+    size: large
+    limbs:
+      count: 8
+      types[4]: Tentacle, Wing, Root, Fin, Sprout
+  companions[2]:
+    - name: Zephyr
+      species: Sky Serpent
+      role: Aerial Scout
+    - name: Grok
+      species: Stone Golem
+      role: Guardian

@@ -1,0 +1,41 @@
+{
+  "name": "string",
+  "artifact": {
+    "origin": {
+      "period": "string",
+      "region": "string"
+    },
+    "materials": [
+      {
+        "type": "string",
+        "provenance": "string"
+      },
+      {
+        "type": "string",
+        "provenance": "string"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 0,
+      "width_cm": 0,
+      "depth_cm": 0
+    },
+    "features": [
+      {
+        "description": "string",
+        "condition": "string"
+      },
+      {
+        "description": "string",
+        "condition": "string"
+      }
+    ]
+  },
+  "discovery": {
+    "location": {
+      "latitude": 0.0,
+      "longitude": 0.0
+    },
+    "date_found": "string"
+  }
+}

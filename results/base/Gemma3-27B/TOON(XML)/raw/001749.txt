@@ -1,0 +1,23 @@
+planet:
+  name: Xylos
+  type: terrestrial
+  orbitalPeriod: 365.25
+  discovery:
+    year: 2023
+    method: transit
+    discoverer: Kepler Space Telescope Team
+  atmosphere:
+    composition: nitrogen,oxygen,argon
+    pressure: 1.05
+  moons[2]:
+    - name: Luna-X
+      diameter: 3475
+      hasSubsurfaceOcean: true
+    - name: Solara
+      diameter: 2700
+      hasSubsurfaceOcean: false
+  rings:
+    hasRings: true
+    ring[1]{width,composition}:
+      10000,ice
+      5000,dust

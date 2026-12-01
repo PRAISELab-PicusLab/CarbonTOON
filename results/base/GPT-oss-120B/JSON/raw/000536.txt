@@ -1,0 +1,35 @@
+{
+  "ecosystem": {
+    "name": "Aurora Rainforest",
+    "location": {
+      "latitude": -3.456,
+      "longitude": 142.789
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5
+    },
+    "dominant_species": "Emerald Canopy Tree",
+    "plant_species": [
+      {
+        "scientific_name": "Ficus aurorae",
+        "common_name": "Aurora Fig",
+        "population_estimate": 1240000
+      }
+    ],
+    "animal_species": [
+      {
+        "scientific_name": "Panthera aurora",
+        "conservation_status": "endangered",
+        "average_lifespan_years": 15,
+        "diet": "carnivore"
+      }
+    ],
+    "environmental_threats": [
+      {
+        "type": "deforestation",
+        "severity": "high"
+      }
+    ]
+  }
+}

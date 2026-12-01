@@ -1,0 +1,36 @@
+creature:
+  species: "Luminavis Stellaris"
+  habitat:
+    region: "The Crystalline Peaks of Xylos"
+    climate: "Sub-arctic, with frequent auroral displays"
+  appearance:
+    color: "Iridescent silver with sapphire blue markings"
+    size: 1.8
+    units: "meters"
+  abilities:
+    primary: "Bioluminescent flight; emits pulses of light for communication and navigation"
+    secondary: "Minor telepathic empathy; can sense emotional states of nearby creatures"
+  diet:
+    type: "Omnivore"
+    frequency: "Twice daily"
+  behavior:
+    social_structure: "Small, familial flocks of 5-12 individuals"
+    active_hours: "Crepuscular (dawn and dusk)"
+  offspring:
+    count: 2
+    list:
+      - name: "Lyra"
+        age: 6
+        traits:
+          - "Exceptional luminescence control"
+          - "Highly empathetic"
+          - "Slightly larger than average"
+      - name: "Orion"
+        age: 4
+        traits:
+          - "Rapid flight speed"
+          - "Stronger telepathic abilities"
+          - "More reserved personality"
+  discovery:
+    year: 2347
+    discoverer: "Dr. Aris Thorne Expedition"

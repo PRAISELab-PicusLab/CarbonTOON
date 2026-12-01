@@ -1,0 +1,19 @@
+expedition:
+  mission_name: "Abyssal Horizon Expedition"
+  launch_date: "2024-03-15T00:00:00Z"
+  duration_days: 180
+  crew[2]:
+    - name: "Dr. Aris Thorne"
+      role: "Chief Scientist"
+      age: 45
+      skills[3]: "Marine Biology", "Deep-Sea Robotics", "Data Analysis"
+    - name: "Jia Lin"
+      role: "Submersible Pilot"
+      age: 32
+      skills[2]: "Submersible Operation", "Navigation"
+  cargo:
+    manifest_id: "AHX-2024-001"
+    items[1]:
+      - item_name: "Research Sonar"
+        quantity: 1
+        weight_kg: 250.5

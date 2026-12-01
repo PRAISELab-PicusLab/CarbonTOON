@@ -1,0 +1,27 @@
+recipe:
+  title: Creamy Mushroom and Spinach Pasta
+  author:
+    name: John Doe
+    email: john.doe@example.com
+  description: A delicious and comforting pasta dish with a creamy mushroom and spinach sauce.
+  prep_time_minutes: 15
+  cook_time_minutes: 25
+  servings: 4
+  tags[3]: pasta,vegetarian,easy
+  ingredients[4]{name,quantity,unit,optional}:
+    Mushrooms,500,g,false
+    Spinach,200,g,false
+    Cream,250,ml,true
+    Pasta,300,g,false
+  instructions[3]{step_number,description,duration_minutes}:
+    1,"Cook the pasta according to package directions. Drain, reserving 1 cup of pasta water.",10
+    2,"In a large pan, sauté the mushrooms until softened and browned. Add the spinach and cook until wilted.",5
+    3,"Stir in cream and bring to a simmer. Return cooked pasta to the pan and toss to coat.  Add some pasta water if needed to reach desired creaminess.","5"
+  nutrition:
+    calories: 350
+    fat_grams: 20.0
+    protein_grams: 15.0
+    carbohydrate_grams: 50
+  tools[2]{name,required}:
+    Large Pan,true
+    Colander,true

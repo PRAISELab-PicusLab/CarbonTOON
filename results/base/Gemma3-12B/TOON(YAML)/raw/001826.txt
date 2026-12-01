@@ -1,0 +1,29 @@
+creature:
+  name: Xylar-7 of the Zargonian Collective
+  species: Zargonian
+  origin:
+    planet: Kryll
+    galaxy: Andromeda
+  abilities[3]:
+    - ability_name: Teleportation
+      power_level: 95
+      cooldown_seconds: 60
+    - ability_name: Energy Blast
+      power_level: 78
+      cooldown_seconds: 30
+    - ability_name: Mind Control
+      power_level: 62
+      cooldown_seconds: 120
+  appearance:
+    height_cm: 210.5
+    skin_color: iridescent blue
+    eye_count: 3
+  inventory[1]:
+    - item_name: Kryllian Crystal
+      quantity: 5
+      rarity: rare
+  allies[2]:
+    - name: Zorgon the Wise
+      relationship: mentor
+    - name: Lyra of Cygnus
+      relationship: friend

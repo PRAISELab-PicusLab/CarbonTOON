@@ -1,0 +1,22 @@
+creature:
+  name: Zyphon
+  species: Bioluminescent Symbiotic Vertebrate
+  habitat:
+    type: Underwater Caverns
+    region: Abyssal Rift of Varkarn
+    climate: High-Turbidity, Low Light
+  abilities[2]:
+    - name: "Phase Shift"
+      description: Transforms body into liquid to evade predators and navigate tight spaces.
+      cooldown_seconds: 30
+    - name: "Lumenspore Projection"
+      description: Releases bioluminescent spores that temporarily disorient and trap prey.
+      cooldown_seconds: 120
+  stats:
+    size_meters: 2.75
+    weight_kg: 450
+    lifespan_years: 180
+    diet: Opportunistic Carnivore
+  discovery:
+    discovered_by: Marine Biologists of Starborn Exploration Initiative
+    discovery_date: "2025-11-17"

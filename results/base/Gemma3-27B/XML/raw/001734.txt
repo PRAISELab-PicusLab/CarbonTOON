@@ -1,0 +1,49 @@
+<creature>
+  <name>Xylar</name>
+  <species>Lumiflora</species>
+  <origin>
+    <planet>Aethel</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <appearance>
+    <height>150</height>
+    <color>Iridescent Blue</color>
+    <appendages>
+      <count>6</count>
+      <type>Tentacle</type>
+    </appendages>
+  </appearance>
+  <traits>
+    <trait>
+      <type>Camouflage</type>
+      <description>Can blend seamlessly with bioluminescent flora.</description>
+      <rarity>Rare</rarity>
+    </trait>
+    <trait>
+      <type>Agility</type>
+      <description>Exceptional speed and reflexes.</description>
+      <rarity>Common</rarity>
+    </trait>
+    <trait>
+      <type>Photosynthesis</type>
+      <description>Derives energy from stellar radiation.</description>
+      <rarity>Common</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Bio-luminescence</name>
+      <level>5</level>
+      <cooldown>2.5</cooldown>
+    </ability>
+    <ability>
+      <name>Neural Shock</name>
+      <level>8</level>
+      <cooldown>10</cooldown>
+    </ability>
+  </abilities>
+  <discovery>
+    <date>2342-07-15</date>
+    <discovered_by>Dr. Aris Thorne</discovered_by>
+  </discovery>
+</creature>

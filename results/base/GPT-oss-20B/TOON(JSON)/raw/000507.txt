@@ -1,0 +1,22 @@
+mysteryBox:
+  name: Mystery Box of the Forgotten
+  origin: Ancient Alchemist Guild
+  discovery:
+    date: "2023-07-15T10:30:00Z"
+    location: Ruins of Eldoria
+  contents[1]:
+    - itemName: Eldritch Compass
+      itemType: Artifact
+      properties:
+        weight: 0.75
+        isMagical: true
+        material: Obsidian
+        history[1]:
+          - event: Discovered by the Guild
+            year: 1423
+  seal:
+    isIntact: false
+    sealedBy: Master Alchemist
+    dateSealed: "1422-05-01T00:00:00Z"
+  estimatedValue:
+    currency: Gold Coins

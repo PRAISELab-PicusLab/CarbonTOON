@@ -1,0 +1,16 @@
+name: Zylox
+species: Luminoid
+origin:
+  planet: Xenon-5
+  galaxy: Andromeda
+abilities[2|]{type|description|power_level}:
+  Photonic Burst|Emits a burst of concentrated light energy|85
+  Quantum Teleport|Instantly relocates across quantum fields|92
+appearance:
+  height_cm: 210.5
+  skin_color: emerald green
+  eye_count: 3
+history:
+  first_sighting: "2023-07-14T08:30:00Z"
+  known_encounters[2|]{location|date}:
+    Sector 7G, Nebula X|"2023-07-14T08:30:00Z"

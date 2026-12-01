@@ -1,0 +1,45 @@
+recipe{
+  title: "Spicy Mango Salsa"
+  author{
+    id: "A123"
+    name: "Maria Rodriguez"
+  }
+  ingredients[2]{
+    name: "Mango"
+    quantity: 2
+    unit: "cups"
+    optional: false
+  }
+  ingredients[2]{
+    name: "Red Onion"
+    quantity: 0.5
+    unit: "cup"
+    optional: false
+  }
+  ingredients[2]{
+    name: "Jalapeño"
+    quantity: 1
+    unit: "each"
+    optional: true
+  }
+  instructions[2]{
+    description: "Dice the mango and red onion."
+    duration_minutes: 5
+  }
+  instructions[2]{
+    description: "Finely chop the jalapeño (if using)."
+    duration_minutes: 3
+  }
+  instructions[2]{
+    description: "Combine all ingredients in a bowl."
+    duration_minutes: 2
+  }
+  nutrition{
+    calories: 80
+    fat_grams: 0.5
+    protein_grams: 1.0
+  }
+  tags[2]:
+    - "Summer"
+    - "Mexican"
+}

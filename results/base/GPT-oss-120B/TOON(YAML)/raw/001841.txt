@@ -1,0 +1,19 @@
+artifact:
+  name: "Ancient Statue of X"
+  type: statue
+  discovery_date: 2023-05-12
+  origin:
+    civilization: Minoan
+    era: "Bronze Age"
+    location:
+      latitude: 35.1234
+      longitude: 25.5678
+  materials[2]{name,percentage}:
+    Bronze,85
+    Marble,15
+  dimensions:
+    height_cm: 150
+    width_cm: 45
+  features[2]{description,significance}:
+    "Intricate carvings on the torso","Represents religious rituals"
+    "Missing left arm","Suggests historical conflict"

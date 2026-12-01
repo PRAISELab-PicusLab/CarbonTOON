@@ -1,0 +1,29 @@
+creature:
+  name: "Luminae"
+  species: "Aetherial Sylph"
+  age: 127
+  habitat:
+    type: "floating crystal forest"
+    location: "Celestial Peaks"
+    features:
+      - "bioluminescent flora"
+      - "permanent mist"
+      - "levitating stone arches"
+  abilities:
+    - name: "Radiant Pulse"
+      description: "Emits a blinding flash of light that heals allies and disorients foes."
+      power_level: 9
+    - name: "Wind Whisper"
+      description: "Manipulates gentle breezes to convey messages over long distances."
+      power_level: 6
+  diet:
+    primary_food: "nectar of moonflowers"
+    secondary_foods:
+      - "glimmering dew droplets"
+      - "crystal pollen"
+    feeding_times:
+      - "06:00"
+      - "18:00"
+  social_behavior:
+    group_size: 12
+    hierarchy: "alpha-led"

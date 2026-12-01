@@ -1,0 +1,28 @@
+creature:
+  name: "Xel'ora Nebulith"
+  species: "Aetherian Cephalopod"
+  age: 342
+  origin:
+    planet: "Vorthex Prime"
+    galaxy: "Andromeda Spiral"
+  abilities:
+    - type: "Quantum Phase Shift"
+      power_level: 87
+    - type: "Stellar Plasma Emission"
+      power_level: 73
+  appearance:
+    color: "iridescent teal"
+    size: "large"
+    limbs:
+      count: 8
+      types:
+        - "tentacle"
+        - "winged fin"
+        - "luminescent filament"
+  companions:
+    - name: "Zyra"
+      species: "Lumina Sprite"
+      role: "Navigator"
+    - name: "Grax"
+      species: "Rockhide Golem"
+      role: "Guardian"

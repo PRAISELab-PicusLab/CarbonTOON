@@ -1,0 +1,49 @@
+museum:
+  name: "The Aethelred Museum of Antiquities"
+  location:
+    city: "Oxford"
+    country: "United Kingdom"
+  founded_year: 1888
+  curators:
+    - name: "Dr. Eleanor Vance"
+      specialty: "Ancient Roman History"
+      years_of_experience: 25
+  exhibits:
+    - title: "Portrait of a Noblewoman"
+      artist: "Johannes Vermeer"
+      year_created: 1665
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 46.5
+        width_cm: 39
+      on_display: true
+      provenance:
+        previous_owners:
+          - "The Vanitvelt Family"
+          - "Lord Ashworth"
+          - "Private Collection, New York"
+    - title: "Terracotta Army Soldier"
+      artist: "Unknown Artisans"
+      year_created: -210
+      medium: "Terracotta"
+      dimensions:
+        height_cm: 183
+        width_cm: 60
+      on_display: false
+      provenance:
+        previous_owners:
+          - "Emperor Qin Shi Huang"
+          - "Archaeological Dig Site, Xi'an"
+    - title: "The Rosetta Stone (Replica)"
+      artist: "Ancient Egyptian Scribes"
+      year_created: 196
+      medium: "Granodiorite"
+      dimensions:
+        height_cm: 112.3
+        width_cm: 75.7
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Ptolemaic Dynasty"
+          - "French Expedition"
+          - "British Museum"

@@ -1,0 +1,29 @@
+{
+  "museum": {
+    "name": "Celestial Horizons Art Museum",
+    "location": {
+      "city": "Luminara",
+      "country": "Arcadia"
+    },
+    "established_year": 1998,
+    "director": {
+      "full_name": "Dr. Selene Aurelia Voss",
+      "start_date": "2021-04-15"
+    },
+    "galleries": [
+      {
+        "title": "Gallery of Light and Shadow",
+        "theme": "Exploration of chiaroscuro in modern and classical works",
+        "artworks": [
+          {
+            "title": "Eclipse of Dreams",
+            "artist": "Marin Solis",
+            "year_created": 2015,
+            "medium": "Oil on canvas",
+            "dimensions": "150x120 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

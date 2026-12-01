@@ -1,0 +1,57 @@
+brewery:
+  name: "Stonehaven Brewing Co."
+  location:
+    city: "Oakhaven"
+    country: "USA"
+  established_year: 2010
+  specialties:
+    - "Belgian Ales"
+    - "IPA"
+    - "Saison"
+  master_brewer:
+    name: "Elias Thorne"
+    experience_years: 15
+    awards:
+      - title: "Brewmaster of the Year"
+        year: 2022
+brewery.beers:
+  - name: "Stormwatch IPA"
+    style: "India Pale Ale"
+    abv: 6.8
+    ingredients:
+      malts:
+        - "Pale Malt"
+        - "Crystal Malt"
+        - "Roasted Barley"
+      hops:
+        - "Cascade"
+        - "Citra"
+        - "Simcoe"
+    release_dates:
+      - "2023-03-15"
+  - name: "Oakhaven Saison"
+    style: "Saison"
+    abv: 7.2
+    ingredients:
+      malts:
+        - "Pale Malt"
+        - "Wheat Malt"
+        - "Belgian Yeast"
+      hops:
+        - "Saaz"
+        - "Hallertau"
+    release_dates:
+      - "2023-05-20"
+  - name: "Midnight Stout"
+    style: "Stout"
+    abv: 6.0
+    ingredients:
+      malts:
+        - "Pale Malt"
+        - "Roasted Barley"
+        - "Chocolate Malt"
+        - "Black Patent Malt"
+      hops:
+        - "Northern Brewer"
+    release_dates:
+      - "2023-07-10"

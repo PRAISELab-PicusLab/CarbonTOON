@@ -1,0 +1,85 @@
+<recipe>
+  <title>Spicy Thai Coconut Curry</title>
+  <author>
+    <name>Alice Wonderland</name>
+    <contact>
+      <email>alice.wonderland@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>g</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Broccoli Florets</name>
+      <quantity>200</quantity>
+      <unit>g</unit>
+    </ingredient>
+    <ingredient>
+      <name>Soy Sauce</name>
+      <quantity>1</quantity>
+      <unit>tbsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>1</quantity>
+      <unit>tbsp</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Sauté red curry paste in a pot until fragrant.</instruction>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add chicken and cook until browned.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Pour in coconut milk and bring to a simmer.</instruction>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add bell peppers and broccoli. Cook until vegetables are tender.</instruction>
+      <duration_minutes>7</duration_minutes>
+    </step>
+    <step>
+      <instruction>Stir in soy sauce and lime juice.</instruction>
+      <duration_minutes>1</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Spicy</tag>
+      <tag>Chicken</tag>
+      <tag>Vegetable</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+    <fat_grams>25</fat_grams>
+    <protein_grams>30</protein_grams>
+    <carbs_grams>20</carbs_grams>
+  </nutrition>
+</recipe>

@@ -1,0 +1,40 @@
+exhibit:
+  title: "Echoes of Light"
+  curator:
+    name: "Dr. Maya L. Rivera"
+    contact_email: "maya.rivera@examplemuseum.org"
+  schedule:
+    opening_date: "2026-03-15"
+    closing_date: "2026-09-30"
+  artworks:
+    - artist: "Liam Chen"
+      title: "Luminescent Horizons"
+      year_created: 2022
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85.0
+      provenance:
+        previous_owners:
+          - "Private Collection of A. Patel"
+          - "Modern Art Gallery, New York"
+        acquisition_date: "2023-06-01"
+      awards:
+        - name: "International Contemporary Art Prize"
+          year: 2023
+        - name: "Best Emerging Artist Award"
+          year: 2024
+    - artist: "Sofia Alvarez"
+      title: "Silent Whisper"
+      year_created: 2019
+      medium: "Mixed media installation"
+      dimensions:
+        height_cm: 200
+        width_cm: 150
+      provenance:
+        previous_owners:
+          - "National Museum of Fine Arts"
+        acquisition_date: "2020-11-12"
+      awards:
+        - name: "National Art Merit"
+          year: 2021

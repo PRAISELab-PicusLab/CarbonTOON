@@ -1,0 +1,24 @@
+museum:
+  name: "The Grand Gallery of Art"
+  location:
+    city: "Veridia"
+    country: "Aethelgard"
+  founded_year: 1888
+  director:
+    name: "Eleanor Vance"
+    tenure_years: 12
+  exhibitions:
+    - title: "Echoes of the Ancients"
+      year: 2023
+      artworks:
+        - title: "The Obsidian Bloom"
+          artist: "Lysandra Thorne"
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 150.5
+            width_cm: 200.0
+          on_loan: false
+    - title: "Modern Visions"
+      year: 2022
+  visitor_statistics:
+    annual_visitors: 750000

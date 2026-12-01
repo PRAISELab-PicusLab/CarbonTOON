@@ -1,0 +1,30 @@
+recipe:
+  title: Vegetable Quinoa Stew
+  author:
+    name: Alice Smith
+    contact:
+      email: alice.smith@example.com
+      phone: "+1 123 456 7890"
+  ingredients[3]:
+    - name: "quinoa"
+      quantity: 1
+      unit: cup
+    - name: "broccoli"
+      quantity: 2
+      unit: cups
+    - name: carrot
+      quantity: 0.5
+      unit: kg
+  instructions[3]{stepNumber,description,timer}:
+    1,Combine quinoa, broccoli, and carrot in a pot. Add water to cover. Cook on medium heat until soft.,PT15M
+    2,Season with salt, pepper, and garlic powder. Stir to combine. Allow to simmer for an additional 5 minutes.,PT5M
+    3,Turn off heat and let sit for 5 minutes. Serve hot.,PT5M
+  nutrition:
+    calories: 550
+    fat: 15.5
+    protein: 20.0
+  tags[2]:
+    vegetarian
+    healthy
+  metadata:
+    createdDate: "2025-01-01"

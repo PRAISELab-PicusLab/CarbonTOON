@@ -1,0 +1,23 @@
+name: Artifact Designation
+origin:
+  period: Historical Era
+  region: Geographical Area
+materials[2]:
+  - type: Material Type 1
+    provenance: Material Origin 1
+  - type: Material Type 2
+    provenance: Material Origin 2
+dimensions:
+  height_cm: 10
+  width_cm: 20
+  depth_cm: 5
+features[2]:
+  - description: Notable Feature 1
+    condition: Preservation State 1
+  - description: Notable Feature 2
+    condition: Preservation State 2
+discovery:
+  location:
+    latitude: 45.1234
+    longitude: -90.1234
+  date_found: 2022-01-01T00:00:00.000Z

@@ -1,0 +1,37 @@
+<recipe>
+  <title>Grilled Chicken Fajitas</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>jane.doe@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>1.5</quantity>
+      <unit>pounds</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat the grill to medium-high heat.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <description>Season the chicken breast with salt, pepper, and your favorite spices, then grill for 5-6 minutes per side.</description>
+      <duration>PT15M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <protein>37</protein>
+    <fat>12</fat>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+</recipe>

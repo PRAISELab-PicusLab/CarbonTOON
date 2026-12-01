@@ -1,0 +1,24 @@
+puzzle:
+  title: The Mysterious Library
+  description: A librarian has hidden a rare book in the library, and you must find it by solving a series of clues.
+  difficulty:
+    level: medium
+    estimated_time_minutes: 45
+  author:
+    name: Dr. Eleanor Hart
+    contact:
+      email: eleanor.hart@puzzleacademy.edu
+      website: https://www.puzzleacademy.edu/eleanor-hart
+  hints[2]:
+    - text: The book is not in the fiction section.
+      relevance_score: 0.8
+    - text: The librarian loves tea and often takes breaks in the reading room.
+      relevance_score: 0.6
+  steps[2]:
+    - instruction: Start by checking the non-fiction section for the book.
+      expected_answer: The book is not in the non-fiction section.
+    - instruction: Look for the book in the reading room, where the librarian spends most of her time.
+      expected_answer: The rare book is hidden behind a shelf in the reading room.
+  metadata:
+    tags[3]: library, mystery, logic
+    date_created: 2023-10-15T09:30:00Z

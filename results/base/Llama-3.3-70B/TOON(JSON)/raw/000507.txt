@@ -1,0 +1,25 @@
+mysteryBox:
+  name: The Enigmatic Box
+  origin: Ancient Civilization
+  discovery:
+    date: 2022-01-01T00:00:00.000Z
+    location: Deep Jungle
+  contents[1]:
+    - itemName: Golden Amulet
+      itemType: Jewelry
+      properties:
+        weight: 0.5
+        isMagical: true
+        material: Gold
+      history[2]:
+        - event: Found in a hidden temple
+          year: 1500
+        - event: Passed down through generations
+          year: 1800
+  seal:
+    isIntact: false
+    sealedBy: High Priest
+    dateSealed: 1200-01-01T00:00:00.000Z
+  estimatedValue:
+    currency: USD
+    amount: 1000000

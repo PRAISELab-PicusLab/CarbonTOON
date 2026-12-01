@@ -1,0 +1,25 @@
+artifact:
+  name: The Scepter of Anubis
+  origin:
+    civilization: Ancient Egyptian
+    estimated_age: 3500
+  materials[2]:
+    - type: gold
+      provenance: Nubian mines
+    - type: lapis lazuli
+      provenance: Afghanistan
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 3.1
+  inscriptions[2]:
+    - language: Hieroglyphic
+      text: "May the gods grant you eternal life, O Pharaoh"
+    - language: Demotic
+      text: "Property of the House of Osiris"
+  current_location:
+    museum: British Museum
+    display_case: Room 62, Case 14
+  discovery:
+    date: 1892-05-15
+    location: Thebes, Egypt

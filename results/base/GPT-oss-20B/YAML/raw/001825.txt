@@ -1,0 +1,29 @@
+creature:
+  species: "Aurelia draconis"
+  habitat:
+    region: "Verdant Expanse of the Zephyr Mountains"
+    climate: "temperate"
+  appearance:
+    color: "emerald-green with iridescent scales"
+    size: "2.5 meters"
+  abilities:
+    primary: "flight with silent wingbeats"
+    secondary: "camouflage by altering skin pigmentation"
+  diet:
+    type: "omnivore"
+    frequency: "daily"
+  behavior:
+    social_structure: "colony"
+    active_hours: "nocturnal"
+  offspring:
+    count: 4
+    list:
+      - name: "Liora"
+        age: 1
+        traits:
+          - "bright blue eyes"
+          - "extra wing membrane"
+          - "early flight capability"
+  discovery:
+    year: 2025
+    discoverer: "Dr. Elena Voss and the Zephyr Expedition Team"

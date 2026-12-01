@@ -1,0 +1,58 @@
+{
+  "expedition": {
+    "mission_name": "Project Nova Genesis",
+    "leader": {
+      "name": "Dr. Aris Thorne",
+      "rank": "Expedition Commander",
+      "contact": {
+        "email": "aris.thorne@stellaris.corp",
+        "phone": "+15551234567"
+      }
+    },
+    "crew": [
+      {
+        "name": "Lieutenant Jian Li",
+        "role": "Chief Science Officer",
+        "skills": [
+          "Astrophysics",
+          "Xenolinguistics",
+          "Data Analysis"
+        ]
+      },
+      {
+        "name": "Sergeant Marcus Cole",
+        "role": "Security Lead",
+        "skills": [
+          "Combat Training",
+          "Navigation",
+          "First Aid"
+        ]
+      }
+    ],
+    "destination": {
+      "planet": "Xylos",
+      "coordinates": {
+        "latitude": 34.567,
+        "longitude": -118.789
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Nutrient Paste",
+        "quantity": 500
+      },
+      {
+        "item": "Water Purifiers",
+        "quantity": 10
+      },
+      {
+        "item": "Medical Kits",
+        "quantity": 20
+      },
+      {
+        "item": "Energy Cells",
+        "quantity": 1000
+      }
+    ]
+  }
+}

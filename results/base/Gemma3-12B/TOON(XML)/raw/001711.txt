@@ -1,0 +1,23 @@
+creature:
+  name: string
+  species: string
+  age: number
+  habitat:
+    region: string
+    climate: string
+    resources: string
+  abilities[N]{type,level,description}:
+    type: string
+    level: integer
+    description: string
+  appearance:
+    color: string
+    size: string
+    distinctiveMarkings: string
+  history:
+    origin: string
+    legend: string
+  relationships[N]{relatedTo,relationshipType,duration}:
+    relatedTo: string
+    relationshipType: string
+    duration: string

@@ -1,0 +1,45 @@
+<creature>
+  <name>Aetherwyrm</name>
+  <species>Draconic Serpent</species>
+  <age>1200</age>
+  <habitat>
+    <region>Elderglen Highlands</region>
+    <climate>temperate mist</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Flight</type>
+      <power_level>9</power_level>
+      <description>Can soar through clouds</description>
+    </ability>
+    <ability>
+      <type>Fire Breath</type>
+      <power_level>8</power_level>
+      <description>Exhales scorching flame</description>
+    </ability>
+    <ability>
+      <type>Telepathy</type>
+      <power_level>7</power_level>
+      <description>Communicates with minds</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>emerald green</color>
+    <size>large</size>
+    <distinctive_markings>glowing rune patterns along scales</distinctive_markings>
+  </appearance>
+  <history>
+    <origin_story>Born from the convergence of celestial winds and ancient stone</origin_story>
+    <discovery_date>2025-07-14</discovery_date>
+  </history>
+  <relationships>
+    <relationship>
+      <related_creature>Sylphine</related_creature>
+      <relationship_type>ally</relationship_type>
+    </relationship>
+    <relationship>
+      <related_creature>Gorgon</related_creature>
+      <relationship_type>rival</relationship_type>
+    </relationship>
+  </relationships>
+</creature>

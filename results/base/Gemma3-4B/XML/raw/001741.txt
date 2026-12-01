@@ -1,0 +1,38 @@
+<planet>
+  <name>Xylos Prime</name>
+  <mass>6.144e24</mass>
+  <orbit>
+    <distance>1.2</distance>
+    <period>365.25</period>
+  </orbit>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.325</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Xylos</name>
+      <radius>1737</radius>
+      <discovered_by>Dr. Aris Thorne</discovered_by>
+      <discovery_date>2023-10-27</discovery_date>
+    </moon>
+    <moon>
+      <name>Silvanus</name>
+      <radius>850</radius>
+      <discovered_by>Professor Lyra Vance</discovered_by>
+      <discovery_date>2024-03-15</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <inner_radius>10000</inner_radius>
+      <outer_radius>20000</outer_radius>
+      <composition>Ice, Dust, Rock</composition>
+    </ring>
+    <ring>
+      <inner_radius>30000</inner_radius>
+      <outer_radius>40000</outer_radius>
+      <composition>Metallic Debris</composition>
+    </ring>
+  </rings>
+</planet>

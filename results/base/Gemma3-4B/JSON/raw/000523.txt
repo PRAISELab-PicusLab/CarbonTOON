@@ -1,0 +1,31 @@
+{
+  "name": "Xylar-7",
+  "classification": "Chitinous Symbiote",
+  "origin": {
+    "planet": "Kryll",
+    "galaxy": "Andromeda-Theta"
+  },
+  "abilities": [
+    {
+      "name": "Bio-luminescence",
+      "power_level": 8
+    },
+    {
+      "name": "Adaptive Camouflage",
+      "power_level": 6
+    }
+  ],
+  "habitat": {
+    "environment": "Volcanic Jungles",
+    "temperature_range": "-30C to 60C",
+    "resources": [
+      "Magmatic Minerals",
+      "Rare Gases"
+    ]
+  },
+  "appearance": {
+    "color": "Iridescent Black",
+    "size": "1.5 meters",
+    "distinctive_feature": "Exoskeletal Plates with pulsating light patterns"
+  }
+}

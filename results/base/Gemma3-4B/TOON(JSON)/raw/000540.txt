@@ -1,0 +1,38 @@
+museum {
+  name: "The Grand Historical Museum"
+  city: "London"
+  country: "United Kingdom"
+  established_year: 1888
+  director {
+    full_name: "Eleanor Vance"
+    tenure_years: 15
+  }
+  collections {
+    title: "Ancient Civilizations"
+    category: "Archaeology"
+    items_count: 1250
+    curator: "Dr. Alistair Finch"
+    highlighted_items {
+      name: "Rosetta Stone Replica"
+      origin: "Egypt"
+      year: "1922"
+      description: "A meticulously crafted replica of the iconic Rosetta Stone."
+    }
+  }
+  collections {
+    title: "Renaissance Art"
+    category: "Fine Art"
+    items_count: 875
+    curator: "Ms. Isabella Rossi"
+    highlighted_items {
+      name: "The Lady with the Ermine"
+      origin: "Poland"
+      year: "1548"
+      description: "A renowned painting by Bronisław według Suchockiego."
+    }
+  }
+  visitor_statistics {
+    annual_visitors: 750000
+    last_updated: "2024-01-26T10:30:00Z"
+  }
+}

@@ -1,0 +1,24 @@
+creature:
+  name: "Zephyra"
+  species: "Aetherwing"
+  age: 147
+  habitat:
+    region: "Whispering Peaks"
+    climate: "Alpine, with frequent snowstorms"
+  appearance:
+    color: "Iridescent Blue"
+    size:
+      height_cm: 280
+      weight_kg: 115
+  abilities:
+    - type: "Aerokinesis"
+      description: "Control and manipulation of air currents, allowing for flight and gusts of wind."
+      power_level: 8
+    - type: "Echo Location"
+      description: "Emits high-frequency sounds to navigate and perceive surroundings in darkness."
+      power_level: 6
+  behavior:
+    - "Solitary hunter, primarily active during twilight hours."
+    - "Communicates through melodic whistles and clicks."
+    - "Defends territory fiercely against intruders."
+    - "Collects shiny objects and hoards them in hidden nests."

@@ -1,0 +1,9 @@
+exhibit:
+  title: Masterpieces of the Century
+  curator:
+    name: Emily J. Miller
+    contact_email: emily.miller@artmuseum.org
+  opening_date: 2024-03-01
+  closing_date: 2024-08-31
+  artworks[1]{artist,title,year_created,medium,dimensions,provenance,on_loan,gallery_location}:
+    "John Doe","The Landscape",2020,"Oil on Canvas","{height_cm: 120, width_cm: 180}","{previous_owners: [\"Private Collector\"], acquisition_date: \"2023-01-01\"}",false,"{room_number: \"A101\"}"

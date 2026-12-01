@@ -1,0 +1,20 @@
+creature:
+  species: "Luminara"
+  habitat:
+    region: "Northern Cloud Peaks"
+    climate: "Alpine"
+    features: "Floating islands, perpetual mist, bioluminescent flora"
+  anatomy:
+    limbs:
+      count: 6
+      type: "Wings"
+    senses[1]{name,range}:
+      "Echolocation",100
+  behavior:
+    diet: "Herbivore"
+    activity_cycle: "Diurnal"
+    social_structure: "Groups"
+  abilities[1]{name,description,rarity}:
+    "Luminous Camouflage","Can blend into the environment by emitting light matching its surroundings",3
+  discovery:
+    discovery_date: "2023-05-15"

@@ -1,0 +1,21 @@
+creature:
+  name: Xylophia-IV
+  type: Mammalian-Reptilian Hybrid
+  origin:
+    planet: Xylophia-IV
+    galaxy: Andromeda
+  abilities[2]:
+    - name: Energy Projection
+      power_level: 8
+    - name: Adaptive Camouflage
+      power_level: 6
+  habitat:
+    environment: Arid Desert
+    temperature_range: -20C to 40C
+    resources[2]:
+      - Mineral Water
+      - Iridium Ore
+  appearance:
+    color: Iridescent Blue
+    size: 1.8 meters
+    distinctive_feature: Bioluminescent Scales

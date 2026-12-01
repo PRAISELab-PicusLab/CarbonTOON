@@ -1,0 +1,47 @@
+{
+  "museum": {
+    "name": "The Azure Museum of Modern Art",
+    "location": {
+      "city": "Veridia",
+      "country": "Nova Terra"
+    },
+    "founding_year": 1998,
+    "director": {
+      "full_name": "Seraphina Vance",
+      "tenure_years": 15
+    },
+    "exhibits[2]{title,artist,year_created,medium,dimensions,on_display,provenance":{previous_owners[3],acquisition_date}}":
+      [
+        {
+          "title": "Chromatic Dreams",
+          "artist": "Lumi Flores",
+          "year_created": 2005,
+          "medium": "Acrylic on Canvas",
+          "dimensions": {
+            height_cm": 180,
+            width_cm": 240
+          },
+          "on_display": true,
+          "provenance": {
+            previous_owners[3]: Private Collection, Gallery X, Veridia Arts Council
+            acquisition_date": "2010-03-15T08:30:00Z"
+          }
+        },
+        {
+          "title": "Echoes of the Void",
+          "artist": "Silas Blackwood",
+          "year_created": 2023,
+          "medium": "Mixed Media",
+          "dimensions": {
+            height_cm": 90,
+            width_cm": 120
+          },
+          "on_display": false,
+          "provenance": {
+            previous_owners[2]: Estate of Blackwood, Veridia Art Auction House
+            acquisition_date": "2023-11-22T14:15:00Z"
+          }
+        }
+      ]
+  }
+}

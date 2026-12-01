@@ -1,0 +1,19 @@
+recipe:
+  title: Classic Lasagna
+  author:
+    name: Mario Rossi
+    profileUrl: https://example.com/mario
+  ingredients[1]{name,quantity,unit,optional}:
+    Lasagna noodles,200,grams,true
+  steps[1]:
+    - order: 1
+      instruction: Preheat oven to 375°F and assemble layers
+      timer:
+        seconds: 120
+      notes: Let the dish rest for 10 minutes after baking
+  metadata:
+    cuisine: Italian
+    prepTimeMinutes: 30
+    tags[1]: vegetarian
+  nutrition:
+    calories: 500

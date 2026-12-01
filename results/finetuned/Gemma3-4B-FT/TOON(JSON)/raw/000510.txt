@@ -1,0 +1,25 @@
+{
+  museum:
+    name: The Aethelred Museum of Modern Art
+    location:
+      city: Oxford
+      country: United Kingdom
+    established_year: 1988
+    director:
+      full_name: Eleanor Vance
+      start_date: "2022-03-15T09:00:00Z"
+  galleries[2]{title,theme,artworks[3]}{
+    title: Impressionist Era
+    theme: The Aesthetic Shift
+    artworks[3]{title,artist,year_created,medium}{
+      Sunrise Over the Thames,Claude Monet,1871,Oil on canvas
+      Water Lilies,Claude Monet,1897,Oil on canvas
+      The Dance at Le Moulin de la Galette,Pierre-Auguste Renoir,1876,Oil on canvas
+    }
+  },
+  galleries[1]{title: Contemporary Visions,theme: Explores modern artistic trends,artworks[2]{title,artist,year_created,medium}{
+      "Deconstructed Reality",Anja Schmidt,2023,Mixed media on wood
+      Chromatic Echoes,Kenji Tanaka,1995,Acrylic on panel
+    }
+  }
+}

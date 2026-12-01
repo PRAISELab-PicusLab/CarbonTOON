@@ -1,0 +1,24 @@
+creature:
+  name: Grommash the Shadowflame
+  species: Symbiotic Feline
+  stats:
+    height_cm: 250
+    weight_kg: 150
+    lifespan_years: 120
+  habitat:
+    type: Mistveil Forest
+    location: Elderspire Range
+    climate: Temperate
+  abilities[2]:
+    - name: Shadowweave
+      description: Mimics shadows to blend with surroundings
+      power_level: 8
+    - name: Ferret's Grasp
+      description: Pierces through solid objects
+      power_level: 7
+  diet:
+    primary_foods: ["Ferret's Grasp", "Mistveil Moss"]
+    is_carnivorous: true
+  social_behavior:
+    group_size: 4
+    hierarchy: Solitary

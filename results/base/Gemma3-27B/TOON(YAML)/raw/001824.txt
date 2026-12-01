@@ -1,0 +1,21 @@
+artifact:
+  name: Sunstone of Quetzal
+  origin:
+    civilization: Aztec
+    estimated_age: 650
+  materials[2]{type,provenance}:
+    - obsidian,Valley of Mexico
+    - jade,Guatemala
+  dimensions:
+    height_cm: 30.5
+    width_cm: 20.3
+    depth_cm: 7.6
+  inscriptions[2]{language,text}:
+    - Nahuatl,"Year 1-Reed. Offering to Tonatiuh."
+    - Spanish,"Tomado por Hernán Cortés, 1521."
+  current_location:
+    museum: Museo Nacional de Antropología
+    display_case: Sala Azteca, Case 4
+  discovery:
+    date: 1887-03-10
+    location: Mexico City

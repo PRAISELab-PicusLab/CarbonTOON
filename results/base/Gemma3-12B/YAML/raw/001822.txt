@@ -1,0 +1,32 @@
+creature:
+  name: "Xylar"
+  species: "Silicoid Sentient"
+  origin:
+    planet: "Ky'than Prime"
+    galaxy: "Andromeda"
+  appearance:
+    height_cm: 185
+    skin_color: "Obsidian Black"
+    eye_count: 3
+  abilities:
+    - type: "Energy Manipulation"
+      description: "Can redirect ambient energy to create force fields."
+      energy_cost: 75
+    - type: "Telepathic Communication"
+      description: "Able to communicate directly with other sentient beings."
+      energy_cost: 50
+  culture:
+    social_structure: "Hive Mind"
+    values:
+      - "Collective Harmony"
+      - "Knowledge Acquisition"
+    art_forms:
+      - "Crystalline Sculptures"
+      - "Sonic Harmonics"
+  inventory:
+    - item_name: "Ky'than Crystal"
+      quantity: 5
+    - item_name: "Energy Cell"
+      quantity: 12
+    - item_name: "Data Slate"
+      quantity: 1

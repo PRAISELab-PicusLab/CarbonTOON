@@ -1,0 +1,18 @@
+recipe:
+  name: Spaghetti Bolognese
+  author: Chef Luigi
+  cuisine: Italian
+  prepTime: 15
+  cookTime: 30
+  servings: 4
+  ingredients[2]{name,quantity,unit}:
+    spaghetti,200,grams
+    ground beef,150,grams
+  instructions[2]{order,description}:
+    1,Boil water and cook spaghetti
+    2,"Prepare sauce, then combine with spaghetti"
+  nutrition:
+    calories: 550
+    protein: 25.5
+    fat: 20
+    carbohydrates: 60

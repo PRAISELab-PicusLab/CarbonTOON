@@ -1,0 +1,20 @@
+puzzle:
+  title: Logic Puzzle
+  description: A puzzle to challenge your mind
+  difficulty:
+    level: medium
+    estimated_time_minutes: 30
+  author:
+    name: John Doe
+    contact:
+      email: johndoe@example.com
+      website: https://johndoe.com
+  hints[2]{text,relevance_score}:
+    First hint,0.8
+    Second hint,0.9
+  steps[2]{instruction,expected_answer}:
+    First step solution,Answer 1
+    Second step solution,Answer 2
+  metadata:
+    tags[3]: logic,puzzle,brain-teaser
+    date_created: 2022-01-01T00:00:00.000Z

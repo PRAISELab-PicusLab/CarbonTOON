@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "civilization": "Ptolemaic Egypt",
+      "era": "Hellenistic Period"
+    },
+    "materials": {
+      "primary": "Granodiorite",
+      "secondary": "Paint (traces)"
+    },
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "type": "inscription",
+        "description": "Contains three versions of a decree issued in Memphis, Egypt in 196 BC",
+        "preservation_state": "Good, with some weathering"
+      },
+      {
+        "type": "ornamentation",
+        "description": "Features a relief of King Ptolemy V",
+        "preservation_state": "Fair, with some erosion"
+      }
+    ],
+    "discovery": {
+      "date_found": "1799-07-15",
+      "location": {
+        "country": "Egypt",
+        "coordinates": {
+          "latitude": 31.1234,
+          "longitude": 29.5678
+        }
+      }
+    }
+  }
+}

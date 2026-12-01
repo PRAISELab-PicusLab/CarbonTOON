@@ -1,0 +1,42 @@
+{
+  "museum.name": "Museum of Antiquities and Modern Art",
+  "museum.location.city": "Venice",
+  "museum.location.country": "Italy",
+  "museum.founded_year": 1883,
+  "museum.director": {
+    "name": "Dr. Elena Rossi",
+    "tenure_years": 35
+  },
+  "museum.collections": [
+    {
+      "title": "Ancient Civilizations",
+      "era": "Classical Era",
+      "items": [
+        {
+          "name": "The Venus of Willendorf",
+          "type": "Sculpture",
+          "origin_country": "Austria",
+          "year_acquired": 1932,
+          "on_display": true
+        }
+      ]
+    },
+    {
+      "title": "Impressionist Masterpieces",
+      "era": "19th Century",
+      "items": [
+        {
+          "name": "The Scream",
+          "type": "Painting",
+          "origin_country": "Denmark",
+          "year_acquired": 1995,
+          "on_display": false
+        }
+      ]
+    }
+  ],
+  "museum.visitor_stats": {
+    "annual_visitors": 250000,
+    "most_popular_collection": "Ancient Civilizations"
+  }
+}

@@ -1,0 +1,31 @@
+<s> planet:
+  name: Kepler-186f
+  type: terrestrial
+  discovery:
+    date: 2014-04-17
+    method: transit
+    telescope: Kepler Space Telescope
+  orbit:
+    period: 130
+    eccentricity: 0.01
+    semi_major_axis: 0.36
+  atmosphere:
+    composition: nitrogen, carbon dioxide
+    pressure: 0.5
+  moons[2]:
+    - name: Kepler-186f b
+      diameter: 1200
+      discovery:
+        year: 2015
+      composition: silicate
+    - name: Kepler-186f c
+      diameter: 800
+      discovery:
+        year: 2016
+      composition: ice
+  rings:
+    present: false
+    count: 0
+  rings.details[0]:
+    material: null
+    width: 0

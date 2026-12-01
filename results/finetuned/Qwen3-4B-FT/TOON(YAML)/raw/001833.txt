@@ -1,0 +1,18 @@
+planet:
+  name: Zyphora
+  type: terrestrial
+  discovery:
+    year: 2145
+    method: telescope observations
+  atmosphere:
+    composition[4]: nitrogen,oxygen,argon,carbon dioxide
+    pressure: 28.7
+    temperature: 288.15
+  moons[1]:
+    - name: Veyra
+      diameter_km: 3500
+      orbital_period_days: 18.2
+      surface_features[1]:
+        - feature_type: crater
+          description: A large impact crater with concentric rings formed millions of years ago.
+          coordinates: "45.678° S, 89.012° W"

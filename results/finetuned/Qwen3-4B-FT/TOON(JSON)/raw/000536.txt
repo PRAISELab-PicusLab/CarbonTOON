@@ -1,0 +1,21 @@
+ecosystem:
+  name: Amazon Rainforest
+  location:
+    latitude: 0.0
+    longitude: -79.0
+  climate:
+    type: tropical
+    average_temperature_celsius: 25.5
+  dominant_species: Primary Succession Species
+  plant_species[1]:
+    - scientific_name: Sapindus saponin
+      common_name: Sapindus
+      population_estimate: 100000
+  animal_species[1]:
+    scientific_name: "Giant Otter"
+    conservation_status: vulnerable
+    average_lifespan_years: 20
+    diet: herbivore
+  environmental_threats[1]:
+    type: Habitat Loss
+    severity: high

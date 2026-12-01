@@ -1,0 +1,29 @@
+planet:
+  name: Kepler‑452b
+  type: terrestrial
+  discovery:
+    date: 2015-07-23
+    method: transit
+    telescope: Kepler Space Telescope
+  orbit:
+    period: 385.0
+    eccentricity: 0.02
+    semi_major_axis: 1.05
+  atmosphere:
+    composition: H₂O,CO₂,CH₄
+    pressure: 1.2
+  moons[2]:
+    - name: Kepler‑452b I
+      diameter: 1200
+      discovery:
+        year: 2020
+      composition: ice
+    - name: Kepler‑452b II
+      diameter: 800
+      discovery:
+        year: 2021
+      composition: rock
+  rings:
+    present: false
+    count: 0
+    details[0]:

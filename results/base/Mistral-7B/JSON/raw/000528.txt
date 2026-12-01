@@ -1,0 +1,37 @@
+{
+  "artifact": {
+    "name": "The Golden Scepter of Pharaoh Amenhotep III",
+    "origin": {
+      "culture": "New Kingdom of Egypt",
+      "period": "Late Bronze Age"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Lapis Lazuli"
+    },
+    "dimensions": {
+      "height_cm": 45.2,
+      "width_cm": 12.5,
+      "depth_cm": 3.8
+    },
+    "location": {
+      "current_museum": "The British Museum",
+      "room": "Room 62: Egypt and Sudan"
+    },
+    "provenance": {
+      "history": [
+        {
+          "event": "discovered",
+          "date": "1889-05-15",
+          "location": "Thebes, Egypt"
+        }
+      ]
+    },
+    "images": [
+      {
+        "url": "https://www.britishmuseum.org/collection/images/1889,0515.1.jpg",
+        "description": "Front view of the scepter showing intricate hieroglyphic engravings"
+      }
+    ]
+  }
+}

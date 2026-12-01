@@ -1,0 +1,37 @@
+<recipe>
+  <title>Classic Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti according to package instructions until al dente. Reserve 1 cup of pasta water before draining.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a bowl, whisk together eggs, grated Pecorino Romano, black pepper, and a pinch of salt. Slowly add the reserved pasta water while whisking to create a creamy sauce.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein_grams>25.3</protein_grams>
+    <fat_grams>28.1</fat_grams>
+    <carbs_grams>70.2</carbs_grams>
+  </nutrition>
+</recipe>

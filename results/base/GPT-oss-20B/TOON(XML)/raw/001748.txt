@@ -1,0 +1,40 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: John Doe
+    contact: john.doe@example.com
+  ingredients[5]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Pancetta,100,grams
+    Egg,2,units
+    Parmesan,50,grams
+    Garlic,1,clove
+  instructions[5]:
+    - stepNumber: 1
+      description: Boil water and cook spaghetti for 8 minutes.
+      timer:
+        seconds: 480
+    - stepNumber: 2
+      description: Fry pancetta until crisp.
+      timer:
+        seconds: 300
+    - stepNumber: 3
+      description: Whisk eggs and parmesan together.
+      timer:
+        seconds: 60
+    - stepNumber: 4
+      description: Combine spaghetti, pancetta, and egg mixture.
+      timer:
+        seconds: 120
+    - stepNumber: 5
+      description: Serve immediately.
+      timer:
+        seconds: 0
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 2
+  nutrition:
+    calories: 650
+    fat: 25.5
+    carbohydrates: 80

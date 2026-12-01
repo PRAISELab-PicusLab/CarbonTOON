@@ -1,0 +1,20 @@
+planet:
+  name: "Kaelor-7"
+  mass: 5.2134e24
+  orbit:
+    distance: 1.23
+    period: 234
+  atmosphere:
+    composition: "nitrogen, oxygen, argon, carbon dioxide"
+    pressure: 68.4
+  moons[1]:
+    moon[0]:
+      name: "Lumina"
+      radius: 1200.5
+      discovered_by: "Stardust Mission"
+      discovery_date: "2023-01-01"
+  rings[1]:
+    ring[0]:
+      inner_radius: 1.3e6
+      outer_radius: 2.7e6
+      composition: "ice and rock"

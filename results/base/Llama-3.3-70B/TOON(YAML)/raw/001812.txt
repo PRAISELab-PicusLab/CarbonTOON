@@ -1,0 +1,38 @@
+brewery:
+  name: Red Oak Brewery
+  location:
+    city: Asheville
+    country: USA
+  founded_year: 1991
+  owner: William Jenkins
+  beers[3]:
+    - name: Red Oak Ale
+      style: Amber Ale
+      abv: 5.2
+      awards[1]:
+        - title: World Beer Cup Gold
+          year: 2018
+          organization: Brewers Association
+    - name: Mountain IPA
+      style: IPA
+      abv: 6.5
+      awards[2]:
+        - title: Great American Beer Festival Silver
+          year: 2020
+          organization: Brewers Association
+        - title: International Beer Competition Bronze
+          year: 2022
+          organization: Beer Connoisseur
+    - name: Winter Stout
+      style: Stout
+      abv: 7.0
+      awards[1]:
+        - title: European Beer Star Gold
+          year: 2019
+          organization: Private Brauereien
+  tours:
+    available: true
+    schedule:
+      days[3]: Monday, Wednesday, Friday
+      times[2]: 10:00, 14:00
+    languages_supported[2]: English, Spanish

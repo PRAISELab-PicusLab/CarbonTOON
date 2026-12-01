@@ -1,0 +1,22 @@
+museum:
+  name: "The Grand Art Society"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1892
+  director:
+    name: "Dr. Elena Rossi"
+    tenure_years: 35
+  galleries[1]:
+    - 
+      title: "Impressionist Masterpieces"
+      theme: "Capturing Light and Shadow"
+      artworks[1]:
+        - 
+          title: "Sunrise Over the Canals"
+          artist: "Lucio Bellini"
+          year_created: 1914
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 72.5
+            width_cm: 108.3

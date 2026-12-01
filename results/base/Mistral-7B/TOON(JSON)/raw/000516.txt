@@ -1,0 +1,39 @@
+exhibit:
+  title: "Modern Masters: A Retrospective"
+  curator:
+    name: "Dr. Emily Carter"
+    contact:
+      email: "emily.carter@museum.org"
+      phone: "+1 (212) 555-1234"
+  artworks[2]:
+    - artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+        depth_cm: 2.5
+      provenance[3]:
+        - owner: "Paul Gauguin"
+          acquisition_date: "1890-01-15"
+        - owner: "Ambroise Vollard"
+          acquisition_date: "1899-03-20"
+        - owner: "Museum of Modern Art"
+          acquisition_date: "1941-06-10"
+    - artist: "Pablo Picasso"
+      title: "Les Demoiselles d'Avignon"
+      year_created: 1907
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 243.9
+        width_cm: 233.7
+        depth_cm: 3.8
+      provenance[2]:
+        - owner: "Leo Stein"
+          acquisition_date: "1908-04-05"
+        - owner: "Museum of Modern Art"
+          acquisition_date: "1939-07-12"
+  schedule:
+    opening_date: "2023-11-15"
+    closing_date: "2024-03-30"

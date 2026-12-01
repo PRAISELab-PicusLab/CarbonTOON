@@ -1,0 +1,38 @@
+recipe:
+  title: Spicy Shrimp Scampi
+  author:
+    name: Alice Wonderland
+    profileUrl: https://example.com/alice
+  ingredients[3]:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+      optional: false
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+      optional: false
+    - name: White Wine
+      quantity: 125
+      unit: ml
+      optional: false
+  steps[5]:
+    - order: 1
+      instruction: Devein the shrimp and mince the garlic.
+    - order: 2
+      instruction: Heat olive oil in a large skillet over medium heat.
+    - order: 3
+      instruction: Add garlic and cook until fragrant (about 1 minute).
+    - order: 4
+      instruction: Add shrimp and cook until pink and opaque (about 3-5 minutes).
+    - order: 5
+      instruction: Deglaze the pan with white wine and simmer for 2 minutes.
+  metadata:
+    cuisine: Italian
+    prepTimeMinutes: 20
+    tags[2]:
+      - seafood
+      - pasta
+      - quick
+  nutrition:
+    calories: 450

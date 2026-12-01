@@ -1,0 +1,23 @@
+creature:
+  name: "Luminara"
+  species: "Luminous Serpent"
+  age: 150
+  habitat:
+    region: "The Radiant Peaks"
+    climate: "Temperate with bioluminescent flora"
+  abilities:
+    - type: "Light Manipulation"
+      description: "Can bend and shape light to create illusions or blinding flashes"
+      power_level: 8
+    - type: "Venomous Bite"
+      description: "Injects a paralyzing venom that lasts for 12 hours"
+      power_level: 6
+  appearance:
+    color: "Iridescent silver with blue and violet hues"
+    size:
+      height_cm: 300
+      weight_kg: 180
+  behavior:
+    - "Hunts at dawn and dusk when light conditions are optimal"
+    - "Creates intricate light patterns to communicate with others"
+    - "Avoids direct sunlight during peak hours"

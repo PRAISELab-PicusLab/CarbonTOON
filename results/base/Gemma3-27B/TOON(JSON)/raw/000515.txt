@@ -1,0 +1,26 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    civilization: Ancient Egyptian
+    era: Ptolemaic period
+  materials:
+    primary: Granodiorite
+    secondary: null
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features:
+    - type: Inscription
+      description: Contains three versions of a decree issued at Memphis, Egypt in 196 BC during the Ptolemaic dynasty.
+      preservation_state: Good
+    - type: Hieroglyphic text
+      description: The upper portion of the stone features hieroglyphic script.
+      preservation_state: Partially eroded
+  discovery:
+    date_found: 1799-07-15
+    location:
+      country: Egypt
+      coordinates:
+        latitude: 31.6901
+        longitude: 30.3066

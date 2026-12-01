@@ -1,0 +1,46 @@
+exhibit:
+  title: "Ancient Civilizations: Echoes of the Past"
+  opening_date: "2024-03-15"
+  closing_date: "2024-12-31"
+  curator:
+    name: "Dr. Evelyn Reed"
+    email: "evelyn.reed@museum.edu"
+    phone: "+1-555-123-4567"
+    contact:
+      address: "123 Museum Drive, Anytown, USA"
+  artifacts:
+    - name: "Sumerian Tablet"
+      origin: "Mesopotamia"
+      year: 3200
+      materials:
+        - Clay
+        - Cuneiform script
+      dimensions:
+        height_cm: 20
+        width_cm: 30
+        depth_cm: 15
+      on_loan: false
+    - name: "Egyptian Scarab"
+      origin: "Egypt"
+      year: 1500
+      materials:
+        - Lapis Lazuli
+        - Gold
+      dimensions:
+        height_cm: 8
+        width_cm: 6
+        depth_cm: 4
+      on_loan: true
+      loan_info:
+        institution: "The Metropolitan Museum of Art"
+        return_date: "2025-06-30"
+    - name: "Roman Coin"
+      origin: "Roman Empire"
+      year: 100
+      materials:
+        - Silver
+      dimensions:
+        height_cm: 2
+        width_cm: 2
+        depth_cm: 0.5
+      on_loan: false

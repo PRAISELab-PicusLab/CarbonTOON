@@ -1,0 +1,18 @@
+planet:
+  name: Xenon
+  type: terrestrial
+  atmosphere:
+    composition: N2,O2,Ar
+    pressure: 101.3
+    habitable: true
+  satellites[1]:
+    - name: Luna
+      diameter: 3474
+      orbit:
+        period: 27.3
+        distance: 384400
+        eccentricity: 0.0549
+  lifeforms[1]{species,population,intelligence}:
+    Humanoid,1000000,sentient
+  resources[1]{type,quantity}:
+    Water,5000000

@@ -1,0 +1,23 @@
+tooon
+creature:
+  name: Lumina
+  species: Sylvani
+  age: 378
+  appearance:
+    color: iridescent blue-green
+    size: 8 ft tall, 10 ft wingspan
+    distinctiveMarkings: bioluminescent patterns tracing the wings, silver flecks in the scales
+  habitat:
+    region: Whisperwind Glades, Eldoria
+    climate: Temperate, perpetually dusk
+    resources: Moonfruit, Starbloom pollen, rare minerals
+  abilities[3]{type,level,description}:
+    Flight,7,"Propelled by ethereal wings, capable of swift and silent travel."
+    Camouflage,6,"The ability to blend perfectly with shadows and foliage."
+    Biokinesis,8,"Control over the growth and manipulation of plant life."
+  history:
+    origin: "Born from a dying star's last breath, infused with the life of the ancient Forests."
+    legend: "The legend speaks of Lumina as a protector of the natural balance, appearing to guide lost travelers and punish those who threaten the Glades."
+  relationships[2]{relatedTo,relationshipType,duration}:
+    Elder Willow Tree,"Guardian","247 years"
+    Shadow Wisp pack,"Neutral","Occasional interactions"

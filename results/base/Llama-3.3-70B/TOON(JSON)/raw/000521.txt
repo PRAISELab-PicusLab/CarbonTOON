@@ -1,0 +1,24 @@
+museum:
+  name: Museum of Art and History
+  location:
+    city: New York
+    country: USA
+  established_year: 1920
+  director:
+    name: Dr. Emma Taylor
+    tenure_years: 10
+  departments[1]{name,head,collections}:
+    Modern Art,Ms. Sarah Lee
+      - title: Starry Night
+        year_acquired: 1950
+        artist: Vincent van Gogh
+        medium: Oil on canvas
+        on_display: true
+      - title: Water Lilies
+        year_acquired: 1960
+        artist: Claude Monet
+        medium: Oil on canvas
+        on_display: false
+  opening_hours:
+    weekdays: 10am - 5pm
+    weekends: 11am - 6pm

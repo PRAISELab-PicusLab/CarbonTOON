@@ -1,0 +1,24 @@
+creature:
+  name: Frostspire Drifter
+  species: "Gelid Serpentine"
+  stats:
+    height_cm: 780
+    weight_kg: 150
+    lifespan_years: 250
+  habitat:
+    type: glacial plateau
+    location: Northern Frostveil Peaks
+    climate: temperate
+  abilities[2]:
+    - name: Cryo-Whisper
+      description: Sings a haunting melody that freezes nearby water and reduces the temperature slightly. Effective for hunting and territorial defense.
+      power_level: 8
+    - name: Frostbound Stasis
+      description: Creates an icy barrier around itself, temporarily immobilizing prey or avoiding predators.
+      power_level: 9
+  diet:
+    primary_foods[3]: Frost Crystal, Glacial Herb, Frostborne Beetle
+    is_carnivorous: true
+  social_behavior:
+    group_size: 5
+    hierarchy: solitary

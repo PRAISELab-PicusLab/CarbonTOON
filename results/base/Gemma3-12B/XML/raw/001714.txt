@@ -1,0 +1,66 @@
+<planet>
+  <name>Xylos</name>
+  <type>Gas Giant</type>
+  <radius>120000</radius>
+  <mass>3.5e27</mass>
+  <discovery>
+    <year>2242</year>
+    <method>Gravitational Microlensing</method>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane</composition>
+    <pressure>150</pressure>
+  </atmosphere>
+  <temperature>
+    <surface>-180</surface>
+    <core>12000</core>
+  </temperature>
+  <moons>
+    <moon>
+      <name>Lyra</name>
+      <diameter>2500</diameter>
+      <discovery_date>2242-07-15</discovery_date>
+      <orbit>
+        <period>36</period>
+        <eccentricity>0.1</eccentricity>
+      </orbit>
+      <features>
+        <feature>
+          <type>Crater</type>
+          <description>Large impact crater near the north pole.</description>
+        </feature>
+        <feature>
+          <type>Ridge</type>
+          <description>Mountainous ridge system along the equator.</description>
+        </feature>
+      </features>
+    </moon>
+    <moon>
+      <name>Kael</name>
+      <diameter>1800</diameter>
+      <discovery_date>2243-03-01</discovery_date>
+      <orbit>
+        <period>20</period>
+        <eccentricity>0.05</eccentricity>
+      </orbit>
+      <features>
+        <feature>
+          <type>Volcano</type>
+          <description>Evidence of past volcanic activity.</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>50000</radius>
+      <composition>Ice, Dust</composition>
+      <brightness>0.8</brightness>
+    </ring>
+    <ring>
+      <radius>60000</radius>
+      <composition>Rock, Dust</composition>
+      <brightness>0.5</brightness>
+    </ring>
+  </rings>
+</planet>

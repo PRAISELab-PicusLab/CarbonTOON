@@ -1,0 +1,21 @@
+to
+artifact:
+  name: The Serpent's Eye Amulet
+  origin:
+    period: Bronze Age
+    region: Anatolia
+  materials[2]{type,provenance}:
+    Obsidian, Volcanic Glass
+    Gold, Ancient Mines
+  dimensions:
+    height_cm: 7.2
+    width_cm: 4.8
+    depth_cm: 2.1
+  features[2]{description,condition}:
+    Intricate carvings of serpents, Well-preserved
+    Central gemstone socket, Minor wear
+  discovery:
+    location:
+      latitude: 38.7223
+      longitude: 34.3177
+    date_found: "2024-07-26"

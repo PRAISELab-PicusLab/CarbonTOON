@@ -1,0 +1,23 @@
+creature:
+  name: "Zyphor the Starbound"
+  species: "Nebular Serpent"
+  origin:
+    planet: "Xel'Naga"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Quantum Manipulation"
+      strength: 9
+    - type: "Temporal Distortion"
+      strength: 7
+  companions:
+    - name: "Lira"
+      species: "Solar Wisp"
+      bond_level: 8
+    - name: "Karn"
+      species: "Void Knight"
+      bond_level: 6
+  artifacts:
+    - name: "Celestial Scepter"
+      power_level: 12
+    - name: "Chrono Crystal"
+      power_level: 10

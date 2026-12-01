@@ -1,0 +1,56 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "Marina Rossi"
+    contact:
+      email: "marina.rossi@example.com"
+  ingredients[4]:
+    - name: "spaghetti"
+      quantity: 200
+      unit: "grams"
+    - name: "beef mince"
+      quantity: 300
+      unit: "grams"
+    - name: "tomato sauce"
+      quantity: 200
+      unit: "grams"
+    - name: "parmesan"
+      quantity: 50
+      unit: "grams"
+  steps[5]:
+    - description: "Sauté garlic and onion in a pan"
+      duration: 5
+      tools:
+        - toolName: "stovetop"
+          required: true
+    - description: "Brown the beef mince"
+      duration: 10
+      tools:
+        - toolName: "stovetop"
+          required: true
+    - description: "Add tomato sauce and cook"
+      duration: 8
+      tools:
+        - toolName: "stovetop"
+          required: true
+    - description: "Toss with cooked spaghetti"
+      duration: 3
+      tools:
+        - toolName: "stirring"
+          required: true
+    - description: "Garnish with parmesan"
+      duration: 2
+      tools:
+        - toolName: "shaker"
+          required: true
+  nutrition:
+    calories: 450
+    fat:
+      grams: 15
+    protein:
+      grams: 20
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    published:
+      date: "2026-01-10T00:00:00Z"

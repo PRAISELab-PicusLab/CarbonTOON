@@ -1,0 +1,24 @@
+recipe:
+  title: "Roasted Vegetable Medley"
+  author:
+    name: "Alice Johnson"
+    contact:
+      email: alice.johnson@example.com
+  ingredients[3]{name,quantity,unit}:
+    Carrots,2.5,kg
+    Zucchini,1.2,cup
+    Red Onion,0.5,clove
+  steps[2]{description,duration(minutes),tools}:
+    - "Preheat oven to 200°C. Toss vegetables with olive oil and herbs." 15,["Oven","Olive Oil"]
+    - "Roast until tender and golden brown, approximately 25 minutes.",25,["Oven","Tongs"]
+  nutrition:
+    calories: 220
+    fat:
+      grams: 10
+    protein:
+      grams: 5
+  metadata:
+    cuisine: Mediterranean
+    difficulty: easy
+    published:
+      date: "2024-03-20T12:00:00Z"

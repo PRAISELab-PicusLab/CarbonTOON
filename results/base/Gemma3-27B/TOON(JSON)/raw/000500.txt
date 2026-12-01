@@ -1,0 +1,22 @@
+novel:
+  title: The Obsidian Labyrinth
+  author:
+    name: Eleanor Vance
+    birth_year: 1978
+  publication:
+    year: 2024
+    publisher: Astraea Publishing
+  genres[3]: fantasy,mystery,thriller
+  characters[2]:
+    - name: Lyra Meridian
+      role: protagonist
+      traits[3]: resourceful,inquisitive,determined
+    - name: Kael Thorne
+      role: antagonist
+      traits[3]: enigmatic,ruthless,ambitious
+  chapters[2]:
+    - title: The Vanishing Scholar
+      word_count: 3245
+      events[3]: The disappearance of Professor Alistair Finch,discovery of a hidden chamber,initial exploration of the labyrinth
+    - title: Echoes of the Past
+      word_count: 2890

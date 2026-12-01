@@ -1,0 +1,34 @@
+mythicalCreature:
+  name: Luminaether
+  origin:
+    region: Glimmering Vale
+    era: Ancient Epoch
+  appearance:
+    color: Azure Glow
+    size: "200 ft (61 m)"
+  abilities[3]:
+    - title: Lightning Surge
+      description: Emits a blinding arc of electricity capable of short-circuiting technology and causing massive damage.
+      powerLevel: 10
+    - title: Shadow Cloak
+      description: Transforms into an impenetrable void, rendering it invisible to all senses except thermal imaging.
+      powerLevel: 8
+    - title: Sonic Roar
+      description: Produces a seismic shockwave capable of shattering stone and triggering avalanches.
+      powerLevel: 7
+  habitats[1]:
+    - location: Forest of Echoes
+      environment: Forest
+      threatLevel: 5
+  encounters[2]:
+    - date: "2025-04-23T10:30:00Z"
+      witness: Dr. Elara Morn
+      outcome: "Evaded capture."
+    - date: "2023-11-15T15:10:12Z"
+      witness: "Legends of Eldoria, 12th Century"
+      outcome: "Mysterious disappearance of a caravan."
+  relatedLegends[2]:
+    - title: The Guardian of Light
+      source: "Sagas of the Forgotten Empire"
+    - title: "The Luminous Trial"
+      source: "Chronicles of the Moonlit Reaches"

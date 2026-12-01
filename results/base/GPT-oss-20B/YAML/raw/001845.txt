@@ -1,0 +1,34 @@
+ecosystem:
+  name: "Verdant Expanse of Zephyria"
+  location:
+    planet: "Zephyria"
+    region: "Northern Glacial Basin"
+  climate:
+    average_temperature_c: 12
+    seasonal_patterns:
+      - "Long dry winter"
+      - "Short wet summer"
+  flora:
+    - species: "Glacier Fern"
+      population_estimate: 500000
+      dominant_color: "emerald green"
+    - species: "Aurora Moss"
+      population_estimate: 1200000
+      dominant_color: "violet"
+  fauna:
+    - species: "Icewing Hawk"
+      population_estimate: 3000
+      diet_type: "carnivore"
+      notable_behavior: "glides silently over ice fields"
+    - species: "Snowcap Hare"
+      population_estimate: 15000
+      diet_type: "herbivore"
+      notable_behavior: "burrows in ice tunnels"
+  human_impact:
+    pollution_level: 42.7
+    conservation_status: "Vulnerable"
+    projects:
+      - project_name: "Zephyria Icefield Restoration Initiative"
+        start_year: 2025
+      - project_name: "Aurora Moss Preservation Program"
+        start_year: 2027

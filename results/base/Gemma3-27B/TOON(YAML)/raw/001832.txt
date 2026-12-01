@@ -1,0 +1,31 @@
+exhibit:
+  title: "Ancient Civilizations of the Mediterranean"
+  opening_date: "2024-09-01"
+  closing_date: "2025-02-28"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@museum.org"
+      phone: "+15551234567"
+  artifacts[1]:
+    - name: "Rosetta Stone Fragment"
+      origin: "Egypt"
+      year: 196
+      materials[3]: "Granodiorite,Ink,Paint"
+      dimensions:
+        height_cm: 112.3
+        width_cm: 75.7
+        depth_cm: 28.4
+      on_loan: false
+    - name: "Amphora"
+      origin: "Greece"
+      year: -700
+      materials[2]: "Terracotta,Slip,Paint"
+      dimensions:
+        height_cm: 60.0
+        width_cm: 40.0
+        depth_cm: 30.0
+      on_loan: true
+      loan_info:
+        institution: "The Louvre Museum"
+        return_date: "2025-03-15"

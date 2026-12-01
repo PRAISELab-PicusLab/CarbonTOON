@@ -1,0 +1,19 @@
+mythicalCreature:
+  name: Draconis
+  origin:
+    region: Siberian Tundra
+    era: Pleistocene
+  appearance:
+    color: emerald
+    size: gigantic
+  abilities[2]{title,description,powerLevel}:
+    Fire Breath,"Breathes fire that melts steel",9
+    Telepathy,"Can read minds of nearby creatures",7
+  habitats[1]{location,environment,threatLevel}:
+    "Lake Baikal","cold freshwater",7
+  encounters[2]{date,witness,outcome}:
+    "2023-07-15T14:30:00Z","Local fisherman","Creature escaped"
+    "2024-01-22T09:00:00Z","National Park Ranger","Creature captured"
+  relatedLegends[2]{title,source}:
+    "The Frost Dragon","Ancient Folklore"
+    "The Tundra Guardian","Modern Myth"

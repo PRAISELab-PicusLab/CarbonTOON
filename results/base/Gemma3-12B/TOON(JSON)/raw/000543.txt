@@ -1,0 +1,21 @@
+artifact:
+  name: "The Obsidian Mirror of Xylos"
+  origin:
+    civilization: "The Xylossian Empire"
+    era: "The Zenith Age"
+  discovery:
+    date: "2024-07-26T14:30:00Z"
+    location:
+      latitude: 34.0522
+      longitude: -118.2437
+  materials[2]{type,percentage}:
+    Obsidian,75.2
+    Silver,18.5
+  inscriptions[2]{language,translation}:
+    Xylossian: "Reflect upon the echoes of time."
+    Ancient Galactic: "The stars whisper secrets to those who listen."
+  condition:
+    status: "Partially Restored"
+    restoration:
+      last_date: "2024-06-15T09:00:00Z"
+      notes: "Minor surface cracks stabilized. Inscription clarity improved."

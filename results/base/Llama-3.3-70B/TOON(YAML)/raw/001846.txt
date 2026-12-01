@@ -1,0 +1,24 @@
+artifact:
+  name: Eudaimonia Vessel
+  origin:
+    civilization: Ancient Hellenic
+    era: Classical Period
+  materials:
+    primary: Bronze
+    secondary: Ivory, Gold
+  dimensions:
+    height_cm: 25
+    width_cm: 18
+    depth_cm: 10
+  features:
+    - description: Intricately engraved floral patterns around the neck
+      type: Engraving
+    - description: Mechanism for pouring with a distinctive whistle sound
+      type: Mechanism
+  provenance:
+    previous_owners:
+      - name: British Museum
+        acquisition_year: 1892
+    discovery:
+      location: Ancient Theater of Dionysus, Athens
+      date: 1876-03-15

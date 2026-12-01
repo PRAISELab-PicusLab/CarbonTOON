@@ -1,0 +1,30 @@
+<planet>
+  <name>Xypharion</name>
+  <orbitalPeriod>312.5</orbitalPeriod>
+  <discovery year="2145">
+    <method>Radial Velocity</method>
+    <telescope>James Webb Space Telescope</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Carbon Dioxide, Methane</composition>
+    <pressure>101.3</pressure>
+    <temperature>288.15</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luminara</name>
+      <diameter>1200</diameter>
+      <orbitalPeriod>12.5</orbitalPeriod>
+      <discoveredBy>Dr. Elara Voss</discoveredBy>
+      <discoveryDate>2148-03-15</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>Canyon</type>
+        <coordinates>Latitude: 45.2, Longitude: -120.7</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

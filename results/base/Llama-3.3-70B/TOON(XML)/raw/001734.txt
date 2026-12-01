@@ -1,0 +1,32 @@
+creature:
+  name: Xhk'kht
+  species: Interstellar Predator
+  origin:
+    planet: Xylophia-IV
+    galaxy: Andromeda
+  traits[3]:
+    - type: agility
+      description: Enhanced speed and reflexes
+      rarity: rare
+    - type: camouflage
+      description: Ability to blend into surroundings
+      rarity: uncommon
+    - type: regeneration
+      description: Rapid healing from injuries
+      rarity: common
+  abilities[2]:
+    - name: Energy Blast
+      level: 5
+      cooldown: 30.0
+    - name: Stealth Mode
+      level: 3
+      cooldown: 10.0
+  appearance:
+    height: 250.0
+    color: Iridescent Blue
+    appendages:
+      count: 6
+      type: tentacle
+  discovery:
+    date: 2023-03-15T14:30:00Z
+    discovered_by: Dr. Sophia Patel

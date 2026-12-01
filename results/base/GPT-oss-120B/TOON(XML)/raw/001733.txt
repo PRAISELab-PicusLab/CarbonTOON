@@ -1,0 +1,22 @@
+book:
+  title: Example Book Title
+  author:
+    name: Jane Doe
+    nationality: Fictionland
+  publication:
+    year: 2023
+    publisher: Imaginary Press
+  chapters[1]:
+    - title: Introduction
+      pageCount: 12
+      summary: Overview of the book's themes.
+      sections[1]:
+        - heading: Background
+          paragraphCount: 5
+          keyConcepts[3]: concept1,concept2,concept3
+  appendices[1]:
+    - topic: Additional Resources
+      pageStart: 250
+  metadata:
+    isbn: 978-3-16-148410-0
+    genres[2]: Fantasy,Adventure

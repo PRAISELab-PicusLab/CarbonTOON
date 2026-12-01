@@ -1,0 +1,19 @@
+planet:
+  name: Kepler-186f
+  type: terrestrial
+  discovery:
+    year: 2014
+    method: transit
+  atmosphere:
+    composition: nitrogen,oxygen,carbon dioxide
+    pressure: 101.3
+  moons[1]:
+    - name: Kepler-186f b
+      diameter: 1200
+      discovery_date: 2015-01-15
+      features[1]:
+        - type: crater
+          description: Large impact crater in the northern hemisphere
+        - type: ridge
+          description: Mountainous ridge running along the equator
+  rings[0]:

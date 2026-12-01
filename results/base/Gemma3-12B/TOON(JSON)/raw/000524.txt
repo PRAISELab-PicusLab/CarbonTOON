@@ -1,0 +1,21 @@
+exhibit:
+  title: "Echoes of the Past: Ancient Civilizations"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@museum.edu"
+      phone: "+15551234567"
+  artifacts[1]:
+    id: "A12345"
+    name: "Terracotta Warrior Fragment"
+    artist: "Unknown"
+    year: -210
+    medium: "Terracotta"
+    provenance:
+      previous_owners[3]: "Qin Shi Huang", "Local Merchant", "Private Collector", "Museum Acquisition"
+      acquisition_date: "2023-10-27"
+    on_display: true
+    dimensions:
+      height_cm: 15.2
+      width_cm: 10.0
+      depth_cm: 8.5

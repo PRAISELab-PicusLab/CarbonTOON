@@ -1,0 +1,68 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Giulia Rossi</name>
+    <contact>
+      <email>giulia.rossi@example.com</email>
+      <phone>+39-06-1234-5678</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water in a large pot, add salt, and cook spaghetti until al dente.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a pan, cook pancetta until crisp. Beat eggs with grated Parmesan in a bowl.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Drain spaghetti, combine with pancetta, remove from heat, then stir in egg mixture quickly.</description>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat>
+      <grams>22.5</grams>
+      <type>unsaturated</type>
+    </fat>
+    <carbohydrates>
+      <grams>75</grams>
+    </carbohydrates>
+    <protein>
+      <grams>30</grams>
+    </protein>
+  </nutrition>
+</recipe>

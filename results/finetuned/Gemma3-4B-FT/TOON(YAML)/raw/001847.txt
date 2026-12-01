@@ -1,0 +1,37 @@
+name: Whispering Glade
+region: Silverwood Peaks
+enchantedForest:
+  location:
+    coordinates:
+      latitude: 34.56789
+      longitude: -118.90123
+  magicLevel: 8
+  creatures[3]:
+    - species: Lumiflora
+      population: 120
+      abilities[4]: Bioluminescence,Photosynthesis Manipulation,Self-Propelled Movement,Healing Touch
+      name: Lyra Moonwhisper
+      age: 247
+    - species: Sylvani
+      population: 85
+      abilities[5]: Tree Mimicry,Root Control,Camouflage,Healing,Communication with Plants
+      name: Eldrin Rootweaver
+      age: 188
+    - species: Nightshade Sprite
+      population: 62
+      abilities[2]: Shadow Play,Illusion Magic
+      name: Nyx Shadowbane
+      age: 97
+leader:
+  name: Eldrin Rootweaver,The Veiled Protector
+  age: 188
+landmarks[2]:
+  - title: The Silverfall Cascade
+    history: Legend says the waterfall's waters grant glimpses into the future.
+    mysticalProperties[3]: Temporal Distortion,Energy Conduit,Memory Preservation
+  - title: The Oracle's Grove
+    history: This grove houses a sentient tree that can answer questions about the forest's past and present.
+    mysticalProperties[3]: Prophecy,Divination,Soul Resonance
+seasonalEvents[2]{eventName,date}:
+  Moonbloom Festival,2024-07-15
+  Sunstone Renewal,2025-01-20

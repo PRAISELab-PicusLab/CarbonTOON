@@ -1,0 +1,57 @@
+<galaxy>
+  <name>Andromeda</name>
+  <discoveryYear>1781</discoveryYear>
+  <type>Spiral</type>
+  <stars>
+    <star>
+      <name>Sirius</name>
+      <spectralClass>G</spectralClass>
+      <ageMillionYears>300</ageMillionYears>
+      <massSolar>2.06</massSolar>
+      <planets>
+        <planet>
+          <name>Earth</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>1.0</orbitalPeriod>
+          <massEarths>1.0</massEarths>
+          <atmosphere>
+            <composition>Nitrogen,Oxygen,Argon,Carbon Dioxide</composition>
+            <pressureAtm>1.0</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Moon</name>
+              <diameterKm>3474</diameterKm>
+              <discoveryDate>1610-01-07</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+      </planets>
+    </star>
+    <star>
+      <name>Proxima Centauri</name>
+      <spectralClass>M</spectralClass>
+      <ageMillionYears>4850</ageMillionYears>
+      <massSolar>0.12</massSolar>
+      <planets>
+        <planet>
+          <name>Proxima b</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>0.03</orbitalPeriod>
+          <massEarths>1.3</massEarths>
+          <atmosphere>
+            <composition>Hydrogen,Helium</composition>
+            <pressureAtm>10.0</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>None</name>
+              <diameterKm>0</diameterKm>
+              <discoveryDate>0001-01-01</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+      </planets>
+    </star>
+  </stars>
+</galaxy>

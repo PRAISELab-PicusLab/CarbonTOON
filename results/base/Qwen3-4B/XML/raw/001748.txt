@@ -1,0 +1,62 @@
+<recipe>
+  <title>Spicy Venetian Stuffed Shells</title>
+  <author>
+    <name>Marina Bellini</name>
+    <contact>marina.bellini@venetial.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Shells</name>
+      <quantity>12</quantity>
+      <unit>count</unit>
+    </item>
+    <item>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Shrimp</name>
+      <quantity>12</quantity>
+      <unit>count</unit>
+    </item>
+    <item>
+      <name>Parmesan</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Boil shells according to package instructions. Set aside.</description>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Prepares and sautées garlic, bell peppers, and tomatoes with olive oil.</description>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Fill shells with spiced shrimp, parmesan, and tomato sauce.</description>
+      <timer>
+        <seconds>90</seconds>
+      </timer>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+  </metadata>
+  <nutrition>
+    <calories>320</calories>
+    <fat>12.5</fat>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+</recipe>

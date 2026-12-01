@@ -1,0 +1,22 @@
+creature:
+  name: "Aetherial Sylph"
+  species: "Sylphidra lumina"
+  habitat:
+    type: "mountain"
+    region: "Celestial Peaks"
+    climate: "temperate"
+  abilities:
+    - name: "Wind Whisper"
+      description: "Manipulates surrounding air currents to create silent gusts that can lift lightweight objects."
+      cooldown_seconds: 30
+    - name: "Luminescent Veil"
+      description: "Generates a radiant shield of light that blinds attackers and heals allies within its radius."
+      cooldown_seconds: 120
+  stats:
+    size_meters: 2.5
+    weight_kg: 45.0
+    lifespan_years: 150
+    diet: "nectar"
+  discovery:
+    discovered_by: "Dr. Elara Voss"
+    discovery_date: "2145-07-19"

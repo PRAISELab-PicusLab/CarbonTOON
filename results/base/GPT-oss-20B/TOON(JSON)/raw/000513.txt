@@ -1,0 +1,25 @@
+artifact:
+  name: Golden Chalice
+  discovery_date: 2023-07-15
+  origin:
+    civilization: Ancient Egypt
+    location: "Valley of the Kings, Luxor"
+  materials[2]{type,purity}:
+    Gold,99.9
+    Silver,85
+  dimensions:
+    height_cm: 45
+    width_cm: 30
+    depth_cm: 20
+  features[2]:
+    - description: Intricate hieroglyphic carvings on the rim
+      estimated_age_years: 3500
+    - description: Embedded inlay of lapis lazuli
+      estimated_age_years: 3500
+  current_location:
+    museum: The British Museum
+    display_case: Case 12B
+  historical_significance:
+    summary: The Golden Chalice exemplifies the craftsmanship and religious symbolism of the New Kingdom period.
+    references[1]:
+      - "Smith, J. (2020). 'Egyptian Artifacts of the 18th Dynasty'. Journal of Archaeology."

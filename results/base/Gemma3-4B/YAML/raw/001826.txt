@@ -1,0 +1,29 @@
+creature:
+  name: "Xylar-7 Delta"
+  species: "Silvanian"
+  origin:
+    planet: "Aethel"
+    galaxy: "Andromeda Prime"
+  appearance:
+    height_cm: 210
+    skin_color: "Jade Green"
+    eye_count: 4
+  abilities:
+    - ability_name: "Sonic Resonance"
+      power_level: 85
+      cooldown_seconds: 15
+    - ability_name: "Camouflage"
+      power_level: 60
+      cooldown_seconds: 5
+    - ability_name: "Temporal Shift"
+      power_level: 30
+      cooldown_seconds: 60
+  inventory:
+    - item_name: "Aethelian Crystal"
+      quantity: 1
+      rarity: "rare"
+  allies:
+    - name: "Lyra"
+      relationship: "friend"
+    - name: "Kaelen"
+      relationship: "mentor"

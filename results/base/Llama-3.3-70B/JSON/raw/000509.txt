@@ -1,0 +1,64 @@
+{
+  "game": {
+    "title": "Eternal Realms",
+    "release_year": 2022,
+    "developer": {
+      "name": "Mythic Studios",
+      "founded": 2005
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2022-03-15",
+        "features": [
+          {
+            "feature_name": "crossplay",
+            "is_multiplayer_supported": true
+          },
+          {
+            "feature_name": "cloud_saves",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation",
+        "release_date": "2022-06-01",
+        "features": [
+          {
+            "feature_name": "controller_support",
+            "is_multiplayer_supported": true
+          }
+        ]
+      }
+    ],
+    "genres": [
+      "RPG",
+      "Adventure"
+    ],
+    "ratings": {
+      "ESRB": "M",
+      "PEGI": "18"
+    },
+    "awards": [
+      {
+        "award_name": "Game of the Year",
+        "year": 2022
+      },
+      {
+        "award_name": "Best Narrative",
+        "year": 2023
+      }
+    ],
+    "characters": [
+      {
+        "name": "Eira Shadowglow",
+        "role": "protagonist"
+      },
+      {
+        "name": "Arin the Unyielding",
+        "role": "antagonist"
+      }
+    ]
+  }
+}

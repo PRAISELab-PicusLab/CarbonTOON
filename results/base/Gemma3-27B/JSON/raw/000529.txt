@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Xylar",
+    "species": "Crystalline Sentient",
+    "origin": {
+      "planet": "Ky'than",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Energy Manipulation",
+        "strength": 85,
+        "cooldown_seconds": 15
+      },
+      {
+        "type": "Phase Shifting",
+        "strength": 60,
+        "cooldown_seconds": 8
+      }
+    ],
+    "appearance": {
+      "color": "Iridescent Blue",
+      "size_meters": 2.5,
+      "features": [
+        "Crystalline exoskeleton",
+        "Bio-luminescent patterns"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Zyl",
+        "species": "Flutterwing",
+        "role": "Scout"
+      },
+      {
+        "name": "Kira",
+        "species": "Rock Hound",
+        "role": "Guardian"
+      }
+    ]
+  }
+}

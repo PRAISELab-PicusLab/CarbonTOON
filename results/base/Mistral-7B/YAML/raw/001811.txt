@@ -1,0 +1,38 @@
+expedition:
+  name: "Ares Horizon"
+  launch_date: "2045-03-15"
+  destination:
+    planet: "Mars"
+    moons:
+      - "Phobos"
+      - "Deimos"
+  crew:
+    - role: "Commander"
+      name: "Dr. Elena Vasquez"
+      age: 42
+      skills:
+        - "Expedition Leadership"
+        - "Martian Geology"
+        - "Emergency Medicine"
+    - role: "Engineer"
+      name: "Marcus Chen"
+      age: 35
+      skills:
+        - "Propulsion Systems"
+        - "Habitat Maintenance"
+        - "3D Printing"
+  cargo:
+    supplies:
+      food_kg: 1200
+      water_liters: 5000
+    equipment:
+      - type: "Solar Panels"
+        quantity: 4
+      - type: "Drill Rigs"
+        quantity: 2
+  mission_objectives:
+    primary: "Establish first permanent human base on Mars"
+    secondary:
+      - "Conduct soil analysis for potential agriculture"
+      - "Test in-situ resource utilization technologies"
+      - "Collect data on Martian weather patterns"

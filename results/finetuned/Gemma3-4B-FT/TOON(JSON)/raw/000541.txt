@@ -1,0 +1,44 @@
+museum:
+  name: Metropolitan Museum of Art
+  city: New York City
+  country: United States
+  established_year: 1870
+  director: Susan Lyne
+  location:
+  providence_items[3]:
+    provenance_owner: John Davis
+    acquisition_date: "2024-01-01T00:00:00Z"
+  exhibits:
+ - title: The Starry Night
+   artist: Vincent van Gogh
+   year_created: 1889
+   medium: Oil on canvas
+   height_cm: 73.7
+   width_cm: 92.1
+   on_display: true
+   provenance_owner: John Davis
+   acquisition_date: "2024-01-01T00:00:00Z"
+- title: The Thinker
+  artist: Auguste Rodin
+  year_created: 1902
+  medium: Bronze with green patina
+  height_cm: 30.8
+  width_cm: 15.8
+  on_display: true
+  provenance_owner: John Davis
+  acquisition_date: "2024-01-01T00:00:00Z"
+- title:  Monet's Water Lilies
+  artist: Claude Monet
+  year_created: 1897
+  medium: Oil on canvas
+  height_cm: 190.5
+  width_cm: 243.9
+  on_display: true
+  provenance_owner: John Davis
+  acquisition_date: "2024-01-01T00:00:00Z"
+  location:
+    city: Paris
+    country: France
+opening_hours:
+  weekdays: 10:00 - 17:00
+  weekends: 9:00 - 19:00

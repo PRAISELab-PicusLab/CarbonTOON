@@ -1,0 +1,26 @@
+recipe:
+  title: "Spicy Tofu Stir Fry"
+  author:
+    name: "Alex Johnson"
+    contact:
+      email: alex.johnson@example.com
+  ingredients[3]{name,quantity,unit}:
+    Tofu,2,blocks
+    Bell Peppers,1,cup
+    Soy Sauce,1,tablespoon
+  steps[2]{instruction,duration,tip}:
+    - "Cube the tofu and stir fry with bell peppers." PT5M
+      Add a splash of soy sauce to deglaze the pan.
+    - "Season the tofu with garlic and ginger." PT3M
+      Adjust the soy sauce to your taste.
+  nutrition:
+    calories: 250
+    fat: 15
+    protein: 20
+    carbohydrates: 25
+  metadata:
+    cuisine: Japanese
+    difficulty: medium
+    tags[2]{label}:
+      Stir Fry
+      Vegetarian

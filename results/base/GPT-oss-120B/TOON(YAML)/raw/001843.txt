@@ -1,0 +1,23 @@
+festival:
+  name: Solar Beats Festival
+  location:
+    city: Aurora
+    venue: Starlight Amphitheatre
+  dates:
+    start: 2025-08-15
+    end: 2025-08-17
+  lineup[2]:
+    - artist: Luna Waves
+      set_time: 18:30
+      stage: Sunset Stage
+      special_guests[1]: Nova Star
+    - artist: Echo Pulse
+      set_time: 20:00
+      stage: Moonrise Stage
+      special_guests[0]:
+  tickets:
+    types[1]{category,price,availability}:
+      General Admission,99.99,5000
+  sponsors:
+    main: Solar Energy Corp
+    secondary[2]: Luna Drinks,Starlight Media

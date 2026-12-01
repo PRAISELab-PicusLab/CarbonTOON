@@ -1,0 +1,22 @@
+planet:
+  name: Kepler-22b
+  discovery:
+    year: 2011
+    method: transit
+  orbital_parameters:
+    semi_major_axis: 0.85
+    eccentricity: 0.02
+    inclination: 89.5
+  atmosphere:
+    composition:
+      primary_gas: hydrogen
+      trace_gases[3]: methane,ammonia,hydrogen sulfide
+    pressure: 1.2
+  moons[1]:
+    - name: Kepler-22b I
+      diameter_km: 3400
+      orbit:
+        period_days: 27
+        distance_km: 420000
+  rings[1]{name,radius_inner_km,radius_outer_km}:
+    Aurora,70000,120000

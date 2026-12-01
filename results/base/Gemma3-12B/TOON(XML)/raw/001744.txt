@@ -1,0 +1,35 @@
+planet:
+  name: Xylos
+  orbitalPeriod: 420.5
+  discovery:
+    year: 2242
+    method: Transit Photometry
+    telescope: Kepler-186f Observatory
+  atmosphere:
+    composition: Nitrogen, Oxygen, Argon
+    pressure: 120.7
+    temperature: 295.3
+  moons[2]:
+    moon[0]:
+      name: Luna-Alpha
+      diameter: 3500
+      orbitalPeriod: 12.8
+      discoveredBy: Dr. Aris Thorne
+      discoveryDate: "2301-07-15"
+    moon[1]:
+      name: Luna-Beta
+      diameter: 2100
+      orbitalPeriod: 35.2
+      discoveredBy: Team Nova
+      discoveryDate: "2305-11-02"
+  surface:
+    features[3]:
+      feature[0]:
+        type: Canyon
+        coordinates: "45.2N, 110.7W"
+      feature[1]:
+        type: Crater
+        coordinates: "12.5S, 88.1E"
+      feature[2]:
+        type: Mountain Range
+        coordinates: "60.3N, 25.9W"

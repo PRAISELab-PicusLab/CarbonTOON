@@ -1,0 +1,36 @@
+{
+  "creature": {
+    "name": "Aetherwing Serpent",
+    "species": "Draconic Amphibian",
+    "stats": {
+      "height_cm": 450,
+      "weight_kg": 1200,
+      "lifespan_years": 80
+    },
+    "habitat": {
+      "type": "forest",
+      "location": "Elderglen Vale",
+      "climate": "temperate"
+    },
+    "abilities": [
+      {
+        "name": "Aetheric Breath",
+        "description": "Releases a burst of ethereal energy that can phase through solid matter, stunning enemies and creating protective barriers.",
+        "power_level": 9
+      },
+      {
+        "name": "Mist Camouflage",
+        "description": "Converts body into a swirling mist, rendering the creature nearly invisible in humid environments.",
+        "power_level": 7
+      }
+    ],
+    "diet": {
+      "primary_foods": ["flying insects", "small mammals", "forest fungi"],
+      "is_carnivorous": true
+    },
+    "social_behavior": {
+      "group_size": 3,
+      "hierarchy": "pack"
+    }
+  }
+}

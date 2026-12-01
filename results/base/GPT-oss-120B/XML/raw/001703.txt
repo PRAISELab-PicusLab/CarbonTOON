@@ -1,0 +1,90 @@
+<recipe>
+  <title>Spiced Mango Coconut Curry</title>
+  <author>
+    <name>Lila Patel</name>
+    <contact>
+      <email>lila.patel@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango, diced</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cooked chickpeas</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Curry powder</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sea salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh cilantro, chopped</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Heat olive oil in a large skillet over medium heat.</instruction>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+      <tools>skillet, spatula</tools>
+    </step>
+    <step>
+      <instruction>Add curry powder and sauté for 1 minute until fragrant.</instruction>
+      <duration>
+        <minutes>1</minutes>
+      </duration>
+      <tools>skillet, wooden spoon</tools>
+    </step>
+    <step>
+      <instruction>Stir in coconut milk, chickpeas, and diced mango; bring to a gentle simmer.</instruction>
+      <duration>
+        <minutes>8</minutes>
+      </duration>
+      <tools>skillet, ladle</tools>
+    </step>
+    <step>
+      <instruction>Season with sea salt, simmer for another 5 minutes, then garnish with fresh cilantro before serving.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>skillet, serving spoon</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>12</fat>
+    <protein>8</protein>
+    <carbohydrates>45</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>vegan</tag>
+    <tag>gluten-free</tag>
+    <tag>dinner</tag>
+    <tag>curry</tag>
+    <tag>tropical</tag>
+  </tags>
+</recipe>

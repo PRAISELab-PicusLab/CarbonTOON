@@ -1,0 +1,19 @@
+artifact:
+  name: "Example Artifact"
+  origin:
+    culture: "Example Culture"
+    period: "Bronze Age"
+  materials[2]{type,quantity_grams}:
+    bronze,250
+    gold,15
+  dimensions:
+    height_cm: 30
+    width_cm: 15
+    depth_cm: 5
+  features[2]{description,estimated_age_years}:
+    "Decorative motifs",4500
+    "Inscribed text",4600
+  current_location:
+    museum: "National Museum"
+    room: "Gallery 3"
+    display_case: "Case A12"

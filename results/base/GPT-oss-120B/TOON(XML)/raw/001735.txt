@@ -1,0 +1,18 @@
+recipe:
+  title: Spaghetti Bolognese
+  author:
+    name: Chef Luigi
+    contact: luigi@example.com
+  ingredients:
+    ingredient[2]{name,quantity,unit,optional}:
+      Ground Beef,500,grams,false
+      Tomato Sauce,2,cups,true
+  instructions:
+    step[2]{description,duration}:
+      "Brown the beef in a pan",PT10M
+      "Add sauce and simmer",PT30M
+  nutrition:
+    calories: 850
+    protein: 45
+    fat: 30
+    carbohydrates: 70

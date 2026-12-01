@@ -1,0 +1,22 @@
+artifact:
+  name: "Ceramic Vase of the Dorian Period"
+  origin:
+    culture: "Mycenian Civilization"
+    period: "Late Bronze Age"
+  materials:
+    primary: "clay"
+    secondary: "lapis lazuli"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 15.8
+  condition:
+    status: "Excellent"
+    notes: "Minor glaze flaking on base"
+  exhibitions:
+    - date_range:
+        start: "2023-04-01"
+        end: null
+      location:
+        museum: "Museum of Ancient Civilizations"
+        city: "Athens"

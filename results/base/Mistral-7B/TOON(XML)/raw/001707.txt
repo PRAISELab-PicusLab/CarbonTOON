@@ -1,0 +1,24 @@
+creature:
+  name: "Phoenix"
+  species: "Mythical Bird"
+  age: 500
+  habitat:
+    region: "Desert"
+    climate: "Arid"
+  abilities:
+    ability[2]:
+      - name: "Fire Breath"
+        powerLevel: 85
+        element: "Fire"
+      - name: "Flight"
+        powerLevel: 90
+        element: "Air"
+  appearance:
+    height: 3.5
+    color: "Scarlet"
+    features:
+      feature[2]:
+        - type: "Wings"
+          description: "Large, feathered wings"
+        - type: "Tail"
+          description: "Long, flowing tail feathers"

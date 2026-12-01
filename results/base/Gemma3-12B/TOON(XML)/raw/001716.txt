@@ -1,0 +1,33 @@
+recipe[1]{title,author,ingredients,instructions,nutrition,tags,metadata}:
+  title: Chicken Alfredo
+  author:
+    name: John Smith
+    contact:
+      email: john.smith@example.com
+      phone: "555-123-4567"
+  ingredients[3]{name,quantity,unit}:
+    Chicken Breast,2,grams
+    Pasta,300,grams
+    Cream,250,ml
+  instructions[4]:
+    - stepNumber: 1
+      description: Cook pasta according to package directions.
+      timer: PT10M
+    - stepNumber: 2
+      description: Grill chicken breast until cooked through.
+      timer: PT15M
+    - stepNumber: 3
+      description: Make Alfredo sauce by combining cream and parmesan cheese.
+      timer: PT5M
+    - stepNumber: 4
+      description: Combine pasta, chicken, and Alfredo sauce.
+      timer: PT2M
+  nutrition:
+    calories: 500
+    fat: 30
+    protein: 40
+  tags[2]:
+    Italian
+    Comfort Food
+  metadata:
+    createdDate: "2024-01-26"

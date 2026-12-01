@@ -1,0 +1,36 @@
+planet:
+  name: GJ1214b
+  type: gas giant
+  discovery:
+    date: "2018-10-01"
+    method: transit
+    telescope: TESS
+  orbit:
+    period: 6.63
+    eccentricity: 0.035
+    semi_major_axis: 0.94
+  atmosphere:
+    composition: hydrogen,helium,methane
+    pressure: 1.2
+  moons[3]:
+    - name: Leleidi
+      diameter: 1500
+      discovery:
+        date: "2023-05-10"
+      composition: silicate
+    - name: Halia
+      diameter: 700
+      discovery:
+        date: "2022-12-05"
+      composition: water ice
+    - name: Hestia
+      diameter: 2500
+      discovery:
+        date: "2021-03-15"
+      composition: rock
+  rings:
+    present: true
+    count: 7
+    details[1]:
+      material: ice
+      width: 2000

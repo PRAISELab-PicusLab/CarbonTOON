@@ -1,0 +1,43 @@
+museum:
+  name: "The Grand Gallery"
+  location:
+    city: "Veridia"
+    country: "Aethelgard"
+  founding_year: 1888
+  director:
+    full_name: "Eleanor Vance"
+    tenure_years: 12
+  exhibits[2]{title,artist,year_created,medium,dimensions,on_display,provenance}:
+    - title: "Celestial Bloom"
+      artist: "Seraphina Moreau"
+      year_created: 1923
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 150.5
+        width_cm: 200.0
+      on_display: true
+      provenance:
+        previous_owners: "Countess Dubois, Lord Ashworth"
+        acquisition_date: "2005-11-15"
+    - title: "Echoes of the Deep"
+      artist: "Kaelen Rhys"
+      year_created: 2018
+      medium: "Bronze sculpture"
+      dimensions:
+        height_cm: 80.0
+        width_cm: 60.0
+      on_display: false
+      provenance:
+        previous_owners: "Private collection"
+        acquisition_date: "2022-03-01"
+    - title: "Ephemeral Visions"
+      artist: "Anya Volkov"
+      year_created: 1977
+      medium: "Mixed media"
+      dimensions:
+        height_cm: 120.0
+        width_cm: 180.0
+      on_display: true
+      provenance:
+        previous_owners: "Galerie Lumiere, Estate of Anya Volkov"
+        acquisition_date: "1998-07-20"

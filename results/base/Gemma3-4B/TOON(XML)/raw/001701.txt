@@ -1,0 +1,30 @@
+planet {
+  name: "Xylos"
+  type: "terrestrial"
+  discovery {
+    year: 2342
+    method: "space probe"
+    observer: "Ares VI Expedition"
+  }
+  moons[2]{
+    name: "Luna Prime"
+    diameter: 1200
+    orbit_period: 365
+  }
+  moons[2]{
+    name: "Silvanus"
+    diameter: 800
+    orbit_period: 728
+  }
+  atmosphere {
+    composition: "Nitrogen, Oxygen, Argon"
+    pressure: 101325
+    temperature: 25
+  }
+  rings {
+    ring[0]{
+      width: 5000
+      composition: "Ice, Dust"
+    }
+  }
+}

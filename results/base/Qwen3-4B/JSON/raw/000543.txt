@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "Temple of the Twin Suns",
+    "origin": {
+      "civilization": "Carthaginian",
+      "era": "Third Punic War Period"
+    },
+    "discovery": {
+      "date": "2026-01-09",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      }
+    },
+    "materials": [
+      {
+        "type": "basalt",
+        "percentage": 72.5
+      },
+      {
+        "type": "lapis lazuli",
+        "percentage": 27.5
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Phoenician",
+        "translation": "The suns are twin, the earth is our home"
+      },
+      {
+        "language": "Etruscan",
+        "translation": "The stars are our guides, the earth our path"
+      }
+    ],
+    "condition": {
+      "status": "intact with minor cracks",
+      "restoration": {
+        "last_date": "2025-03-15",
+        "notes": "Reinforced with polymer resin at base"
+      }
+    }
+  }
+}

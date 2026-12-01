@@ -1,0 +1,52 @@
+<recipe>
+  <title>Classic Margherita Pizza</title>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>45</prep_time_minutes>
+    <tags>
+      <tag>pizza</tag>
+      <tag>vegetarian</tag>
+      <tag>quick</tag>
+    </tags>
+  </metadata>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>
+      <email>giovanni.rossi@example.com</email>
+      <phone>+39 02 1234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Pizza Dough</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Preheat the oven to 250°C (482°F) and place a pizza stone inside.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>Oven</tool>
+        <tool>Pizza stone</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Roll out the dough on a floured surface and transfer to a pizza peel.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>Rolling pin</tool>
+        <tool>Pizza peel</tool>
+      </tools>
+    </step>
+  </steps>
+</recipe>

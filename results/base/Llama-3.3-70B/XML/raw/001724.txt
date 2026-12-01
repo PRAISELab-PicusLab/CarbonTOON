@@ -1,0 +1,51 @@
+<recipe>
+  <name>Creamy Tomato Pasta Bake</name>
+  <author>Emma Taylor</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT30M</prepTime>
+  <cookTime>PT45M</cookTime>
+  <servings>6</servings>
+  <ingredients>
+    <ingredient>
+      <name>flour</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>parmesan cheese</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>fresh basil</name>
+      <quantity>20</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat the oven to 180°C (350°F).</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cook the pasta according to the package instructions.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Mix the tomato sauce with the cooked pasta.</description>
+      <duration>PT5M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat>22</fat>
+    <protein>35</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+</recipe>

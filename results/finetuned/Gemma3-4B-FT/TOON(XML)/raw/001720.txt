@@ -1,0 +1,17 @@
+book:
+  title: The Shadow of the Forgotten King
+  author:
+    name: Alistair Finch
+    birthYear: 1888
+  publication:
+    year: 2024
+    publisher: Stonehaven Press
+  genres[2]{name,popularity}:
+    Fantasy,92
+    Adventure,85
+  chapters[2]{title,pages}:
+    The Whispering Caves,120
+    The Lost City,155
+  reviews[2]{reviewer,rating,date}:
+    Elara Vance,4.5,"2024-03-15T10:30:00Z"
+    Jasper Blackwood,3.8,"2024-03-20T14:45:00Z"

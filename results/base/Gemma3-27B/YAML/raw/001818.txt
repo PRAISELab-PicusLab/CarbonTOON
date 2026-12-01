@@ -1,0 +1,46 @@
+recipe:
+  title: "Spicy Shrimp Scampi with Linguine"
+  author:
+    name: "Chef Isabella Rossi"
+    profile_url: "https://www.examplechefrossi.com"
+  ingredients:
+    - name: "Shrimp"
+      quantity: 500
+      unit: "grams"
+      optional: false
+    - name: "Linguine"
+      quantity: 250
+      unit: "grams"
+      optional: false
+    - name: "Garlic"
+      quantity: 6
+      unit: "cloves"
+      optional: false
+    - name: "Red Pepper Flakes"
+      quantity: 0.5
+      unit: "teaspoon"
+      optional: true
+  steps:
+    - instruction: "Cook linguine according to package directions."
+      duration_minutes: 10
+      tools: ["Large pot", "Strainer"]
+    - instruction: "Sauté garlic and red pepper flakes in olive oil."
+      duration_minutes: 3
+      tools: ["Large skillet"]
+    - instruction: "Add shrimp and cook until pink."
+      duration_minutes: 5
+      tools: ["Large skillet"]
+    - instruction: "Toss with cooked linguine and serve."
+      duration_minutes: 2
+      tools: ["Large skillet", "Tongs"]
+  metadata:
+    cuisine: "Italian"
+    difficulty: "Medium"
+    servings: 4
+    tags: ["Shrimp", "Pasta", "Spicy", "Seafood"]
+  nutritional_info:
+    calories: 450
+    macros:
+      protein: 30
+      fat: 15
+      carbohydrates: 50

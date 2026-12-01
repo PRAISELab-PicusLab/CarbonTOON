@@ -1,0 +1,31 @@
+recipe:
+  name: Chocolate Lava Cake
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: +1-555-123-4567
+  ingredients:
+    - name: Dark Chocolate
+      quantity: 200
+      unit: grams
+  instructions:
+    - stepNumber: 1
+      description: Preheat the oven to 200°C (400°F). Grease and flour two ramekins.
+    - stepNumber: 2
+      description: Melt the chocolate using a double boiler, or in the microwave in 30-second intervals.
+    - stepNumber: 3
+      description: In a separate bowl, cream together butter and sugar until light and fluffy.
+    - stepNumber: 4
+      description: Beat in eggs one at a time, then add vanilla extract.
+    - stepNumber: 5
+      description: Gently fold in flour and cocoa powder.
+    - stepNumber: 6
+      description: Fill ramekins with chocolate mixture and bake for 12-15 minutes.
+  nutrition:
+    calories: 350
+    fat: 25
+    protein: 8
+  tags[4]: dessert,chocolate,easy,baking
+  metadata:
+    createdDate: 2023-10-27

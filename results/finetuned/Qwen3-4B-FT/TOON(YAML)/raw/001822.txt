@@ -1,0 +1,24 @@
+creature:
+  name: Zorblax
+  species:
+    classification: Chitinous Arthropodoid
+    subgroup: Vortifelis
+  origin:
+    planet: Venthara
+    galaxy: Orion's Arm
+  abilities[2]:
+    - type: Energy Surge
+      description: Generates a concentrated burst of ionizing particles.
+      energy_cost: 1500
+    - type: Gravity Tether
+      description: Creates a localized gravitational field to manipulate nearby objects.
+      energy_cost: 750
+  appearance:
+    height_cm: 185
+    skin_color: metallic blue
+    eye_count: 6
+  inventory[2]:
+    - item_name: plasma core
+      quantity: 3
+    - item_name: gravity lens
+      quantity: 1

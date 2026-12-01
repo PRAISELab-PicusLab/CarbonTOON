@@ -1,0 +1,11 @@
+location:
+  region: Southeast Asia
+  latitude: 10.0
+  longitude: 107.0
+climate:
+  type: tropical
+  average_temperature_celsius: 28.5
+  rainfall_mm_per_year: 2500
+species[2]{common_name,scientific_name,population_estimate,conservation_status,diet,notable_adaptations,date_1,location_description_1}:
+  Red Junglefowl,Gallus gallus bankiva,15000,vulnerable,"seeds, insects, fruit",camouflage,2024-10-25,near the riverbank
+  Green Giant Tree,Canarium grandifolium,1000000,least concern,"fruit, insects","thick bark; broad leaves","2025-01-15","in the northern canopy"

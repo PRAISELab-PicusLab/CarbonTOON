@@ -1,0 +1,23 @@
+creature:
+  species: "Luminaris"
+  habitat:
+    region: "The Great Plains"
+    climate: "Temperate"
+    features: "Rolling hills, sparkling streams, lush forests"
+  anatomy:
+    limbs:
+      count: 4
+      type: "legs"
+    senses:
+      - name: "vision"
+        range: "1 mile"
+  behavior:
+    diet: "omnivore"
+    activity_cycle: "diurnal"
+    social_structure: "packs"
+  abilities:
+    - name: "Illumination"
+      description: "The ability to emit light from its body"
+      rarity: "rare"
+  discovery:
+    discovery_date: "2022-01-01"

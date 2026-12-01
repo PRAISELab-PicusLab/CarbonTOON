@@ -1,0 +1,17 @@
+book:
+  title: The Enigma of Shadowmere
+  author:
+    name: Elias Varnum
+    birthYear: 1965
+  publication:
+    year: 2023
+    publisher: Obsidian Press
+  genres[2]{name,popularity}:
+    "Mystery",75
+    "Fantasy",68
+  chapters[2]{title,pages}:
+    The Whispering Forest,120
+    The Clockwork Conspiracy,155
+  reviews[2]{reviewer,rating,date}:
+    Mariana C.,4.5,"2023-11-30T10:30:00Z"
+    Samuel T.,3.8,"2024-01-15T14:20:00Z"

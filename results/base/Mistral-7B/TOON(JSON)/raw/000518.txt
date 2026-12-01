@@ -1,0 +1,25 @@
+<s> artifact:
+  name: "The Sumerian Codex"
+  period: "Early Dynastic III"
+  materials[2]: "clay","cuneiform"
+  origin:
+    civilization: "Sumerian"
+    region: "Mesopotamia"
+  discovery:
+    date: "2023-05-15"
+    location:
+      latitude: 31.2001
+      longitude: 44.3667
+  dimensions:
+    height_cm: 15.2
+    width_cm: 10.8
+    depth_cm: 5.1
+  inscriptions[2]:
+    - language: "Sumerian"
+      text: "𒀭𒂗𒆤 𒀭𒀭𒈾𒆤 𒀭𒀭𒈾𒆤"
+      translation: "The gods of heaven and earth"
+      condition: "intact"
+    - language: "Akkadian"
+      text: "𒀭𒀭𒈾𒆤 𒀭𒀭𒈾𒆤 𒀭𒀭𒈾𒆤"
+      translation: "The gods of the gods"
+      condition: "partially eroded" [/s]

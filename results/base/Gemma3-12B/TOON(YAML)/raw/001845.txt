@@ -1,0 +1,42 @@
+to
+ecosystem:
+  name: Xylos Bloom
+  location:
+    planet: Aethel
+    region: Verdant Basin
+  climate:
+    average_temperature_c: 28.5
+    seasonal_patterns[2]: wet,dry,mild
+  flora[3]:
+    species: Lumina Fern
+    population_estimate: 125000
+    dominant_color: azure
+  - species: Sunpetal Bloom
+    population_estimate: 78000
+    dominant_color: gold
+  - species: Shadowvine Creeper
+    population_estimate: 45000
+    dominant_color: violet
+  fauna[4]:
+    species: Skyray Glider
+    population_estimate: 32000
+    diet_type: herbivore
+    notable_behavior: bioluminescent displays
+  - species: Stoneback Burrower
+    population_estimate: 18000
+    diet_type: omnivore
+    notable_behavior: creates intricate tunnel systems
+  - species: Whisperwing Falcon
+    population_estimate: 8500
+    diet_type: carnivore
+    notable_behavior: silent hunting techniques
+  - species: Crystalscale Serpent
+    population_estimate: 5000
+    diet_type: carnivore
+    notable_behavior: camouflage within crystal formations
+  human_impact:
+    pollution_level: 4.2
+    conservation_status: vulnerable
+    projects[1]:
+      project_name: Basin Restoration Initiative
+      start_year: 2347

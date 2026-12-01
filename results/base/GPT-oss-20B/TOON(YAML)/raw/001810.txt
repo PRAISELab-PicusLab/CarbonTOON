@@ -1,0 +1,29 @@
+exhibit:
+  title: Modern Horizons
+  curator:
+    name: Elena Martinez
+    contact:
+      email: emartinez@example.com
+      phone: +1-202-555-0143
+  opening_date: 2025-06-01
+  closing_date: 2025-09-30
+  rooms[1]:
+    - name: Gallery One
+      theme: Abstract Expressionism
+      artworks[2]:
+        - artist: Pablo Picasso
+          title: Les Demoiselles d'Avignon
+          year: 1907
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 243.9
+            width_cm: 233.7
+          provenance: Private collection
+        - artist: Jackson Pollock
+          title: No. 5, 1948
+          year: 1948
+          medium: Oil on fiberboard
+          dimensions:
+            height_cm: 114.3
+            width_cm: 152.4
+          provenance: Museum of Modern Art

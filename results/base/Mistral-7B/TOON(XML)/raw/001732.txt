@@ -1,0 +1,17 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+      phone: +39 333 1234567
+  ingredients[2]{name,quantity,unit}:
+    Eggs,2,units
+    Pasta,250,grams
+  instructions[2]{description,duration}:
+    Boil the pasta in salted water.,PT10M
+    Mix the eggs with grated cheese and add to the drained pasta.,PT5M
+  nutrition:
+    calories: 650
+    fat: 30
+    protein: 25

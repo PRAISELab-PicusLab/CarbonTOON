@@ -1,0 +1,40 @@
+{
+  "mysteryBox": {
+    "name": "The Obsidian Enigma",
+    "origin": "Crafted by the secretive Order of the Veiled Scribes in the city of Nareth",
+    "discovery": {
+      "date": "1923-07-14",
+      "location": "Ruins of the Sunken Library, Arcanum Desert"
+    },
+    "contents": [
+      {
+        "itemName": "Chrono-Compass",
+        "itemType": "Temporal Artifact",
+        "properties": {
+          "weight": 2.5,
+          "isMagical": true,
+          "material": "Brass and moonstone"
+        },
+        "history": [
+          {
+            "event": "First used to navigate the shifting sands of time during the Great Eclipse",
+            "year": 1847
+          },
+          {
+            "event": "Recovered from the wreck of the airship \"Aether's Whisper\"",
+            "year": 1902
+          }
+        ]
+      }
+    ],
+    "seal": {
+      "isIntact": false,
+      "sealedBy": "High Archivist Liora Vex",
+      "dateSealed": "1889-11-03"
+    },
+    "estimatedValue": {
+      "currency": "gold crowns",
+      "amount": 75000
+    }
+  }
+}

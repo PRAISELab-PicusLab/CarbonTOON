@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Bronze Age Votive Candle",
+    "origin": {
+      "culture": "Minoan",
+      "period": "Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "bronze",
+        "quantity_grams": 120.5
+      },
+      {
+        "type": "glass",
+        "quantity_grams": 45.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 15.3,
+      "width_cm": 4.8,
+      "depth_cm": 4.8
+    },
+    "features": [
+      {
+        "description": "Intricate engraved lion motif on the base",
+        "estimated_age_years": 3500
+      },
+      {
+        "description": "Polished surface with faint burnished sheen",
+        "estimated_age_years": 3500
+      }
+    ],
+    "current_location": {
+      "museum": "Heraklion Archaeological Museum",
+      "room": "Gallery 3",
+      "display_case": "Case 12B"
+    }
+  }
+}

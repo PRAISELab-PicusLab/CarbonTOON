@@ -1,0 +1,46 @@
+{
+  "expedition": {
+    "mission_name": "Galactic Horizon Expedition",
+    "leader": {
+      "name": "Captain Jaxon Vash",
+      "rank": "Commander",
+      "contact": {
+        "email": "jaxon.vash@galacticexpeditions.org",
+        "phone": "+1 202 555 0144"
+      }
+    },
+    "crew": [
+      {
+        "name": "Lieutenant Maya Singh",
+        "role": "Pilot",
+        "skills": ["AstroNavigation", "Piloting", "Mechanical Engineering"]
+      },
+      {
+        "name": "Dr. Liam Chen",
+        "role": "Chief Scientist",
+        "skills": ["Exoplanetary Biology", "Astrophysics", "Data Analysis"]
+      }
+    ],
+    "destination": {
+      "planet": "Kepler-62f",
+      "coordinates": {
+        "latitude": 43.7232,
+        "longitude": 122.4786
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Space Suits",
+        "quantity": 5
+      },
+      {
+        "item": "Oxygen Tanks",
+        "quantity": 20
+      },
+      {
+        "item": "Food Packs",
+        "quantity": 100
+      }
+    ]
+  }
+}

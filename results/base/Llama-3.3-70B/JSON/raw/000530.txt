@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Eira",
+    "species": "Dragon",
+    "age": 250,
+    "attributes": {
+      "height": 300.0,
+      "color": "Blue",
+      "abilities": [
+        "Flight",
+        "Breath Fire",
+        "Healing"
+      ]
+    },
+    "habitat": {
+      "location": "Mountainous Regions",
+      "climate": "Temperate",
+      "resources": [
+        "Fresh Water",
+        "Minerals",
+        "Fish"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Thorne",
+        "species": "Unicorn",
+        "bond_level": 8
+      },
+      {
+        "name": "Lila",
+        "species": "Phoenix",
+        "bond_level": 9
+      }
+    ]
+  }
+}

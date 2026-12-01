@@ -1,0 +1,22 @@
+ecosystem:
+  name: The Verdant Expanse
+  location:
+    region: Aetherium Core
+    coordinates:
+      latitude: 0.5
+      longitude: -1.2
+  climate:
+    type: tropical
+    average_temperature_celsius: 25
+    rainfall_mm_per_year: 3000
+  species[1]:
+    - common_name: Glowfin Sloth
+      scientific_name: Aethersloth lucidus
+      population_estimate: 10000
+      conservation_status: endangered
+      diet:
+        primary_foods[2]: canopy leaves, bioluminescent berries
+      habitat:
+        description: Dense canopy of Aetherium's ancient rainforest trees, abundant with glowing flora.
+        area_sq_km: 5000
+      notable_behaviors[3]: uses bioluminescent fur for communication, communicates through low-frequency vibrations, partners with glowfrogs for seed dispersal

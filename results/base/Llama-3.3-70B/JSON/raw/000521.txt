@@ -1,0 +1,38 @@
+{
+  "name": "National Museum of Art and History",
+  "location": {
+    "city": "New York",
+    "country": "USA"
+  },
+  "established_year": 1920,
+  "director": {
+    "name": "Dr. Maria Rodriguez",
+    "tenure_years": 10
+  },
+  "departments": [
+    {
+      "name": "Department of Fine Arts",
+      "head": "Dr. John Smith",
+      "collections": [
+        {
+          "title": "The Starry Night",
+          "year_acquired": 1950,
+          "artist": "Vincent van Gogh",
+          "medium": "Oil on canvas",
+          "on_display": true
+        },
+        {
+          "title": "The Scream",
+          "year_acquired": 1960,
+          "artist": "Edvard Munch",
+          "medium": "Oil on board",
+          "on_display": false
+        }
+      ]
+    }
+  ],
+  "opening_hours": {
+    "weekdays": "10:00 AM - 5:00 PM",
+    "weekends": "11:00 AM - 6:00 PM"
+  }
+}

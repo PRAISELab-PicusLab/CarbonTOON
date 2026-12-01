@@ -1,0 +1,26 @@
+<s> expedition:
+  name: "Aurora Horizon"
+  launch_date: "2045-03-15"
+  destination:
+    planet: "Mars"
+    moons: ["Phobos", "Deimos"]
+  crew[2]:
+    - role: "Commander"
+      name: "Dr. Elena Vasquez"
+      age: 42
+      skills: ["Pilot", "Geologist", "Exobiologist"]
+    - role: "Engineer"
+      name: "Marcus Chen"
+      skills: ["Mechanical", "Electrical", "AI Systems"]
+  cargo:
+    supplies:
+      food_kg: 1200
+      water_liters: 3000
+    equipment[2]:
+      - type: "Drone"
+        quantity: 3
+      - type: "Lab Module"
+        quantity: 1
+  mission_objectives:
+    primary: "Establish a permanent research outpost on Mars"
+    secondary: ["Study Martian soil composition", "Search for signs of ancient water", "Test in-situ resource utilization technologies"] [/s]

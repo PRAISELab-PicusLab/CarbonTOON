@@ -1,0 +1,35 @@
+planet:
+  name: Kepler-186f
+  discovery:
+    year: 2014
+    method: transit
+  orbital_parameters:
+    semi_major_axis: 0.4
+    eccentricity: 0.05
+    inclination: 88.2
+  atmosphere:
+    composition:
+      primary_gas: nitrogen
+      trace_gases:
+        - oxygen
+        - argon
+        - carbon dioxide
+    pressure: 1.2
+  moons:
+    - name: Luna-f1
+      diameter_km: 1200
+      orbit:
+        period_days: 2.5
+        distance_km: 250000
+    - name: Luna-f2
+      diameter_km: 800
+      orbit:
+        period_days: 1.8
+        distance_km: 180000
+  rings:
+    - name: Alpha Ring
+      radius_inner_km: 80000
+      radius_outer_km: 120000
+    - name: Beta Ring
+      radius_inner_km: 150000
+      radius_outer_km: 180000

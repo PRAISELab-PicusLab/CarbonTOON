@@ -1,0 +1,23 @@
+artifact:
+  name: "C3-12-2026-01-10"
+  type: "Ornament"
+  discovery:
+    date: "2026-01-10"
+    location:
+      latitude: 45.423456
+      longitude: 12.123456
+    team:
+      - member_name: "Dr. Elena Marquez"
+        role: "Archaeologist"
+        experience_years: 15
+  dimensions:
+    height_cm: 12.3
+    width_cm: 8.7
+    depth_cm: 3.2
+  materials:
+    - "Ceramic"
+    - "Gold"
+  hypotheses:
+    - theory: "Cultic ritual object used in lunar ceremonies"
+      proposed_by: "Dr. Marquez and Dr. R. Veldt"
+      evidence: "Inscription of lunar symbols and associated context"

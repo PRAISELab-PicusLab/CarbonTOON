@@ -1,0 +1,21 @@
+ecosystem:
+  name: Amazon Rainforest
+  location:
+    latitude: -3.4667
+    longitude: -62.2
+  climate:
+    type: tropical
+    average_temperature_celsius: 28.0
+  dominant_species: Brazil nut tree
+  plant_species[1]:
+    - scientific_name: Bertholletia excelsa
+      common_name: Brazil nut tree
+      population_estimate: 25000000
+  animal_species[1]:
+    - scientific_name: Panthera onca
+      conservation_status: vulnerable
+      average_lifespan_years: 12.0
+      diet: carnivore
+  environmental_threats[1]:
+    - type: deforestation
+      severity: high

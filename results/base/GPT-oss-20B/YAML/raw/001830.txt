@@ -1,0 +1,27 @@
+artifact:
+  name: "Golden Mask of Tutankhamun"
+  origin:
+    culture: "Ancient Egypt"
+    period: "New Kingdom"
+  materials:
+    primary: "Gold"
+    secondary:
+      - "Lapis Lazuli"
+      - "Enamel"
+  dimensions:
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 5
+  current_location:
+    museum: "The British Museum"
+    room: "Egyptian Antiquities Gallery"
+    display_case: "Case 12"
+  inscriptions:
+    - language: "Egyptian Hieroglyphs"
+      text: "𓂋𓏏𓊪𓏏𓏏"
+      translation: "To the god Ra, the heart of the king."
+  provenance:
+    history:
+      - owner: "Howard Carter"
+        date_acquired: "1925-11-02"
+        method_of_acquisition: "excavation"

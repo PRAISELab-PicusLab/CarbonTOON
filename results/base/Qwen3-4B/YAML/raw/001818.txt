@@ -1,0 +1,30 @@
+recipe:
+  title: "Spaghetti Aglio e Olio"
+  author:
+    name: "Lena Ross"
+    profile_url: "https://www.veniceai.com/author/lena-ross"
+  ingredients:
+    - name: "Spaghetti"
+      quantity: 200
+      unit: "grams"
+      optional: false
+  steps:
+    - instruction: "Cook the spaghetti in salted water"
+      duration_minutes: 10
+      tools:
+        - "boiling water"
+        - "pasta pot"
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    servings: 4
+    tags:
+      - "Italian"
+      - "pasta"
+      - "quick"
+  nutritional_info:
+    macros:
+      protein: 15
+      fat: 10
+      carbohydrates: 60
+    calories: 400

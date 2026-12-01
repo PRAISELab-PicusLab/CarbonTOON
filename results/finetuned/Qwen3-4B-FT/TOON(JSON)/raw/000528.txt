@@ -1,0 +1,15 @@
+artifact.name: "Hittite Spearhead from Bogazkale"
+artifact.origin.culture: Hittites
+artifact.origin.period: Late Bronze Age
+artifact.materials.primary: bronze
+artifact.materials.secondary: "iron tip,hematite"
+artifact.dimensions.height_cm: 25.5
+artifact.dimensions.width_cm: 1.2
+artifact.dimensions.depth_cm: 0
+artifact.location.current_museum: Metropolitan Museum of Art
+artifact.location.room: Room 123 - Near Eastern Art
+artifact.provenance.history[0].event: discovery
+artifact.provenance.history[0].date: 2015-08-15
+artifact.provenance.history[0].location: Near Bogazkale, Turkey
+artifact.images[0].url: https://example.com/images/hittite_spearhead_1.jpg
+artifact.images[0].description: Close-up view of the Hittite spearhead with inscriptions and detailing.

@@ -1,0 +1,31 @@
+{
+"artifact": {
+  "name": "Crescent Vase",
+  "origin": {
+    "civilization": "Minoan",
+    "estimated_age": 3000
+  },
+  "materials": {
+    "primary": "clay",
+    "secondary": "lapis lazuli",
+    "composition_percentage": 90
+  },
+  "dimensions": {
+    "height_cm": 45,
+    "width_cm": 30,
+    "depth_cm": 15
+  },
+  "features": [
+    {
+      "type": "engraving",
+      "description": "geometric patterns",
+      "preservation_state": "intact"
+    },
+    {
+      "type": "inlay",
+      "description": "gold inlay",
+      "preservation_state": "partially worn"
+    }
+  ]
+}
+}

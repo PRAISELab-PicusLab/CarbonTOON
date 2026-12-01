@@ -1,0 +1,27 @@
+artifact:
+  name: "Catacomb Amulet"
+  discovery_date: "2023-04-15"
+  origin:
+    civilization: "Minoan"
+    location: "Santorini, Greece"
+  materials:
+    - type: "gold"
+      purity: 95
+    - type: "copper"
+      purity: 10
+  dimensions:
+    height_cm: 15
+    width_cm: 10
+    depth_cm: 5
+  features:
+    - description: "Gouge mark on the base"
+      estimated_age_years: 3000
+    - description: "Drape of the amulet's edge"
+      estimated_age_years: 2500
+  current_location:
+    museum: "The British Museum"
+    display_case: "Case 123"
+  historical_significance:
+    summary: "A ceremonial object from the Minoan era, believed to have been used in funerary rituals."
+    references:
+      - "Smith, 2021"

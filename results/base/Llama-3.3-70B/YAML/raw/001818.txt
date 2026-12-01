@@ -1,0 +1,67 @@
+yml
+recipe:
+  title: Creamy Tomato Pasta Bake
+  author:
+    name: Emma Brown
+    profile_url: https://example.com/emma-brown
+  ingredients:
+    - name: Penne Pasta
+      quantity: 250
+      unit: grams
+      optional: false
+    - name: Fresh Tomatoes
+      quantity: 500
+      unit: grams
+      optional: false
+    - name: Olive Oil
+      quantity: 30
+      unit: milliliters
+      optional: false
+    - name: Garlic
+      quantity: 3
+      unit: cloves
+      optional: false
+    - name: Onion
+      quantity: 1
+      unit: medium
+      optional: false
+  steps:
+    - instruction: Preheat the oven to 180°C (350°F).
+      duration_minutes: 10
+      tools:
+        - Oven
+        - Baking dish
+    - instruction: Cook the penne pasta according to package instructions until al dente.
+      duration_minutes: 12
+      tools:
+        - Large pot
+        - Colander
+    - instruction: In a large skillet, heat the olive oil over medium heat. Add the chopped onion and cook until translucent.
+      duration_minutes: 8
+      tools:
+        - Skillet
+        - Cutting board
+    - instruction: Combine the cooked pasta, tomato sauce, and chopped fresh tomatoes in the baking dish. Top with grated cheese.
+      duration_minutes: 15
+      tools:
+        - Baking dish
+        - Cheese grater
+    - instruction: Bake in the preheated oven for 25-30 minutes, or until the top is golden brown and the sauce is bubbly.
+      duration_minutes: 25
+      tools:
+        - Oven
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+    tags:
+      - Pasta
+      - Italian
+      - Baked
+      - Vegetarian
+  nutritional_info:
+    calories: 420
+    macros:
+      protein: 22
+      fat: 18
+      carbohydrates: 45

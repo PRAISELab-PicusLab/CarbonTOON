@@ -1,0 +1,28 @@
+artifact:
+  name: "Sunstone Obelisk"
+  origin: "Ancient Lumerian Empire"
+  dimensions:
+    height_cm: 2500
+    width_cm: 120
+  materials:
+    - "Lumerian basalt"
+    - "Gold leaf"
+    - "Enchanted quartz"
+  inscriptions:
+    - language: "Lumerian"
+      text: "In the light of the twin suns, the kingdom shall rise."
+    - language: "Proto-Atlantean"
+      text: "Guardians of the deep shall watch over the stone."
+  discovery:
+    date: "1923-07-14"
+    location: "Sahara Desert, Oasis of Qara, coordinates 23.456N, 12.345E"
+  current_location:
+    museum: "National Museum of Antiquities"
+    city: "Cairo"
+  restorations:
+    - year: 1950
+      description: "Stabilization of basalt surface and removal of sand deposits."
+    - year: 1987
+      description: "Reapplication of gold leaf and polishing of quartz core."
+    - year: 2015
+      description: "Digital scanning and creation of 3D replica for exhibition."

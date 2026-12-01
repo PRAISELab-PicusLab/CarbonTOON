@@ -1,0 +1,26 @@
+{
+  ecosystem:
+    name: Verdant Vale Ecosystem
+    location:
+      region: Amazon Basin
+      country: Brazil
+    climate:
+      type: Tropical Wet
+      average_temperature_celsius: 27.0
+    flora[1]:
+      - species: Brazil Nut Tree (Butyrospermum parkii)
+        population_estimate: 500000
+        conservation_status: Critically Endangered
+    fauna[1]:
+      - species: Jaguar (Panthera onca)
+        population_estimate: 9000
+        diet: Carnivore
+        notable_behaviors[3]: Hunting, Territorial Marking, Swimming
+    research_projects[2]:
+      - title: "Amazonian Biodiversity Loss Mitigation"
+        lead_scientist: Dr. Elena Marquez
+        start_year: 2020
+      - title: "Amazonian Fungal Symbiosis Studies"
+        lead_scientist: Dr. Samuel Ribeiro
+        start_year: 2018
+}

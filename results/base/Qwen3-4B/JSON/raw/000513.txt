@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "Cleopatra's Crown",
+    "discovery_date": "2023-04-15",
+    "origin": {
+      "civilization": "Ptolemaic Egypt",
+      "location": "Sahel, Egypt"
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "purity": 95
+      },
+      {
+        "type": "cinnabar",
+        "purity": 80
+      }
+    ],
+    "dimensions": {
+      "height_cm": 25,
+      "width_cm": 15,
+      "depth_cm": 10
+    },
+    "features": [
+      {
+        "description": "Gammadion design with 24-karat gold inlay",
+        "estimated_age_years": 3000
+      },
+      {
+        "description": "Inlaid sapphire dial with 2500-year-old inscriptions",
+        "estimated_age_years": 2500
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "C12"
+    },
+    "historical_significance": {
+      "summary": "A symbol of Ptolemaic rule and a key artifact in understanding ancient Egyptian coronation practices",
+      "references": [
+        "Smith, J. (2021). 'Cleopatra's Legacy: Artifacts of Power'. Archaeological Studies Journal, 45(3)"
+      ]
+    }
+  }
+}

@@ -1,0 +1,17 @@
+book:
+  title: The Great Adventure
+  author:
+    name: Jane Doe
+    birthYear: 1975
+  publication:
+    year: 2023
+    publisher: Stellar Press
+  genres[2]{name,popularity}:
+    Fantasy,85
+    Adventure,78
+  chapters[2]{title,pages}:
+    Prologue,12
+    The Journey Begins,34
+  reviews[2]{reviewer,rating,date}:
+    Alice,5,2023-05-01
+    Bob,4,2023-05-15

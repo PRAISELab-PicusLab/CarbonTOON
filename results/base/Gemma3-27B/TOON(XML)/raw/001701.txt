@@ -1,0 +1,21 @@
+planet:
+  name: Xylos
+  type: gas giant
+  discovery:
+    year: 2342
+    method: space probe
+    observer: Dr. Aris Thorne
+  moons[2]:
+    - name: Lumina
+      diameter: 3400
+      orbit_period: 7.2
+    - name: Nocturne
+      diameter: 1800
+      orbit_period: 12.5
+  atmosphere:
+    composition: hydrogen,helium,methane
+    pressure: 120000
+    temperature: -150
+  rings[1]:
+    - width: 50000
+      composition: ice particles

@@ -1,0 +1,39 @@
+recipe:
+  name: "Spaghetti Carbonara"
+  author: "Chef Mario"
+  cuisine: "Italian"
+  prepTime: "PT15M"
+  cookTime: "PT20M"
+  servings: 4
+  ingredients[4]:
+    - name: "spaghetti"
+      quantity: 400
+      unit: "grams"
+      optional: false
+    - name: "eggs"
+      quantity: 4
+      unit: "units"
+      optional: false
+    - name: "bacon"
+      quantity: 200
+      unit: "grams"
+      optional: false
+    - name: "parmesan cheese"
+      quantity: 50
+      unit: "grams"
+      optional: false
+  instructions[3]:
+    - order: 1
+      description: "Cook spaghetti in boiling salted water until al dente."
+      duration: "PT10M"
+    - order: 2
+      description: "Fry bacon until crispy, then set aside."
+      duration: "PT5M"
+    - order: 3
+      description: "Mix eggs and parmesan in a bowl, then combine with cooked spaghetti and bacon."
+      duration: "PT5M"
+  nutrition:
+    calories: 550
+    fat: 25
+    protein: 25
+    carbohydrates: 60

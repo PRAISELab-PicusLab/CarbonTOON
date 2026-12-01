@@ -1,0 +1,41 @@
+{
+  "creature": {
+    "name": "Nyxian Shadow Weaver",
+    "species": "Nyxian Shade Wyrm",
+    "age": 427,
+    "habitat": {
+      "region": "Shadowfell Depths, Eldoria",
+      "climate": "Perpetual Twilight, Mist-Shrouded"
+    },
+    "abilities": [
+      {
+        "name": "Shadow Manipulation",
+        "powerLevel": 85,
+        "element": Shadow
+      },
+      {
+        "name": "Ethereal Form Shift",
+        "powerLevel": 72,
+        "element": Ethereal
+      }
+    ],
+    "appearance": {
+      "height": 2.8,
+      "color": "Obsidian Black",
+      "features": [
+        {
+          "type": "Horn",
+          "description": "A spiraling horn of solid shadow, radiating a faint, cold light."
+        },
+        {
+          "type": "Wing",
+          "description": "Massive, leathery wings spanning 6 meters, almost silent in flight."
+        },
+        {
+          "type": "Tail",
+          "description": "A whip-like tail ending in a cluster of razor-sharp shadows."
+        }
+      ]
+    }
+  }
+}

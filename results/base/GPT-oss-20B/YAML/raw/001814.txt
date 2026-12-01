@@ -1,0 +1,23 @@
+artifact:
+  name: "Scepter of the Sun King"
+  discovery_date: "1923-07-15"
+  origin:
+    civilization: "Ancient Nubia"
+    era: "Late Bronze Age"
+  materials:
+    - type: "Gold"
+      provenance: "Meroitic gold mines of Wadi Kubbaniya"
+    - type: "Saffron Silk"
+      provenance: "Imported from the Indus Valley"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 3.8
+  features:
+    - description: "Intricate hieroglyphic band encircling the shaft"
+      condition: "Well-preserved, minor surface erosion"
+    - description: "Embedded ruby in the base"
+      condition: "Intact, slight discoloration"
+  current_location:
+    museum: "British Museum"
+    display_case: "Case 12B"

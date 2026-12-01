@@ -1,0 +1,41 @@
+brewery:
+  name: "Golden Barrel Brewing Co."
+  location:
+    city: "Asheville"
+    country: "USA"
+  founded_year: 2012
+  owner: "Eleanor Vance"
+  beers:
+    - name: "Sunrise IPA"
+      style: "IPA"
+      abv: 6.8
+      awards:
+        - title: "Gold Medal"
+          year: 2020
+          organization: "Great American Beer Festival"
+    - name: "Midnight Stout"
+      style: "Stout"
+      abv: 5.2
+      awards:
+        - title: "Silver Medal"
+          year: 2021
+          organization: "World Beer Cup"
+    - name: "Hazy Horizon"
+      style: "Hazy IPA"
+      abv: 6.5
+      awards:
+        - title: "Bronze Medal"
+          year: 2022
+          organization: "US Beer Tasting Competition"
+  tours:
+    available: true
+    schedule:
+      days:
+        - "Saturday"
+        - "Sunday"
+      times:
+        - "11:00"
+        - "14:00"
+    languages_supported:
+      - "English"
+      - "Spanish"

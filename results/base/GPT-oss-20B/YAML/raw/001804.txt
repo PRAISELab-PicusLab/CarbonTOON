@@ -1,0 +1,21 @@
+garden:
+  name: "Royal Botanic Gardens"
+  location:
+    city: "London"
+    country: "United Kingdom"
+  size_sq_meters: 12000
+  established_year: 1840
+  sections:
+    - section_name: "Rose Garden"
+      plants:
+        - species: "Rosa chinensis"
+          age_years: 5
+          height_cm: 120
+          is_perennial: true
+          flowering_months:
+            - March
+            - April
+            - May
+          care:
+            last_watered: "2026-01-01"
+            fertilizer_type: "Organic compost"

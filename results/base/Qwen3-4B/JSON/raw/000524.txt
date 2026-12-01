@@ -1,0 +1,34 @@
+{
+  "exhibit": {
+    "title": "Renaissance Masterpieces",
+    "curator": {
+      "name": "Dr. Elena Voss",
+      "contact": {
+        "email": "curator@museum.org",
+        "phone": "+1-202-555-0198"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "ART-00123",
+        "name": "The Lute Player",
+        "artist": "Jan van Eyck",
+        "year": 1434,
+        "medium": "oil on panel",
+        "provenance": {
+          "previous_owners": [
+            "Catherine of Aragon",
+            "The National Gallery, London"
+          ],
+          "acquisition_date": "1987-03-15T00:00:00Z"
+        },
+        "dimensions": {
+          "height_cm": 76.4,
+          "width_cm": 54.1,
+          "depth_cm": 3.2
+        },
+        "on_display": true
+      }
+    ]
+  }
+}

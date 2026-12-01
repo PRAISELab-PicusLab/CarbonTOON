@@ -1,0 +1,25 @@
+artifact:
+  name: Ancient Golden Chalice
+  origin:
+    civilization: Mesopotamian
+    estimated_age: 3500
+  materials:
+    - type: bronze
+      provenance: Anatolia
+    - type: lapis lazuli
+      provenance: Afghanistan
+  dimensions:
+    height_cm: 25.5
+    width_cm: 18.2
+    depth_cm: 10.1
+  inscriptions:
+    - language: Sumerian
+      text: "For the goddess Inanna"
+    - language: Akkadian
+      text: "Property of the king"
+  current_location:
+    museum: The British Museum
+    display_case: Gallery 6, Case 12
+  discovery:
+    date: 1856-07-12
+    location: Nineveh, Assyria

@@ -1,0 +1,57 @@
+recipe:
+  metadata:
+    title: Chocolate Decadence Cake
+    author:
+      name: Anya Sharma
+      contact:
+        email: anya.sharma@example.com
+        phone: "+1-555-123-4567"
+    description: "A rich chocolate cake layered with ganache and a hint of orange zest."
+  ingredients:
+    - name: All-purpose Flour
+      quantity: 2
+      unit: cups
+    - name: Unsweetened Cocoa Powder
+      quantity: 3/4
+      unit: cup
+    - name: Baking Soda
+      quantity: 1 1/2
+      unit: tsp
+    - name: Salt
+      quantity: 1
+      unit: tsp
+    - name: Eggs
+      quantity: 2
+      unit: large
+    - name: Milk
+      quantity: 1
+      unit: cup
+    - name: Vegetable Oil
+      quantity: 1/2
+      unit: cup
+    - name: Vanilla Extract
+      quantity: 1
+      unit: tsp
+  instructions:
+    - order: 1
+      description: Preheat oven to 350°F (175°C). Grease and flour a 9-inch round cake pan.
+      duration: 5
+    - order: 2
+      description: In a large bowl, whisk together flour, cocoa powder, baking soda, and salt.
+      duration: 3
+    - order: 3
+      description: Add eggs, milk, and vegetable oil to dry ingredients. Blend on medium speed for 2 minutes.
+      duration: 4
+    - order: 4
+      description: Pour batter into prepared pan and bake for 30-35 minutes, or until a toothpick inserted into the center comes out clean.
+      duration: 30
+  nutrition:
+    calories: 350
+    fat:
+      grams: 25.0
+      type: saturated
+    carbohydrates:
+      grams: 42.0
+    protein:
+      grams: 8.0
+  tags[3]: dessert,chocolate,cake

@@ -1,0 +1,18 @@
+artifact:
+  name: Celestial Scepter
+  origin: Minoan Crete
+  discovery:
+    year: 1923
+    discoverer: Dr. Elena Marinos
+  materials[3]: bronze,lapis lazuli,gold
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 12.5
+  features[2]{type,description,condition}:
+    ceremonial,Used in ritual sky observations,excellent
+    decorative,Engraved with celestial motifs,good
+  provenance:
+    previous_owners[2]: Minoan Palace Museum,National Archaeology Museum
+    auction_history[1]{date,price_usd,auction_house}:
+      2025-06-15,2500000,Christie's

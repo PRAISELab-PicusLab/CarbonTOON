@@ -1,0 +1,22 @@
+museum:
+  name: "The Grand Art Museum"
+  founded_year: 1890
+  location:
+    city: "Paris"
+    country: "France"
+  director:
+    name: "Dr. Emily Carter"
+    tenure_years: 5
+  exhibitions[1]:
+    - title: "Impressionist Masterpieces"
+      year: 2023
+      artworks[1]:
+        - title: "Starry Night"
+          artist: "Vincent van Gogh"
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 73.7
+            width_cm: 92.1
+          on_loan: false
+  visitor_statistics:
+    annual_visitors: 1200000

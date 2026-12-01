@@ -1,0 +1,34 @@
+creature:
+    name: Zyrathax
+    species: Xenobiological Vastus
+    origin:
+      planet: Vortan-7
+      galaxy: Orion Prime
+    abilities:
+      - type: telepathic resonance
+        description: manipulates ambient energy fields to influence matter and consciousness
+        power_level: 8
+      - type: bioluminescent projection
+        description: emits volatile light patterns to communicate and disorient predators
+        power_level: 6
+    physical_traits:
+      height_cm: 320.5
+      coloration: "iridescent blue and gold with bioluminescent splotches"
+      limbs:
+        count: 8
+        types:
+          - quill-like
+          - tentacled
+          - bioluminescent
+          - multi-jointed
+    history:
+      first_sighting:
+        date: "2025-03-15"
+        location: "Gulf of Tlaloc, Earth"
+      known_encounters:
+        - date: "2025-04-02"
+          description: "Saw in remote Andes mountain range, fled when approached by researchers"
+        - date: "2026-01-09"
+          description: "Sensed by satellite due to unusual magnetic field readings in Antarctica"
+        - date: "2026-01-12"
+          description: "Observed in stratosphere over the North Atlantic, vanished after 17 minutes"

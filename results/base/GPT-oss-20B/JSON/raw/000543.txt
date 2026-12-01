@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "Sarcophagus of the High Priest",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "era": "New Kingdom"
+    },
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 29.9792,
+        "longitude": 31.1342
+      }
+    },
+    "materials": [
+      {
+        "type": "granite",
+        "percentage": 70
+      },
+      {
+        "type": "gold leaf",
+        "percentage": 30
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Egyptian Hieroglyphs",
+        "translation": "May the heart of the High Priest be pure."
+      },
+      {
+        "language": "Greek",
+        "translation": "The High Priest's soul is eternal."
+      }
+    ],
+    "condition": {
+      "status": "Restored",
+      "restoration": {
+        "last_date": "2024-01-10",
+        "notes": "Replaced missing stone panels and cleaned gold leaf."
+      }
+    }
+  }
+}

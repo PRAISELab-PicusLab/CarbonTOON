@@ -1,0 +1,25 @@
+title: Chocolate Chip Cookies
+author:
+  name: Jane Doe
+  profileUrl: "https://example.com/janedoe"
+ingredients[3]{name,quantity,unit}:
+  Chocolate Chips,200,grams
+  Sugar,100,grams
+  Butter,50,grams
+instructions[2]:
+  - stepNumber: 1
+    description: Mix all dry ingredients together.
+    timer:
+      durationMinutes: 5
+      optional: false
+  - stepNumber: 2
+    description: Bake at 180°C for 12 minutes.
+    timer:
+      durationMinutes: 12
+      optional: false
+nutrition:
+  calories: 250
+  fat: 12
+  carbohydrates: 35
+  protein: 4
+tags[3]: cookies,chocolate,dessert

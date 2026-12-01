@@ -1,0 +1,27 @@
+species:
+  name: Glimmerwing
+  habitat:
+    type: forest
+    climate: temperate
+    continents: [North America, South America, Europe]
+  lifespan:
+    average_years: 20
+    max_recorded: 25
+  diet:
+    primary: insect
+    secondary: [plant material, seeds]
+  appearance:
+    size:
+      length_cm: 30
+      weight_kg: 5
+    coloration:
+      primary_colors: [blue, green]
+  behavior:
+    migration_patterns: seasonal
+    social_structure: solitary
+  discovery:
+    discovery_date: 2023-04-15
+    discoverers[0]:
+      name: Dr. L. M. Virel
+      affiliation: Museum of Bioluminescent Species
+      contribution: first documented the Glimmerwing in the Amazon rainforest

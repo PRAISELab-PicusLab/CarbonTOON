@@ -1,0 +1,22 @@
+artifact:
+  name: Vase of the Nile
+  origin:
+    culture: Ancient Egyptian
+    era: New Kingdom
+    discovery_date: 2023-07-15
+  dimensions:
+    height_cm: 45.5
+    width_cm: 30
+  materials[3]: bronze,stone,glass
+  condition:
+    status: intact
+    restoration_history[1]:
+      - date: 2024-01-20
+        description: Repaired cracks and cleaned surface.
+  exhibitions[1]:
+    - location: Museum of Ancient Art
+      start_date: 2024-02-01
+      end_date: 2024-05-31
+      visitor_count: 12000
+  references[1]:
+    - citation: "Smith, J. (2022). The Nile Vases. Journal of Archaeology, 45(3), 123-145."

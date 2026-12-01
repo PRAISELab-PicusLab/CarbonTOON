@@ -1,0 +1,26 @@
+artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ancient Egyptian"
+    era: "Ptolemaic Period"
+    discovery_date: "1799-07-15"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+  materials:
+    - "Granodiorite"
+  condition:
+    status: "Fragmented"
+    restoration_history:
+      - date: "1802-04-01"
+        description: "Initial cleaning and consolidation of the stone."
+      - date: "1926-01-01"
+        description: "Further conservation treatments to stabilize the surface."
+  exhibitions:
+    - location: "British Museum"
+      start_date: "1802-01-01"
+      end_date: "2023-12-31"
+      visitor_count: 4000000
+  references:
+    - citation: "Adkins, Lesley, and Roy Adkins. The Keys of Egypt: The Race to Read the Hieroglyphs. HarperCollins, 2000."
+    - citation: "Parkinson, Richard. The Rosetta Stone. British Museum Press, 2005."

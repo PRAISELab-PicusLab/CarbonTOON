@@ -1,0 +1,25 @@
+planet:
+  name: Xantus Prime
+  mass: 6.8e24
+  orbit:
+    distance: 1.25
+    period: 420
+  atmosphere:
+    composition: Hydrogen,Helium,Methane
+    pressure: 101.2
+  moons[2]:
+    - name: Luna Xanta
+      radius: 1800
+      discovered_by: Anya Sharma
+      discovery_date: "2074-03-15"
+    - name: Kepler-X
+      radius: 1200
+      discovered_by: Jian Li
+      discovery_date: "2080-11-02"
+  rings[2]:
+    - inner_radius: 100000
+      outer_radius: 150000
+      composition: Ice,Dust
+    - inner_radius: 80000
+      outer_radius: 120000
+      composition: Silicates,Metals

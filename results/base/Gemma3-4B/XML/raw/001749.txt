@@ -1,0 +1,37 @@
+<planet>
+  <name>Xylos</name>
+  <type>Terrestrial</type>
+  <orbitalPeriod>420.5</orbitalPeriod>
+  <discovery>
+    <year>2342</year>
+    <method>Transit</method>
+    <discoverer>Dr. Aris Thorne</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>1.2</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Xylos</name>
+      <diameter>1800</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Stella Xylos</name>
+      <diameter>1200</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <width>500</width>
+      <composition>Ice, Dust</composition>
+    </ring>
+    <ring>
+      <width>200</width>
+      <composition>Silicates, Metals</composition>
+    </ring>
+  </rings>
+</planet>

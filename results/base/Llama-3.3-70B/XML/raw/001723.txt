@@ -1,0 +1,63 @@
+<recipe>
+  <title>Spicy Shrimp Pasta</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <profileUrl>https://example.com/emilyjmiller</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>400</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>10</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Bring a large pot of salted water to a boil.</instruction>
+      <durationMinutes>10</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Cook the spaghetti according to the package instructions until al dente.</instruction>
+      <durationMinutes>8</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Heat the tomato sauce in a large skillet over medium heat.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Add the shrimp to the skillet and cook until pink and fully cooked.</instruction>
+      <durationMinutes>4</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>20</fat>
+    <protein>35</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2022-01-01T12:00:00Z</created>
+  </metadata>
+</recipe>

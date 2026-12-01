@@ -1,0 +1,33 @@
+{
+  "creature": {
+    "name": "Xylar-7",
+    "classification": "Sentient Gastropod",
+    "origin": {
+      "planet": "Ky'than Prime",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "name": "Bio-luminescence",
+        "power_level": 7
+      },
+      {
+        "name": "Temporal Distortion (minor)",
+        "power_level": 3
+      }
+    ],
+    "habitat": {
+      "environment": "Subterranean Crystal Caves",
+      "temperature_range": "-10C to 25C",
+      "resources": [
+        "Crystalline Energy",
+        "Rare Minerals"
+      ]
+    },
+    "appearance": {
+      "color": "Iridescent Blue",
+      "size": "1.5 meters",
+      "distinctive_feature": "Possesses three retractable sensory tendrils"
+    }
+  }
+}

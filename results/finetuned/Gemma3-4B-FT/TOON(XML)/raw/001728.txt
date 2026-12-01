@@ -1,0 +1,50 @@
+recipe:
+  title: "Spicy Shrimp Pad See Ew"
+  author:
+    name: "Alice Chen"
+    role: "Chef"
+  ingredients:
+    - name: Shrimp
+      quantity: 1
+      unit: lb
+    - name: Noodles
+      quantity: 1
+      unit: lb
+      type: Rice Noodles
+    - name: Soy Sauce
+      quantity: 2
+      unit: tbsp
+    - name: Oyster Sauce
+      quantity: 1
+      unit: tbsp
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+    - name: Thai Basil
+      quantity: 1
+      unit: cup
+    - name: Vegetable Oil
+      quantity: 2
+      unit: tbsp
+  steps[4]:
+    - instruction: "Heat vegetable oil in a large wok or skillet over medium-high heat."
+      duration_minutes: 2
+      tools[1]: Wok/Skillet
+    - instruction: "Add garlic and stir-fry for 30 seconds."
+      duration_minutes: 1
+      tools[1]: Wok/Skillet
+    - instruction: "Add noodles and stir-fry for 2 minutes."
+      duration_minutes: 3
+      tools[1]: Wok/Skillet
+    - instruction: "Add shrimp, soy sauce, and oyster sauce. Stir-fry for 3 minutes, then garnish with Thai basil."
+      duration_minutes: 5
+      tools[1]: Wok/Skillet
+  nutrition:
+    calories: 650
+    protein_grams: 35
+    fat_grams: 25
+    carbohydrates_grams: 70
+  metadata:
+    cuisine: "Thai"
+    difficulty: "Intermediate"
+    published_date: "2023-10-27T10:00:00Z"

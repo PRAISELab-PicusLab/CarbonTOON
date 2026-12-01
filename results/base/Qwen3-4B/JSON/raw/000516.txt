@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Modern Masters: Contemporary Sculpture",
+    "curator": {
+      "name": "Dr. Elena Voss",
+      "contact": {
+        "email": "curator@veniceartexhibit.com",
+        "phone": "+39 02 1234 5678"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Lars Rieck",
+        "title": "Echoes of the City",
+        "year_created": 2023,
+        "medium": "cast aluminum and glass",
+        "dimensions": {
+          "height_cm": 120.5,
+          "width_cm": 85.3,
+          "depth_cm": 30.7
+        },
+        "provenance": [
+          {
+            "owner": "The Museums of Venice Foundation",
+            "acquisition_date": "2021-03-15T00:00:00Z"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2026-01-12T10:00:00Z",
+      "closing_date": "2026-01-26T18:00:00Z"
+    }
+  }
+}

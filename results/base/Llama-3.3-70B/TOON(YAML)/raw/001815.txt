@@ -1,0 +1,20 @@
+museum:
+  name: Museum of Art
+  location:
+    city: New York
+    country: USA
+  established_year: 1920
+  director:
+    name: Dr. Jane Smith
+    tenure_years: 10
+  galleries[1]:
+    - title: Modern Art
+      theme: Contemporary Painting
+      artworks[1]:
+        - title: Sunset
+          artist: John Doe
+          year_created: 2010
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 100
+            width_cm: 150

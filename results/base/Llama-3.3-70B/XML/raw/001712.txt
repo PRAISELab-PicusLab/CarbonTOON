@@ -1,0 +1,37 @@
+<creature>
+  <name>Zorvath Xylon</name>
+  <species>Xyloxian</species>
+  <origin>
+    <planet>Xylophia-IV</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <stats>
+    <height>250</height>
+    <weight>150</weight>
+    <age>500</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Telepathic Blast</name>
+      <power_level>80</power_level>
+      <type>Telepathy</type>
+    </ability>
+    <ability>
+      <name>Energy Shield</name>
+      <power_level>90</power_level>
+      <type>Defense</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Gorthok the Unyielding</name>
+      <species>Kraelion</species>
+      <role>Bodyguard</role>
+    </companion>
+    <companion>
+      <name>Xexu the Wise</name>
+      <species>N'Terian</species>
+      <role>Mentor</role>
+    </companion>
+  </companions>
+</creature>

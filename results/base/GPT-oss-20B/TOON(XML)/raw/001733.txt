@@ -1,0 +1,22 @@
+book:
+  title: The Great Adventure
+  author:
+    name: Jane Doe
+    nationality: American
+  publication:
+    year: 2023
+    publisher: Fiction House
+  chapters[1]:
+    - title: Chapter One
+      pageCount: 25
+      summary: An introduction to the journey.
+      sections[1]:
+        - heading: Setting the Stage
+          paragraphCount: 5
+          keyConcepts[3]: exploration,curiosity,perseverance
+  appendices[1]:
+    - topic: Glossary
+      pageStart: 200
+  metadata:
+    isbn: 978-1-23456-789-0
+    genres[2]: Fiction,Adventure

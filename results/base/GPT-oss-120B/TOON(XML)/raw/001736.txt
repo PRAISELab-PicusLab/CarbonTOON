@@ -1,0 +1,18 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "Jane Doe"
+    id: 12345
+  ingredients:
+    ingredient[2]{name,quantity,unit,optional}:
+      Tomato,2,cups,false
+      Beef,500,grams,true
+  instructions:
+    step[2]{description,duration_minutes}:
+      "Brown the beef in a pan.",10
+      "Add tomatoes and simmer.",20
+  nutrition:
+    calories: 650
+    protein_grams: 35
+    fat_grams: 20
+    carbs_grams: 60

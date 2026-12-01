@@ -1,0 +1,35 @@
+{
+  "exhibit": {
+    "title": "Echoes of Color",
+    "curator": {
+      "name": "Dr. Maya Patel",
+      "contact": {
+        "email": "m.patel@example.org",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Leonardo da Vinci",
+        "title": "Mona Lisa",
+        "year_created": 1503,
+        "medium": "Oil on poplar panel",
+        "dimensions": {
+          "height_cm": 77,
+          "width_cm": 53,
+          "depth_cm": 0
+        },
+        "provenance": [
+          {
+            "owner": "King Francis I of France",
+            "acquisition_date": "1527-01-01"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2026-02-01",
+      "closing_date": "2026-05-31"
+    }
+  }
+}

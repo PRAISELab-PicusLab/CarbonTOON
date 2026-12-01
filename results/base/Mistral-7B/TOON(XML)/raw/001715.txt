@@ -1,0 +1,32 @@
+creature:
+  name: Zyx-427
+  species: Vorlon
+  origin:
+    planet: Xyphar-9
+    galaxy: Andromeda
+  abilities[3]:
+    - type: Telepathy
+      description: Can read and influence minds
+      level: 8
+    - type: Energy Absorption
+      description: Absorbs and redirects energy
+      level: 6
+    - type: Regeneration
+      description: Rapid cellular regeneration
+      level: 9
+  physical_traits:
+    height: 215
+    weight: 120
+    eye_color: Bioluminescent Violet
+    limbs:
+      count: 6
+      type: Tentacle
+  history:
+    birth_date: 1987-05-15T00:00:00.000Z
+    events[2]:
+      - title: First Contact
+        year: 2005
+        impact: Initial encounter with humans
+      - title: Galactic Council
+        year: 2012
+        impact: Elected to the Intergalactic Council

@@ -1,0 +1,39 @@
+creature:
+  name: Xylos
+  species: Bioluminescent Arcanid
+  origin:
+    planet: Ky'than-7
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Chronal Distortion
+      description: Capable of briefly manipulating local temporal flow, allowing for short bursts of speed or subtle manipulations of causality.
+      power_level: 8
+    - type: Symbiotic Resonance
+      description: Able to establish a temporary link with organic lifeforms, sharing sensory input and briefly exchanging knowledge. Limited to relatively simple thought-processes.
+      power_level: 5
+  physical_traits:
+    height_cm: 210
+    coloration: Iridescent sapphire with trailing bands of gold
+    limbs[4]:
+      - type: Arm
+        count: 2
+        speciality: Enhanced manipulation
+      - type: Tentacle
+        count: 2
+        speciality: Fine sensory perception; mild defensive application
+      - type: Prehensile Tail
+        count: 1
+        speciality: Balance control; minor constricting ability
+      - type: Claws
+        count: 8
+        speciality: Grip enhancement
+  history:
+    first_sighting: "2387-03-15T14:22:00Z"
+    location: Kepler-186f Outpost Gamma
+    known_encounters[3]:
+      - date: "2412-09-22T08:17:00Z"
+        description:  First confirmed encounter with a research vessel, resulting in temporary disruption of navigation systems.
+      - date: "2425-01-10T23:55:00Z"
+        description: Attempted capture by the Galaxian Enforcement Commission demonstrated limited capability to phase through solid objects.
+      - date: "2450-08-28T10:00:00Z"
+        description: Detailed observations by the Xenobiological Institute on the planet Xantus, focusing on behavioral patterns during the seasonal aurora displays.

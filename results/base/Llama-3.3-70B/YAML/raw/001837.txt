@@ -1,0 +1,38 @@
+ecosystem:
+  name: Tropical Rainforest Ecosystem
+  location:
+    region: Amazon Basin
+    country: Brazil
+  climate:
+    type: Tropical
+    average_temperature_celsius: 25.5
+  flora:
+    - species: Philodendron bipinnatifidum
+      population_estimate: 1000000
+      conservation_status: Vulnerable
+    - species: Ceiba pentandra
+      population_estimate: 500000
+      conservation_status: Least Concern
+  fauna:
+    - species: Jaguar
+      population_estimate: 5000
+      diet: Carnivore
+      notable_behaviors:
+        - Solitary hunting
+        - Territorial marking
+    - species: Sloth
+      population_estimate: 20000
+      diet: Herbivore
+      notable_behaviors:
+        - Arboreal locomotion
+        - Low metabolic rate
+  research_projects:
+    - title: Biodiversity Assessment of Tropical Rainforests
+      lead_scientist: Dr. Maria Rodriguez
+      start_year: 2010
+    - title: Climate Change Impacts on Ecosystem Dynamics
+      lead_scientist: Dr. John Taylor
+      start_year: 2015
+    - title: Conservation Efforts for Endangered Species
+      lead_scientist: Dr. Sophia Patel
+      start_year: 2020

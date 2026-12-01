@@ -1,0 +1,30 @@
+creature:
+  name: Xylar
+  species: Crystalloid Sentient
+  origin:
+    planet: Kryll
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Manipulation
+      description: Can absorb and redirect various forms of energy.
+      power_level: 8
+    - type: Telepathic Communication
+      description: Able to communicate directly with other sentient beings.
+      power_level: 6
+  physical_traits:
+    height_cm: 280.0
+    coloration: Iridescent blue and silver
+    limbs:
+      count: 6
+      types: [tentacle, manipulator, stabilizer]
+  history:
+    first_sighting:
+      date: "2077-03-15"
+      location: Lunar Research Station Alpha
+    known_encounters[3]:
+      - date: "2078-11-22"
+        description: Brief, non-hostile contact with a research vessel near Jupiter.
+      - date: "2080-06-01"
+        description: Observed assisting a stranded mining colony on Ceres.
+      - date: "2082-09-10"
+        description: Detected transmitting complex mathematical sequences from the Kuiper Belt.

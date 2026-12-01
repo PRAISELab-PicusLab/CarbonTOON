@@ -1,0 +1,31 @@
+recipe:
+  title: "Miso-Glazed Salmon with Honey and Sesame"
+  cuisine: "Japanese"
+  difficulty: "medium"
+  prep_time_minutes: 15
+  cook_time_minutes: 20
+  ingredients[3]:
+    - name: "salmon fillet"
+      quantity: 2
+      unit: "pieces"
+    - name: "white miso paste"
+      quantity: 2
+      unit: "tablespoons"
+    - name: "honey"
+      quantity: 1
+      unit: "tablespoon"
+  steps[3]:
+    - instruction: "Preheat the oven to 375°F (190°C)."
+      duration_minutes: 5
+      tools: ["oven"]
+    - instruction: "In a small bowl, mix the miso paste and honey until smooth."
+      duration_minutes: 5
+      tools: ["bowl", "spoon"]
+    - instruction: "Place the salmon fillets on a baking sheet lined with parchment paper, and brush the miso-honey mixture evenly over the top."
+      duration_minutes: 10
+      tools: ["baking sheet", "parchment paper", "brush"]
+  nutrition:
+    calories: 450
+    protein_grams: 35
+    carbs_grams: 20
+    fat_grams: 25

@@ -1,0 +1,33 @@
+artifact:
+  metadata:
+    name: "Unknown Artifact XJ-42"
+    discovery_date: "2023-10-27"
+    origin_civilization: "Etruscan"
+    current_location: "National Archaeological Museum, Florence"
+  specifications:
+    dimensions:
+      length_cm: 25.5
+      width_cm: 18.2
+      height_cm: 7.1
+    materials:
+      - "Bronze"
+      - "Terracotta"
+      - "Gold Leaf"
+    age_years: 2700
+  analysis:
+    hypotheses:
+      - summary: "Ceremonial vessel used in religious rituals."
+        confidence_score: 0.75
+      - summary: "Offering container for funerary practices."
+        confidence_score: 0.60
+    researchers:
+      - name: "Dr. Alessia Romano"
+        institution: "University of Florence"
+        contribution: "Lead archaeologist and initial analysis."
+      - name: "Professor Kenji Tanaka"
+        institution: "Kyoto University"
+        contribution: "Materials analysis and dating."
+  related_artifacts:
+    - "Etruscan Sarcophagus 1987.23"
+    - "Bronze Mirror 2001.11"
+    - "Terracotta Figurine 1995.05"

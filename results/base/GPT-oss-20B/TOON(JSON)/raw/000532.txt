@@ -1,0 +1,21 @@
+museum:
+  name: The Grand Historical Museum
+  location:
+    city: Metropolis
+    country: Freedonia
+  founded_year: 1892
+  director:
+    name: Dr. Eleanor Finch
+    tenure_years: 7
+  collections[2]:
+    - title: Ancient Civilizations
+      era: Prehistoric to 5th Century
+      items[1]{name,type,origin_country,year_acquired,on_display}:
+        The Stone Tablet,Artifact,Egypt,1920,true
+    - title: Renaissance Art
+      era: 1400-1600
+      items[1]{name,type,origin_country,year_acquired,on_display}:
+        The Portrait of Lady Eleanor,Painting,Italy,1955,false
+  visitor_stats:
+    annual_visitors: 1200000
+    most_popular_collection: Ancient Civilizations

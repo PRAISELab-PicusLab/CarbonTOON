@@ -1,0 +1,102 @@
+{
+  "recipe": {
+    "title": "Spiced Mango & Coconut Curry with Black Rice",
+    "author": "Anya Sharma",
+    "cuisine": "Thai-inspired",
+    "servings": 4,
+    "prep_time_minutes": 20,
+    "cook_time_minutes": 30,
+    "ingredients": [
+      {
+        "name": "Mango",
+        "quantity": 2.0,
+        "unit": "lbs",
+        "description": "Ripe mangoes, peeled and diced"
+      },
+      {
+        "name": "Coconut Milk",
+        "quantity": 1.5,
+        "unit": "cans (13.5 oz)",
+        "description": "Full-fat coconut milk"
+      },
+      {
+        "name": "Red Curry Paste",
+        "quantity": 2,
+        "unit": "tbsp",
+        "description": "Thai red curry paste"
+      },
+      {
+        "name": "Lime Juice",
+        "quantity": 1,
+        "unit": "tbsp",
+        "description": "Fresh lime juice"
+      },
+      {
+        "name": "Fish Sauce",
+        "quantity": 2,
+        "unit": "tbsp",
+        "description": "Fish sauce"
+      },
+      {
+        "name": "Black Rice",
+        "quantity": 1,
+        "unit": "cup",
+        "description": "Uncooked black rice"
+      },
+      {
+        "name": "Shallots",
+        "quantity": 2,
+        "unit": "medium",
+        "description": "Finely chopped shallots"
+      },
+      {
+        "name": "Ginger",
+        "quantity": 1,
+        "unit": "inch",
+        "description": "Grated fresh ginger"
+      },
+      {
+        "name": "Cilantro",
+        "quantity": 0.5,
+        "unit": "cup",
+        "description": "Chopped fresh cilantro, for garnish"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Rinse the black rice thoroughly under cold water until the water runs clear.",
+        "duration_minutes": 5
+      },
+      {
+        "description": "In a saucepan, combine the rinsed black rice with 2 cups of water and bring to a boil. Reduce heat, cover, and simmer for 30-40 minutes, or until the rice is cooked through.",
+        "duration_minutes": 40
+      },
+      {
+        "description": "While the rice is cooking, heat 1 tbsp of coconut oil in a large skillet or wok over medium heat.",
+        "duration_minutes": 2
+      },
+      {
+        "description": "Add the shallots and ginger to the skillet and sauté for 2-3 minutes, until fragrant.",
+        "duration_minutes": 3
+      },
+      {
+        "description": "Stir in the red curry paste and cook for 1 minute more.",
+        "duration_minutes": 1
+      },
+      {
+        "description": "Pour in the coconut milk and bring to a simmer. Add the diced mango and lime juice. Cook for 5-7 minutes, or until the mango is heated through.",
+        "duration_minutes": 7
+      },
+      {
+        "description": "Season with fish sauce to taste.  Serve the curry over the cooked black rice, garnished with fresh cilantro.",
+        "duration_minutes": 2
+      }
+    ],
+    "nutrition": {
+      "calories": 350,
+      "fat_grams": 20,
+      "protein_grams": 10,
+      "carbohydrates_grams": 50
+    }
+  }
+}

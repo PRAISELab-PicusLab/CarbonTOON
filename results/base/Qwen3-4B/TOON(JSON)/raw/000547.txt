@@ -1,0 +1,25 @@
+creature:
+  name: Luminara
+  species: Nocturne Symbiote
+  age: 142
+  habitat:
+    region: Gossamer Wastes
+    climate: High-humidity, bioluminescent
+  abilities:
+    - type: Light Siphon
+      power_level: 8
+    - type: Tidal Resonance
+      power_level: 6
+  appearance:
+    size: medium
+    color_pattern: iridescent, bioluminescent, and opalescent
+  diet:
+    primary_foods:
+      - Gossamer Nectar
+      - Tidal Motes
+    hunting_methods:
+      - Symbiotic Lure
+      - Resonant Foraging
+  social_behavior:
+    group_size: 12
+    hierarchy_level: alpha

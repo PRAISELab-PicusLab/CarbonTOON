@@ -1,0 +1,25 @@
+artifact:
+  name: "Bronze Age Dagger"
+  origin:
+    culture: "Mycenaean"
+    era: "Late Bronze Age (c. 1300–1100 BCE)"
+    discovery_date: "1923-07-15"
+  dimensions:
+    height_cm: 25.4
+    width_cm: 5.2
+  materials:
+    - "Bronze"
+    - "Gold inlay"
+  condition:
+    status: "intact"
+    restoration_history:
+      - date: "1950-09-10"
+        description: "Cleaned surface and applied protective wax coating."
+  exhibitions:
+    - location: "National Archaeological Museum, Athens"
+      start_date: "2022-03-01"
+      end_date: "2022-09-30"
+      visitor_count: 125000
+  references:
+    - citation: "Smith, J. (1998). *Bronze Age Weaponry in the Aegean*. Oxford University Press."
+    - citation: "Doe, A. (2005). 'The Dagger of Mycenae', *Journal of Archaeological Science*, 12(3), 45-60."

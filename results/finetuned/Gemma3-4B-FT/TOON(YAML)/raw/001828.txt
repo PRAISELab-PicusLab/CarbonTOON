@@ -1,0 +1,30 @@
+artifact:
+  metadata:
+    name: AR-CIV-00732
+    discovery_date: "2024-03-15T14:32:00Z"
+    origin_civilization: Xylosian Dynasty
+    current_location: National Archaeological Museum, Xylosian City
+  specifications:
+    dimensions:
+      length_cm: 28.7
+      width_cm: 15.2
+      height_cm: 7.9
+    materials[3]: Ceramic,Gold,Obsidian
+    age_years: 1285
+  analysis:
+    hypotheses:
+      - description: "Likely used as a ceremonial offering vessel, evidenced by gold inlay and obsidian accents."
+        confidence_score: 0.85
+      - description: "Potentially a functional storage box used for storing valuable materials, based on size and reinforced construction."
+        confidence_score: 0.42
+    researchers[3]:
+      - name: Dr. Anya Sharma
+        institution: Xylosian University
+        contribution: "Initial analysis and material composition report."
+      - name: Professor Ben Carter
+        institution: University of North Xylos
+        contribution: "Comparative study of Xylosian pottery traditions."
+      - name: Isabella Rossi
+        institution: Institute of Ancient Studies, Xylosian City
+        contribution: "Linguistic analysis of potential inscriptions found on the artifact's base."
+  related_artifacts[3]: AR-CIV-0492,AR-CIV-1239,AR-CIV-0687

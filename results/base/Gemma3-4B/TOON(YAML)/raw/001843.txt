@@ -1,0 +1,31 @@
+festival{
+  name: "Sonic Bloom Festival"
+  city: "Barcelona"
+  venue: "Parc del Fòrum"
+  dates{
+    start: "2024-07-19"
+    end: "2024-07-21"
+  }
+  lineup{
+    - artist: "Cosmic Kids"
+      set_time: "22:00"
+      stage: "Nebula Stage"
+      special_guests: ["Lunar Echoes", "Stardust Collective"]
+    - artist: "Synthwave Sunset"
+      set_time: "23:30"
+      stage: "Retro Stage"
+      special_guests: []
+  }
+  types{
+    - category: "General Admission"
+      price: 85.00
+      availability: 500
+    - category: "VIP"
+      price: 199.00
+      availability: 200
+  }
+  sponsors{
+    main: "NovaTech Electronics"
+    secondary: ["SoundWave Audio", "Pixel Paradise"]
+  }
+}

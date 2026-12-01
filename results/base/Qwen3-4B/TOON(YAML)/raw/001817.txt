@@ -1,0 +1,25 @@
+artifact:
+  name: "Crescent of Ur"
+  origin:
+    civilization: "Sumerian"
+    era: "3100–2300 BCE"
+  composition:
+    materials[2]:
+      - type: "lapis lazuli"
+        percentage: 70
+      - type: "quartzite"
+        percentage: 30
+  dimensions:
+    height_cm: 34.2
+    width_cm: 21.5
+    depth_cm: 10.8
+  discovery:
+    location:
+      country: "modern-day Iraq"
+      site: "ancient Ur"
+    date: "2023-01-15T08:30:00Z"
+  features[2]:
+    - description: "Semitic inscriptions in cuneiform"
+      is_unique: true
+    - description: "Radiocarbon dating confirms 3200 BCE"
+      is_unique: false

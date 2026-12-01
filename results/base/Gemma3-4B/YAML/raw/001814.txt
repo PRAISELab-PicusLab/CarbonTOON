@@ -1,0 +1,24 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  discovery_date: "1928-07-15"
+  civilization: "Azmaran"
+  era: "Late Obsidian Dynasty"
+  materials:
+    - type: "Obsidian"
+      provenance: "Volcanic Peaks of Xylos"
+    - type: "Lapis Lazuli"
+      provenance: "Royal Mines of Eldoria"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.2
+  features:
+    - description: "Intricate serpent motif carved into the amulet's surface."
+      condition: "Excellent preservation, minimal surface wear."
+    - description: "Embedded with a single, iridescent blue gemstone."
+      condition: "Gemstone slightly chipped, but retains brilliance."
+    - description: "Evidence of ancient ritualistic markings."
+      condition: "Faint traces, partially obscured by age."
+  current_location:
+    museum: "The Alexandria Museum of Antiquities"
+    display_case: "Exhibit 3B, Case 12"

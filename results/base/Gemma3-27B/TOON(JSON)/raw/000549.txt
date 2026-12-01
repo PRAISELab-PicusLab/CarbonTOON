@@ -1,0 +1,23 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic period
+  materials[2]:
+    - type: granodiorite
+      quantity_grams: 1123000
+    - type: pigment
+      quantity_grams: 50
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[2]:
+    - description: Contains inscriptions in three scripts: Hieroglyphic, Demotic, and Ancient Greek.
+      estimated_age_years: 2200
+    - description: Crucial to deciphering Egyptian hieroglyphs.
+      estimated_age_years: 2200
+  current_location:
+    museum: British Museum
+    room: Room 4
+    display_case: EA24

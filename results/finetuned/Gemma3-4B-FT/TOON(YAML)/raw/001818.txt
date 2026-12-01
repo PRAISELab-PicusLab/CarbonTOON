@@ -1,0 +1,52 @@
+recipe:
+  name: "Spicy Sichuan Mapo Tofu"
+  author:
+    name: Jian Li
+    profile_url: "https://example.com/jianli"
+  metadata:
+    cuisine: Sichuan
+    difficulty: medium
+    servings: 2
+    tags[5]: tofu,spicy,mapo,vegetarian,chinese
+  ingredients[4]:
+    - name: Firm Tofu
+      quantity: 300
+      unit: grams
+      optional: false
+    - name: Doubanjiang (Fermented Chili Bean Paste)
+      quantity: 2
+      unit: tablespoons
+      optional: false
+    - name: Chili Oil
+      quantity: 1
+      unit: tablespoon
+      optional: true
+    - name: Garlic
+      quantity: 2
+      unit: cloves
+      optional: false
+  steps[6]:
+    - step: Press the tofu to remove excess water.
+      duration_minutes: 15
+      tools[1]: plate
+    - step: Crumble the tofu into small pieces.
+      duration_minutes: 5
+      tools[1]: knife
+    - step: Stir-fry garlic in chili oil until fragrant.
+      duration_minutes: 2
+      tools[1]: wok
+    - step: Add the doubanjiang and stir-fry for another minute.
+      duration_minutes: 1
+      tools[1]: wok
+    - step: Add the crumbled tofu and stir-fry for 5-7 minutes, until golden brown.
+      duration_minutes: 5
+      tools[1]: wok
+    - step: Add soy sauce and sesame oil, stir-fry for 30 seconds.
+      duration_minutes: 1
+      tools[1]: wok
+
+  nutritional_info:
+    calories: 350
+    protein: 20
+    fat: 25
+    carbohydrates: 15

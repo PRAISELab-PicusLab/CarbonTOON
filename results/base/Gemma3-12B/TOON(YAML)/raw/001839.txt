@@ -1,0 +1,22 @@
+creature:
+  name: Zephyr
+  species: Sylvani
+  age: 127
+  habitat:
+    type: Forest
+    location: Whisperwind Glade
+    features[3]: ancient trees, luminous moss, hidden springs, echoing caves
+  abilities[2]{name,description,power_level}:
+    - name: Luminescence
+      description: Emits a soft, calming light.
+      power_level: 7
+    - name: Shadowmeld
+      description: Briefly blends into shadows.
+      power_level: 4
+  diet:
+    primary_food: Moonberries
+    secondary_foods[2]: Sunfruit, Glowshrooms
+    feeding_times[3]: 06:00, 18:00, 23:00
+  social_behavior:
+    group_size: 8
+    hierarchy: alpha-led

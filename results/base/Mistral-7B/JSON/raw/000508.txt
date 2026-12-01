@@ -1,0 +1,41 @@
+{
+  "species": {
+    "name": "Luminous Glowfin",
+    "habitat": {
+      "type": "deep ocean",
+      "climate": "cold",
+      "continents": ["Antarctica", "South America"]
+    },
+    "lifespan": {
+      "average_years": 15,
+      "max_recorded": 22
+    },
+    "diet": {
+      "primary": "bioluminescent plankton",
+      "secondary": ["small fish", "squid"]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 45,
+        "weight_kg": 0.8
+      },
+      "coloration": {
+        "primary_colors": ["blue", "silver", "neon green"]
+      }
+    },
+    "behavior": {
+      "migration_patterns": "seasonal vertical migration between 200m and 1000m depths",
+      "social_structure": "schooling"
+    },
+    "discovery": {
+      "discovery_date": "2003-05-17",
+      "discoverers": [
+        {
+          "name": "Dr. Marina Voss",
+          "affiliation": "Marine Research Institute of Chile",
+          "contribution": "led the deep-sea expedition that first recorded the species"
+        }
+      ]
+    }
+  }
+}

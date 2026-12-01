@@ -1,0 +1,21 @@
+planet[1]{name,type,discovery,moons,atmosphere,rings}:
+  name: Xylos
+  type: gas giant
+  discovery:
+    year: 2342
+    method: telescope
+    observer: "Galactic Survey Team 7"
+  moons[2]{name,diameter,orbit_period}:
+    name: Lyra
+    diameter: 3456
+    orbit_period: 12.5
+    name: Kael
+    diameter: 1234
+    orbit_period: 0.8
+  atmosphere:
+    composition: hydrogen,helium,methane
+    pressure: 150000
+    temperature: -120
+  rings[1]{width,composition}:
+    width: 5000
+    composition: ice,dust

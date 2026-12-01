@@ -1,0 +1,29 @@
+creature:
+  name: "Zorvath the Voidweaver"
+  species: "Nebulon"
+  age: 427
+  origin:
+    planet: "Xypharion"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Void Manipulation"
+      power_level: 87
+    - type: "Quantum Teleportation"
+      power_level: 72
+  appearance:
+    color: "iridescent violet"
+    size: "large"
+    limbs:
+      count: 6
+      types:
+        - "tentacle"
+        - "wing"
+        - "pincer"
+        - "tail"
+  companions:
+    - name: "Kryll"
+      species: "Stellar Hound"
+      role: "hunter"
+    - name: "Nyxara"
+      species: "Crystal Sprite"
+      role: "advisor"

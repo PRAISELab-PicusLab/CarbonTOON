@@ -1,0 +1,44 @@
+exhibit:
+  title: "Modern Art Revolution"
+  curator:
+    name: "Dr. Emily Carter"
+    contact:
+      email: emily.carter@museum.org
+      phone: "+11234567890"
+  artworks[3]:
+    - id: "ART-001"
+      artist: "Leonardo da Vinci"
+      title: "The Last Supper"
+      year: 1495
+      medium: Oil on plaster
+      dimensions:
+        height_cm: 72
+        width_cm: 79
+      provenance[1]:
+        - owner: "King's Collection"
+          acquisition_date: "2010-01-15T10:00:00Z"
+    - id: "ART-002"
+      artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 92
+        width_cm: 73
+      provenance[1]:
+        - owner: "Louvre Museum"
+          acquisition_date: "1940-10-27T14:30:00Z"
+    - id: "ART-003"
+      artist: "Pablo Picasso"
+      title: "Les demoiselles d'Avignon"
+      year: 1907
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 118
+        width_cm: 114
+      provenance[1]:
+        - owner: "MoMA Collection"
+          acquisition_date: "1933-07-22T11:15:00Z"
+  schedule:
+    opening_date: "2025-03-15T09:00:00Z"
+    closing_date: "2025-05-31T17:00:00Z"

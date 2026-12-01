@@ -1,0 +1,40 @@
+recipe:
+  title: "Spicy Garlic Butter Shrimp"
+  author:
+    name: "Lena Marquez"
+    contact: "lmarquez@cookingpros.com"
+  ingredients[3]{name,quantity,unit}:
+    - name: "Shrimp"
+      quantity: 1.5
+      unit: "lb"
+    - name: "Garlic"
+      quantity: 4
+      unit: "cloves"
+    - name: "Butter"
+      quantity: 0.5
+      unit: "cup"
+  instructions[4]{stepNumber,description, timer}:
+    - stepNumber: 1
+      description: "Boil shrimp in salted water for 2-3 minutes until pink and tender."
+      timer:
+        seconds: 120
+    - stepNumber: 2
+      description: "In a large pot, melt 0.5 cup butter over medium heat."
+      timer:
+        seconds: 30
+    - stepNumber: 3
+      description: "Add minced garlic and sauté for 1-2 minutes until fragrant."
+      timer:
+        seconds: 60
+    - stepNumber: 4
+      description: "Add shrimp back to the pot and cook for 1-2 minutes, stirring occasionally."
+      timer:
+        seconds: 90
+  metadata:
+    cuisine: "American"
+    difficulty: "medium"
+    servings: 4
+  nutrition:
+    calories: 240
+    fat: 12.5
+    carbohydrates: 10.2

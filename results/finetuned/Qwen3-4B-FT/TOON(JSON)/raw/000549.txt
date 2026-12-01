@@ -1,0 +1,23 @@
+artifact:
+  name: "Sumerian Standard Vessel"
+  origin:
+    culture: Sumerians
+    period: Early Bronze Age (circa 2600–2334 BCE)
+  materials[2]:
+    - type: "clay"
+      quantity_grams: 5670
+    - type: "lapis lazuli"
+      quantity_grams: 142
+  dimensions:
+    height_cm: 28.5
+    width_cm: 18.2
+    depth_cm: 10.8
+  features[2]:
+    - description: "Distinctive rim with decorative incised motifs and impressed signs"
+      estimated_age_years: 2500
+    - description: "Slight wear on the base indicating repeated use"
+      estimated_age_years: 2500
+  current_location:
+    museum: British Museum
+    room: Antiquities 3
+    display_case: Case A23

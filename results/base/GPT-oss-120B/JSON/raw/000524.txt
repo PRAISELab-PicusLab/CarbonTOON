@@ -1,0 +1,34 @@
+{
+  "exhibit": {
+    "title": "Renaissance Masterpieces",
+    "curator": {
+      "name": "Dr. Isabella Martinez",
+      "contact": {
+        "email": "imartinez@museum.org",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "artifact-001",
+        "name": "The Birth of Venus",
+        "artist": "Sandro Botticelli",
+        "year": 1486,
+        "medium": "Tempera on canvas",
+        "provenance": {
+          "previous_owners": [
+            "Lorenzo de' Medici",
+            "Uffizi Gallery"
+          ],
+          "acquisition_date": "2022-03-15"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 172.5,
+          "width_cm": 278.0,
+          "depth_cm": 5.0
+        }
+      }
+    ]
+  }
+}

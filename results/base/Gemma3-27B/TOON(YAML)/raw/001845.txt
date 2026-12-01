@@ -1,0 +1,36 @@
+ecosystem:
+  name: The Crystalline Forests of Xylos
+  location:
+    planet: Xylos
+    region: The Azure Basin
+  climate:
+    average_temperature_c: 15.5
+    seasonal_patterns:
+      - Wet Season
+      - Dry Season
+      - Bioluminescence Bloom
+  flora[3]:
+    - species: Lumiflora crystallis
+      population_estimate: 500000
+      dominant_color: Azure
+    - species: Xylos Fern
+      population_estimate: 2500000
+      dominant_color: Emerald
+    - species: Sunstone Bloom
+      population_estimate: 100000
+      dominant_color: Gold
+  fauna[2]:
+    - species: Skyray Mantas
+      population_estimate: 5000
+      diet_type: Filter Feeder
+      notable_behavior: Bioluminescent displays during mating season
+    - species: Crystal Striders
+      population_estimate: 10000
+      diet_type: Herbivore
+      notable_behavior: Mimicry of crystalline structures for camouflage
+  human_impact:
+    pollution_level: 3.2
+    conservation_status: Vulnerable
+    projects[1]:
+      - name: The Azure Basin Restoration Initiative
+        start_year: 2077

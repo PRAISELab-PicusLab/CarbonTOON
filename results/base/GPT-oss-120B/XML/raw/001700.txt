@@ -1,0 +1,91 @@
+<recipe>
+  <title>Celestial Lavender Honey Tart</title>
+  <author>
+    <name>Aurelia Moon</name>
+    <contact>
+      <email>aurelia.moon@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Unsalted butter</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Granulated sugar</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Honey</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Dried lavender buds</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Egg</name>
+      <quantity>1</quantity>
+      <unit>unit</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat the oven to 180°C (350°F) and grease a tart pan.</instruction>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Combine flour, butter, and sugar in a bowl; mix until crumbly, then press into the pan to form the crust.</instruction>
+      <duration>
+        <minutes>15</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Whisk the egg with honey and lavender; pour over the crust.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Bake for 25 minutes until golden, then let cool before serving.</instruction>
+      <duration>
+        <minutes>25</minutes>
+      </duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>
+      <grams>18</grams>
+    </fat>
+    <protein>
+      <grams>5</grams>
+    </protein>
+    <carbohydrates>
+      <grams>45</grams>
+    </carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>dessert</tag>
+    <tag>vegetarian</tag>
+    <tag>lavender</tag>
+  </tags>
+  <metadata>
+    <created_at>2023-11-15T08:30:00Z</created_at>
+  </metadata>
+</recipe>

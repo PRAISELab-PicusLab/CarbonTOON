@@ -1,0 +1,37 @@
+<mythicalCreature>
+  <creature>
+    <name>Phoenix of the Eternal Flame</name>
+    <species>Divine Firebird</species>
+    <age>500</age>
+    <habitat>
+      <region>Volcanic Highlands</region>
+      <climate>Extreme Heat</climate>
+    </habitat>
+    <abilities>
+      <ability>
+        <name>Eternal Rebirth</name>
+        <powerLevel>95</powerLevel>
+        <element>Fire</element>
+      </ability>
+      <ability>
+        <name>Solar Flare</name>
+        <powerLevel>85</powerLevel>
+        <element>Fire</element>
+      </ability>
+    </abilities>
+    <appearance>
+      <height>2.5</height>
+      <color>Crimson and Gold</color>
+      <features>
+        <feature>
+          <type>Wings</type>
+          <description>Glowing, fiery wings with golden tips</description>
+        </feature>
+        <feature>
+          <type>Tail</type>
+          <description>Long, feathered tail with a flame-like pattern</description>
+        </feature>
+      </features>
+    </appearance>
+  </creature>
+</mythicalCreature>

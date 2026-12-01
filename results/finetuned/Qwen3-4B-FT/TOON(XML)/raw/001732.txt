@@ -1,0 +1,23 @@
+recipe:
+  title: Chocolate Avocado Mousse
+  author:
+    name: Ada Lovelace
+    contact:
+      email: ada@example.com
+      phone: +14155550199
+  ingredients[2]:
+    - name: Avocado
+      quantity: 2.5
+      unit: kg
+    - name: Chocolate
+      quantity: 500
+      unit: g
+  instructions[2]:
+    - description: Melt chocolate and mix with mashed avocado.
+      duration: PT10M
+    - description: Chill and serve chilled.
+      duration: PT5M
+  nutrition:
+    calories: 250
+    fat: 18
+    protein: 12

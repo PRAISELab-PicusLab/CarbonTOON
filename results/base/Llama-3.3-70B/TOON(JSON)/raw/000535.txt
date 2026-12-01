@@ -1,0 +1,21 @@
+artifact:
+  name: Artefact-001
+  type: Tool
+  materials[2]: Stone,Wood
+  dimensions:
+    height_cm: 10.5
+    width_cm: 5.2
+    depth_cm: 2.1
+  discovery:
+    date: 2024-05-15
+    location:
+      latitude: 37.7749
+      longitude: -122.4194
+    team[1]:
+      - member_name: Dr. Jane Smith
+        role: Archaeologist
+        experience_years: 15
+  hypotheses[1]:
+    - theory: Used for hunting
+      proposed_by: Dr. John Doe
+      evidence: Presence of blood residue and wear patterns consistent with animal skin processing

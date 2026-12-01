@@ -1,0 +1,20 @@
+artifact:
+  name: Serpent's Eye Amulet
+  discovery_date: "1923-10-27"
+  origin:
+    civilization: Xylosian
+    era: Terran Period IV
+  materials[2]{type,provenance}:
+    Obsidian,Volcanic Plateau of Aerilon
+    Silver,Cloud Mining Operations
+  dimensions:
+    height_cm: 15.7
+    width_cm: 7.8
+    depth_cm: 3.5
+  features[3]{description,condition}:
+    Engraved with symbolic constellations,Good - minor surface wear
+    Hypoallergenic silver plating,Excellent - no signs of deterioration
+    The central ruby exhibits slight thermal conductivity,Stable - maintains consistent energy output
+  current_location:
+    museum: The Celestial Archives Museum
+    display_case: 7B-Rho-Omega-3

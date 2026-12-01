@@ -1,0 +1,25 @@
+artifact:
+  name: "The Obsidian Heirloom"
+  origin:
+    civilization: "Cult of the Shining Earth"
+    estimated_age: 3200
+  materials:
+    - type: "obsidian"
+      provenance: "Molten Rock Spine, Volcanic Range of the West"
+    - type: "gilded copper"
+      provenance: "Ritual Forging Hall, City of Liora"
+  dimensions:
+    height_cm: 47.2
+    width_cm: 23.5
+    depth_cm: 11.8
+  inscriptions:
+    - language: "Cultic Syllabary"
+      text: "I am the First Flame, the Unbroken Path, the Heart of the World"
+    - language: "Cultic Syllabary"
+      text: "The Shining Earth is the Mother, the Fire, the Unseen"
+  current_location:
+    museum: "The British Museum"
+    display_case: "Ancient Civilizations Exhibit, Room 12A"
+  discovery:
+    date: "2023-04-05"
+    location: "Monte Verde, Chile"

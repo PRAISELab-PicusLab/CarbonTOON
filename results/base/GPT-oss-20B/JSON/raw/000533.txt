@@ -1,0 +1,31 @@
+{
+  "planet": {
+    "name": "Kepler-442b",
+    "type": "terrestrial",
+    "discovery": {
+      "year": 2015,
+      "method": "transit"
+    },
+    "atmosphere": {
+      "composition": ["CO2", "N2", "O2"],
+      "pressure": 101.3
+    },
+    "moons": [
+      {
+        "name": "Kepler-442b I",
+        "diameter_km": 3000,
+        "orbital_period_days": 12,
+        "features": [
+          {
+            "type": "crater",
+            "description": "Large impact crater 200 km across"
+          }
+        ]
+      }
+    ],
+    "surface": {
+      "temperature_c": 15,
+      "gravity_ms2": 9.8
+    }
+  }
+}

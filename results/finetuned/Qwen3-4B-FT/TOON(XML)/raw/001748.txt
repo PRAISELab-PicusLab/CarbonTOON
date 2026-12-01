@@ -1,0 +1,28 @@
+recipe {
+  title: "Roasted Vegetable Quiche"
+  author {
+    name: "Jane Smith"
+    contact: jane.smith@example.com
+  }
+  ingredients[3]{name,quantity,unit}:
+    "Carrots",0.5,"kg"
+    "Spinach",1.0,"kg"
+    "Cheese",0.2,"kg"
+  instructions[2]:
+    stepNumber: 1
+    timer.seconds: 20
+    description: "Preheat oven to 180°C (350°F). Prepare all ingredients."
+    stepNumber: 2
+    timer.seconds: 15
+    description: "Mix ingredients and cook on the stove until bubbly."
+  metadata {
+    cuisine: "French"
+    difficulty: "easy"
+    servings: 4
+  }
+  nutrition {
+    calories: 450
+    fat: 25.5
+    carbohydrates: 50
+  }
+}

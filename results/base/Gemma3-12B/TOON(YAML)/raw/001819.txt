@@ -1,0 +1,37 @@
+to
+exhibit:
+  title: "Echoes of the Past: A Retrospective"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact_email: "eleanor.vance@example.com"
+  opening_date: "2024-03-15"
+  closing_date: "2024-06-30"
+  artworks[2]{artist,title,year_created,medium,dimensions,provenance,on_loan,gallery_location}:
+    0:
+      artist: "Julian Bellweather"
+      title: "Crimson Bloom"
+      year_created: 1928
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 90.2
+      provenance:
+        previous_owners: "Lord Ashworth, The Sterling Collection"
+        acquisition_date: "2023-11-01"
+      on_loan: false
+      gallery_location:
+        room_number: "3B"
+    1:
+      artist: "Seraphina Moreau"
+      title: "Ephemeral Reflections"
+      year_created: 2005
+      medium: "Watercolor on Paper"
+      dimensions:
+        height_cm: 45.8
+        width_cm: 60.1
+      provenance:
+        previous_owners: "Private Collection, Geneva"
+        acquisition_date: "2023-12-10"
+      on_loan: true
+      gallery_location:
+        room_number: "1A"

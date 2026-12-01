@@ -1,0 +1,41 @@
+{
+  "puzzle": {
+    "title": "Logic Puzzle Example",
+    "description": "A brief summary of the logic puzzle.",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 30
+    },
+    "author": {
+      "name": "John Doe",
+      "contact": {
+        "email": "johndoe@example.com",
+        "website": "https://johndoe.example.com"
+      }
+    },
+    "hints": [
+      {
+        "text": "First hint to help solve the puzzle.",
+        "relevance_score": 0.8
+      },
+      {
+        "text": "Second hint to assist in solving the puzzle.",
+        "relevance_score": 0.9
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "First step: Analyze the given information.",
+        "expected_answer": "Solution for the first step."
+      },
+      {
+        "instruction": "Second step: Use deduction to find the next clue.",
+        "expected_answer": "Solution for the second step."
+      }
+    ],
+    "metadata": {
+      "tags": ["logic", "puzzle", "brain-teaser"],
+      "date_created": "2022-01-01T00:00:00Z"
+    }
+  }
+}

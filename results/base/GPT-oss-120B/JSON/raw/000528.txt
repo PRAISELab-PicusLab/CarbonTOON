@@ -1,0 +1,37 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disc",
+    "origin": {
+      "culture": "Minoan",
+      "period": "Late Bronze Age"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Electrum"
+    },
+    "dimensions": {
+      "height_cm": 5,
+      "width_cm": 12,
+      "depth_cm": 0
+    },
+    "location": {
+      "current_museum": "National Archaeological Museum, Athens",
+      "room": "Gallery 3"
+    },
+    "provenance": {
+      "history": [
+        {
+          "event": "discovered",
+          "date": "2023-06-15",
+          "location": "Kavala region, Greece"
+        }
+      ]
+    },
+    "images": [
+      {
+        "url": "https://museum.org/images/golden_sun_disc.jpg",
+        "description": "Front view of the golden sun disc showing intricate motifs."
+      }
+    ]
+  }
+}

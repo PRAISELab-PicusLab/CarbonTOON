@@ -1,0 +1,30 @@
+recipe[1]{title,author,ingredients,instructions,nutrition}:
+  title: "Spaghetti Carbonara"
+  author:
+    id: "A123"
+    name: "Gordon Ramsay"
+  ingredients[3]{name,quantity,unit,optional}:
+    - name: "Spaghetti"
+      quantity: 200
+      unit: "grams"
+      optional: false
+    - name: "Guanciale"
+      quantity: 100
+      unit: "grams"
+      optional: false
+    - name: "Egg Yolks"
+      quantity: 3
+      unit: null
+      optional: false
+  instructions[3]{description,duration_minutes}:
+    - description: "Cook spaghetti according to package directions."
+      duration_minutes: 8
+    - description: "While pasta cooks, dice guanciale and cook until crispy."
+      duration_minutes: 5
+    - description: "Whisk egg yolks with grated Pecorino Romano cheese and black pepper. Toss cooked pasta with guanciale and egg mixture."
+      duration_minutes: 2
+  nutrition:
+    calories: 500
+    protein_grams: 25.0
+    fat_grams: 30.0
+    carbs_grams: 40.0

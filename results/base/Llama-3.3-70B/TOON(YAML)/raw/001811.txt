@@ -1,0 +1,37 @@
+expedition:
+  name: Interplanetary Expedition Alpha
+  launch_date: 2025-06-15
+  destination:
+    planet: Mars
+    moons:
+      - Phobos
+      - Deimos
+  crew:
+    - role: Commander
+      name: John Smith
+      age: 35
+      skills:
+        - Leadership
+        - Pilot
+        - Navigation
+    - role: Engineer
+      name: Jane Doe
+      skills:
+        - Mechanical Engineering
+        - Electronics
+        - Robotics
+  cargo:
+    supplies:
+      food_kg: 1000
+      water_liters: 500
+    equipment:
+      - type: Communication Devices
+        quantity: 5
+      - type: Life Support Systems
+        quantity: 3
+  mission_objectives:
+    primary: Investigate Martian Geology
+    secondary:
+      - Study Martian Atmosphere
+      - Search for Biosignatures
+      - Test New Spacecraft Technologies

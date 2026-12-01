@@ -1,0 +1,34 @@
+ecosystem:
+  name: Xylosian Rainforest
+  location:
+    planet: Aethel
+    region: Equatorial Zone
+  climate:
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 3200
+  flora[2]:
+    - species: Lumiflora arboria
+      population_estimate: 1500000
+      conservation_status: least concern
+    - species: Shadowvine creepens
+      population_estimate: 800000
+      conservation_status: vulnerable
+  fauna[2]:
+    - species: Skyray manta
+      average_weight_kg: 150.7
+      diet_type: filter feeder
+      conservation_status: near threatened
+    - species: Groundstrider hexapod
+      average_weight_kg: 45.2
+      diet_type: herbivore
+      conservation_status: least concern
+  researchers[3]:
+    - name: Dr. Aris Thorne
+      specialization: Xenobotany
+      years_active: 12
+    - name: Lena Hanson
+      specialization: Exozoology
+      years_active: 8
+    - name: Jian Li
+      specialization: Atmospheric Science
+      years_active: 20

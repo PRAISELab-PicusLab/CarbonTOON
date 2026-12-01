@@ -1,0 +1,63 @@
+<creature>
+  <name>Glimmerwing</name>
+  <species>Lumin Draconis</species>
+  <age>250</age>
+  <appearance>
+    <height>150.5</height>
+    <color>Iridescent Blue</color>
+    <markings>Silver scales along the spine</markings>
+  </appearance>
+  <habitat>
+    <type>Mystical Forest</type>
+    <location>Eldoria</location>
+    <temperature>18.2</temperature>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Luminary Breath</name>
+      <level>8</level>
+      <cooldown>60</cooldown>
+    </ability>
+    <ability>
+      <name>Shadow Meld</name>
+      <level>6</level>
+      <cooldown>30</cooldown>
+    </ability>
+    <ability>
+      <name>Echolocation</name>
+      <level>9</level>
+      <cooldown>10</cooldown>
+    </ability>
+  </abilities>
+  <history>
+    <origin>Born from a fallen star in the Crystal Caves</origin>
+    <majorEvents>
+      <event>
+        <eventName>The Great Convergence</eventName>
+        <year>120</year>
+      </event>
+      <event>
+        <eventName>Defense of Eldoria</eventName>
+        <year>185</year>
+      </event>
+      <event>
+        <eventName>Discovery of the Sunstone</eventName>
+        <year>220</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>Friend</relationType>
+      <individual>Old Man Willow</individual>
+    </relationship>
+    <relationship>
+      <relationType>Rival</relationType>
+      <individual>Nightshade</individual>
+    </relationship>
+    <relationship>
+      <relationType>Offspring</relationType>
+      <individual>Sparkwing</individual>
+    </relationship>
+  </relationships>
+</creature>

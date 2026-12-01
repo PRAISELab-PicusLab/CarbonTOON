@@ -1,0 +1,49 @@
+museum:
+  name: Metropolitan Museum of Art
+  location:
+    city: New York
+    country: USA
+  founded_year: 1870
+  director:
+    name: Max Hollein
+    tenure_years: 5
+  exhibits:
+    - title: Starry Night
+      artist: Vincent van Gogh
+      year: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_loan: false
+      provenance:
+        previous_owners:
+          - Paul Gauguin
+          - Emily Bell
+        acquisition_date: 1941-11-13
+    - title: The Scream
+      artist: Edvard Munch
+      year: 1893
+      medium: Tempera and casein on cardboard
+      dimensions:
+        height_cm: 91
+        width_cm: 73.5
+      on_loan: true
+      provenance:
+        previous_owners:
+          - Jens Thiis
+          - Oslo National Gallery
+        acquisition_date: 1910-05-23
+    - title: Girl with a Pearl Earring
+      artist: Johannes Vermeer
+      year: 1665
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 44.5
+        width_cm: 39
+      on_loan: false
+      provenance:
+        previous_owners:
+          - Pieter van Ruijven
+          - Arnoldus des Tombe
+        acquisition_date: 1903-06-30

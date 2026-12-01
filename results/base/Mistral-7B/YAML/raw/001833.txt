@@ -1,0 +1,35 @@
+planet:
+  name: "Xypharion"
+  type: "gas giant"
+  discovery:
+    year: 2245
+    method: "quantum telescope"
+  atmosphere:
+    composition:
+      - "hydrogen"
+      - "helium"
+      - "methane"
+      - "ammonia"
+    pressure: 1200
+    temperature: 150
+  moons:
+    - name: "Veythos"
+      diameter_km: 3400
+      orbital_period_days: 12.5
+      surface_features:
+        - feature_type: "crater"
+          description: "A massive impact crater formed by a collision with an asteroid"
+          coordinates: "45°N, 180°E"
+        - feature_type: "mountain range"
+          description: "A towering range of crystalline peaks"
+          coordinates: "20°S, 90°W"
+    - name: "Zorath"
+      diameter_km: 1800
+      orbital_period_days: 24.7
+      surface_features:
+        - feature_type: "canyon"
+          description: "A vast chasm cutting through the moon's surface"
+          coordinates: "60°N, 45°E"
+        - feature_type: "ice field"
+          description: "A frozen plain of volatile ices"
+          coordinates: "15°S, 120°W"

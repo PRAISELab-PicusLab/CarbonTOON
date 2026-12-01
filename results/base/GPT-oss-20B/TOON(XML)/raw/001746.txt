@@ -1,0 +1,15 @@
+recipe:
+  name: Spaghetti Carbonara
+  author: Chef Luigi
+  cuisine: Italian
+  prepTime: PT15M
+  cookTime: PT20M
+  servings: 4
+  ingredients[1]{name,quantity,unit}:
+    Spaghetti,200,grams
+  instructions[1]{order,description,duration}:
+    1,Boil water and cook spaghetti until al dente.,PT15M
+  nutrition:
+    calories: 550
+    protein: 20
+    fat: 22

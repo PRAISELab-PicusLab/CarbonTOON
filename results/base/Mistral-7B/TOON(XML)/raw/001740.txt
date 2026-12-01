@@ -1,0 +1,24 @@
+creature:
+  name: "Zyxar"
+  species: "Luminar"
+  age: 125
+  habitat:
+    type: "crystal caverns"
+    location: "The Shimmering Depths"
+    temperature: 15.5
+  abilities[3]{name,level,cooldown}:
+    "Photon Burst",10,30
+    "Gravity Well",7,60
+    "Chronal Shift",5,120
+  appearance:
+    height: 210
+    color: "iridescent blue"
+    markings: "bioluminescent veins"
+  history:
+    origin: "born from a cosmic anomaly"
+    majorEvents[2]{eventName,year}:
+      "First Contact",2045
+      "The Great Convergence",2110
+  relationships[2]{relationType,individual}:
+    "ally","The Celestial Watch"
+    "mentor","Eldrin the Ancient"

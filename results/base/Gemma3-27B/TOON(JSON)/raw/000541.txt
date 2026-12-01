@@ -1,0 +1,44 @@
+museum:
+  name: The National Gallery
+  location:
+    city: London
+    country: United Kingdom
+  established_year: 1824
+  director: Gabriele Finaldi
+  opening_hours:
+    weekdays: "10:00 - 18:00"
+    weekends: "10:00 - 17:00"
+  exhibits[3]:
+    - title: The Arnolfini Portrait
+      artist: Jan van Eyck
+      year_created: 1434
+      medium: Oil on oak panel
+      dimensions:
+        height_cm: 82.2
+        width_cm: 60.0
+      on_display: true
+      provenance[1]:
+        owner: Giovanni Arnolfini
+        acquisition_date: "1434-01-01"
+    - title: Sunflowers
+      artist: Vincent van Gogh
+      year_created: 1888
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 92.5
+        width_cm: 73.0
+      on_display: true
+      provenance[1]:
+        owner: Theo van Gogh
+        acquisition_date: "1888-08-01"
+    - title: Water Lilies
+      artist: Claude Monet
+      year_created: 1915
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 195.0
+        width_cm: 188.0
+      on_display: false
+      provenance[1]:
+        owner: Musée de l'Orangerie
+        acquisition_date: "1957-01-01"

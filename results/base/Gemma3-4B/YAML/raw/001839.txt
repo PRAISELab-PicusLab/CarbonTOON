@@ -1,0 +1,29 @@
+creature:
+  name: "Silvanus"
+  species: "Lumiflora"
+  age: 78
+  habitat:
+    type: "Forest"
+    location: "Whisperwood Glade"
+    features:
+      - "Glowstone moss"
+      - "Ancient trees"
+      - "Constant twilight"
+  abilities:
+    - name: "Photosynthetic Pulse"
+      description: "Releases a burst of light and energy to heal allies or stun enemies."
+      power_level: 8
+    - name: "Root Meld"
+      description: "Can temporarily merge with tree roots for camouflage and rapid movement."
+      power_level: 6
+  diet:
+    primary_food: "Sunlight"
+    secondary_foods:
+      - "Phosphorescent fungi"
+      - "Dewdrop nectar"
+    feeding_times:
+      - "06:00"
+      - "22:00"
+  social_behavior:
+    group_size: 3
+    hierarchy: "Egalitarian"

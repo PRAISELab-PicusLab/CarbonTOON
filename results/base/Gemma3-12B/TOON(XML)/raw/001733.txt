@@ -1,0 +1,22 @@
+book:
+  title: The Obsidian Labyrinth
+  author:
+    name: Elara Blackwood
+    nationality: British
+  publication:
+    year: 2024
+    publisher: Shadowfall Press
+  chapters[1]:
+    title: The Whispering Gate
+    pageCount: 120
+    summary: "A young mage discovers a hidden portal leading to a forgotten realm."
+    sections[1]:
+      heading: Entering the Realm
+      paragraphCount: 15
+      keyConcepts[3]: Ancient Magic, Dimensional Rifts, Prophecy
+  appendices[1]:
+    topic: Glossary of Terms
+    pageStart: 250
+  metadata:
+    isbn: 978-0321765723
+    genres[2]: Fantasy, Adventure, Magic

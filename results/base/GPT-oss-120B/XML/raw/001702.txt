@@ -1,0 +1,118 @@
+<recipe>
+  <title>Spiced Coconut Lentil Curry</title>
+  <author>
+    <name>Aisha Patel</name>
+    <contact>aisha.patel@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Red lentils</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Onion, finely chopped</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic cloves, minced</name>
+      <quantity>3</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh ginger, grated</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Ground cumin</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Ground coriander</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Turmeric powder</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red chili flakes</name>
+      <quantity>0.25</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Vegetable oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh cilantro, chopped</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Heat oil in a large pot over medium heat. Add chopped onion and sauté until translucent, about 5 minutes.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>pot, wooden spoon</tools>
+    </step>
+    <step>
+      <description>Add minced garlic and grated ginger; cook for another 2 minutes, stirring constantly.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>pot, wooden spoon</tools>
+    </step>
+    <step>
+      <description>Stir in tomato paste, cumin, coriander, turmeric, and chili flakes. Cook for 1 minute to release aromas.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>pot, wooden spoon</tools>
+    </step>
+    <step>
+      <description>Pour in the red lentils and coconut milk. Add 400 ml of water, then bring the mixture to a boil.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>pot, ladle</tools>
+    </step>
+    <step>
+      <description>Reduce heat to low, cover, and simmer until lentils are tender and the curry thickens, about 20 minutes.</description>
+      <duration_minutes>20</duration_minutes>
+      <tools>pot, lid</tools>
+    </step>
+    <step>
+      <description>Season with salt, adjust seasoning if needed, and stir in chopped cilantro just before serving.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>pot, spoon</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Indian</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <prep_time>PT15M</prep_time>
+    <cook_time>PT30M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat>12</fat>
+    <protein>18</protein>
+  </nutrition>
+</recipe>

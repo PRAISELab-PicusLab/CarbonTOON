@@ -1,0 +1,33 @@
+exhibit:
+  title: Impressionist Masterpieces
+  curator:
+    name: Dr. Emily Hart
+    contact:
+      email: emily.hart@example.com
+      phone: +1-555-123-4567
+  schedule:
+    opening_date: 2026-03-01
+    closing_date: 2026-06-30
+  artworks[2]:
+    - id: A001
+      artist: Claude Monet
+      title: Water Lilies
+      year: 1916
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 100
+        width_cm: 200
+      provenance[1]:
+        - owner: National Gallery
+          acquisition_date: 1950-05-12
+    - id: A002
+      artist: Edgar Degas
+      title: The Ballet Class
+      year: 1874
+      medium: Pastel on paper
+      dimensions:
+        height_cm: 85.5
+        width_cm: 115.2
+      provenance[1]:
+        - owner: Private Collector
+          acquisition_date: 1998-11-23

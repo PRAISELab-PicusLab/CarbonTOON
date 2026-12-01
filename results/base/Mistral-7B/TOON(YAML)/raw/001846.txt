@@ -1,0 +1,26 @@
+<s>artifact:
+  name: "The Celestial Scepter"
+  origin:
+    civilization: "Ancient Zorathian"
+    era: "Late Bronze Age"
+  materials:
+    primary: "gold"
+    secondary: "lapis lazuli"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 3.1
+  features:
+    - type: "engraving"
+      description: "Intricate celestial patterns depicting constellations and mythological figures"
+    - type: "mechanism"
+      description: "Hidden pivot allowing the scepter to open, revealing a small compartment"
+  provenance:
+    previous_owners:
+      - name: "Zorathian Temple of the Stars"
+        acquisition_year: -1200
+      - name: "British Museum"
+        acquisition_year: 1885
+    discovery:
+      location: "Temple ruins near modern-day Zorath"
+      date: "1884-11-15" [/INST]

@@ -1,0 +1,32 @@
+planet:
+  name: Xenora
+  type: terrestrial
+  discovery:
+    year: 2145
+    method: space probe
+  atmosphere:
+    composition:
+      - Nitrogen
+      - Oxygen
+      - Argon
+      - Neon
+    pressure: 101.3
+    temperature: 288
+  moons:
+    - name: Lunara
+      diameter_km: 3500
+      orbital_period_days: 27.3
+      surface_features:
+        - feature_type: crater
+          description: A massive impact basin with a central peak
+          coordinates: "12.5°N, 45.3°E"
+        - feature_type: mountain
+          description: Tallest peak on Lunara, composed of basaltic rock
+          coordinates: "23.1°S, 78.9°W"
+    - name: Selene
+      diameter_km: 2100
+      orbital_period_days: 15.8
+      surface_features:
+        - feature_type: plain
+          description: Vast icy plain with occasional fissures
+          coordinates: "0.0°N, 0.0°E"

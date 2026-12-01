@@ -1,0 +1,49 @@
+museum:
+  name: "The Grand Alexandria Museum of Art"
+  location:
+    city: "Alexandria"
+    country: "Egypt"
+  founded_year: 1925
+  director:
+    full_name: "Dr. Evelyn Hayes"
+    tenure_years: 12
+  galleries:
+    - title: "Ancient Civilizations Hall"
+      floor: 1
+      artworks:
+        - artist: "Unknown Egyptian Sculptor"
+          title: "The Seated Scribe"
+          year_created: -2600
+          medium: "Limestone"
+          on_display: true
+        - artist: "Phidias"
+          title: "Statue of Zeus at Olympia (Replica)"
+          year_created: -435
+          medium: "Marble and Gold"
+          on_display: false
+    - title: "Renaissance Masters"
+      floor: 2
+      artworks:
+        - artist: "Leonardo da Vinci"
+          title: "Portrait of a Young Man"
+          year_created: 1506
+          medium: "Oil on Walnut"
+          on_display: true
+        - artist: "Michelangelo"
+          title: "Study for the Libyan Sybil"
+          year_created: 1511
+          medium: "Chalk on Paper"
+          on_display: true
+    - title: "Modern and Contemporary Art"
+      floor: 3
+      artworks:
+        - artist: "Pablo Picasso"
+          title: "Guernica (Study)"
+          year_created: 1937
+          medium: "Oil on Canvas"
+          on_display: true
+        - artist: "Frida Kahlo"
+          title: "Self-Portrait with Thorn Necklace and Hummingbird"
+          year_created: 1940
+          medium: "Oil on Canvas"
+          on_display: false

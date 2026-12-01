@@ -1,0 +1,35 @@
+{
+  "creature": {
+    "name": "Luminaris",
+    "species": "Aetherial Drakon",
+    "age": 127,
+    "traits": {
+      "color": "iridescent teal",
+      "size": "large",
+      "abilities": [
+        {
+          "name": "Photon Burst",
+          "power_level": 9
+        },
+        {
+          "name": "Temporal Glide",
+          "power_level": 7
+        }
+      ]
+    },
+    "habitat": {
+      "region": "Celestial Rift Highlands",
+      "climate": "temperate",
+      "features": [
+        {
+          "type": "crystal lake",
+          "description": "A luminous lake whose waters refract light into rainbow shafts."
+        },
+        {
+          "type": "floating basalt arches",
+          "description": "Massive stone arches that hover, forming natural tunnels."
+        }
+      ]
+    }
+  }
+}

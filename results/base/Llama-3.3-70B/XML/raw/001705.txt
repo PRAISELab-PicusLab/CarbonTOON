@@ -1,0 +1,67 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2022-01-01T12:00:00Z</lastUpdated>
+  </metadata>
+  <title>Chicken Fettuccine Alfredo</title>
+  <author>
+    <name>Alessandro Bianchi</name>
+    <contact>alessandro.bianchi@example.com</contact>
+  </author>
+  <nutrition>
+    <calories>1200</calories>
+    <fat>80</fat>
+    <protein>50</protein>
+    <carbohydrates>100</carbohydrates>
+  </nutrition>
+  <ingredients>
+    <item>
+      <name>Fettuccine Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Chicken Breast</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Heavy Cream</name>
+      <quantity>200</quantity>
+      <unit>milliliters</unit>
+    </item>
+    <item>
+      <name>Parmesan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Cook the fettuccine pasta according to package instructions.</description>
+      <duration>12</duration>
+      <tools>Large pot, colander</tools>
+    </step>
+    <step>
+      <description>Sauté the chicken breast in butter until cooked through.</description>
+      <duration>15</duration>
+      <tools>Skillet, tongs</tools>
+    </step>
+    <step>
+      <description>Combine heavy cream and parmesan cheese in a saucepan, heating until the cheese is melted.</description>
+      <duration>10</duration>
+      <tools>Saucepan, whisk</tools>
+    </step>
+    <step>
+      <description>Combine cooked pasta, chicken, and cream sauce, tossing to coat the pasta evenly.</description>
+      <duration>5</duration>
+      <tools>Large serving spoon, serving dish</tools>
+    </step>
+  </steps>
+</recipe>

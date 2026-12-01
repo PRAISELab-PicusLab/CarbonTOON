@@ -1,0 +1,24 @@
+artifact:
+  name: "Crown of the Storm Kings"
+  origin:
+    civilization: The Stormborn Empire
+    era: 8th Century BCE
+  materials:
+    primary: bronze
+    secondary: shell
+  dimensions:
+    height_cm: 25.5
+    width_cm: 18.2
+    depth_cm: 4.8
+  features[2]:
+    - description: "Intricate engraved symbols of a storm god, surrounded by a halo of inlaid turquoise."
+      type: engraving
+    - description: "A central pivoting mechanism allowing the crown’s base to rotate."
+      type: mechanism
+  provenance:
+    previous_owners[2]:
+      - name: "The Royal Museum of Stormborn, 1st City"
+        acquisition_year: 1892
+    discovery:
+      location: "Stormborn Hill, 1st City"
+      date: "2022-05-17"

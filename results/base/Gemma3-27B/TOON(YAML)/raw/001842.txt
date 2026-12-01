@@ -1,0 +1,43 @@
+museum:
+  name: The Elysian Gallery
+  location:
+    city: New Verona
+    country: Aethelgard
+  founding_year: 1888
+  director:
+    full_name: Dr. Vivian Holloway
+    tenure_years: 12
+  exhibits[3]:
+    - title: "Celestial Bloom"
+      artist: Lyra Thorne
+      year_created: 1923
+      medium: Oil on Canvas
+      dimensions:
+        height_cm: 75.5
+        width_cm: 60.0
+      on_display: true
+      provenance:
+        previous_owners: "Lord Ashworth, The Bellweather Collection"
+        acquisition_date: "1955-07-15"
+    - title: "Echoes of the Void"
+      artist: Kaelen Vance
+      year_created: 2001
+      medium: Mixed Media Sculpture
+      dimensions:
+        height_cm: 120.0
+        width_cm: 45.0
+      on_display: false
+      provenance:
+        previous_owners: "Private Collector, Geneva"
+        acquisition_date: "2018-03-20"
+    - title: "Ephemeral Reflections"
+      artist: Anya Petrova
+      year_created: 1967
+      medium: Watercolor on Paper
+      dimensions:
+        height_cm: 30.0
+        width_cm: 40.0
+      on_display: true
+      provenance:
+        previous_owners: "The Petrova Estate"
+        acquisition_date: "1982-11-01"

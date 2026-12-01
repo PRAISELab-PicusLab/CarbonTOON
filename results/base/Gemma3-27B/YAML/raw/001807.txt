@@ -1,0 +1,33 @@
+creature:
+  name: Xylos
+  species: Crystalline Sentient
+  origin:
+    planet: Ky'than
+    galaxy: Andromeda
+  abilities:
+    - type: Energy Manipulation
+      description: Can absorb, redirect, and emit various forms of energy.
+      power_level: 9
+    - type: Telepathic Communication
+      description: Communicates directly with minds, bypassing language barriers.
+      power_level: 7
+  physical_traits:
+    height_cm: 250
+    coloration: Iridescent blue and silver
+    limbs:
+      count: 6
+      types:
+        - Crystalline Arm
+        - Energy Tendril
+        - Stabilizer Leg
+  history:
+    first_sighting:
+      date: 1967-03-20
+      location: Tunguska, Siberia
+    known_encounters:
+      - date: 2001-11-05
+        description: Brief contact with a research team in Antarctica, exhibiting curiosity but no hostility.
+      - date: 2015-07-12
+        description: Observed manipulating atmospheric energy patterns over the Pacific Ocean.
+      - date: 2023-01-01
+        description: Sent a complex telepathic message to a global network of scientists, warning of an impending cosmic event.

@@ -1,0 +1,33 @@
+artifact:
+  name: The Golden Chalice of Eldarath
+  origin: Ancient Eldarian Civilization
+  discovery:
+    date: 1856-07-12
+    location: Near the ancient city of Eldarath, in what is now modern-day Turkey
+  dimensions:
+    height_cm: 25.5
+    width_cm: 17.8
+  materials:
+    - Gold
+    - Lapis Lazuli
+    - Ivory
+  inscriptions:
+    - 
+      language: Ancient Eldarian
+      text: "To the gods of the land and sky, we offer this chalice"
+    - 
+      language: Latin
+      text: "Donated by the Marquis of Eldarath, 1750"
+  current_location:
+    museum: The Museum of Ancient Antiquities
+    city: Istanbul
+  restorations:
+    - 
+      year: 1923
+      description: Cleaning and polishing of the gold surface
+    - 
+      year: 1987
+      description: Replacement of the ivory handle with a replica
+    - 
+      year: 2010
+      description: Consolidation of the lapis lazuli inlays to prevent further deterioration

@@ -1,0 +1,29 @@
+exhibit:
+  title: "Echoes of the Urban"
+  curator:
+    name: "Dr. Maya L. Rivera"
+    contact:
+      email: "maya.rivera@example.org"
+      phone: "+1-202-555-0198"
+  opening_date: "2026-03-15"
+  closing_date: "2026-06-30"
+  rooms:
+    - name: "The Neon Corridor"
+      theme: "Intersection of Light and Motion"
+      artworks:
+        - artist: "Juniper Kwon"
+          title: "Luminescent Pulse"
+          year: 2023
+          medium: "LED installation with acrylic panels"
+          dimensions:
+            height_cm: 250
+            width_cm: 120
+          provenance: "Commissioned by the City Arts Fund, previously displayed at the Digital Horizons Expo 2024."
+        - artist: "Luca Moretti"
+          title: "Transient Shadows"
+          year: 2021
+          medium: "Mixed media on canvas"
+          dimensions:
+            height_cm: 180
+            width_cm: 200
+          provenance: "Acquired from the Modernist Gallery, provenance includes private collection of Elena V."

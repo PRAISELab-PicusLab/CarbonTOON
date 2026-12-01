@@ -1,0 +1,33 @@
+ecosystem:
+  name: Silverwood Rainforest
+  location: Amazon Basin
+  location:
+    region: Central Amazon River, Brazil
+    latitude: -3.1667
+    longitude: -60.0
+  climate:
+    type: Tropical
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 2300
+  species[3]:
+    - common_name: Jaguar
+      scientific_name: Panthera onca
+      population_estimate: 800
+      conservation_status: Near Threatened
+      diet: Primarily large mammals like capybaras, peccaries, and tapirs.
+      notable_adaptations[3]: Camouflage, Strong bite force, Ability to move silently
+      sightings[1]{date:"2023-10-27",location_description: Sighting near Rio Negro riverbank.};
+    - common_name: Golden Lion Tamarin
+      scientific_name: Leontopithecus rosalia
+      population_estimate: 3500
+      conservation_status: Endangered
+      diet: Primarily insects, fruits, and small vertebrates.
+      notable_adaptations[3]: Bright coloration serves as a warning signal; specialized grooming behavior; unique vocalizations
+      sightings[1]{date:"2023-11-15",location_description: Observing a family group near cascading waterfalls.};
+    - common_name: Harpy Eagle
+      scientific_name: Hæcoptērūs sagrīus
+      population_estimate: 1200
+      conservation_status: Vulnerable
+      diet: Large birds, monkeys, sloths, and reptiles.
+      notable_adaptations[3]: Powerful talons for capturing prey; Keen eyesight; Soaring flight for efficient hunting.
+      sightings[1]{date:"2023-12-02",location_description: Found nesting in colossal Kapok trees;};

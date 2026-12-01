@@ -1,0 +1,21 @@
+planet:
+  name: Earth
+  type: terrestrial
+  orbitalPeriod: 365.25
+  atmosphere:
+    composition: "nitrogen,oxygen,argon"
+    pressure: 1
+    temperature: 288.15
+  moons[1]:
+    - name: Luna
+      diameter: 3474.8
+      hasWater: false
+      discovery:
+        year: 1609
+        method: telescope
+  lifeforms[1]:
+    - species: Homo sapiens
+      population: 7800000000
+      intelligenceLevel: sentient
+      firstObserved:
+        date: "2025-01-01T00:00:00Z"

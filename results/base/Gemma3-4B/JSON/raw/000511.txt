@@ -1,0 +1,60 @@
+{
+  "exhibit": {
+    "title": "Ancient Echoes: Pottery of the Aegean",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "email": "eleanor.vance@museum.edu"
+    },
+    "opening_date": "2024-03-15",
+    "artworks": [
+      {
+        "artist": "Dionysios",
+        "title": "Ceramic Amphora",
+        "year_created": 550,
+        "medium": "Terracotta",
+        "dimensions": {
+          "height_cm": 45,
+          "width_cm": 30,
+          "depth_cm": 15
+        },
+        "provenance": {
+          "previous_owners": [
+            "The House of Lykos",
+            "Lord Theron"
+          ],
+          "acquisition_date": "2010-07-22"
+        },
+        "on_display": true,
+        "tags": [
+          "Ancient Greece",
+          "Pottery",
+          "Aegean"
+        ]
+      },
+      {
+        "artist": "Lysandra",
+        "title": "Geometric Krater",
+        "year_created": 700,
+        "medium": "Red-figure pottery",
+        "dimensions": {
+          "height_cm": 60,
+          "width_cm": 40,
+          "depth_cm": 25
+        },
+        "provenance": {
+          "previous_owners": [
+            "Temple of Apollo",
+            "Merchant family"
+          ],
+          "acquisition_date": "2005-11-01"
+        },
+        "on_display": true,
+        "tags": [
+          "Geometric Period",
+          "Ceramic",
+          "Vase"
+        ]
+      }
+    ]
+  }
+}

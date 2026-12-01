@@ -1,0 +1,30 @@
+recipe:
+  title: Italian Lemon Herb Chicken
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+      phone: +39 333 1234567
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    prep_time_minutes: 45
+    tags[4]: Chicken,Lemon,Herb,Italian
+  ingredients[4]{name,quantity,unit,optional}:
+    Chicken Breast,500,grams,false
+    Lemon,1,piece
+    Fresh Herbs (Rosemary,Thyme,Oregano),2,tablespoons,false
+    Olive Oil,3,tablespoons,false
+  steps[4]:
+    - description: Preheat oven to 200°C (400°F).
+      duration_minutes: 0
+      tools[2]: Oven,Baking Tray
+    - description: Season chicken breasts with salt, pepper, and herbs.
+      duration_minutes: 5
+      tools[1]: Knife
+    - description: Roast chicken breasts for 30 minutes.
+      duration_minutes: 30
+      tools[1]: Basting Spoon - optional
+    - description: Reduce heat to 180°C (350°F) and roast for another 15 minutes.
+      duration_minutes: 15
+      tools[1]: Whisk - optional

@@ -1,0 +1,37 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <author>
+    <name>Chef Maria Rossi</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Ground Beef</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil water in a large pot, add spaghetti, and cook until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a separate pan, sauté ground beef with onions and tomato sauce.</description>
+      <duration_minutes>15</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein_grams>30.5</protein_grams>
+    <fat_grams>20.0</fat_grams>
+    <carbs_grams>60.0</carbs_grams>
+  </nutrition>
+</recipe>

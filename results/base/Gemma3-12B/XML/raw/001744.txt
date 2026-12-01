@@ -1,0 +1,41 @@
+<planet>
+  <name>Aethelgard</name>
+  <orbitalPeriod>427.8</orbitalPeriod>
+  <discovery year="2242">
+    <method>Transit Photometry</method>
+    <telescope>James Webb Space Telescope</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon, Trace Methane</composition>
+    <pressure>125.5</pressure>
+    <temperature>295.2</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lyra</name>
+      <diameter>3500</diameter>
+      <orbitalPeriod>12.5</orbitalPeriod>
+      <discoveredBy>Dr. Aris Thorne</discoveredBy>
+      <discoveryDate>2242-07-15</discoveryDate>
+    </moon>
+    <moon>
+      <name>Corvus</name>
+      <diameter>1800</diameter>
+      <orbitalPeriod>3.2</orbitalPeriod>
+      <discoveredBy>Dr. Lena Hanson</discoveredBy>
+      <discoveryDate>2243-03-01</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>Volcanic Plateau</type>
+        <coordinates>45.2N, 112.7E</coordinates>
+      </feature>
+      <feature>
+        <type>Impact Crater</type>
+        <coordinates>12.8S, 205.1W</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

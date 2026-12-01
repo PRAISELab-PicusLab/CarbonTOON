@@ -1,0 +1,27 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emily Johnson
+    contact:
+      email: emily.johnson@example.com
+  ingredients[4]{name,quantity,unit}:
+    Tomatoes,500,grams
+    Pasta,250,grams
+    Olive Oil,30,milliliters
+    Basil,20,grams
+  steps[3]{instruction,duration,tip}:
+    Cook pasta according to package instructions,PT10M,Stir occasionally to prevent sticking
+    Sauté diced tomatoes with olive oil,PT5M,Use high-quality olive oil for best flavor
+    Combine cooked pasta and tomato sauce,PT2M,Add fresh basil for extra flavor
+  nutrition:
+    calories: 420
+    fat: 20
+    protein: 15
+    carbohydrates: 40
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    tags[3]{label}:
+      Vegetarian
+      Pasta
+      Italian Cuisine

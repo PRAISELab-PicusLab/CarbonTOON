@@ -1,0 +1,57 @@
+{
+  "title": "Celestial Bloom Pasta",
+  "cuisine": "Fusion",
+  "difficulty": "medium",
+  "prep_time_minutes": 30,
+  "cook_time_minutes": 25,
+  "ingredients": [
+    {
+      "name": "Purple Sweet Potatoes",
+      "quantity": 250,
+      "unit": "grams"
+    },
+    {
+      "name": "Edible Flowers (Viola, Pansy)",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    {
+      "name": "Fettuccine Pasta",
+      "quantity": 300,
+      "unit": "grams"
+    },
+    {
+      "name": "Coconut Milk",
+      "quantity": 400,
+      "unit": "ml"
+    },
+    {
+      "name": "Lime Juice",
+      "quantity": 2,
+      "unit": "tablespoons"
+    }
+  ],
+  "steps": [
+    {
+      "instruction": "Roast the purple sweet potatoes until tender, then mash them into a smooth puree.",
+      "duration_minutes": 20,
+      "tools": ["oven", "baking sheet", "fork"]
+    },
+    {
+      "instruction": "Cook the fettuccine pasta according to package directions.",
+      "duration_minutes": 10,
+      "tools": ["pot", "colander"]
+    },
+    {
+      "instruction": "In a saucepan, heat the coconut milk and stir in the mashed sweet potato puree and lime juice. Simmer for 5 minutes.",
+      "duration_minutes": 5,
+      "tools": ["saucepan", "whisk"]
+    }
+  ],
+  "nutrition": {
+    "calories": 650,
+    "protein_grams": 15.5,
+    "carbs_grams": 85,
+    "fat_grams": 30
+  }
+}

@@ -1,0 +1,31 @@
+expedition:
+  mission_name: Deep-Sea Odyssey
+  launch_date: 2024-09-16
+  duration_days: 30
+  crew:
+    - name: John Doe
+      role: Expedition Leader
+      age: 35
+      skills:
+        - Deep-Sea Diving
+        - Marine Biology
+        - Navigation
+    - name: Jane Smith
+      role: Chief Scientist
+      age: 28
+      skills:
+        - Oceanography
+        - Data Analysis
+        - Laboratory Procedures
+  cargo:
+    manifest_id: DSO-001
+    items:
+      - item_name: Underwater Cameras
+        quantity: 5
+        weight_kg: 20.0
+      - item_name: Sampling Equipment
+        quantity: 10
+        weight_kg: 50.0
+      - item_name: Diving Gear
+        quantity: 8
+        weight_kg: 30.0

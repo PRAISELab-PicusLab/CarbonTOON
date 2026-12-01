@@ -1,0 +1,28 @@
+creature:
+  species: Luminae
+  habitat:
+    region: Aurora Tundra
+    climate: arctic
+  appearance:
+    color: bioluminescent blue
+    size: 1.2 meters
+  abilities:
+    primary: bioluminescent communication
+    secondary: thermoresistance
+  diet:
+    type: omnivore
+    frequency: daily
+  behavior:
+    social_structure: solitary
+    active_hours: nocturnal
+  offspring:
+    count: 2
+    list:
+      - name: Lumina
+        age: 3
+        traits:
+          - iridescent skin
+          - mimicry
+  discovery:
+    year: 2026
+    discoverer: Aurora Explorers

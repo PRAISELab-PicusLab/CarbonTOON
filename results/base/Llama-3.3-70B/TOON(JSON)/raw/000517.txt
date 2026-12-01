@@ -1,0 +1,24 @@
+creature:
+  name: Luminous Shadow Wolf
+  species: Canis Umbralis
+  stats:
+    height_cm: 120
+    weight_kg: 50
+    lifespan_years: 15
+  habitat:
+    type: Forest
+    location: Northern Mountains
+    climate: Temperate
+  abilities[2]:
+    - name: Shadow Travel
+      description: Ability to teleport short distances through shadows
+      power_level: 8
+    - name: Bioluminescent Coat
+      description: Ability to generate light from the coat for communication and defense
+      power_level: 6
+  diet:
+    primary_foods[3]: Deer, Fish, Berries
+    is_carnivorous: true
+  social_behavior:
+    group_size: 10
+    hierarchy: Pack

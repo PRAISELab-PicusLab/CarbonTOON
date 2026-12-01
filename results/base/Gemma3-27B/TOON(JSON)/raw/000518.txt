@@ -1,0 +1,25 @@
+artifact:
+  name: Rosetta Stone Fragment
+  period: Ptolemaic Period
+  origin:
+    civilization: Egyptian
+    region: Nile Delta
+  discovery:
+    date: 1799-07-15
+    location:
+      latitude: 31.6883
+      longitude: 30.8333
+  materials[3]: granite, diorite, quartz
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  inscriptions[2]:
+    - language: Ancient Greek
+      text: "Πτολεμαῖος καὶ Κλεοπάτρα"
+      translation: "Ptolemy and Cleopatra"
+      condition: intact
+    - language: Demotic
+      text: "𓈗𓏏𓈗𓏏𓈗𓏏"
+      translation: "Royal Decree"
+      condition: partially eroded

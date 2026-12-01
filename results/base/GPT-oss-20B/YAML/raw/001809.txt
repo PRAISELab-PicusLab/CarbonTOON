@@ -1,0 +1,26 @@
+artifact:
+  name: "Scepter of the Sun King"
+  origin: "Ancient Kingdom of Aztara"
+  dimensions:
+    height_cm: 120
+    width_cm: 15
+  materials:
+    - gold
+    - lapis lazuli
+    - jade
+  discovery:
+    date: "2023-07-14"
+    location: "Cave of the Whispering Winds, 18°12'N 45°30'E, Peru"
+  inscriptions:
+    - language: "Aztaran"
+      text: "Ná'kala, the light that guides the path of the sun."
+    - language: "Latin"
+      text: "Scepterum Solis, a relic of the ancients."
+  current_location:
+    museum: "National Museum of Antiquities"
+    city: "Lima"
+  restorations:
+    - year: 2010
+      description: "Replaced corroded gold filigree and stabilized the jade core."
+    - year: 2021
+      description: "Applied conservation-grade lacquer to protect surface inscriptions."

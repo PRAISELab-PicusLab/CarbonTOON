@@ -1,0 +1,49 @@
+recipe:
+  title: Spicy Mango Salsa with Grilled Shrimp
+  author: Chef Anya Sharma
+  cuisine: Mexican
+  servings: 4
+  prep_time_minutes: 20
+  cook_time_minutes: 10
+  ingredients:
+    - name: Shrimp
+      quantity: 1.5
+      unit: lbs
+    - name: Mango
+      quantity: 2
+      unit: large
+    - name: Red Onion
+      quantity: 0.5
+      unit: medium
+    - name: Jalapeño
+      quantity: 1
+      unit: medium
+    - name: Cilantro
+      quantity: 1/2
+      unit: cup
+    - name: Lime Juice
+      quantity: 3
+      unit: tbsp
+    - name: Olive Oil
+      quantity: 2
+      unit: tbsp
+    - name: Salt
+      quantity: 0.5
+      unit: tsp
+    - name: Pepper
+      quantity: 0.25
+      unit: tsp
+  steps:
+    - description: "Combine shrimp with olive oil, salt, and pepper. Grill until pink and cooked through."
+      duration_minutes: 8
+    - description: "Dice mango, red onion, and jalapeño. Chop cilantro."
+      duration_minutes: 5
+    - description: "In a bowl, mix mango, red onion, jalapeño, cilantro, and lime juice."
+      duration_minutes: 3
+    - description: "Serve grilled shrimp over the mango salsa."
+      duration_minutes: 2
+  nutrition:
+    calories: 350
+    fat_grams: 20
+    protein_grams: 30
+    carbohydrates_grams: 25

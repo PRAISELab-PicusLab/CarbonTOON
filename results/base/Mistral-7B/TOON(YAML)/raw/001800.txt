@@ -1,0 +1,22 @@
+<s> creature:
+  name: "Lumispar"
+  species: "Noctilucent Draconis"
+  habitat:
+    type: "cavernous"
+    region: "Underdark"
+    climate: "perpetually dark"
+  abilities[2]:
+    - name: "Bioluminescent Burst"
+      description: "Emits a blinding flash of light, disorienting enemies for 3 seconds"
+      cooldown_seconds: 120
+    - name: "Shadow Meld"
+      description: "Temporarily becomes invisible in darkness, allowing stealth movement"
+      cooldown_seconds: 60
+  stats:
+    size_meters: 4.5
+    weight_kg: 250
+    lifespan_years: 150
+    diet: "omnivore"
+  discovery:
+    discovered_by: "Dr. Elara Voss"
+    discovery_date: "2023-11-15" [/INST]

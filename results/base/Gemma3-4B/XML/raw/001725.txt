@@ -1,0 +1,64 @@
+<galaxy>
+  <name>Andromeda Prime</name>
+  <discoveryYear>2342</discoveryYear>
+  <type>Spiral</type>
+  <stars>
+    <star>
+      <name>Solara</name>
+      <spectralClass>G2</spectralClass>
+      <ageMillionYears>4.5</ageMillionYears>
+      <massSolar>1.0</massSolar>
+      <planets>
+        <planet>
+          <name>Terra Nova</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>1.2</orbitalPeriod>
+          <atmosphere>
+            <composition>Nitrogen,Oxygen,Argon</composition>
+            <pressureAtm>1.0</pressureAtm>
+          </atmosphere>
+        </planet>
+        <planet>
+          <name>Glacia</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>3.5</orbitalPeriod>
+          <atmosphere>
+            <composition>Methane,Nitrogen</composition>
+            <pressureAtm>0.1</pressureAtm>
+          </atmosphere>
+        </planet>
+      </planets>
+    </star>
+    <star>
+      <name>Vega Minor</name>
+      <spectralClass>A3</spectralClass>
+      <ageMillionYears>1.2</ageMillionYears>
+      <massSolar>1.6</massSolar>
+      <planets>
+        <planet>
+          <name>Aethel</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>0.8</orbitalPeriod>
+          <atmosphere>
+            <composition>Carbon Dioxide,Oxygen</composition>
+            <pressureAtm>2.5</pressureAtm>
+          </atmosphere>
+        </planet>
+      </planets>
+    </star>
+  </stars>
+  <moons>
+    <moon>
+      <planet>Terra Nova</planet>
+      <name>Luna Prime</name>
+      <diameterKm>3474</diameterKm>
+      <discoveryDate>2385-07-15</discoveryDate>
+    </moon>
+    <moon>
+      <planet>Glacia</planet>
+      <name>Frosty</name>
+      <diameterKm>1200</diameterKm>
+      <discoveryDate>2390-02-28</discoveryDate>
+    </moon>
+  </moons>
+</galaxy>

@@ -1,0 +1,23 @@
+exhibit:
+  title: "Imagined Realities: A Survey of 20th-Century Abstract Expressionism"
+  curator:
+    name: "Dr. Elara M. Voss"
+    contact_email: "elara.voss@veniceartcurator.com"
+  opening_date: "2026-01-15"
+  closing_date: "2026-02-14"
+  artworks:
+    - artist: "Léonard M. Drouin"
+      title: "Horizon of Unfinished Skies"
+      year_created: 1967
+      medium: "Acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 160.3
+      provenance:
+        previous_owners:
+          - "Preston Museum of Modern Art (1967-1982)"
+          - "The Metropolitan Art Foundation (1982-2005)"
+        acquisition_date: "2005-03-12"
+      on_loan: true
+      gallery_location:
+        room_number: "A-13"

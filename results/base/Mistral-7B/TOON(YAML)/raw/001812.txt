@@ -1,0 +1,28 @@
+<s> brewery:
+  name: "Hops & Harmony Brewing Co."
+  location:
+    city: "Portland"
+    country: "USA"
+  founded_year: 2015
+  owner: "Emma Thompson"
+  beers:
+    - name: "Citrus Blaze IPA"
+      style: "IPA"
+      abv: 6.8
+      awards:
+        - title: "Best IPA"
+          year: 2022
+          organization: "American Brewers Association"
+    - name: "Midnight Stout"
+      style: "Stout"
+      abv: 5.5
+      awards:
+        - title: "Best Stout"
+          year: 2021
+          organization: "World Beer Awards"
+  tours:
+    available: true
+    schedule:
+      days: ["Monday", "Wednesday", "Friday"]
+      times: ["14:00", "16:00"]
+    languages_supported: ["English", "Spanish"]

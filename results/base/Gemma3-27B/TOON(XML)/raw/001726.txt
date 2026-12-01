@@ -1,0 +1,44 @@
+recipe:
+  title: Chocolate Chip Cookies
+  author:
+    name: Alice Wonderland
+    contact:
+      email: alice@example.com
+  ingredients[3]:
+    - name: Flour
+      quantity: 2.5
+      unit: cups
+    - name: Sugar
+      quantity: 1
+      unit: cup
+    - name: Chocolate Chips
+      quantity: 2
+      unit: cups
+  steps[5]:
+    - instruction: Preheat oven to 375°F (190°C).
+      duration: PT5M
+      tip: Use a baking sheet lined with parchment paper.
+    - instruction: Cream together butter and sugar.
+      duration: PT3M
+      tip: Ensure the butter is softened.
+    - instruction: Beat in eggs one at a time.
+      duration: PT2M
+      tip: Add vanilla extract.
+    - instruction: Gradually add flour mixture.
+      duration: PT4M
+      tip: Mix until just combined.
+    - instruction: Stir in chocolate chips.
+      duration: PT1M
+      tip: Don't overmix.
+  nutrition:
+    calories: 150
+    fat: 8
+    protein: 2
+    carbohydrates: 18
+  metadata:
+    cuisine: American
+    difficulty: easy
+    tags[3]:
+      - dessert
+      - cookies
+      - baking

@@ -1,0 +1,28 @@
+recipe:
+  title: "Classic Margherita Pizza"
+  author:
+    name: "Giovanni Rossi"
+    contact:
+      email: "giovanni.rossi@example.com"
+  ingredients:
+    - name: "Pizza dough"
+      quantity: 500
+      unit: "grams"
+    - name: "Tomato sauce"
+      quantity: 200
+      unit: "grams"
+  steps:
+    - description: "Preheat the oven to 220°C and roll out the dough on a floured surface."
+      duration_minutes: 10
+    - description: "Spread tomato sauce, add mozzarella, basil, and bake for 12 minutes."
+      duration_minutes: 12
+  metadata:
+    cuisine: "Italian"
+    difficulty: "easy"
+    tags:
+      - "pizza"
+      - "vegetarian"
+      - "quick"
+  nutrition:
+    calories: 850
+    protein_grams: 28

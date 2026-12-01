@@ -1,0 +1,32 @@
+creature:
+  species: Lumiflora Sylvani
+  habitat:
+    region: Amazon Rainforest
+    climate: tropical
+    features[2]:
+      - Dense canopy with bioluminescent fungi
+      - Network of underground rivers
+  appearance:
+    size: 2.5
+    color:
+      primary: emerald green
+      secondary: sapphire blue
+  abilities[2]:
+    - name: Photosynthetic Camouflage
+      power_level: 8
+      cooldown_seconds: 30
+    - name: Sonic Bloom
+      power_level: 6
+      cooldown_seconds: 60
+  behavior:
+    diet:
+      type: herbivore
+      favorite_foods[2]:
+        - Moonpetal blossoms
+        - Sunfruit vines
+    social:
+      is_social: true
+      group_size: 15
+  discovery:
+    discovery_date: 2024-07-15
+    discoverer: Dr. Aris Thorne

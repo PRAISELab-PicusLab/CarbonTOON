@@ -1,0 +1,24 @@
+mysteryBox:
+  name: The Whispering Relic Box
+  origin: Crafted by the enigmatic guild of Arcanists
+  discovery:
+    date: 2023-07-15
+    location: Cavern of Echoes
+  contents[1]:
+    - itemName: Arcane Compass
+      itemType: Navigational Artifact
+      properties:
+        weight: 2.5
+        isMagical: true
+        material: Obsidian
+      history[2]:
+        - event: Discovered in the ruins of Eldoria
+          year: 1320
+        - event: Used by explorer Arlen to locate the lost city
+          year: 1325
+  seal:
+    isIntact: false
+    sealedBy: High Priestess Selene
+    dateSealed: 2022-11-03
+  estimatedValue:
+    currency: gold

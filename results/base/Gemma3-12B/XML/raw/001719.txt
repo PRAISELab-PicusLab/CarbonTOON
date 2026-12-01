@@ -1,0 +1,89 @@
+<recipe>
+  <title>Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>2.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate Chips</name>
+      <quantity>12</quantity>
+      <unit>oz</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cream together the butter and sugar.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Beat in the eggs, then stir in the flour.</description>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Stir in the chocolate chips.</description>
+      <duration>
+        <minutes>1</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Drop by rounded tablespoons onto baking sheets.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Bake for 9-11 minutes, or until golden brown.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat>
+      <grams>15</grams>
+      <type>Saturated</type>
+    </fat>
+    <carbohydrates>
+      <grams>30</grams>
+    </carbohydrates>
+    <protein>
+      <grams>5</grams>
+    </protein>
+  </nutrition>
+</recipe>

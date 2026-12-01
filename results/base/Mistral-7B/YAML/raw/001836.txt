@@ -1,0 +1,31 @@
+artifact:
+  name: "The Amethyst Scepter of Zorath"
+  origin: "Ancient Mesopotamia"
+  discovery:
+    year: 1987
+    discoverer: "Dr. Eleanor Whitmore and the University of Chicago Expedition"
+  materials:
+    - "Amethyst"
+    - "Gold"
+    - "Lapis Lazuli"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 6.3
+  features:
+    - type: "Religious Artifact"
+      description: "A ceremonial scepter adorned with intricate carvings of deities and mythical creatures."
+      condition: "Excellent, with minor surface wear"
+    - type: "Royal Insignia"
+      description: "Bearing the royal seal of King Ur-Nammu of Ur, indicating its use in royal ceremonies."
+      condition: "Good, with some patina on the gold elements"
+  provenance:
+    previous_owners:
+      - "King Ur-Nammu of Ur"
+      - "The Temple of Nanna in Ur"
+      - "Private collector in Baghdad (1920s)"
+      - "The Louvre Museum (1950-1987)"
+    auction_history:
+      - date: "1987-10-15"
+        price_usd: 1250000
+        auction_house: "Sotheby's, New York"

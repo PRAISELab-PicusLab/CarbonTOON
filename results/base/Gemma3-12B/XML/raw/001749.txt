@@ -1,0 +1,33 @@
+<planet>
+  <name>Xylos</name>
+  <type>Gas Giant</type>
+  <orbitalPeriod>425.7</orbitalPeriod>
+  <discovery>
+    <year>2242</year>
+    <method>Transit</method>
+    <discoverer>Astraeus Observatory Team</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane</composition>
+    <pressure>1.8</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lyra</name>
+      <diameter>3200</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Corvus</name>
+      <diameter>1850</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <width>5000</width>
+      <composition>Ice Particles</composition>
+    </ring>
+  </rings>
+</planet>

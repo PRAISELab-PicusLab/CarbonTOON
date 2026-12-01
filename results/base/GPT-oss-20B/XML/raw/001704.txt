@@ -1,0 +1,37 @@
+<recipe>
+  <title>Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat the oven to 350°F (175°C) and line a baking sheet with parchment paper.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>
+          <name>Oven</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>150</calories>
+    <fat_grams>8.5</fat_grams>
+    <protein_grams>2.3</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Dessert</tag>
+  </tags>
+</recipe>

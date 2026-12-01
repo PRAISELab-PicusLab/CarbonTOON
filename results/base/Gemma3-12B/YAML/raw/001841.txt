@@ -1,0 +1,25 @@
+artifact:
+  name: "The Sunstone Diadem"
+  type: "Crown"
+  discovery_date: "2023-10-27"
+  origin:
+    civilization: "Solarian Empire"
+    era: "Golden Age"
+    location:
+      latitude: 34.567
+      longitude: -118.234
+  materials:
+    - name: "Gold"
+      percentage: 75.0
+    - name: "Lapis Lazuli"
+      percentage: 25.0
+  dimensions:
+    height_cm: 15.2
+    width_cm: 20.3
+  features:
+    - description: "Intricate carvings of solar deities."
+      significance: "Represents the emperor's divine right to rule."
+    - description: "Central gemstone emits a faint warmth."
+      significance: "Believed to possess protective properties."
+    - description: "Elaborate filigree work depicting celestial events."
+      significance: "Reflects the Solarian Empire's advanced astronomical knowledge."

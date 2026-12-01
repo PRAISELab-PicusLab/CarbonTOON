@@ -1,0 +1,38 @@
+novel:
+  title: The Golem of Prague
+  author:
+    name: Michael Dibble
+    birth_year: 1978
+  publication:
+    year: 2022
+    publisher: Blackwells
+  genres:
+    - fantasy
+    - historical
+    - horror
+  characters:
+    - name: Eliezer
+      role: protagonist
+      traits:
+        - resourceful
+        - introspective
+        - morally conflicted
+    - name: The Golem
+      role: supernatural entity
+      traits:
+        - lifeless
+        - bound by ancient laws
+        - unknowing
+  chapters:
+    - title: "The Alabaster"
+      word_count: 12345
+      events:
+        - A young man seeks a golem to protect his family
+        - The golem is created from a mix of earth and human bone
+        - A dark force begins to corrupt the golem's core
+    - title: "The Unwilling"
+      word_count: 15678
+      events:
+        - The golem's creation is revealed to a local scholar
+        - A secret organization seeks to destroy the golem
+        - The protagonist must choose between saving the golem or the city

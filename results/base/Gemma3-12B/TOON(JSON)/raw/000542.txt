@@ -1,0 +1,28 @@
+recipe:
+  title: "Celestial Bloom Pasta"
+  cuisine: "Fusion"
+  difficulty: "medium"
+  prep_time_minutes: 30
+  cook_time_minutes: 25
+  ingredients[3]{name,quantity,unit}:
+    - name: "Purple Sweet Potatoes"
+      quantity: 2
+      unit: "grams"
+    - name: "Edible Flowers"
+      quantity: 0.5
+      unit: "cup"
+    - name: "Lobster Tail"
+      quantity: 1
+      unit: "lb"
+  steps[2]{instruction,duration_minutes,tools}:
+    - instruction: "Roast sweet potatoes until tender."
+      duration_minutes: 20
+      tools: ["oven", "baking sheet"]
+    - instruction: "Sauté lobster with edible flowers."
+      duration_minutes: 5
+      tools: ["pan", "tongs"]
+  nutrition:
+    calories: 850
+    protein_grams: 55
+    carbs_grams: 70
+    fat_grams: 35

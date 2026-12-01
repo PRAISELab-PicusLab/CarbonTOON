@@ -1,0 +1,40 @@
+<mythical_creature>
+  <name>Luminara</name>
+  <species>Celestial Serpent</species>
+  <age>347</age>
+  <habitat>
+    <region>Northern Cloud Peaks</region>
+    <climate>Ethereal Mist</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Starlight Projection</type>
+      <power_level>8</power_level>
+      <description>Can manifest beams of concentrated starlight to illuminate dark areas or blind enemies</description>
+    </ability>
+    <ability>
+      <type>Gravity Manipulation</type>
+      <power_level>7</power_level>
+      <description>Alters local gravitational forces to levitate or crush objects</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>Iridescent Silver</color>
+    <size>Large</size>
+    <distinctive_markings>Bioluminescent constellations along its scales</distinctive_markings>
+  </appearance>
+  <history>
+    <origin_story>Born from the collision of a shooting star and a moonbeam, Luminara embodies the fusion of celestial energies</origin_story>
+    <discovery_date>1987-05-12</discovery_date>
+  </history>
+  <relationships>
+    <relationship>
+      <related_creature>Solaris the Phoenix</related_creature>
+      <relationship_type>Rival</relationship_type>
+    </relationship>
+    <relationship>
+      <related_creature>Lunar Whisper</related_creature>
+      <relationship_type>Ally</relationship_type>
+    </relationship>
+  </relationships>
+</mythical_creature>

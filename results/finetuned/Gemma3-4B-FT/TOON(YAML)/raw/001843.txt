@@ -1,0 +1,24 @@
+event:
+  name: Sonic Bloom Music Festival
+  description: "An immersive electronic music festival featuring groundbreaking artists and vibrant visuals."
+  location:
+    city: Ojai
+    venue: The Field at Ojai
+  dates:
+    start: "2024-10-26"
+    end: "2024-10-28"
+  lineup[2]:
+    - artist: Voyager
+      set_time: "20:00"
+      stage: Stellar Stage
+      special_guests[2]: Luna Nova, Echo Bloom
+    - artist: Aurora Pulse
+      set_time: "21:30"
+      stage: Nebula Arena
+      special_guests[2]: Quantum Wave, Galactic Drift
+  tickets[2]{categories[2],price,availability}:
+    General Admission,150.00,500
+    VIP,350.00,100
+  sponsors:
+    main: Quantum Technologies
+    secondary[2]: Cosmic Innovations, Lunar Services

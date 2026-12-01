@@ -1,0 +1,21 @@
+planet:
+  type: terrestrial
+  name: Xandar
+  atmosphere:
+    habitable: true
+    composition: "nitrogen,oxygen,argon"
+    pressure: 101.3
+  satellites[1]:
+    - name: Luna
+      diameter: 3474
+      orbit:
+        period: 27.3
+        distance: 384400
+        eccentricity: 0.0549
+  lifeforms[1]:
+    - species: Xandrian
+      population: 5000000
+      intelligence: sentient
+  resources[1]:
+    - type: water
+      quantity: 2000000

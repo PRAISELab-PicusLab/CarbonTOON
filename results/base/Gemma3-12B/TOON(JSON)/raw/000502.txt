@@ -1,0 +1,20 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin:
+    civilization: "Zargothian"
+    estimated_age: 3200
+  materials:
+    primary: "Obsidian"
+    secondary: null
+    composition_percentage: 95
+  dimensions:
+    height_cm: 7.5
+    width_cm: 4.2
+    depth_cm: 1.8
+  features[2]:
+    - type: "Engraving"
+      description: "Intricate carvings depicting serpentine figures."
+      preservation_state: "Intact"
+    - type: "Inlay"
+      description: "Small jade inlays forming the eyes of the serpent."
+      preservation_state: "Worn"

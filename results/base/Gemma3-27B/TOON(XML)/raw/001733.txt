@@ -1,0 +1,31 @@
+book:
+  title: The Obsidian Mirror
+  author:
+    name: Eleanor Vance
+    nationality: British
+  publication:
+    year: 2024
+    publisher: Blackwood & Sterling
+  chapters[2]:
+    - title: The Vanishing Estate
+      pageCount: 150
+      summary: A renowned historian inherits a dilapidated estate with a dark past.
+      sections[3]:
+        - heading: Initial Discovery
+          paragraphCount: 8
+          keyConcepts[3]: The estate's history, Strange artifacts, An ominous atmosphere
+        - heading: The Hidden Library
+          paragraphCount: 12
+          keyConcepts[4]: Ancient texts, Secret passages, Family secrets
+        - heading: First Encounter
+          paragraphCount: 5
+          keyConcepts[2]: Ghostly apparitions, Late-night disturbances, Unexplained phenomena
+    - title: Shadows of the Past
+      pageCount: 200
+      summary: The historian delves deeper into the estate's mysteries, uncovering a tale of betrayal and magic.
+  appendices[1]:
+    - topic: Genealogical Chart of the Blackwood Family
+      pageStart: 320
+  metadata:
+    isbn: 978-0321765723
+    genres[3]: Historical Fiction, Mystery, Supernatural

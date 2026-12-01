@@ -1,0 +1,20 @@
+garden:
+  name: "Green Haven Botanical Garden"
+  location:
+    city: "Venice"
+    country: "Italy"
+  size_sq_meters: 12500.5
+  established_year: 1923
+  sections:
+    - section_name: "Tropical Exotic"
+      plants:
+        - species: "Bromus turgidus"
+          age_years: 15
+          height_cm: 142
+          is_perennial: true
+          flowering_months:
+            - "March"
+            - "April"
+          care:
+            last_watered: "2025-03-15"
+            fertilizer_type: "organic compost"

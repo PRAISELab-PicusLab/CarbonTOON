@@ -1,0 +1,68 @@
+<recipe>
+  <title>Spicy Venetian Stuffed Shells</title>
+  <author>
+    <name>Isabella Conti</name>
+    <contact>isabella.conti@venetial.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shells</name>
+      <quantity>12</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chorizo</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato sauce</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chili powder</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Boil shells until tender, then drain.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>boiling pot, strainer</tools>
+    </step>
+    <step>
+      <description>Chop chorizo and sauté with onion until fragrant.</description>
+      <duration_minutes>15</duration_minutes>
+      <tools>pan, knife</tools>
+    </step>
+    <step>
+      <description>Mix spiced tomato sauce with ground chorizo and cook 10 minutes.</description>
+      <duration_minutes>20</duration_minutes>
+      <tools>stirring spoon, saucepan</tools>
+    </step>
+    <step>
+      <description>Fill shells with sauce and bake at 180°C (350°F) for 25 minutes.</description>
+      <duration_minutes>25</duration_minutes>
+      <tools>oven, tongs</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Venetian</cuisine>
+    <difficulty>Hard</difficulty>
+    <servings>4</servings>
+    <prep_time>P1H30M</prep_time>
+    <cook_time>P1H15M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>320</calories>
+    <fat>12</fat>
+    <protein>15</protein>
+  </nutrition>
+</recipe>

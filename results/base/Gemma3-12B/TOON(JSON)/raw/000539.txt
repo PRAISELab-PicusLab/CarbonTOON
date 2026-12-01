@@ -1,0 +1,24 @@
+artifact:
+  name: The Serpent's Eye Amulet
+  origin:
+    civilization: Olmec
+    era: Middle Formative Period
+  materials[2]{type,provenance}:
+    Jade,Veracruz,Mexico
+    Gold,Colombia
+    Obsidian,Guatemala
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.1
+  inscriptions[3]{language,translation,position}:
+    - Nahuatl,"Beware the feathered serpent's gaze","Front face, center"
+    - Nahuatl,"Power resides within","Back face, top"
+    - Nahuatl,"Offerings appease the gods","Side panel, left"
+    - Nahuatl,"Eternal vigilance","Side panel, right"
+  current_location:
+    museum: National Museum of Anthropology
+    display_case: Mesoamerican Treasures, Case 7
+  discovery:
+    date: "2023-10-27"
+    discoverer: Dr. Isabella Rodriguez

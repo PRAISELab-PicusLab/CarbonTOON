@@ -1,0 +1,37 @@
+{
+  "name": "Xylar-7842",
+  "species": "Silvanoidian",
+  "origin": {
+    "planet": "Aerilon-Theta",
+    "galaxy": "Andromeda Prime"
+  },
+  "appearance": {
+    "height_cm": 235,
+    "skin_color": "Emerald Green"
+  },
+  "abilities": [
+    {
+      "type": "Temporal Distortion",
+      "description": "Capable of creating localized temporal anomalies, manipulating the flow of time within a radius of 10 meters.",
+      "power_level": 87
+    },
+    {
+      "type": "Psionic Projection",
+      "description": "Emits focused waves of psionic energy for manipulation and disruption, limited by range (25 meters).",
+      "power_level": 62
+    }
+  ],
+  "history": {
+    "first_sighting": "2247-03-15T14:32:00.000Z",
+    "known_encounters": [
+      {
+        "location": "Aerilon Prime Outpost X-47",
+        "date": "2247-03-15T14:32:00.000Z"
+      },
+      {
+        "location": "Andromedan Observatory 7",
+        "date": "2248-09-22T09:11:00.000Z"
+      }
+    ]
+  }
+}

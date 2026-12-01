@@ -1,0 +1,54 @@
+<alienCreature>
+  <creature>
+    <name>Zorvax the Devourer</name>
+    <species>Xenomorphis Vortex</species>
+    <origin>
+      <planet>Nebulon-7</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <physiology>
+      <height>245</height>
+      <weight>180</weight>
+      <limbs>8</limbs>
+    </physiology>
+    <abilities>
+      <ability>
+        <name>Plasma Vortex</name>
+        <powerLevel>85</powerLevel>
+        <type>elemental</type>
+        <cooldownSeconds>45.5</cooldownSeconds>
+      </ability>
+      <ability>
+        <name>Quantum Leap</name>
+        <powerLevel>70</powerLevel>
+        <type>psychic</type>
+        <cooldownSeconds>30</cooldownSeconds>
+      </ability>
+    </abilities>
+    <equipment>
+      <item>
+        <itemName>Nebula Shard</itemName>
+        <rarity>legendary</rarity>
+        <acquiredFrom>Ancient Ruins of Nebulon-7</acquiredFrom>
+        <enchantments>
+          <enchantment>
+            <effect>Grants 20% resistance to all elemental damage</effect>
+          </enchantment>
+          <enchantment>
+            <effect>Increases plasma vortex power by 15%</effect>
+          </enchantment>
+        </enchantments>
+      </item>
+      <item>
+        <itemName>Vortex Gauntlet</itemName>
+        <rarity>rare</rarity>
+        <acquiredFrom>Black Market in the Andromeda Sector</acquiredFrom>
+        <enchantments>
+          <enchantment>
+            <effect>Reduces cooldown of all abilities by 10%</effect>
+          </enchantment>
+        </enchantments>
+      </item>
+    </equipment>
+  </creature>
+</alienCreature>

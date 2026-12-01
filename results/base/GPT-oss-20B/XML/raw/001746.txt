@@ -1,0 +1,62 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Mario Rossi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Guanciale</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water in a large pot, add salt, and cook spaghetti until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>While spaghetti cooks, fry guanciale until crisp.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk eggs and grated Parmesan together, season with pepper.</description>
+      <duration>PT3M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, combine with guanciale, remove from heat, and stir in egg mixture quickly.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein>22</protein>
+    <fat>28</fat>
+  </nutrition>
+</recipe>

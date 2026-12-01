@@ -1,0 +1,32 @@
+planet:
+  name: Xylos
+  type: Terrestrial
+  mass: 1.5e24 kg
+  radius: 10240 m
+  density: 5.8 g/cm3
+  axial_rotation: 26.6 hours
+  orbital_period: 415 days
+  discovery:
+    year: 2247
+    method: Space-Based Telescope Array
+  atmosphere:
+    composition[5]: Nitrogen,Oxygen,Argon,Carbon Dioxide,Methane
+    pressure: 115 kPa
+    temperature: 298 K
+  moons[3]:
+    - name: Lumina
+      diameter_km: 1800
+      orbital_period_days: 32
+      surface_features[2]{feature_type,description,coordinates}:
+        Ocean Trench,A deep depression in the crust,12.5, -45.8
+        Volcanic Ridge,A chain of dormant volcanoes.,-2., 50.2
+    - name: Nocturne
+      diameter_km: 950
+      orbital_period_days: 77
+      surface_features[2]{feature_type,description,coordinates}:
+        Canyon System,A vast network of interconnected canyons,18.3, -85.1
+        Impact Basin,"A large impact crater from a rare meteor shower.",42.7,-23.5
+    - name: Umbra
+      diameter_km: 720
+      orbital_period_days: 116
+      coordinates: -100.0, 5.0

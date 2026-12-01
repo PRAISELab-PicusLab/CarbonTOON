@@ -1,0 +1,36 @@
+exhibit:
+  title: "Ancient Civilizations Unearthed"
+  opening_date: "2024-03-15"
+  closing_date: "2025-01-01"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@museum.edu"
+      phone: "+15551234567"
+  artifacts[1]{name,origin,year,materials,dimensions,on_loan,loan_info}:
+    - name: "Terracotta Warrior Fragment"
+      origin: "Xi'an, China"
+      year: -210
+      materials:
+        - "Terracotta"
+        - "Pigment"
+      dimensions:
+        height_cm: 180.5
+        width_cm: 60.2
+        depth_cm: 45.8
+      on_loan: true
+      loan_info:
+        institution: "Shaanxi History Museum"
+        return_date: "2024-12-31"
+    - name: "Egyptian Sarcophagus Lid"
+      origin: "Thebes, Egypt"
+      year: -1300
+      materials:
+        - "Wood"
+        - "Gesso"
+        - "Gold Leaf"
+      dimensions:
+        height_cm: 210.0
+        width_cm: 150.0
+        depth_cm: 75.0
+      on_loan: false

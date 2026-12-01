@@ -1,0 +1,39 @@
+expedition {
+  mission_name: "Project Nightingale"
+  leader {
+    name: "Dr. Evelyn Reed"
+    rank: "Expedition Commander"
+    contact {
+      email: "e.reed@stellaris.corp"
+      phone: "+1-555-123-4567"
+    }
+  }
+  crew[0] {
+    name: "Jax Teller"
+    role: "Chief Engineer"
+    skills[0]: "Robotics"
+    skills[1]: "Systems Maintenance"
+    skills[2]: "Astrodynamics"
+  }
+  crew[1] {
+    name: "Lena Petrova"
+    role: "Geologist"
+    skills[0]: "Sample Analysis"
+    skills[1]: "Planetary Mapping"
+    skills[2]: "Remote Sensing"
+  }
+  destination {
+    planet: "Xylos Prime"
+    coordinates {
+      latitude: 34.567
+      longitude: -118.901
+    }
+  }
+  supply_list {
+    - { item: "Fusion Reactor Fuel" quantity: 1000 }
+    - { item: "Medical Supplies" quantity: 500 }
+    - { item: "Communication Array" quantity: 1 }
+    - { item: "Mining Equipment" quantity: 2 }
+    - { item: "Life Support Systems" quantity: 3 }
+  }
+}

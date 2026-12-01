@@ -1,0 +1,46 @@
+<creature>
+  <name>Xylar</name>
+  <species>Glimmerwing</species>
+  <age>347</age>
+  <origin>
+    <planet>Aethelgard</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telepathy</type>
+      <level>8</level>
+      <description>Communicates thoughts across vast distances.</description>
+    </ability>
+    <ability>
+      <type>Energy Manipulation</type>
+      <level>6</level>
+      <description>Channels and redirects ambient energy fields.</description>
+    </ability>
+    <ability>
+      <type>Phase Shifting</type>
+      <level>4</level>
+      <description>Briefly becomes intangible to avoid obstacles.</description>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Pip</name>
+      <species>Rock Sprite</species>
+      <bondStrength>0.75</bondStrength>
+    </companion>
+    <companion>
+      <name>Zira</name>
+      <species>Shadow Lynx</species>
+      <bondStrength>0.92</bondStrength>
+    </companion>
+  </companions>
+  <physiology>
+    <height>215</height>
+    <weight>88</weight>
+    <coloration>
+      <primary>Iridescent Blue</primary>
+      <secondary>Silver</secondary>
+    </coloration>
+  </physiology>
+</creature>

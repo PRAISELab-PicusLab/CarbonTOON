@@ -1,0 +1,59 @@
+exhibit:
+  name: "Renaissance Masters"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "e.reed@museum.org"
+      phone: "+1-555-123-4567"
+  artworks[3]{id,artist,title,year,medium,height_cm,width_cm,owner,acquisition_date, provenance[1], dimensions, schedule}:
+    A1:
+      id: "RM-001"
+      artist: "Leonardo da Vinci"
+      title: "Mona Lisa"
+      year: 1503
+      medium: "Oil on poplar panel"
+      height_cm: 77
+      width_cm: 53
+      owner: "The Louvre"
+      acquisition_date: "1797-09-10"
+      provenance[1]: "Francis I of France"
+      dimensions:
+        height_cm: 77
+        width_cm: 53
+      schedule:
+        opening_date: "2024-03-15"
+        closing_date: "2024-12-31"
+    A2:
+      id: "RM-002"
+      artist: "Michelangelo"
+      title: "David"
+      year: 1504
+      medium: "Marble"
+      height_cm: 512
+      width_cm: 329
+      owner: "Galleria dell'Accademia"
+      acquisition_date: "1763-09-27"
+      provenance[1]: "Cardinal Giulio Michieli"
+      dimensions:
+        height_cm: 512
+        width_cm: 329
+      schedule:
+        opening_date: "2024-03-15"
+        closing_date: "2024-12-31"
+    A3:
+      id: "RM-003"
+      artist: "Raphael"
+      title: "The School of Athens"
+      year: 1509
+      medium: "Fresco"
+      height_cm: 410
+      width_cm: 770
+      owner: "Vatican Museums"
+      acquisition_date: "1802-07-12"
+      provenance[1]: "Pope Clement XIII"
+      dimensions:
+        height_cm: 410
+        width_cm: 770
+      schedule:
+        opening_date: "2024-03-15"
+        closing_date: "2024-12-31"

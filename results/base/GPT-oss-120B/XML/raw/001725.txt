@@ -1,0 +1,73 @@
+<galaxy>
+  <name>Andromeda Prime</name>
+  <discoveryYear>2154</discoveryYear>
+  <type>spiral</type>
+  <stars>
+    <star>
+      <name>Alpha Centauri A</name>
+      <spectralClass>G</spectralClass>
+      <ageMillionYears>4500</ageMillionYears>
+      <massSolar>1.1</massSolar>
+      <planets>
+        <planet>
+          <name>Terra Nova</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>1.2</orbitalPeriod>
+          <massEarths>1.0</massEarths>
+          <atmosphere>
+            <composition>N2,O2,Ar</composition>
+            <pressureAtm>1.0</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Luna</name>
+              <diameterKm>3474</diameterKm>
+              <discoveryDate>2155-03-12</discoveryDate>
+            </moon>
+            <moon>
+              <name>Phobos</name>
+              <diameterKm>22</diameterKm>
+              <discoveryDate>2156-07-08</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+        <planet>
+          <name>Vulcan</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>0.6</orbitalPeriod>
+          <massEarths>0.8</massEarths>
+          <atmosphere>
+            <composition>CO2,N2</composition>
+            <pressureAtm>0.5</pressureAtm>
+          </atmosphere>
+          <moons/>
+        </planet>
+      </planets>
+    </star>
+    <star>
+      <name>Beta Orionis</name>
+      <spectralClass>M</spectralClass>
+      <ageMillionYears>1200</ageMillionYears>
+      <massSolar>0.5</massSolar>
+      <planets>
+        <planet>
+          <name>Icehaven</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>2.5</orbitalPeriod>
+          <massEarths>2.3</massEarths>
+          <atmosphere>
+            <composition>CH4,N2</composition>
+            <pressureAtm>1.8</pressureAtm>
+          </atmosphere>
+          <moons>
+            <moon>
+              <name>Glacia</name>
+              <diameterKm>1500</diameterKm>
+              <discoveryDate>2157-11-20</discoveryDate>
+            </moon>
+          </moons>
+        </planet>
+      </planets>
+    </star>
+  </stars>
+</galaxy>

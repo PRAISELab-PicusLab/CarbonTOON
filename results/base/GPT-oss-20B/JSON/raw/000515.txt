@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Golden Mask of Tutankhamun",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "era": "18th Dynasty"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Semi-precious stones, inlaid glass"
+    },
+    "dimensions": {
+      "height_cm": 30,
+      "width_cm": 25,
+      "depth_cm": 10
+    },
+    "features": [
+      {
+        "type": "inscription",
+        "description": "Hieroglyphic text on the forehead",
+        "preservation_state": "well-preserved"
+      },
+      {
+        "type": "ornamentation",
+        "description": "Intricate gold filigree around the edges",
+        "preservation_state": "slightly corroded"
+      }
+    ],
+    "discovery": {
+      "date_found": "1925-11-02",
+      "location": {
+        "country": "Egypt",
+        "coordinates": {
+          "latitude": 25.7167,
+          "longitude": 32.6556
+        }
+      }
+    }
+  }
+}

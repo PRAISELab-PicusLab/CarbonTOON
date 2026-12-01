@@ -1,0 +1,31 @@
+{
+  "exhibit": {
+    "title": "Ancient Civilizations",
+    "curator": {
+      "name": "Dr. Maria Rodriguez",
+      "contact": {
+        "email": "mrodriguez@museum.org",
+        "phone": "+1 123 456 7890"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "ART001",
+        "name": "Golden Mask",
+        "artist": "Unknown",
+        "year": 1200,
+        "medium": "Gold and precious stones",
+        "provenance": {
+          "previous_owners": ["Private Collector", "Auction House"],
+          "acquisition_date": "2010-02-15"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 20.5,
+          "width_cm": 15.2,
+          "depth_cm": 5.1
+        }
+      }
+    ]
+  }
+}

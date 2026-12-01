@@ -1,0 +1,38 @@
+"mysteryBox":
+  name: The Serpent's Cache
+  origin: Forlorn Manor Archives - attributed to Silas Blackwood, 1887
+  discovery:
+    date: "2024-01-12T14:35:22Z"
+    location: Abandoned West Wing, Blackwood Estate
+  contents[2]:
+    - itemName: Obsidian Serpent Amulet
+      itemType: Ritual Item
+      properties:
+        weight: 0.32
+        isMagical: true
+        material: Obsidian
+      history[3]:
+        - event: Initial ritual usage - believed to amplify shadow magic.
+          year: "-1892"
+        - event: Renowned occultist Alistair Crowe attempts to reverse a corruption through the amulet.
+          year: "1927"
+        - event: Recovered during the estate's fire of 1955, nearly destroyed.
+      details: Small, intricate scarab beetle design; cold to the touch.
+    - itemName: Blackwood Family Correspondence
+      itemType: Historical Documents
+      properties:
+        weight: 0.05
+      history[2]:
+         - event: Discovered buried beneath a rose bed in 1910.
+           year: "1910"
+         - event: Contains prophecies and unsettling family secrets.
+      details: Parchment scrolls with faded ink; fragile and brittle.
+  seal:
+    isMagical: false
+    status: closed
+    sealedBy: Elias Blackwood (Grandson of Silas)
+    dateSealed: "1918-03-16T09:30:00Z"
+  estimatedValue:
+    currency: USD
+    amount: 125000
+  notes: "Relatively intact, despite passage of time. Exhibits minor structural damage consistent with humidity and aging.  Strong trace of lingering shadow energy; requires further study."

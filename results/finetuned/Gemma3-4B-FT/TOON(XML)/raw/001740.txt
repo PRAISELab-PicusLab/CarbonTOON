@@ -1,0 +1,40 @@
+creature:
+  name: Sylvani
+  species: Arboreal Wyrm
+  age: 127
+  habitat:
+    type: Forest
+    location: Eldoria’s Whisperwood
+    temperature: 15
+  history:
+    description: "Born from the ancient trees of Whisperwood, Sylvani has witnessed centuries of growth and decay."
+    majorEvents[4]:
+      - eventName: The Great Flare
+        year: 342
+        description: "A surge of arcane energy reshaped the forest canopy."
+      - eventName: The Shadow Blight
+        year: 689
+        description: "A dark corruption threatened to consume the Wyrm's home. Sylvani rallied the forest's guardians."
+      - eventName: The Treaty of Twilight
+        year: 812
+        description: "Sylvani brokered a peace between the forest spirits and the neighboring Dryad clan."
+      - eventName: The Echoing Storm
+        year: 1050
+        description: "A devastating storm uncovered a forgotten temple containing ancient knowledge."
+  abilities[4]:
+    - name: Forest Camouflage
+      level: 8
+      cooldown: 60
+    - name: Entangling Roots
+      level: 6
+      cooldown: 120
+    - name: Bark Shield
+      level: 7
+      cooldown: 90
+    - name: Echo Location
+      level: 5
+      cooldown: 180
+  appearance:
+    height: 2.5
+    color: Forest Green
+    markings: Branch-like patterns along the back

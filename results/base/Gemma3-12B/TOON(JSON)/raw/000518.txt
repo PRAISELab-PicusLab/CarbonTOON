@@ -1,0 +1,25 @@
+artifact[1]{name,period,origin,discovery,dimensions,inscriptions}:
+  name: Sunstone Disc
+  period: Bronze Age
+  origin{civilization,region}:
+    civilization: Minoan
+    region: Crete
+  discovery{date,location}:
+    date: "2024-07-15"
+    location{latitude,longitude}:
+      latitude: 35.34
+      longitude: 25.17
+  materials[3]: bronze, gold, lapis lazuli
+  dimensions{height_cm,width_cm,depth_cm}:
+    height_cm: 12.5
+    width_cm: 20.0
+    depth_cm: 3.0
+  inscriptions[2]{language,text,translation,condition}:
+    - language: Linear A
+      text: "𐒅𐒪𐒓𐒠𐒣𐒳"
+      translation: "Gift of the Sun"
+      condition: intact
+    - language: Greek
+      text: "Δῶρον Ἡλίου"
+      translation: "Gift of Helios"
+      condition: eroded

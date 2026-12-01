@@ -1,0 +1,23 @@
+artifact:
+  name: "The Celestial Scepter of Zorath"
+  discovery_date: "1892-05-15"
+  origin:
+    civilization: "Zorathian"
+    era: "Late Zorathian Dynasty"
+  materials:
+    - type: "Orichalcum"
+      provenance: "Mined from the sacred mountains of Zorath"
+    - type: "Lapis Lazuli"
+      provenance: "Imported from the distant lands of the Azure Sea"
+  dimensions:
+    height_cm: 65
+    width_cm: 12
+    depth_cm: 8
+  features:
+    - description: "Intricate celestial engravings depicting the Zorathian zodiac"
+      condition: "Minor wear on the engravings, but largely intact"
+    - description: "A single large gemstone set at the top, believed to be a meteorite fragment"
+      condition: "Gemstone slightly cracked but still securely set"
+  current_location:
+    museum: "National Museum of Ancient Civilizations"
+    display_case: "Hall of Lost Kingdoms, Case 17"

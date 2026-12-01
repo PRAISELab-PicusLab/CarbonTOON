@@ -1,0 +1,39 @@
+brewery:
+  name: Copper Kettle Brewing Co.
+  location:
+    city: Asheville
+    country: United States
+  founded_year: 2010
+  owner: Miller Family
+  tours:
+    available: true
+    schedule:
+      - day: Saturday
+        start_time: 14:00
+        duration_minutes: 60
+      - day: Sunday
+        start_time: 13:00
+        duration_minutes: 90
+ beers[2]:
+  - name: Copper Kettle IPA
+    style: India Pale Ale
+    abv: 6.5
+    ingredients:
+      hops: Cascade, Citra, Centennial
+      malts: Pale Malt, Crystal Malt
+      yeast: Wyeast 1056
+    awards:
+      - title: Best IPA, Asheville Beer Festival, 2022
+        year: 2022
+      - title: Gold, Regional Brew Competition, 2021
+        year: 2021
+  - name: Midnight Stout
+    style: Stout
+    abv: 5.8
+    ingredients:
+      hops: Saaz
+      malts: Roasted Barley, Chocolate Malt
+      yeast: Wyeast 1082
+    awards:
+      - title: Brewery of the Year, Small Scale Brewers Association, 2023
+        year: 2023

@@ -1,0 +1,18 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  author:
+    name: "Chef Mario Rossi"
+    contact:
+      email: chef.mario@example.com
+      phone: "+1-555-123-4567"
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    prep_time_minutes: 15
+    tags[3]: Italian,Pasta,Quick
+  ingredients[1]{name,quantity,unit,optional}:
+    Spaghetti,200,grams,false
+  steps[1]:
+    - description: "Cook spaghetti"
+      duration_minutes: 10
+      tools[1]: pot

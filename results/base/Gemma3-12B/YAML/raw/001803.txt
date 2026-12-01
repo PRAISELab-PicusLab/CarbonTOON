@@ -1,0 +1,31 @@
+museum:
+  name: "The Grand Art Museum of Atheria"
+  location:
+    city: "Atheria Prime"
+    country: "Atheria"
+  founded_year: 1888
+  director:
+    full_name: "Dr. Eleanor Vance"
+    tenure_years: 15
+  galleries:
+    - title: "Renaissance Masters"
+      floor: "2nd"
+      artworks:
+        - artist: "Leonardo da Vinci"
+          title: "The Atherian Dawn"
+          year_created: 1503
+          medium: "Oil on Canvas"
+          on_display: true
+        - artist: "Michelangelo"
+          title: "Pieta of Atheria"
+          year_created: 1500
+          medium: "Marble Sculpture"
+          on_display: false
+    - title: "Modern Expressions"
+      floor: "3rd"
+      artworks:
+        - artist: "Pablo Picasso"
+          title: "Atherian Still Life"
+          year_created: 1937
+          medium: "Oil on Canvas"
+          on_display: true

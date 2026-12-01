@@ -1,0 +1,22 @@
+book:
+  title: The Quantum Enigma
+  author:
+    name: Dr. Eleanor Hartwell
+    nationality: British
+  publication:
+    year: 2023
+    publisher: Cambridge University Press
+  chapters[1]:
+    - title: Introduction to Quantum Mechanics
+      pageCount: 45
+      summary: This chapter provides an overview of the fundamental principles of quantum mechanics, including wave-particle duality and the uncertainty principle.
+      sections[1]:
+        - heading: Wave-Particle Duality
+          paragraphCount: 8
+          keyConcepts[3]: Wave-like behavior, Particle-like behavior, Double-slit experiment
+  appendices[1]:
+    - topic: Advanced Mathematical Formulas
+      pageStart: 250
+  metadata:
+    isbn: 978-0-521-13099-2
+    genres[2]: Science, Physics

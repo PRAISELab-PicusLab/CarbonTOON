@@ -1,0 +1,31 @@
+{
+  "planet": {
+    "name": "Kepler-186f",
+    "type": "terrestrial",
+    "discovery": {
+      "year": 2014,
+      "method": "transit"
+    },
+    "atmosphere": {
+      "composition": ["nitrogen", "oxygen", "carbon dioxide"],
+      "pressure": 101.3
+    },
+    "moons": [
+      {
+        "name": "Kepler-186f-1",
+        "diameter_km": 1200,
+        "orbital_period_days": 3.5,
+        "features": [
+          {
+            "type": "crater",
+            "description": "A large impact crater with a diameter of 200 km"
+          }
+        ]
+      }
+    ],
+    "surface": {
+      "temperature_c": 15,
+      "gravity_ms2": 9.8
+    }
+  }
+}

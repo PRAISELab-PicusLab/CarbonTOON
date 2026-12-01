@@ -1,0 +1,33 @@
+recipe:
+  title: "Chocolate Chip Cookies"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+      phone: "+1-555-123-4567"
+  ingredients[3]{name,quantity,unit}:
+    "Flour",250,"grams"
+    "Sugar",150,"grams"
+    "Chocolate Chips",100,"grams"
+  instructions[3]:
+    - order: 1
+      description: "Preheat the oven to 350°F (175°C)."
+      duration:
+        minutes: 10
+    - order: 2
+      description: "Mix the dry ingredients in a bowl."
+      duration:
+        minutes: 5
+    - order: 3
+      description: "Bake the cookies for 10-12 minutes."
+      duration:
+        minutes: 12
+  nutrition:
+    calories: 300
+    fat:
+      grams: 15
+      type: "saturated"
+    carbohydrates:
+      grams: 40
+    protein:
+      grams: 5

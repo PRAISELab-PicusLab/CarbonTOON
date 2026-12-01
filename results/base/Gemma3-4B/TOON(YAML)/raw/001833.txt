@@ -1,0 +1,40 @@
+planet {
+  name: "Xylos"
+  type: "Terrestrial"
+  discovery {
+    year: 2347
+    method: "Space Telescope"
+  }
+  atmosphere {
+    composition[1]: "Nitrogen"
+    composition[2]: "Oxygen"
+    composition[3]: "Argon"
+    pressure: 105
+    temperature: 298
+  }
+  moons[1] {
+    name: "Luna Xylos"
+    diameter_km: 1737
+    orbital_period_days: 60
+    surface_features[1] {
+      feature_type: "Crater"
+      description: "The Tycho Crater, a massive impact crater."
+      coordinates: "34.5N, 12.8W"
+    }
+    surface_features[2] {
+      feature_type: "Mountain Range"
+      description: "The Serpent's Spine, a long, winding mountain range."
+      coordinates: "42.1S, 25.3E"
+    }
+  }
+  moons[2] {
+    name: "Astra Xylos"
+    diameter_km: 890
+    orbital_period_days: 120
+    surface_features[1] {
+      feature_type: "Ocean"
+      description: "The Azure Sea, a vast ocean covering a significant portion of the moon's surface."
+      coordinates: "18.7S, 8.2W"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+ecosystem:
+  name: The Emerald Canopy
+  location:
+    region: Amazon Basin
+    country: Brazil
+  climate:
+    type: Tropical Rainforest
+    average_temperature_celsius: 26.5
+  flora[2]:
+    - species: Victoria amazonica
+      population_estimate: 5000
+      conservation_status: Least Concern
+    - species: Bertholletia excelsa
+      population_estimate: 20000
+      conservation_status: Vulnerable
+  fauna[2]:
+    - species: Panthera onca
+      population_estimate: 1500
+      diet: Carnivore
+      notable_behaviors:
+        - Solitary hunter
+        - Excellent swimmer
+        - Nocturnal activity
+    - species: Ara macao
+      population_estimate: 30000
+      diet: Herbivore
+      notable_behaviors:
+        - Strong flocking behavior
+        - Long-distance flight
+        - Vocal communication
+  research_projects[2]:
+    - title: Canopy Biodiversity Assessment
+      lead_scientist: Dr. Isabella Rossi
+      start_year: 2018
+    - title: Jaguar Population Dynamics
+      lead_scientist: Dr. Ricardo Silva
+      start_year: 2020

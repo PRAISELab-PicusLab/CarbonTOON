@@ -1,0 +1,26 @@
+recipe:
+  title: Sunshine Tomato Pasta
+  author:
+    name: Luca Rossi
+    profile_url: "https://chefprofiles.example.com/luca-rossi"
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+    tags[3]: vegetarian,quick,summer
+  ingredients[2]{name,quantity,unit,optional}:
+    Tomato,2,pcs,false
+    Olive Oil,30,ml,true
+  steps[2]:
+    - instruction: Boil pasta until al dente.
+      duration_minutes: 10
+      tools[1]: pot
+    - instruction: Sauté tomatoes with olive oil.
+      duration_minutes: 5
+      tools[2]: pan,spatula
+  nutritional_info:
+    calories: 350
+    macros:
+      protein: 12
+      fat: 8
+      carbohydrates: 55

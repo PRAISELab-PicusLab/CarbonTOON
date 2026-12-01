@@ -1,0 +1,72 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Guido</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT10M</prepTime>
+  <cookTime>PT15M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Guanciale</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Egg Yolks</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>2</quantity>
+      <unit>teaspoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook spaghetti according to package directions.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>While pasta cooks, dice guanciale and cook in a pan until crispy.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>In a bowl, whisk together egg yolks, Pecorino Romano cheese, and black pepper.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain pasta, reserving some pasta water. Add pasta to the pan with guanciale.</description>
+      <duration>PT0M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Remove pan from heat. Add egg yolk mixture to pasta, tossing quickly to coat. Add pasta water as needed to create a creamy sauce.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Serve immediately, garnished with extra Pecorino Romano cheese and black pepper.</description>
+      <duration>PT0M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <protein>25</protein>
+    <fat>40</fat>
+  </nutrition>
+</recipe>

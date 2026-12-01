@@ -1,0 +1,23 @@
+exhibit:
+  title: Ancient Civilizations
+  curator:
+    name: Dr. Maria Rodriguez
+    contact:
+      email: maria.rodriguez@museum.org
+      phone: +1 202 555 0123
+  artifacts[1]:
+    - id: ART001
+      name: Golden Statue
+      artist: Unknown
+      year: 1500
+      medium: Gold
+      provenance:
+        previous_owners[2]: 
+          - King Henry
+          - Private Collector
+        acquisition_date: 2010-02-15
+      on_display: true
+      dimensions:
+        height_cm: 50.5
+        width_cm: 20.2
+        depth_cm: 10.8

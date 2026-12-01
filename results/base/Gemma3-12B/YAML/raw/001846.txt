@@ -1,0 +1,26 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin:
+    civilization: "Zarthonian Empire"
+    era: "Late Bronze Age"
+  materials:
+    primary: "Obsidian"
+    secondary: "Gold"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.1
+  features:
+    - type: "Engraving"
+      description: "Intricate carvings depicting serpentine figures intertwined with celestial symbols."
+    - type: "Hinge Mechanism"
+      description: "A concealed hinge allows the amulet to open, revealing a small compartment."
+  provenance:
+    previous_owners:
+      - name: "Lord Harrington's Collection"
+        acquisition_year: 1928
+      - name: "The Blackwood Estate"
+        acquisition_year: 1765
+    discovery:
+      location: "Ruins of Xylos, Southern Zarthos"
+      date: "2023-11-15"

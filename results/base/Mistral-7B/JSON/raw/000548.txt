@@ -1,0 +1,38 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "culture": "Ptolemaic Egypt",
+      "period": "Hellenistic",
+      "discovery_date": "1799-07-15"
+    },
+    "materials": {
+      "primary": "granodiorite",
+      "secondary": "paint"
+    },
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "description": "Contains three inscriptions in different scripts",
+        "estimated_age_years": 2200,
+        "condition": "intact"
+      },
+      {
+        "description": "Key to deciphering Egyptian hieroglyphs",
+        "estimated_age_years": 2200,
+        "condition": "intact"
+      }
+    ],
+    "exhibition_history": [
+      {
+        "location": "British Museum, London",
+        "start_date": "1802-09-01",
+        "end_date": "null"
+      }
+    ]
+  }
+}

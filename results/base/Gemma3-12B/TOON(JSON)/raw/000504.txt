@@ -1,0 +1,36 @@
+creature:
+  species: Gloomfang Serpent
+  habitat:
+    region: Shadowfen Marsh
+    climate: temperate
+    features[2]:
+      - Dense fog cover
+      - Bioluminescent fungi
+    terrain: swampy
+  appearance:
+    size: 7.5
+    color:
+      primary: obsidian black
+      secondary: null
+    markings: iridescent scales
+  abilities[3]:
+    - name: Shadowmeld
+      power_level: 8
+      cooldown_seconds: 15
+    - name: Venomous Bite
+      power_level: 7
+      cooldown_seconds: 5
+    - name: Sonic Shriek
+      power_level: 6
+      cooldown_seconds: 20
+  behavior:
+    diet:
+      type: carnivore
+      favorite_foods[1]:
+        - Giant swamp rats
+    social:
+      is_social: false
+      group_size: null
+  discovery:
+    discovery_date: "2023-10-27"
+    discoverer: Dr. Aris Thorne

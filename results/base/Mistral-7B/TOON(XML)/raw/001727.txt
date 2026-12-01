@@ -1,0 +1,22 @@
+recipe:
+  name: Spaghetti Carbonara
+  author: Chef Mario
+  cuisine: Italian
+  prepTime: 15
+  cookTime: 20
+  servings: 4
+  ingredients[4]{name,quantity,unit}:
+    Eggs,2,units
+    Guanciale,100,grams
+    Pecorino Romano,50,grams
+    Spaghetti,400,grams
+  instructions[4]{order,description}:
+    1,Boil the spaghetti in salted water until al dente.
+    2,Fry the guanciale in a pan until crispy.
+    3,Whisk the eggs and grated cheese in a bowl.
+    4,Combine the cooked spaghetti with the egg mixture and guanciale, stirring quickly.
+  nutrition:
+    calories: 650
+    protein: 25
+    fat: 30
+    carbohydrates: 70

@@ -1,0 +1,25 @@
+artifact:
+  name: "Rosetta Stone Replica"
+  discovery_date: "1799-07-15"
+  materials[2]:
+    - type: "Granodiorite"
+      purity: 98.5
+    - type: "Diorite"
+      purity: 95.2
+  origin:
+    civilization: "Ancient Egyptian"
+    era: "Ptolemaic Period"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  inscriptions[3]:
+    - language: "Ancient Greek"
+      translation: "Decree honoring Ptolemy V"
+    - language: "Demotic"
+      translation: "Similar decree in Demotic script"
+    - language: "Hieroglyphic"
+      translation: "Identical decree in Hieroglyphic script"
+  current_location:
+    museum: "British Museum"
+    display_case: "Room 4"

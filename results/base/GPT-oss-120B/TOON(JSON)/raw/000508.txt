@@ -1,0 +1,27 @@
+species:
+  name: Skywing Falcon
+  habitat:
+    type: mountain
+    climate: temperate
+    continents[2]: Asia,Europe
+  lifespan:
+    average_years: 15
+    max_recorded: 27
+  diet:
+    primary: meat
+    secondary[2]: rodents,fish
+  appearance:
+    size:
+      length_cm: 85
+      weight_kg: 3.2
+    coloration:
+      primary_colors[2]: brown,white
+  behavior:
+    migration_patterns: null
+    social_structure: solitary
+  discovery:
+    discovery_date: 2021-09-07
+    discoverers[1]:
+      - name: Dr. Elena Ruiz
+        affiliation: Alpine Research Institute
+        contribution: led field expedition and documented species

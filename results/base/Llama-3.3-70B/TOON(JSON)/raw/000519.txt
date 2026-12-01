@@ -1,0 +1,24 @@
+creature:
+  name: Zorvath
+  species: Xhk'kht
+  origin:
+    planet: Xylophia-IV
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      description: Can emit powerful blasts of energy from its hands
+      power_level: 80
+    - type: Telekinesis
+      description: Ability to move objects with its mind
+      power_level: 60
+  appearance:
+    height_cm: 250
+    skin_color: Iridescent Blue
+    eye_count: 4
+  history:
+    first_sighting: 2022-01-01T00:00:00.000Z
+    known_encounters[2]:
+      - location: New Titan Colony
+        date: 2022-02-15T14:30:00.000Z
+      - location: Planet Zorvan in the Outer Rim
+        date: 2023-03-20T10:45:00.000Z

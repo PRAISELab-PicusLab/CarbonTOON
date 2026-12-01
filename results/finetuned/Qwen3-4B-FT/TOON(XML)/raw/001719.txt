@@ -1,0 +1,24 @@
+recipe:
+  title: "Homemade Chicken Parmesan"
+  author:
+    name: "John Doe"
+    contact:
+      email: "john.doe@example.com"
+      phone: "+11234567890"
+  ingredients[3]{name,quantity,unit}:
+    - Chicken Breast:2,500,grams
+    - Parmesan Cheese:1,large,cube
+    - Tomato Paste:0.5,teaspoon
+  instructions[3]{order,description,duration}:
+    - 1,Purchase fresh chicken breast.,null
+    - 2,Pan-sear chicken until golden and crispy.,null
+    - 3,Bake chicken with cheese and tomato paste until bubbly.,null
+  nutrition:
+    calories: 500
+    fat:
+      grams: 15
+      type: saturated
+    carbohydrates:
+      grams: 30
+    protein:
+      grams: 20

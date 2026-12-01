@@ -1,0 +1,51 @@
+<creature>
+  <name>Dragonix Splendens</name>
+  <species>Wyrmkin</species>
+  <habitat>
+    <region>Mountainous Regions of Asia</region>
+    <climate>Temperate with Frequent Snowfall</climate>
+  </habitat>
+  <traits>
+    <trait>
+      <traitName>Fire Breath</traitName>
+      <severity>High</severity>
+      <description>The ability to exhale intense flames from its mouth.</description>
+    </trait>
+    <trait>
+      <traitName>Enhanced Strength</traitName>
+      <severity>8/10</severity>
+      <description>Muscular physiology granting superior physical power.</description>
+    </trait>
+    <trait>
+      <traitName>Regenerative Scales</traitName>
+      <severity>Medium</severity>
+      <description>Scales that can heal from minor injuries over time.</description>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <abilityName>Inferno Blast</abilityName>
+      <cooldownSeconds>300</cooldownSeconds>
+      <effect>Unleashes a powerful blast of fire that damages all enemies within a large radius.</effect>
+    </ability>
+    <ability>
+      <abilityName>Mountain Leap</abilityName>
+      <cooldownSeconds>120</cooldownSeconds>
+      <effect>Allows the creature to jump an extraordinary distance, traversing mountainous terrain with ease.</effect>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>
+      <primary>Scarlet Red</primary>
+      <secondary>Golden Yellow</secondary>
+    </color>
+    <size>
+      <heightCm>500</heightCm>
+      <weightKg>2000</weightKg>
+    </size>
+  </appearance>
+  <discovery>
+    <dateDiscovered>2022-01-01</dateDiscovered>
+    <discoveredBy>Dr. Maria Rodriguez</discoveredBy>
+  </discovery>
+</creature>

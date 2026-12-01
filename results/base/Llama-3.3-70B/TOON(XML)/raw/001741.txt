@@ -1,0 +1,24 @@
+planet:
+  name: Xylophia-IV
+  mass: 4.867e24
+  orbit:
+    distance: 2.3
+    period: 427
+  atmosphere:
+    composition: nitrogen, oxygen, carbon dioxide
+    pressure: 101.3
+  moons:
+    moon[2]:
+      - name: Xylophian-1
+        radius: 1275.6
+        discovered_by: Astronomer J. Orion
+        discovery_date: 2087-02-15
+      - name: Xylophian-2
+        radius: 942.1
+        discovered_by: Dr. A. Stellaluna
+        discovery_date: 2091-08-20
+  rings:
+    ring[1]:
+      - inner_radius: 120000
+        outer_radius: 180000
+        composition: ice particles, rock debris

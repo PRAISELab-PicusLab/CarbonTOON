@@ -1,0 +1,45 @@
+<creature>
+  <name>Siren of the Twilight Sea</name>
+  <species>Sea Folk Entity</species>
+  <age>1200</age>
+  <habitat>
+    <region>Coastal Regions</region>
+    <climate>Misty and Temperate</climate>
+    <resources>Saltwater, Moonlight, and Echoes</resources>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Whispers</type>
+      <level>9</level>
+      <description>Can lure sailors with haunting melodies that distort reality.</description>
+    </ability>
+    <ability>
+      <type>Invisibility</type>
+      <level>7</level>
+      <description>Can vanish into mist during lunar eclipses.</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>Obsidian</color>
+    <size>40 feet tall</size>
+    <distinctiveMarkings>A shimmering crest of moonlit pearl</distinctiveMarkings>
+  </appearance>
+  <history>
+    <origin>Forged by the First Tide</origin>
+    <legend>
+      <paragraph>The Sirens are said to have been created when the ocean's fury merged with the moon's essence, forming beings that guard the secrets of the deep.</paragraph>
+    </legend>
+  </history>
+  <relationships>
+    <relationship>
+      <relatedTo>Tidal Wyrm</relatedTo>
+      <relationshipType>Guardianship</relationshipType>
+      <duration>Centuries</duration>
+    </relationship>
+    <relationship>
+      <relatedTo>Moonborn Oracle</relatedTo>
+      <relationshipType>Prophecy-Bearer</relationshipType>
+      <duration>500</duration>
+    </relationship>
+  </relationships>
+</creature>

@@ -1,0 +1,28 @@
+artifact:
+  name: "Lion's Head Amulet"
+  origin:
+    civilization: "Minoan"
+    era: "2nd Millennium BCE"
+  materials[2]{type,provenance}:
+    1: bronze,Mykines
+    2: gold,Crete
+  dimensions:
+    height_cm: 14.2
+    width_cm: 8.5
+    depth_cm: 3.1
+  inscriptions[3]:
+    - language: "Linear A"
+      translation: "Horned One"
+      position: "forepart"
+    - language: "Cretan Greek"
+      translation: "Lion of the Sea"
+      position: "back"
+    - language: "Minoan Hieroglyphs"
+      translation: "Bull's Head"
+      position: "side"
+  current_location:
+    museum: "National Museum of Archaeology"
+    display_case: "Cretan Antiquities Gallery"
+  discovery:
+    date: "1930-04-15"
+    discoverer: "A. S. M. P. (H. C. P.)"

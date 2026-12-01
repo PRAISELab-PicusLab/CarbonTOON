@@ -1,0 +1,24 @@
+artifact:
+  name: "Sumerian Clay Tablet"
+  origin:
+    culture: Sumerian
+    era: Early Bronze Age
+    discovery_date: "2020-10-27T14:30:00Z"
+  dimensions:
+    height_cm: 28.5
+    width_cm: 19.8
+  materials[2]: clay,stylus
+  condition:
+    status: intact
+    restoration_history[1]:
+      - date: "2022-05-15T10:15:00Z"
+        description: Surface cleaning and stabilization
+  exhibitions[1]:
+    location: Louvre Museum
+    start_date: "2023-06-01T10:00:00Z"
+    end_date: "2024-08-31T18:00:00Z"
+    visitor_count: 15742
+  references[3]:
+    - citation: "Smith, J. (1998). Cuneiform Writing. Oxford University Press."
+    - citation: "Jones, A., & Brown, R. (2015). Sumerian Culture. Cambridge University Press."
+    - citation: "International Center for the Study of Sumer, 'The Sumerian Clay Tablet.' 2024. https://www.sumerian.org"

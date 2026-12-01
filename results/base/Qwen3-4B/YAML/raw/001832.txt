@@ -1,0 +1,22 @@
+exhibit:
+  title: "Ancient Civilizations: A Global Perspective"
+  curator:
+    name: "Dr. Elara M. Thompson"
+    contact:
+      email: "curator@museum.org"
+      phone: "+1234567890"
+  artifacts:
+    - name: "Ceramic Vase"
+      origin: "Minoan Civilization, Crete"
+      year: 1450
+      materials: ["clay", "natural glaze"]
+      dimensions:
+        height_cm: 32.5
+        width_cm: 24.7
+        depth_cm: 18.2
+      on_loan: true
+      loan_info:
+        institution: "National Archaeology Museum, Athens"
+        return_date: "2026-01-10"
+  opening_date: "2026-01-10"
+  closing_date: "2026-01-31"

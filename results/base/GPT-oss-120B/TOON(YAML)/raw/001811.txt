@@ -1,0 +1,26 @@
+expedition:
+  name: "Aurora Initiative"
+  launch_date: 2035-07-16
+  destination:
+    planet: Mars
+    moons[2]: Phobos,Deimos
+  crew[2]:
+    - role: Commander
+      name: "Ada Lovelace"
+      age: 35
+      skills[3]: navigation,engineering,leadership
+    - name: "Nikola Tesla"
+      age: 40
+      skills[2]: robotics,energy
+  cargo:
+    supplies:
+      food_kg: 5000
+      water_liters: 12000
+    equipment[2]:
+      - type: Rover
+        quantity: 2
+      - type: Drill
+        quantity: 5
+  mission_objectives:
+    primary: "Establish a permanent research base"
+    secondary[2]: "Map surface geology","Study atmospheric composition"

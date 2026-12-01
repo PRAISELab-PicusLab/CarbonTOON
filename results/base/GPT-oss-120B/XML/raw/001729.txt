@@ -1,0 +1,49 @@
+<creature>
+  <name>Vorlax the Nebular Stalker</name>
+  <species>Arthroplasmic Therian</species>
+  <origin>
+    <planet>Zephyria</planet>
+    <galaxy>Andromeda Prime</galaxy>
+  </origin>
+  <physiology>
+    <height>250</height>
+    <weight>420</weight>
+    <limbs>6</limbs>
+  </physiology>
+  <abilities>
+    <ability>
+      <name>Quantum Phase Shift</name>
+      <powerLevel>87</powerLevel>
+      <type>elemental</type>
+      <cooldownSeconds>12.5</cooldownSeconds>
+    </ability>
+    <ability>
+      <name>Gravitic Pulse</name>
+      <powerLevel>45</powerLevel>
+      <type>physical</type>
+      <cooldownSeconds>30</cooldownSeconds>
+    </ability>
+  </abilities>
+  <equipment>
+    <item>
+      <itemName>Celestial Aegis</itemName>
+      <rarity>legendary</rarity>
+      <acquiredFrom>Temple of the Starforge</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Reflects 40% of incoming energy attacks</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+    <item>
+      <itemName>Void Resonator</itemName>
+      <rarity>rare</rarity>
+      <acquiredFrom>Derelict Ship Omega</acquiredFrom>
+      <enchantments>
+        <enchantment>
+          <effect>Amplifies psychic abilities by 20%</effect>
+        </enchantment>
+      </enchantments>
+    </item>
+  </equipment>
+</creature>

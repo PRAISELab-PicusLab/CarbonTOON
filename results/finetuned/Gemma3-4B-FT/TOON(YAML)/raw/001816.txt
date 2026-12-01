@@ -1,0 +1,81 @@
+{
+  "recipe": {
+    "title": "Spicy Sichuan Mapo Tofu",
+    "author": {
+      "name": "Ariadne Bloom",
+      "email": "ariadne.bloom@example.com"
+    },
+    "ingredients": [
+      {
+        "name": "Tofu",
+        "quantity": 200,
+        "unit": "grams"
+      },
+      {
+        "name": "Ground Pork",
+        "quantity": 150,
+        "unit": "grams"
+      },
+      {
+        "name": "Daikon Radish",
+        "quantity": 100,
+        "unit": "grams"
+      },
+      {
+        "name": "Bean Sprouts",
+        "quantity": 50,
+        "unit": "grams"
+      },
+      {
+        "name": "Chili Oil",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Doubanjiang (Fermented Chili Bean Paste)",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Fermented Black Beans",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Press the tofu to remove excess water.",
+        "duration_minutes": 15
+      },
+      {
+        "description": "Dice the tofu into bite-sized cubes and sauté in a wok until lightly browned.",
+        "duration_minutes": 10
+      },
+      {
+        "description": "Add the ground pork and cook until browned.",
+        "duration_minutes": 8
+      },
+       {
+        "description": "Add the diced daikon radish and stir-fry for 3 minutes.",
+        "duration_minutes": 3
+      },
+       {
+        "description": "Pour in the chili oil and doubanjiang, then stir-fry for another minute.",
+        "duration_minutes": 1
+      },
+      {
+        "description": "Finally, add the bean sprouts and cook until tender.",
+        "duration_minutes": 2
+      }
+    ],
+    "metadata": {
+      "cuisine": "Chinese",
+      "difficulty": "medium",
+      "tags": ["vegetarian", "spicy", "vegan option", "comfort food"]
+    },
+    "nutrition": {
+      "calories": 650,
+      "protein_grams": 35
+    }
+  }
+}

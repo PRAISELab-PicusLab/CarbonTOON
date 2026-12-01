@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "name": "Ancient Vessel",
+    "origin": {
+      "civilization": "Egyptian",
+      "estimated_age": 2500
+    },
+    "materials": {
+      "primary": "Clay",
+      "secondary": "Gold",
+      "composition_percentage": 80
+    },
+    "dimensions": {
+      "height_cm": 30,
+      "width_cm": 20,
+      "depth_cm": 15
+    },
+    "features": [
+      {
+        "type": "engraving",
+        "description": "Hieroglyphic depiction of a pharaoh",
+        "preservation_state": "intact"
+      },
+      {
+        "type": "inlay",
+        "description": "Golden rim around the vessel's mouth",
+        "preservation_state": "worn"
+      }
+    ]
+  }
+}

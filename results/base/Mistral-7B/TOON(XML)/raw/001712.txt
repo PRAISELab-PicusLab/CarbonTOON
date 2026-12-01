@@ -1,0 +1,32 @@
+<creature>
+  <name>Zorvax the Unyielding</name>
+  <species>Cosmic Hydra</species>
+  <origin>
+    <planet>Xypharion</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <stats>
+    <height>420</height>
+    <weight>850</weight>
+    <age>3000</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Quantum Regeneration</name>
+      <power_level>95</power_level>
+      <type>regeneration</type>
+    </ability>
+    <ability>
+      <name>Gravity Manipulation</name>
+      <power_level>88</power_level>
+      <type>telekinesis</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Vexara the Swift</name>
+      <species>Stellar Phoenix</species>
+      <role>Protector</role>
+    </companion>
+  </companions>
+</creature>

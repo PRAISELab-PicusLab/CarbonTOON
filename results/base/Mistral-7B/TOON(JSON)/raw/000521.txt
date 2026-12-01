@@ -1,0 +1,48 @@
+<s> name: "The Grand Art Museum"
+location:
+  city: "Metropolis"
+  country: "United States"
+established_year: 1892
+director:
+  name: "Dr. Eleanor Whitmore"
+  tenure_years: 8
+departments[1]:
+  - name: "Modern Art"
+    head: "Maria Rodriguez"
+    collections[3]:
+      - title: "Starry Night"
+        year_acquired: 1985
+        artist: "Vincent van Gogh"
+        medium: "Oil on canvas"
+        on_display: true
+      - title: "The Persistence of Memory"
+        year_acquired: 1992
+        artist: "Salvador Dalí"
+        medium: "Oil on canvas"
+        on_display: false
+      - title: "Number 17A"
+        year_acquired: 2001
+        artist: "Jackson Pollock"
+        medium: "Enamel on canvas"
+        on_display: true
+  - name: "Ancient Art"
+    head: "James Carter"
+    collections[2]:
+      - title: "Venus de Milo"
+        year_acquired: 1920
+        artist: "Unknown"
+        medium: "Marble"
+        on_display: true
+      - title: "Mask of Tutankhamun"
+        year_acquired: 1923
+        artist: "Unknown"
+        medium: "Gold"
+        on_display: false
+      - title: "Terracotta Army"
+        year_acquired: 1975
+        artist: "Unknown"
+        medium: "Terracotta"
+        on_display: true
+opening_hours:
+  weekdays: "9:00 AM - 5:00 PM"
+  weekends: "10:00 AM - 6:00 PM"

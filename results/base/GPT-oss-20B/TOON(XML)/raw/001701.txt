@@ -1,0 +1,17 @@
+planet:
+  name: PlanetX
+  type: gas giant
+  discovery:
+    year: 2025
+    method: telescope
+    observer: Dr. Jane Doe
+  moons[2]{name,diameter,orbit_period}:
+    Luna,3474,27.3
+    Titan,5150,15.9
+  atmosphere:
+    composition: hydrogen,helium
+    pressure: 101325
+    temperature: -140
+  rings[2]{width,composition}:
+    500,ice
+    200,dust

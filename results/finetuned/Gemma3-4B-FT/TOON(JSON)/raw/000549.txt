@@ -1,0 +1,23 @@
+artifact:
+  name: Bronze Age Torque Bracelet
+  origin:
+    culture: Mycenaean
+    period: Bronze Age
+  materials[2]:
+    - type: bronze
+      quantity_grams: 500
+    - type: gold
+      quantity_grams: 100
+  dimensions:
+    height_cm: 8
+    width_cm: 4
+    depth_cm: 0.5
+  features[2]:
+    - description: Highly decorated with intricate patterns of spirals and stylized animal motifs.
+      estimated_age_years: 3200
+    - description: Found alongside grave goods, suggesting ritualistic significance.
+      estimated_age_years: 3150
+  current_location:
+    museum: National Archaeological Museum of Athens
+    room: Mycenaean Civilization Gallery
+    display_case: 2023/MCY-01

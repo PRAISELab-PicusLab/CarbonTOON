@@ -1,0 +1,31 @@
+{
+  "artifact": {
+    "name": "The Sunstone Diadem",
+    "origin": {
+      "civilization": "Solarian Empire",
+      "estimated_age": 3200
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Lapis Lazuli",
+      "composition_percentage": 85
+    },
+    "dimensions": {
+      "height_cm": 15.2,
+      "width_cm": 22.8,
+      "depth_cm": 7.6
+    },
+    "features": [
+      {
+        "type": "Engraving",
+        "description": "Intricate carvings depicting celestial bodies.",
+        "preservation_state": "Intact"
+      },
+      {
+        "type": "Inlay",
+        "description": "Lapis lazuli inlays forming a spiral pattern.",
+        "preservation_state": "Worn"
+      }
+    ]
+  }
+}

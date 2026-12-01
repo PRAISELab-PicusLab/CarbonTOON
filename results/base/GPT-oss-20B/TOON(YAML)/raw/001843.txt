@@ -1,0 +1,23 @@
+festival:
+  name: EchoWave Music Fest
+  location:
+    city: San Francisco
+    venue: Golden Gate Park Amphitheater
+  dates:
+    start: 2025-08-12
+    end: 2025-08-14
+  lineup[2]:
+    - artist: The Harmonics
+      set_time: 18:30
+      stage: Main Stage
+      special_guests: []
+    - artist: DJ Pulse
+      set_time: 20:45
+      stage: Dance Tent
+      special_guests: [MC Rhythm]
+  tickets:
+    types[1]{category,price,availability}:
+      General Admission,150,500
+  sponsors:
+    main: Acme Corp
+    secondary[3]: GreenTech,SoundWave,VibeCo

@@ -1,0 +1,19 @@
+creature:
+  name: Gandalf
+  species: Wizard
+  age: 1000
+  attributes:
+    height: 180
+    color: blue
+    abilities[3]: Telekinesis,Time Manipulation,Pyrokinesis
+  habitat:
+    location: Middle-earth
+    climate: temperate
+    resources[3]: Magic Crystals,Stardust,Whispering Wind
+  companions[2]:
+    - name: Bilbo
+      species: Hobbit
+      bond_level: 8
+    - name: Frodo
+      species: Hobbit
+      bond_level: 7

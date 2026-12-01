@@ -1,0 +1,14 @@
+artifact.name: Sphinx Statue of King Thutmose
+artifact.period: Old Kingdom
+artifact.origin.civilization: Ancient Egypt
+artifact.origin.region: Upper Egypt, Thebes
+artifact.discovery.date: "2023-07-22T14:30:00Z"
+artifact.discovery.location.latitude: 25.0
+artifact.discovery.location.longitude: 30.5
+artifact.materials[3]: bronze,lapis lazuli,gold
+artifact.dimensions.height_cm: 150
+artifact.dimensions.width_cm: 75
+artifact.dimensions.depth_cm: 30
+artifact.inscriptions[2]{language,text,translation,condition}:
+  el: The gods are with us,The gods are with us,The gods are with us,intact
+  hieroglyphs: Hieroglyph text,Hieroglyph translation,eroded

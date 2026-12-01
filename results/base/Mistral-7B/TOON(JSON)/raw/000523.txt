@@ -1,0 +1,19 @@
+name: Zorvath
+type: Xenomorph
+origin:
+  planet: Xyphar-7
+  galaxy: Andromeda
+abilities[2]{name,power_level}:
+  Telekinesis,9
+  Regeneration,7
+  Venomous Bite,8
+habitat:
+  environment: Volcanic Wasteland
+  temperature_range: 200C to 500C
+  resources[2]:
+    Obsidian Crystals
+    Sulfur Deposits
+appearance:
+  color: Iridescent Black
+  size: 3.5 meters
+  distinctive_feature: Bioluminescent Veins

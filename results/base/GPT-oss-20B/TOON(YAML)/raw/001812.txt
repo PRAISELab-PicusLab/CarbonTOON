@@ -1,0 +1,29 @@
+brewery:
+  name: Horizon Brewing Co.
+  location:
+    city: Portland
+    country: USA
+  founded_year: 2015
+  owner: Elena Martinez
+  beers[3]:
+    - name: Sunset IPA
+      style: IPA
+      abv: 6.5
+      awards[1]{title,year,organization}:
+        Sunset IPA,2019,National Beer Awards
+    - name: Midnight Stout
+      style: Stout
+      abv: 8
+      awards[1]{title,year,organization}:
+        Midnight Stout,2020,Stout Society
+    - name: Summer Ale
+      style: Pale Ale
+      abv: 5
+      awards[1]{title,year,organization}:
+        Summer Ale,2021,Summer Beer Festival
+  tours:
+    available: true
+    schedule:
+      days[3]: Monday,Wednesday,Friday
+      times[2]: 10:00,14:00
+    languages_supported[2]: English,Spanish

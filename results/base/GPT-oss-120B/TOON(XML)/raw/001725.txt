@@ -1,0 +1,42 @@
+galaxy:
+  name: Andromeda
+  discoveryYear: 1610
+  type: spiral
+  stars[2]:
+    - name: Alpha
+      spectralClass: G
+      ageMillionYears: 5000
+      massSolar: 1.0
+      planets[2]:
+        - name: Terra
+          hasLife: true
+          orbitalPeriod: 1.0
+          massEarths: 1.0
+          atmosphere:
+            composition: "nitrogen,oxygen,argon"
+            pressureAtm: 1.0
+          moons[1]{name,diameterKm,discoveryDate}:
+            Luna,3474,2025-01-01
+        - name: Mars
+          hasLife: false
+          orbitalPeriod: 1.88
+          massEarths: 0.107
+          atmosphere:
+            composition: "carbon_dioxide,nitrogen,argon"
+            pressureAtm: 0.006
+          moons[2]{name,diameterKm,discoveryDate}:
+            Phobos,22,1877-08-18
+            Deimos,12,1877-08-18
+    - name: Beta
+      spectralClass: K
+      ageMillionYears: 8000
+      massSolar: 0.8
+      planets[1]:
+        - name: Oceanus
+          hasLife: false
+          orbitalPeriod: 2.5
+          massEarths: 0.5
+          atmosphere:
+            composition: "hydrogen,helium"
+            pressureAtm: 0.1
+          moons[0]:

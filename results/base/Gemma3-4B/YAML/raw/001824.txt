@@ -1,0 +1,29 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  origin:
+    civilization: "Zarthus Empire"
+    estimated_age: 2875
+  materials:
+    - type: "bronze"
+      provenance: "Volcanic Peaks of Xylos"
+    - type: "obsidian"
+      provenance: "Blackwater Caves"
+  physical_characteristics:
+    weight_grams: 145
+    shape: "oval"
+    color: "dark green and gold"
+  dimensions:
+    height_cm: 7.2
+    width_cm: 5.1
+    depth_cm: 2.8
+  inscriptions:
+    - language: "Zarthusian"
+      text: "Guardians of the Serpent's Path"
+    - language: "Ancient Draconic"
+      text: "Beware the Shadowed Scales"
+  current_location:
+    museum: "Royal Museum of Antiquities"
+    display_case: "Case 3B, Section Gamma"
+  discovery:
+    date: "1988-03-15"
+    location: "Ruins of Old Zarthus, Xylos"

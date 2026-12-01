@@ -1,0 +1,29 @@
+{
+  "museum": "Azure Art Museum",
+  "location": {
+    "city": "New Haven",
+    "country": "United States"
+  },
+  "established_year": 1995,
+  "director": {
+    "name": "Emily J. Wilson",
+    "tenure_years": 10
+  },
+  "exhibits": [
+    {
+      "title": "Echoes in the Night",
+      "artist": "Lena Lee",
+      "year_created": 2001,
+      "medium": "oil on canvas",
+      "dimensions": {
+        "height_cm": 120.5,
+        "width_cm": 200.2
+      },
+      "on_display": true,
+      "provenance": {
+        "previous_owners": ["Private Collector", "Auction House"],
+        "acquisition_date": "2010-02-15"
+      }
+    }
+  ]
+}

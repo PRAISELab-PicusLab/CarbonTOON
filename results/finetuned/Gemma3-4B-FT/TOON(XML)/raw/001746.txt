@@ -1,0 +1,64 @@
+recipe:
+  name: Spiced Moroccan Tagine
+  author: Aisha Benali
+  cuisine: Moroccan
+  prepTime: PT15M
+  cookTime: PT45M
+  servings: 4
+ingredients:
+  - name: Chicken Thighs
+    quantity: 500
+    unit: grams
+  - name: Onion
+    quantity: 1
+    unit: medium
+  - name: Garlic
+    quantity: 4
+    unit: cloves
+  - name: Ginger
+    quantity: 2
+    unit: tablespoons
+  - name: Turmeric
+    quantity: 1
+    unit: teaspoons
+  - name: Cumin
+    quantity: 1
+    unit: teaspoon
+  - name: Cinnamon
+    quantity: 1/2
+    unit: teaspoon
+  - name: Paprika
+    quantity: 1
+    unit: teaspoon
+  - name: Vegetable Broth
+    quantity: 500
+    unit: milliliters
+  - name: Dried Apricots
+    quantity: 100
+    unit: grams
+  - name: Raisins
+    quantity: 50
+    unit: grams
+  - name: Olive Oil
+    quantity: 3
+    unit: tablespoons
+instructions:
+  - order: 1
+    description: Sear the chicken thighs in olive oil until browned on all sides. Remove from the pot and set aside.
+    duration: PT5M
+  - order: 2
+    description: Add chopped onion and garlic to the pot and cook until softened, about 5 minutes.
+    duration: PT5M
+  - order: 3
+    description: Stir in turmeric, cumin, and cinnamon, cook for 1 minute more.
+    duration: PT1M
+  - order: 4
+    description: Return chicken to pot. Pour in vegetable broth. Add dried apricots, cover, and bring to a simmer.
+    duration: PT5M
+  - order: 5
+    description: Cook until chicken is tender and has a gentle simmer, about 30-45 minutes.
+    duration: PT45M
+  nutrition:
+    calories: 450
+    protein: 30
+    fat: 25

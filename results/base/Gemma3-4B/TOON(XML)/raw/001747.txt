@@ -1,0 +1,42 @@
+planet{
+  name: "Kepler-186f"
+  type: "terrestrial"
+  discovery: {
+    date: "2014-04-13"
+    method: "transit"
+    telescope: "Kepler Space Telescope"
+  }
+  orbit{
+    period: 365.0
+    eccentricity: 0.05
+    semi_major_axis: 1.0
+  }
+  atmosphere{
+    composition: "Nitrogen, Oxygen"
+    pressure: 1.0
+  }
+  moons[2]{
+    name: "Moon A"
+    diameter: 1000
+    discovery: {
+      year: 2020
+      composition: "Ice, Rock"
+    }
+  }
+  moons[2]{
+    name: "Moon B"
+    diameter: 500
+    discovery: {
+      year: 2022
+      composition: "Rock"
+    }
+  }
+  rings{
+    present: true
+    count: 5
+    details[1]{
+      material: "Ice"
+      width: 100
+    }
+  }
+}

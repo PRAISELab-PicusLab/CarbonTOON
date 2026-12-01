@@ -1,0 +1,22 @@
+creature:
+  name: Luminoct
+  species: Luminoctid
+  habitat:
+    type: Forest
+    region: Aurora Glade
+    climate: Tropical
+  abilities:
+    - name: Luminescent Bloom
+      description: Emits a blinding light to disorient predators and heal wounds.
+      cooldown_seconds: 120
+    - name: Shadow Slink
+      description: Creates an illusion of multiple bodies to evade threats.
+      cooldown_seconds: 180
+  stats:
+    size_meters: 3.2
+    weight_kg: 150
+    lifespan_years: 20
+    diet: Herbivore
+  discovery:
+    discovered_by: Aurora Glade Research Team
+    discovery_date: 2025-01-09

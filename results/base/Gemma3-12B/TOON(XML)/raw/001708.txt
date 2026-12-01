@@ -1,0 +1,27 @@
+creature:
+  name: Zorp
+  species: Glargon
+  age: 127
+  abilities[2]:
+    type: Telepathy
+    level: 8
+    description: Reads minds across vast distances.
+    type: Shapeshifting
+    level: 5
+    description: Can mimic other lifeforms.
+  companions[2]:
+    name: Fleep
+    species: Floopian
+    bondStrength: 0.75
+    name: Gleep
+    species: Gloopian
+    bondStrength: 0.9
+  origin:
+    planet: Xylos
+    galaxy: Andromeda
+  physiology:
+    height: 2.3
+    weight: 115.5
+    coloration:
+      primary: Azure
+      secondary: null

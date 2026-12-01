@@ -1,0 +1,79 @@
+<recipe>
+  <title>Spicy Mango Salsa</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>jane.doe@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <instruction>
+      <stepNumber>1</stepNumber>
+      <description>Peel and dice the mangoes into small cubes.</description>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>2</stepNumber>
+      <description>Finely chop the red onion, jalapeño (remove seeds for less heat), and cilantro.</description>
+      <timer>
+        <seconds>180</seconds>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>3</stepNumber>
+      <description>Combine mango, onion, jalapeño, cilantro, lime juice, and salt in a bowl. Toss gently.</description>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>4</stepNumber>
+      <description>Let the salsa rest for 10 minutes to allow flavors to meld.</description>
+      <timer>
+        <seconds>600</seconds>
+      </timer>
+    </instruction>
+  </instructions>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>easy</difficulty>
+    <servings>4</servings>
+  </metadata>
+  <nutrition>
+    <calories>80</calories>
+    <fat>0.5</fat>
+    <carbohydrates>20</carbohydrates>
+  </nutrition>
+</recipe>

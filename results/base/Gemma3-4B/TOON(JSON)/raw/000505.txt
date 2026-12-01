@@ -1,0 +1,33 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  discovery_date: "2024-07-15T10:30:00Z"
+  origin {
+    civilization: "Aztec"
+    era: "Postclassic"
+  }
+  materials[1]{
+    type: "Jade"
+    purity: 92.5
+  }
+  materials[2]{
+    type: "Gold"
+    purity: 78.0
+  }
+  dimensions {
+    height_cm: 12.3
+    width_cm: 8.1
+    depth_cm: 5.2
+  }
+  inscriptions[1]{
+    language: "Nahuatl"
+    translation: "Eye of the Serpent, protector of the sun."
+  }
+  inscriptions[2]{
+    language: "Spanish"
+    translation: "Amulet of the Aztec Serpent God."
+  }
+  current_location {
+    museum: "National Museum of Anthropology, Mexico City"
+    display_case: "Case 3B"
+  }
+}

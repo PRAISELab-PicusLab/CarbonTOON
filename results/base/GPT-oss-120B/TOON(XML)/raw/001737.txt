@@ -1,0 +1,20 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: "+1-555-123-4567"
+  metadata:
+    cuisine: French
+    servings: 8
+  ingredients[2]{name,quantity,unit}:
+    Flour,200,grams
+    Sugar,150,grams
+  instructions[2]{description,duration_minutes}:
+    Preheat oven to 350°F,10
+    Mix dry ingredients and bake,45
+  nutrition:
+    calories: 2500
+    fat_grams: 120
+    carbohydrates_grams: 300

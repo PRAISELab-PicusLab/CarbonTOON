@@ -1,0 +1,20 @@
+artifact:
+  name: Sunstone Disc
+  origin:
+    civilization: Olmec
+    estimated_age: 3200
+  materials:
+    primary: Jade
+    secondary: Obsidian
+    composition_percentage: 0.85
+  dimensions:
+    height_cm: 30.5
+    width_cm: 30.5
+    depth_cm: 7.6
+  features:
+    - type: Engraving
+      description: Intricate carvings depicting a feathered serpent.
+      preservation_state: Intact
+    - type: Polishing
+      description: Highly polished surface with a mirror-like sheen.
+      preservation_state: Worn

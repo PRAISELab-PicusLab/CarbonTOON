@@ -1,0 +1,20 @@
+museum:
+  name: The Grand Art Museum
+  established_year: 1890
+  location:
+    city: Metropolis
+    country: Freedonia
+  director:
+    name: Dr. Eleanor Finch
+    tenure_years: 12
+  galleries[1]:
+    - title: Renaissance Gallery
+      theme: Renaissance Art
+      artworks[1]:
+        - title: The Last Supper
+          artist: Leonardo da Vinci
+          year_created: 1498
+          medium: Tempera on gesso
+          dimensions:
+            height_cm: 460
+            width_cm: 880

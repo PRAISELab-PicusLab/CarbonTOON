@@ -1,0 +1,28 @@
+recipe:
+  title: Spicy Shrimp Scampi with Linguine
+  author:
+    name: "Elena Ramirez"
+    contact:
+      email: elena.ramirez@email.com
+  ingredients[2]:
+    - name: Shrimp
+      quantity: 500
+      unit: grams
+    - name: Linguine
+      quantity: 250
+      unit: grams
+    - name: Garlic
+      quantity: 4
+      unit: cloves
+  steps[2]:
+    - description: "Cook linguine according to package directions."
+      duration_minutes: 10
+    - description: "Sauté shrimp with garlic and red pepper flakes in olive oil until pink."
+      duration_minutes: 5
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags: seafood,pasta,spicy
+  nutrition:
+    calories: 650
+    protein_grams: 45

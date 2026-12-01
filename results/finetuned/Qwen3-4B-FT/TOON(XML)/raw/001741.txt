@@ -1,0 +1,16 @@
+planet:
+  name: Zepharion-7
+  mass: 8.76e24
+  orbit:
+    distance[1]: 1.5
+    period: 365
+  atmosphere:
+    composition: Nitrogen,Argon,Carbon Dioxide
+    pressure: 101.3
+  moons[1]{name,radius,discovered_by,discovery_date}:
+    Luna: 1000
+    Johann: 2025-10-25
+  rings[1]{inner_radius,outer_radius,composition}:
+    10000
+    20000
+    Silicon Dioxide,Water Ice

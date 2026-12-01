@@ -1,0 +1,27 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "John Doe"
+    contact:
+      email: "john.doe@example.com"
+      phone: "+1234567890"
+  ingredients[1]:
+    0:
+      name: "Spaghetti"
+      quantity: 200
+      unit: "grams"
+  instructions[1]:
+    0:
+      order: 1
+      description: "Boil pasta in salted water until al dente, about 8-10 minutes."
+      duration:
+        minutes: 8
+  nutrition:
+    calories: 450
+    fat:
+      grams: 15.5
+      type: "unsaturated"
+    carbohydrates:
+      grams: 60
+    protein:
+      grams: 12

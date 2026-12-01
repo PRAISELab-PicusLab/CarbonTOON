@@ -1,0 +1,18 @@
+museum:
+  name: Grand Heritage Museum
+  location:
+    city: Avalon
+    country: Eldoria
+  founded_year: 1887
+  director:
+    full_name: Dr. Eleanor Finch
+    tenure_years: 12
+  galleries[1]:
+    - title: Renaissance Hall
+      floor: 1
+      artworks[1]:
+        - artist: Raphael
+          title: The School of Athens
+          year_created: 1511
+          medium: Fresco
+          on_display: true

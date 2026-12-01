@@ -1,0 +1,35 @@
+museum:
+  name: National Art Museum
+  location:
+    address: 123 Main Street
+    city: New York
+    country: USA
+  established_year: 1950
+  director:
+    name: Dr. Jane Smith
+    tenure_years: 10
+  galleries[1]:
+    - title: Modern Art
+      theme: Contemporary Painting
+      artworks[3]:
+        - title: Sunset
+          artist: John Doe
+          year_created: 2010
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 100
+            width_cm: 150
+        - title: Cityscape
+          artist: Jane Johnson
+          year_created: 2015
+          medium: Acrylic
+          dimensions:
+            height_cm: 80
+            width_cm: 120
+        - title: Abstract
+          artist: Bob Brown
+          year_created: 2020
+          medium: Mixed Media
+          dimensions:
+            height_cm: 120
+            width_cm: 180

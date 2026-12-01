@@ -1,0 +1,24 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  origin:
+    civilization: "Aztec"
+    era: "Post-Classic"
+  composition:
+    materials:
+      - type: "Jade"
+        percentage: 75
+      - type: "Gold"
+        percentage: 25
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.0
+  discovery:
+    country: "Mexico"
+    site: "Templo Mayor, Mexico City"
+    date: "1987-03-15"
+  features:
+    - description: "Intricate serpent motif carved into the jade surface."
+      is_unique: true
+    - description: "A single, large obsidian eye embedded within the gold setting."
+      is_unique: false

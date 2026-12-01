@@ -1,0 +1,25 @@
+recipe:
+  title: "Spicy Italian Penne with Pesto"
+  author:
+    name: "Lina Moretti"
+    profile_url: "https://veniceai.com/author/linamoretti"
+  ingredients[1]:
+    - name: "Penne pasta"
+      quantity: 200
+      unit: "grams"
+      optional: false
+  steps[1]:
+    - instruction: "Boil penne pasta in salted water for 10 minutes"
+      duration_minutes: 10
+      tools: ["pot", "pasta machine"]
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    servings: 4
+    tags: ["Italian", "pasta", "spicy"]
+  nutritional_info:
+    calories: 350
+    macros:
+      protein: 12
+      fat: 10
+      carbohydrates: 45

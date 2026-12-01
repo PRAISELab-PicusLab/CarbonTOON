@@ -1,0 +1,23 @@
+artifact:
+  name: Official Artifact Name
+  origin:
+    culture: Historical Culture
+    period: Late Bronze Age
+  materials:
+    primary: Main Material
+    secondary: Secondary Material
+  dimensions:
+    height_cm: 30.5
+    width_cm: 20.0
+    depth_cm: 5.0
+  location:
+    current_museum: Museum Name
+    room: Gallery Identifier
+  provenance:
+    history[1]:
+      - event: discovered
+        date: 2022-01-01
+        location: Discovery Location
+  images[1]:
+    - url: https://example.com/artifact-image.jpg
+      description: Front view of the artifact

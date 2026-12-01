@@ -1,0 +1,22 @@
+planet:
+  name: Xylophar
+  type: terrestrial
+  discovery:
+    year: 2145
+    method: telescope
+  atmosphere:
+    composition[3]: nitrogen,oxygen,argon
+    pressure: 101.3
+    temperature: 288
+  moons[2]:
+    - name: Selene
+      diameter_km: 3474
+      orbital_period_days: 27.3
+      surface_features[1]:
+        - feature_type: crater
+          description: Prominent impact basin
+          coordinates: "12.5N,45.3E"
+    - name: Luna
+      diameter_km: 1737
+      orbital_period_days: 13.5
+      surface_features[0]:

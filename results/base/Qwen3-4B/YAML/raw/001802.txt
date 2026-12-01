@@ -1,0 +1,27 @@
+creature:
+    name: "Virellan Sylph"
+    species: "Aetherial Mosaic"
+    habitat:
+      region: "Zephyrian Clouds"
+      climate: "Mist-veiled and tempestuous"
+      features:
+        - "Translucent, iridescent body"
+        - "Adaptive coloration to surrounding light"
+        - "Symbiotic relationship with bioluminescent fungi"
+    abilities:
+      - type: "Aerodynamic Resonance"
+        description: "Emits high-frequency sound waves to disrupt enemy echolocation"
+        power_level: 8
+      - type: "Luminous Symbiosis"
+        description: "Binds to bioluminescent organisms to create temporary light barriers"
+        power_level: 6
+    appearance:
+      size: "Small"
+      color: "Spectrally variable"
+      distinctive_marks:
+        - "Crescent-shaped bioluminescent patterns"
+        - "Fibrous, iridescent frills along the body"
+    history:
+      discovery_date: "2026-01-09"
+      discoverer: "Dr. Lysandra Vey and the Zephyrian Ecological Survey"
+      legend: "The Sylphs are said to be the first creatures to ever float on the wind, their presence a sign of the planet's hidden aetheric currents."

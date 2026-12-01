@@ -1,0 +1,56 @@
+<creature>
+  <name>Lumiflora Sylvani</name>
+  <species>Flora-Fauna Hybrid</species>
+  <habitat>
+    <region>Whispering Glades, Eldoria</region>
+    <climate>Temperate, humid, with frequent mists</climate>
+  </habitat>
+  <appearance>
+    <color>
+      <primary>Emerald Green</primary>
+      <secondary>Amethyst Purple</secondary>
+    </color>
+    <size>
+      <heightCm>180</heightCm>
+      <weightKg>120</weightKg>
+    </size>
+  </appearance>
+  <traits>
+    <trait>
+      <traitName>Photosynthetic Bloom</traitName>
+      <severity>High</severity>
+      <description>The creature generates energy through photosynthesis, emitting a soft glow.</description>
+    </trait>
+    <trait>
+      <traitName>Symbiotic Roots</traitName>
+      <severity>Medium</severity>
+      <description>Its roots form a symbiotic relationship with the surrounding flora, enhancing growth.</description>
+    </trait>
+    <trait>
+      <traitName>Camouflage</traitName>
+      <severity>Low</severity>
+      <description>Can subtly alter its coloration to blend with its environment.</description>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <abilityName>Healing Pollen</abilityName>
+      <cooldownSeconds>60</cooldownSeconds>
+      <effect>Releases pollen that rapidly heals wounds and restores vitality.</effect>
+    </ability>
+    <ability>
+      <abilityName>Root Entanglement</abilityName>
+      <cooldownSeconds>120</cooldownSeconds>
+      <effect>Summons roots to ensnare and immobilize opponents.</effect>
+    </ability>
+    <ability>
+      <abilityName>Luminescence Burst</abilityName>
+      <cooldownSeconds>30</cooldownSeconds>
+      <effect>Emits a blinding flash of light, disorienting nearby creatures.</effect>
+    </ability>
+  </abilities>
+  <discovery>
+    <dateDiscovered>2023-10-27</dateDiscovered>
+    <discoveredBy>The Eldoria Expeditionary Society</discoveredBy>
+  </discovery>
+</creature>

@@ -1,0 +1,49 @@
+artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "Ptolemaic Period"
+    location_found: "Rashid (Rosetta), Egypt"
+  materials:
+    primary: "Granodiorite"
+    secondary:
+      - "None"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  weight_kg: 762.0
+  description: "A fragment of an ancient Egyptian stele inscribed with a decree issued at Memphis in 196 BC on behalf of King Ptolemy V."
+  inscriptions:
+    - language: "Ancient Egyptian (Hieroglyphic)"
+      text: "..."
+      translation: "This decree shall be inscribed on a stone in the sacred and idiomatic characters of Egypt..."
+    - language: "Demotic"
+      text: "..."
+      translation: "Similar to the hieroglyphic inscription, but in the Demotic script."
+    - language: "Ancient Greek"
+      text: "Πτολεμαῖος ὁ βασιλεὺς καὶ ἡ βασίλισσα Κλεοπάτρα..."
+      translation: "Ptolemy, the king, and the queen Cleopatra..."
+  current_location:
+    museum: "British Museum"
+    room: "Room 4"
+    display_case: "EA042"
+  provenance:
+    history:
+      - owner: "Muhammad Ali Pasha"
+        date_acquired: "1799-07-15"
+        method_of_acquisition: "Discovery during Napoleon's Egyptian campaign"
+      - owner: "British Museum"
+        date_acquired: "1802-02-11"
+        method_of_acquisition: "Surrender by French forces under the Treaty of Alexandria"
+  condition: "Fragmentary, with significant damage and loss of material."
+  conservation_history:
+    - date: "1802-1803"
+      treatment: "Initial cleaning and consolidation."
+    - date: "1926"
+      treatment: "Further cleaning and stabilization."
+  related_artifacts:
+    - artifact_id: "EA043"
+      name: "Fragment of the Rosetta Stone (duplicate)"
+    - artifact_id: "EA044"
+      name: "Fragment of the Rosetta Stone (duplicate)"

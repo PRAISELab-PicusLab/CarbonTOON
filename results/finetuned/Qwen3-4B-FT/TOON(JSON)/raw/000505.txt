@@ -1,0 +1,21 @@
+artifact:
+  name: "Royal Crown of Eridu"
+  discovery_date: "2024-11-17T08:30:00Z"
+  origin:
+    civilization: Sumerian
+    era: Early Bronze Age
+  materials[2]:
+    - type: Lapis Lazuli
+      purity: 98.7
+    - type: Gold
+      purity: 95.4
+  dimensions:
+    height_cm: 35.2
+    width_cm: 22.5
+    depth_cm: 7.8
+  inscriptions[2]{language,translation}:
+    Sumerian,May the gods bless the king and his descendants.
+    Akkadian,May the heavens protect the land and its people.
+  current_location:
+    museum: British Museum, London
+    display_case: "A12 - Ancient Artifacts Hall"

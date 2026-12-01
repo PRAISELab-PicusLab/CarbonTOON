@@ -1,0 +1,39 @@
+{
+  "creature": {
+    "name": "Silvanus Umbra",
+    "species": "Nocturnus Arboris",
+    "age": 78,
+    "region": {
+      "habitat": "Whisperwood Basin",
+      "climate": "Temperate, perpetually twilight"
+    },
+    "abilities": [
+      {
+        "type": "Shadow Manipulation",
+        "power_level": 8
+      },
+      {
+        "type": "Camouflage",
+        "power_level": 6
+      }
+    ],
+    "appearance": {
+      "size": "medium",
+      "color_pattern": "Deep charcoal grey with bioluminescent moss-like markings"
+    },
+    "diet": {
+      "primary_foods": [
+        "Fungal blooms",
+        "Phosphorescent insects"
+      ],
+      "hunting_methods": [
+        "Ambush predation",
+        "Silent movement"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 3,
+      "hierarchy_level": "alpha"
+    }
+  }
+}

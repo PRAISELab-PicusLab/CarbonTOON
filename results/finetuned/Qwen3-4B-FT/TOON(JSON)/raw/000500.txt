@@ -1,0 +1,23 @@
+novel:
+  title: "The Forgotten Lighthouse"
+  author:
+    name: "Eleanor Voss"
+    birth_year: 1985
+  publication:
+    year: 2022
+    publisher: "Dover Press"
+  genres[3]: Magical Realism,Fantasy,Social Drama
+  characters[2]:
+    - name: "Lila Hart"
+      role: Protagonist
+      traits[3]: Brave,Fearful,Hopeful
+    - name: "Dr. Reginald Finch"
+      role: Antagonist
+      traits[3]: Calculating,Detached,Cynical
+  chapters[2]:
+    - title: "The Shattered Beacon"
+      word_count: 3276
+      events[3]: The lighthouse collapses in a storm.,Lila discovers a hidden journal.,She encounters Reginald in the ruins.
+    - title: "The Echoes of the Tide"
+      word_count: 2987
+      events[3]: Lila and Reginald confront the lighthouse's ghost.,A hidden secret is revealed.,The lighthouse is rebuilt, restoring the village.

@@ -1,0 +1,47 @@
+brewery {
+  name: "Stonehaven Brewing Co."
+  location {
+    city: "Portsmouth"
+    country: "USA"
+  }
+  established_year: 2010
+  specialties[2]: "IPA", "Stout", "Saison"
+  master_brewer {
+    name: "Elias Thorne"
+    experience_years: 15
+    awards[1]{
+      title: "Brewmaster of the Year"
+      year: 2022
+    }
+  }
+  beers[3]{
+    name: "Stormwatch IPA"
+    style: "India Pale Ale"
+    abv: 6.8
+    ingredients {
+      malts[3]: "Pale Malt", "Crystal Malt", "Roasted Barley"
+      hops[3]: "Cascade", "Citra", "Simcoe"
+    }
+    release_dates[1]: "2023-03-15"
+  }
+  beers[1]{
+    name: "Midnight Stout"
+    style: "Imperial Stout"
+    abv: 9.2
+    ingredients {
+      malts[2]: "Black Malt", "Chocolate Malt"
+      hops[1]: "Northern Brewer"
+    }
+    release_dates[1]: "2022-11-20"
+  }
+  beers[2]{
+    name: "Sunstone Saison"
+    style: "Saison"
+    abv: 6.5
+    ingredients {
+      malts[2]: "Wheat Malt", "Pilsner Malt"
+      hops[2]: "Saaz"
+    }
+    release_dates[1]: "2023-07-01"
+  }
+}

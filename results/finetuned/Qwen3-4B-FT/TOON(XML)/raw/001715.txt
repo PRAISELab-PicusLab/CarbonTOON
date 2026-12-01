@@ -1,0 +1,27 @@
+creature:
+  name: Zynaxis Prime
+  species: Siphonite Quadrupeds
+  origin:
+    planet: Vorthos-9
+    galaxy: Epsilon
+  abilities[6]{type,description,level}:
+    Telekinetic Manipulation,Siphons energy from nearby objects,7
+    Photonic Reconstitution,Fully reconstructs objects from light,5
+    Gravity Assimilation,Siphons gravitational pull of nearby planets,9
+    Chromatic Emission,Radiates colors that affect perception,3
+    Sonar Navigation,Sees via sound waves in thick atmospheres,6
+    Bioluminescent Resonance,Impacts neural pathways through light patterns,4
+  physical_traits:
+    height: 3500
+    weight: 28000
+    eye_color: violet
+    limbs:
+      count: 4
+      type: siphon-tentacle
+  history:
+    birth_date: "2025-01-01T00:00:00.000Z"
+    events[4]{title,year,impact}:
+      Ascension Event,2022,The Zynaxis achieved near-complete energy autonomy.
+      Galactic Encounter,2027,Crossed paths with the Epsilon Fleet on Vorthos-9.
+      First Contact,2032,Established diplomatic relations with the Epsilon Collective.
+      Siphonite Surge,2035,A significant surge in telekinetic abilities observed.

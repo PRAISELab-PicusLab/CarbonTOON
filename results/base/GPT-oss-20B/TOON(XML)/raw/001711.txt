@@ -1,0 +1,22 @@
+creature:
+  name: Sylph
+  species: Air Elemental
+  age: 1200
+  habitat:
+    region: Misty Peaks
+    climate: Alpine
+    resources: Wind, Snow
+  abilities[3]{type,level,description}:
+    Flight,9,Can soar through the skies with ease
+    Invisibility,7,Can become unseen to the naked eye
+    Telepathy,5,Can read thoughts of nearby beings
+  appearance:
+    color: Silver
+    size: 3
+    distinctiveMarkings: Glowing veins along wings
+  history:
+    origin: Born from the first gust of wind
+    legend: The guardian of the mountain passes
+  relationships[2]{relatedTo,relationshipType,duration}:
+    Mountain Spirits,ally,centuries
+    Storm Giants,rival,200

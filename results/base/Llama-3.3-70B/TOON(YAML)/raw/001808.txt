@@ -1,0 +1,23 @@
+creature:
+  name: Emberwing
+  species: Dragonkin
+  age: 250
+  habitat:
+    region: Mystic Mountains
+    climate: Temperate
+  abilities[2]:
+    - type: Fire Breath
+      description: Ability to breathe streams of fire
+      power_level: 8
+    - type: Shadow Shift
+      description: Ability to teleport short distances through shadows
+      power_level: 6
+  appearance:
+    color: Iridescent Blue
+    size:
+      height_cm: 300
+      weight_kg: 500
+  behavior[3]:
+    - patterns: Nocturnal Hunting
+    - patterns: Social Roosting
+    - patterns: Territorial Marking

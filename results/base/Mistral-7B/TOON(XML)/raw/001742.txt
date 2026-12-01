@@ -1,0 +1,54 @@
+<planets>
+  <planet>
+    <name>Xyphar</name>
+    <type>terrestrial</type>
+    <orbitalPeriod>365.25</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>1.0</pressure>
+      <temperature>288</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luminara</name>
+        <diameter>3474</diameter>
+        <hasWater>true</hasWater>
+        <discovery year="2025" method="telescope"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Xyphari</species>
+        <population>1000000</population>
+        <intelligenceLevel>sentient</intelligenceLevel>
+        <firstObserved date="2025-01-01T00:00:00.000Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Zorvath</name>
+    <type>gas giant</type>
+    <orbitalPeriod>11.86</orbitalPeriod>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Methane</composition>
+      <pressure>20.0</pressure>
+      <temperature>134</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Vortha</name>
+        <diameter>2706</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="2030" method="space probe"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Zorvathi</species>
+        <population>500000</population>
+        <intelligenceLevel>non-sentient</intelligenceLevel>
+        <firstObserved date="2030-01-01T00:00:00.000Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</planets>[/INST]

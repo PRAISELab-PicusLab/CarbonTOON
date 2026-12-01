@@ -1,0 +1,82 @@
+<recipe>
+  <title>Classic Spaghetti Carbonara</title>
+  <author>
+    <name>Chef Maria Rossi</name>
+    <contact>maria.rossi@example.com</contact>
+  </author>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <lastUpdated>2025-12-01</lastUpdated>
+  </metadata>
+  <nutrition>
+    <calories>650</calories>
+    <fat>28</fat>
+    <protein>22</protein>
+    <carbohydrates>80</carbohydrates>
+  </nutrition>
+  <ingredients>
+    <item>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Pancetta</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>pieces</unit>
+    </item>
+    <item>
+      <name>Parmesan cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Boil water, add salt, and cook spaghetti until al dente.</description>
+      <duration>10</duration>
+      <tools>pot, stove, ladle</tools>
+    </step>
+    <step>
+      <description>While spaghetti cooks, fry pancetta until crisp.</description>
+      <duration>5</duration>
+      <tools>pan, stove</tools>
+    </step>
+    <step>
+      <description>Beat eggs in a bowl and mix with grated Parmesan.</description>
+      <duration>2</duration>
+      <tools>bowl, whisk</tools>
+    </step>
+    <step>
+      <description>Drain spaghetti, reserving some pasta water.</description>
+      <duration>1</duration>
+      <tools>colander, pot</tools>
+    </step>
+    <step>
+      <description>Combine spaghetti with pancetta, remove from heat, add egg mixture quickly, stir to create sauce, adding pasta water if needed.</description>
+      <duration>3</duration>
+      <tools>bowl, spoon</tools>
+    </step>
+    <step>
+      <description>Season with black pepper and serve immediately.</description>
+      <duration>1</duration>
+      <tools>serving plate</tools>
+    </step>
+  </steps>
+</recipe>

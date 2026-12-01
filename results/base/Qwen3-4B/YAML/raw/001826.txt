@@ -1,0 +1,26 @@
+creature:
+  name: Zyrath the Celestial Weaver
+  species: Stellar Mycelium
+  origin:
+    planet: Virellion-9
+    galaxy: Trillium Galaxy
+  abilities:
+    - ability_name: Luminaflux
+      power_level: 95
+      cooldown_seconds: 120
+    - ability_name: Gravitic Loom
+      power_level: 88
+      cooldown_seconds: 180
+  appearance:
+    height_cm: 215
+    skin_color: bioluminescent blue
+    eye_count: 6
+  inventory:
+    - item_name: Astral Thread
+      quantity: 3
+      rarity: legendary
+  allies:
+    - name: Korrin the Void Harpist
+      relationship: mentor
+    - name: Nyxara the Shadow Weave
+      relationship: rival

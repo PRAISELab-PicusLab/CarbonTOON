@@ -1,0 +1,48 @@
+{
+  "artifact": {
+    "name": "Golden Chalice",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "estimated_period": "Late Bronze Age"
+    },
+    "materials": [
+      "Gold",
+      "Lapis Lazuli",
+      "Carnelian"
+    ],
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 15.2,
+      "depth_cm": 10.8
+    },
+    "provenance": {
+      "previous_owners": [
+        {
+          "name": "Lord Harrington",
+          "acquisition_year": 1850
+        },
+        {
+          "name": "The British Museum",
+          "acquisition_year": 1920
+        }
+      ]
+    },
+    "restoration_history": [
+      {
+        "date": "2010-02-15",
+        "description": "Reattachment of the handle and polishing of the surface",
+        "restorer": "Dr. Maria Rodriguez"
+      }
+    ],
+    "exhibition_records": [
+      {
+        "venue": "The Metropolitan Museum of Art",
+        "date": "2015-06-01"
+      },
+      {
+        "venue": "The Louvre",
+        "date": "2018-03-15"
+      }
+    ]
+  }
+}

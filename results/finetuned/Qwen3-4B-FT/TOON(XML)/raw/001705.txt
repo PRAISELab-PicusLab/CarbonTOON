@@ -1,0 +1,22 @@
+recipe:
+  title: "Classic Chicken Alfredo"
+  author:
+    name: "John Smith"
+    contact: john.smith@example.com
+  ingredients[3]{name,quantity,unit}:
+    Chicken Breast,1,kg
+    Parmesan Cheese,0.5,kgs
+    Alfredo Sauce,1,unit
+  steps[3]{description,duration,tools}:
+    - Cook chicken breast and chop into bite-sized pieces.,15,"pan,stir-fry pan"
+    - Cook Alfredo sauce and add Parmesan cheese.,10,"kitchen mixer,whisk"
+    - Assemble chicken and sauce into pasta, cook in large saucepan.,20,"large saucepan,serving plates"
+  nutrition:
+    calories: 450
+    fat: 20
+    protein: 45
+    carbohydrates: 25
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    lastUpdated: "2024-10-27T12:00:00Z"

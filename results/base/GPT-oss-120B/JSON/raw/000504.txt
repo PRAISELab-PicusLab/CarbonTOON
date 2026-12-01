@@ -1,0 +1,48 @@
+{
+  "creature": {
+    "species": "Aetherial Drakon",
+    "habitat": {
+      "region": "Skyreach Mountains",
+      "climate": "alpine",
+      "features": [
+        "crystalline cliffs",
+        "permanent aurora-lit clouds"
+      ]
+    },
+    "appearance": {
+      "size": 12.5,
+      "color": {
+        "primary": "iridescent sapphire",
+        "secondary": "silver"
+      }
+    },
+    "abilities": [
+      {
+        "name": "Storm Breath",
+        "power_level": 9,
+        "cooldown_seconds": 180
+      },
+      {
+        "name": "Levitation Glide",
+        "power_level": 7,
+        "cooldown_seconds": 60
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "carnivore",
+        "favorite_foods": [
+          "mountain elk"
+        ]
+      },
+      "social": {
+        "is_social": true,
+        "group_size": 3
+      }
+    },
+    "discovery": {
+      "discovery_date": "2025-07-14",
+      "discoverer": "Dr. Lila Kessler Expedition"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+exhibit:
+  title: "Impressionist Visions"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "evelyn.reed@artgallery.com"
+      phone: "+1-555-123-4567"
+  artworks:
+    - artist: "Claude Monet"
+      title: "Impression, Sunrise"
+      year_created: 1872
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 48
+        width_cm: 68
+        depth_cm: 2
+      provenance:
+        - owner: "Private Collection"
+          acquisition_date: "1920-05-10"
+    - artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+        depth_cm: 3.8
+      provenance:
+        - owner: "The Museum of Modern Art"
+          acquisition_date: "1941-11-23"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-30"

@@ -1,0 +1,71 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>
+      <email>alice.johnson@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeno</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat oven to 375°F (190°C).</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Season chicken breasts with salt and pepper.</description>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Bake chicken for 20-25 minutes, or until cooked through.</description>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Dice mango, red onion, and jalapeno.</description>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Combine diced mango, red onion, jalapeno, cilantro, and lime juice in a bowl.</description>
+    </step>
+    <step>
+      <order>6</order>
+      <description>Serve chicken over rice or quinoa, topped with the mango salsa.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <prepTime>PT15M</prepTime>
+  </metadata>
+</recipe>

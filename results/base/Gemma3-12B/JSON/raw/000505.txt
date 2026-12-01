@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Xantus-7 Reliquary",
+    "discovery_date": "2024-10-27",
+    "origin": {
+      "civilization": "Aethelgardian Empire",
+      "era": "Late Zenith Period"
+    },
+    "materials": [
+      {
+        "type": "Orichalcum",
+        "purity": 92.7
+      },
+      {
+        "type": "Obsidian",
+        "purity": 98.1
+      }
+    ],
+    "dimensions": {
+      "height_cm": 32.5,
+      "width_cm": 21.8,
+      "depth_cm": 15.3
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Aethelgardian",
+        "translation": "Keeper of Echoes, Guardian of the Veil"
+      },
+      {
+        "language": "Proto-Aethelgardian",
+        "translation": "The Stars Remember"
+      }
+    ],
+    "current_location": {
+      "museum": "The Grand Athenaeum of Historia",
+      "display_case": "Hall of Lost Civilizations, Case 4B"
+    }
+  }
+}

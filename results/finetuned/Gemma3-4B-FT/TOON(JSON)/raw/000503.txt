@@ -1,0 +1,50 @@
+recipe:
+  - dish: Lavender Honey Glazed Duck with Fig & Pistachio Stuffing
+    author: Anya Sharma
+    cuisine: French
+    servings: 2
+    prep_time_minutes: 45
+    cook_time_minutes: 60
+  ingredients:
+    - name: Duck Breast (2,0)
+      quantity: 2.2
+      unit: kg
+      description: Skin-on
+    - name: Fresh Figs (5)
+      quantity: 5
+      unit: pieces
+      description: Quartered
+    - name: Pistachios, shelled (100)
+      quantity: 100
+      unit: grams
+    - name: Lavender Honey (200)
+      quantity: 200
+      unit: ml
+    - name: Red Wine (150)
+      quantity: 150
+      unit: ml
+    - name: Duck Fat (100)
+      quantity: 100
+      unit: grams
+    - name: Crumbled Goat Cheese (50)
+      quantity: 50
+      unit: grams
+    - name: Chicken Stock (500)
+      quantity: 500
+      unit: ml
+  steps:
+    - duration_minutes: 15
+      description: Prepare the duck breasts: Score the skin in a crosshatch pattern.
+    - duration_minutes: 30
+      description: Make the stuffing: Combine figs, pistachios, a pinch of salt, and a little honey.
+    - duration_minutes: 10
+      description: Sear the duck breasts: Cook skin-side down in duck fat until golden brown.
+    - duration_minutes: 15
+      description: Deglaze the pan with wine. Add the figs and pistachios, simmering until reduced.
+    - duration_minutes: 30
+      description: Bake covered until the duck is cooked through (internal temperature of 74°C).
+  nutrition:
+    calories: 650
+    fats_grams: 40
+    proteins_grams: 45
+    carbohydrates_grams: 30

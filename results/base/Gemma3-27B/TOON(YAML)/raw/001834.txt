@@ -1,0 +1,23 @@
+creature:
+  name: Xylar'thos
+  species: Kryllian Shadow Weaver
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Shadow Manipulation
+      strength: 9
+    - type: Telekinetic Blast
+      strength: 7
+  companions[2]:
+    - name: Zephyr
+      species: Aerilonian Sky Serpent
+      bond_level: 8
+    - name: Grok
+      species: Gorthian Rock Beast
+      bond_level: 6
+  artifacts[2]:
+    - name: The Obsidian Shard
+      power_level: 12
+    - name: The Amulet of Souls
+      power_level: 10

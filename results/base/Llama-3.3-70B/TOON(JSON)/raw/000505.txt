@@ -1,0 +1,23 @@
+artifact:
+  name: Official Artifact Designation
+  discovery_date: 2022-01-01
+  origin:
+    civilization: Ancient Civilization Name
+    era: Archaeological Era
+  materials[2]:
+    - type: Primary Material
+      purity: 95.5
+    - type: Secondary Material
+      purity: 80.2
+  dimensions:
+    height_cm: 30.5
+    width_cm: 20.8
+    depth_cm: 10.2
+  inscriptions[2]:
+    - language: Ancient Language
+      translation: English Translation of Inscription 1
+    - language: Another Ancient Language
+      translation: English Translation of Inscription 2
+  current_location:
+    museum: Museum Name
+    display_case: Display Case Identifier

@@ -1,0 +1,110 @@
+<recipe>
+  <metadata>
+    <title>Spiced Pumpkin and Coconut Curry</title>
+    <cuisine>Indian</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>vegetarian</tag>
+      <tag>vegan</tag>
+      <tag>curry</tag>
+      <tag>fall</tag>
+    </tags>
+  </metadata>
+  <author>
+    <name>Priya Sharma</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <item>
+      <name>Pumpkin</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </item>
+    <item>
+      <name>Onion</name>
+      <quantity>1</quantity>
+      <unit>medium</unit>
+    </item>
+    <item>
+      <name>Garlic</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </item>
+    <item>
+      <name>Ginger</name>
+      <quantity>2</quantity>
+      <unit>cm</unit>
+    </item>
+    <item>
+      <name>Curry Powder</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+    </item>
+    <item>
+      <name>Turmeric</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </item>
+    <item>
+      <name>Cumin</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </item>
+    <item>
+      <name>Coriander</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </item>
+    <item>
+      <name>Chili Powder</name>
+      <quantity>0.5</quantity>
+      <unit>tsp</unit>
+    </item>
+    <item>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <item>
+      <instruction>Sauté onion, garlic, and ginger until softened.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, spatula</tools>
+    </item>
+    <item>
+      <instruction>Add curry powder, turmeric, cumin, coriander, and chili powder. Cook for 1 minute.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>pan, spatula</tools>
+    </item>
+    <item>
+      <instruction>Add pumpkin and coconut milk. Bring to a simmer.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, spatula</tools>
+    </item>
+    <item>
+      <instruction>Simmer for 20 minutes, or until pumpkin is tender.</instruction>
+      <duration_minutes>20</duration_minutes>
+      <tools>pan, spatula</tools>
+    </item>
+    <item>
+      <instruction>Season with salt to taste.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>pan, spatula</tools>
+    </item>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <macros>
+      <protein>8</protein>
+      <carbohydrates>45</carbohydrates>
+      <fat>18</fat>
+    </macros>
+  </nutrition>
+</recipe>

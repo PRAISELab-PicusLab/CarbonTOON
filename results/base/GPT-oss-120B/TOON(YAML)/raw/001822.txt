@@ -1,0 +1,16 @@
+creature:
+  name: Xelra
+  species: Lithovian
+  origin:
+    planet: Vorthex
+    galaxy: Andromeda
+  abilities[2]{type,description,energy_cost}:
+    bio_luminescence,Emits bright light to blind predators,15
+    plasma_spike,Launches a concentrated plasma bolt,30
+  appearance:
+    height_cm: 210
+    skin_color: iridescent
+    eye_count: 4
+  inventory[2]{item_name,quantity}:
+    Quantum Crystal,5
+    Nutrient Gel,12

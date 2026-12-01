@@ -1,0 +1,37 @@
+recipe:
+  title: Spicy Mango Habanero Salsa
+  author:
+    name: Maria Rodriguez
+    email: maria.rodriguez@example.com
+  ingredients[4]:
+    - name: Ripe Mangoes
+      quantity: 2
+      unit: pieces
+    - name: Habanero Peppers
+      quantity: 2
+      unit: whole
+    - name: Red Onion
+      quantity: 1/2
+      unit: whole
+    - name: Cilantro
+      quantity: 1/2
+      unit: cup
+  steps[3]:
+    - instruction: "Combine mangoes, habaneros, red onion, and cilantro in a bowl."
+      duration: PT2M
+      tip: "Remove seeds from habaneros for less heat."
+    - instruction: "Macerate salsa in your preferred container."
+      duration: PT10M
+      tip: "If working from home, use a well ventilated room for the best aromas"
+    - instruction: "Serve with tacos, rice, or nachos."
+      duration: PT30S
+      tip: "For a cooling effect, add some lime juice!"
+  nutrition:
+    calories: 250
+    fat: 10
+    protein: 5
+    carbohydrates: 30
+  metadata:
+    cuisine: Mexican
+    difficulty: medium
+    tags[4]: spicy,salsa,mexican,mango

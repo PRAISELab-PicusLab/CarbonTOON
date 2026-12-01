@@ -1,0 +1,32 @@
+<planet>
+  <name>Azura Prime</name>
+  <type>gas giant</type>
+  <orbitalPeriod>4879</orbitalPeriod>
+  <discovery year="2154">
+    <method>direct imaging</method>
+    <discoverer>Dr. Lian Zhou</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>hydrogen, helium, methane</composition>
+    <pressure>0.8</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lumen</name>
+      <diameter>3120</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Umbra</name>
+      <diameter>1450</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <width>72000</width>
+      <composition>icy particles, silicate dust</composition>
+    </ring>
+  </rings>
+</planet>

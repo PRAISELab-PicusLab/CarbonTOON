@@ -1,0 +1,17 @@
+artifact:
+  name: "Tool-123"
+  type: "Tool"
+  discovery:
+    date: "2024-10-27"
+    location:
+      latitude: 35.0
+      longitude: -119.0
+    team[1]{member_name,role,experience_years}:
+      Dr. Alice Johnson,Lead Archaeologist,15
+  materials[3]: Obsidian,Ceramic,Metal
+  dimensions:
+    height_cm: 20
+    width_cm: 15
+    depth_cm: 5
+  hypotheses[1]{theory,proposed_by,evidence}:
+    Used as a ceremonial tool for rituals,"Dr. Alice Johnson","Carved patterns indicating ritual use"

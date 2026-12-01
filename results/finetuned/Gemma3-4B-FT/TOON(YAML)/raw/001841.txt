@@ -1,0 +1,26 @@
+artifacts[1]:
+  artifact:
+    name: Temple of Xylos Fragment 37
+    type: Statuette
+    discovery_date: "2095-03-15T22:30:00Z"
+    origin:
+      civilization: Xylan Empire
+      era: Early Xylan Period
+      location:
+        latitude: 28.7000
+        longitude: -88.3800
+    materials[2]:
+      - name: Polished Xylan Jadeite
+        percentage: 85
+      - name: Carved Obsidian
+        percentage: 15
+    dimensions:
+      height_cm: 15.2
+      width_cm: 6.8
+    features[3]:
+      - description: Depicts a Xylan sovereign in classical attire. Notice the intricate headdress.
+        significance: Highly likely a key regent mentioned in the Temple scrolls.
+      - description: Shows evidence of possible ritualistic use, marked by tiny, eroded symbols.
+        significance: Indicates the fragment may have been part of a larger altar.
+      - description: Minor cracks detected – age and environment are contributing factors.
+        significance: Provides insight into preservation techniques of the time.

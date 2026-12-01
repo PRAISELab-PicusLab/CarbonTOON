@@ -1,0 +1,36 @@
+artifact{
+  name: "Serpent's Eye Amulet"
+  origin{
+    civilization: "Xylosian"
+    estimated_age: 2800
+  }
+  materials[0]{
+    type: "bronze"
+    provenance: "Mount Cinderpeak, Xylos"
+  }
+  materials[1]{
+    type: "obsidian"
+    provenance: "Shadowfen Marshes"
+  }
+  dimensions{
+    height_cm: 10
+    width_cm: 6
+    depth_cm: 3
+  }
+  inscriptions[0]{
+    language: "Xylosian"
+    text: "Beware the Serpent's Gaze"
+  }
+  inscriptions[1]{
+    language: "Ancient Draconic"
+    text: "Guardian of the Obsidian Flame"
+  }
+  current_location{
+    museum: "Royal Museum of Antiquities"
+    display_case: "Case 3B, Hall of Xylosian Relics"
+  }
+  discovery{
+    date: "1987-07-15"
+    location: "Shadowfen Marshes, Xylos"
+  }
+}

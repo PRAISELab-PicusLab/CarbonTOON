@@ -1,0 +1,155 @@
+<recipes>
+  <recipe>
+    <title>Spicy Mango Salsa</title>
+    <author>
+      <name>Maria Rodriguez</name>
+      <contact>
+        <email>maria.rodriguez@email.com</email>
+        <phone>+15551234567</phone>
+      </contact>
+    </author>
+    <ingredients>
+      <ingredient>
+        <name>Mango</name>
+        <quantity>2</quantity>
+        <unit>cups</unit>
+      </ingredient>
+      <ingredient>
+        <name>Red Onion</name>
+        <quantity>0.5</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Jalapeño</name>
+        <quantity>1</quantity>
+        <unit>tablespoon</unit>
+      </ingredient>
+      <ingredient>
+        <name>Cilantro</name>
+        <quantity>0.25</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Lime Juice</name>
+        <quantity>2</quantity>
+        <unit>tablespoons</unit>
+      </ingredient>
+    </ingredients>
+    <steps>
+      <step>
+        <instruction>Dice the mango and red onion into small pieces.</instruction>
+        <duration>
+          <minutes>10</minutes>
+        </duration>
+        <tools>knife, cutting board</tools>
+      </step>
+      <step>
+        <instruction>Finely chop the jalapeño (remove seeds for less heat).</instruction>
+        <duration>
+          <minutes>5</minutes>
+        </duration>
+        <tools>knife, cutting board</tools>
+      </step>
+      <step>
+        <instruction>Chop the cilantro.</instruction>
+        <duration>
+          <minutes>2</minutes>
+        </duration>
+        <tools>knife</tools>
+      </step>
+      <step>
+        <instruction>Combine all ingredients in a bowl and stir well.</instruction>
+        <duration>
+          <minutes>3</minutes>
+        </duration>
+        <tools>bowl, spoon</tools>
+      </step>
+    </steps>
+    <nutrition>
+      <calories>120</calories>
+      <fat>0.5</fat>
+      <protein>1</protein>
+      <carbohydrates>30</carbohydrates>
+    </nutrition>
+    <tags>
+      <tag>salsa</tag>
+      <tag>mango</tag>
+      <tag>spicy</tag>
+      <tag>vegan</tag>
+      <tag>appetizer</tag>
+    </tags>
+  </recipe>
+  <recipe>
+    <title>Chocolate Avocado Mousse</title>
+    <author>
+      <name>David Lee</name>
+      <contact>
+        <email>david.lee@example.net</email>
+        <phone>+442079460835</phone>
+      </contact>
+    </author>
+    <ingredients>
+      <ingredient>
+        <name>Avocado</name>
+        <quantity>2</quantity>
+        <unit>medium</unit>
+      </ingredient>
+      <ingredient>
+        <name>Cocoa Powder</name>
+        <quantity>0.5</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Maple Syrup</name>
+        <quantity>0.33</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Vanilla Extract</name>
+        <quantity>1</quantity>
+        <unit>teaspoon</unit>
+      </ingredient>
+      <ingredient>
+        <name>Almond Milk</name>
+        <quantity>0.25</quantity>
+        <unit>cup</unit>
+      </ingredient>
+    </ingredients>
+    <steps>
+      <step>
+        <instruction>Combine all ingredients in a food processor.</instruction>
+        <duration>
+          <minutes>2</minutes>
+        </duration>
+        <tools>food processor</tools>
+      </step>
+      <step>
+        <instruction>Process until smooth and creamy.</instruction>
+        <duration>
+          <minutes>5</minutes>
+        </duration>
+        <tools>food processor</tools>
+      </step>
+      <step>
+        <instruction>Chill for at least 30 minutes before serving.</instruction>
+        <duration>
+          <minutes>30</minutes>
+        </duration>
+        <tools>refrigerator</tools>
+      </step>
+    </steps>
+    <nutrition>
+      <calories>250</calories>
+      <fat>20</fat>
+      <protein>5</protein>
+      <carbohydrates>25</carbohydrates>
+    </nutrition>
+    <tags>
+      <tag>dessert</tag>
+      <tag>vegan</tag>
+      <tag>chocolate</tag>
+      <tag>avocado</tag>
+      <tag>healthy</tag>
+    </tags>
+  </recipe>
+</recipes>

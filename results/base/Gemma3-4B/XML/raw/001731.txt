@@ -1,0 +1,81 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>
+      <email>alice.johnson@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 375°F (190°C).</instruction>
+      <duration_minutes>20</duration_minutes>
+    </step>
+    <step>
+      <instruction>Cut chicken breasts into bite-sized pieces.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>In a bowl, combine chicken, mango, red onion, jalapeño, cilantro, lime juice, and olive oil.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Transfer mixture to a baking dish and bake for 15-20 minutes, or until chicken is cooked through.</instruction>
+      <duration_minutes>20</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Summer</tag>
+      <tag>Quick</tag>
+      <tag>Healthy</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>15</fat_grams>
+    <protein_grams>30</protein_grams>
+    <carbs_grams>25</carbs_grams>
+  </nutrition>
+</recipe>

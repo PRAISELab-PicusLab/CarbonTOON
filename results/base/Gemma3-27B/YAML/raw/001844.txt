@@ -1,0 +1,28 @@
+creature:
+  name: "Xylarion-7"
+  species: "Crystalline Sentient"
+  age: 342
+  origin:
+    planet: "Ky'than Prime"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Energy Manipulation"
+      power_level: 85
+    - type: "Telepathic Communication"
+      power_level: 60
+  appearance:
+    color: "Iridescent Violet"
+    size: "Large"
+    limbs:
+      count: 6
+      types:
+        - "Crystalline Tendrils"
+        - "Gravitic Stabilizers"
+        - "Sensory Filaments"
+  companions:
+    - name: "Lumiflora"
+      species: "Bio-Luminescent Flora"
+      role: "Symbiotic Energy Source"
+    - name: "Rokk'tar"
+      species: "Stone Golem"
+      role: "Guardian and Protector"

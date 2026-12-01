@@ -1,0 +1,64 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <name>Chicken Breast</name>
+    <quantity>500.0</quantity>
+    <unit>grams</unit>
+    <name>Mango</name>
+    <quantity>2</quantity>
+    <unit>pieces</unit>
+    <name>Red Onion</name>
+    <quantity>0.5</quantity>
+    <unit>cups</unit>
+    <name>Jalapeño</name>
+    <quantity>1</quantity>
+    <unit>piece</unit>
+    <name>Cilantro</name>
+    <quantity>0.25</quantity>
+    <unit>cups</unit>
+    <name>Lime Juice</name>
+    <quantity>2</quantity>
+    <unit>tablespoons</unit>
+    <name>Salt</name>
+    <quantity>0.5</quantity>
+    <unit>teaspoon</unit>
+    <name>Pepper</name>
+    <quantity>0.25</quantity>
+    <unit>teaspoon</unit>
+  </ingredients>
+  <steps>
+    <instruction>Preheat oven to 375°F (190°C).</instruction>
+    <duration_minutes>5</duration_minutes>
+    <tools>Oven</tools>
+    <instruction>Season chicken breasts with salt and pepper.</instruction>
+    <duration_minutes>2</duration_minutes>
+    <tools>Mixing Bowl</tools>
+    <instruction>Bake chicken for 20-25 minutes, or until cooked through.</instruction>
+    <duration_minutes>25</duration_minutes>
+    <tools>Oven</tools>
+    <instruction>While chicken is baking, prepare the salsa: dice mango, red onion, and jalapeño.</instruction>
+    <duration_minutes>10</duration_minutes>
+    <tools>Cutting Board, Knife</tools>
+    <instruction>Combine salsa ingredients with cilantro and lime juice in a bowl.</instruction>
+    <duration_minutes>5</duration_minutes>
+    <tools>Mixing Bowl</tools>
+    <instruction>Once chicken is cooked, let it rest for 5 minutes. Serve with the mango salsa.</instruction>
+    <duration_minutes>5</duration_minutes>
+    <tools>Serving Spoon</tools>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <protein_grams>30</protein_grams>
+    <fat_grams>15</fat_grams>
+    <carbohydrates_grams>20</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>Easy</difficulty>
+    <published_date>2023-10-27</published_date>
+  </metadata>
+</recipe>

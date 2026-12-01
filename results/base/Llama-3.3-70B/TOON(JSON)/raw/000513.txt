@@ -1,0 +1,29 @@
+artifact:
+  name: Golden Chalice of the Sun God
+  discovery_date: 2022-07-25
+  origin:
+    civilization: Ancient Mesopotamia
+    location: The Lost City of Ur
+  materials[2]:
+    - type: Gold
+      purity: 95.5
+    - type: Copper
+      purity: 80.2
+  dimensions:
+    height_cm: 30.5
+    width_cm: 20.8
+    depth_cm: 15.2
+  features[3]:
+    - description: Intricate carvings of mythological creatures
+      estimated_age_years: 4500
+    - description: Hieroglyphic inscription on the rim
+      estimated_age_years: 4200
+    - description: Symmetric pattern of sun symbols
+      estimated_age_years: 4000
+  current_location:
+    museum: The Metropolitan Museum of Art
+    display_case: Gallery 22, Case 14
+  historical_significance:
+    summary: This artifact represents a pivotal moment in the development of ancient Mesopotamian culture, symbolizing the worship of the sun god and the artisanal expertise of the time.
+    references[1]:
+      - "The Ancient Mesopotamian Sun Cult: A Historical Analysis" by Dr. Maria Rodriguez, 2019

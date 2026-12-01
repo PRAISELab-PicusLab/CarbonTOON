@@ -1,0 +1,25 @@
+expedition:
+  name: Project Chimera - Kepler-186f Reconnaissance
+  launch_date: "2042-07-15"
+  destination:
+    planet: Kepler-186f
+    moons[3]: Phobos Prime,Deimos Major,Eris Minor
+  crew[2]:
+    - role: Commander
+      name: Anya Petrova
+      age: 42
+      skills[4]: Leadership,Strategic Planning,Xeno-Linguistics,Planetary Geology
+    - role: Engineering Officer
+      name: Ben Carter
+      age: 38
+      skills[3]: Robotics,Materials Science,Systems Integration
+  cargo:
+    type: Expedition Supplies
+    supplies:
+      food_kg: 3500
+      water_liters: 15000
+  equipment[1]{type,quantity}:
+    Life Support Systems,2
+mission_objectives:
+  primary: Evaluate atmospheric conditions and surface composition of Kepler-186f for potential habitability.
+  secondary[2]: Search for fossilized microbial life; Map the planet's key geological features.

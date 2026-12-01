@@ -1,0 +1,49 @@
+ecosystem {
+  name: "Xylos Prime Biosphere"
+  location {
+    planet: "Xylos Prime"
+    region: "Veridian Delta"
+  }
+  climate {
+    average_temperature_celsius: 25
+    rainfall_mm_per_year: 1500
+  }
+  flora {
+    - {
+      species: "Luminaria Sylvestris"
+      population_estimate: 1200000
+      conservation_status: "least concern"
+    }
+    - {
+      species: "Cryo-Vine"
+      population_estimate: 50000
+      conservation_status: "endangered"
+    }
+  }
+  fauna {
+    - {
+      species: "Silvanus Rex"
+      average_weight_kg: 85
+      diet_type: "carnivore"
+      conservation_status: "vulnerable"
+    }
+    - {
+      species: "Aetheria Volans"
+      average_weight_kg: 2.5
+      diet_type: "herbivore"
+      conservation_status: "least concern"
+    }
+  }
+  researchers {
+    - {
+      name: "Dr. Aris Thorne"
+      specialization: "Xenobotany"
+      years_active: 15
+    }
+    - {
+      name: "Professor Lyra Vance"
+      specialization: "Xenozoology"
+      years_active: 22
+    }
+  }
+}

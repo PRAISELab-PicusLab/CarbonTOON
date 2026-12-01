@@ -1,0 +1,46 @@
+{
+  "creatureProfile": {
+    "name": "Aetherial Sky Serpent",
+    "species": "Celestial Dragon",
+    "age": 842,
+    "habitat": {
+      "region": "Floating Archipelago of Zephyria",
+      "climate": "temperate",
+      "features": [
+        {
+          "type": "cloud-capped peak",
+          "description": "Tall, mist-shrouded mountains where the serpent nests among perpetual clouds."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Storm Breath",
+        "level": 9,
+        "cooldownSeconds": 180
+      },
+      {
+        "name": "Wind Glide",
+        "level": 7,
+        "cooldownSeconds": 60
+      }
+    ],
+    "appearance": {
+      "color": "iridescent sapphire",
+      "size": "massive (over 30 meters long)",
+      "distinctiveMarks": [
+        {
+          "location": "forehead",
+          "markType": "glowing rune"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "storm clouds",
+      "secondaryFoods": [
+        "electrified insects",
+        "high-altitude fish"
+      ]
+    }
+  }
+}

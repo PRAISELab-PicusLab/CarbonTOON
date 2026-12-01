@@ -1,0 +1,21 @@
+description:
+  creature:
+    name: Glimmerfang
+    species: Lumisect
+    age: 170
+    traits:
+      color: iridescent_mauve
+      size: large
+      abilities[2]:
+        - name: Telepathic Whisper
+          power_level: 9
+        - name: Shadow Manipulation
+          power_level: 7
+  habitat:
+    region: Whispering Glade
+    climate: humid
+    features[2]:
+      - type: bioluminescent fungi fields
+        description: Glistening spores drift through the air, creating a soft glow visible from miles away.
+      - type: crystalline river
+        description: A clear, shimmering river that hums with resonant frequencies.

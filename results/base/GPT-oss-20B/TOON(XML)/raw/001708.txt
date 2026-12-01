@@ -1,0 +1,23 @@
+creature:
+  name: Zephyrus
+  species: Nebulon
+  age: 342
+  origin:
+    planet: Vespera
+    galaxy: Andromeda
+  abilities[2]{type,level,description}:
+    Telepathy,9,Can read minds across light-years
+    PhaseShift,7,Pass through solid matter
+  companions[2]:
+    - name: Liora
+      species: Starling
+      bondStrength: 0.87
+    - name: Korg
+      species: Voidwalker
+      bondStrength: 0.65
+  physiology:
+    height: 210
+    weight: 95.4
+    coloration:
+      primary: iridescent blue
+      secondary: ""

@@ -1,0 +1,24 @@
+recipe:
+  title: Spicy Thai Green Curry
+  author:
+    name: Pim Panthavong
+    contact: pim.p@email.com
+  ingredients[3]{name,quantity}:
+    Green Curry Paste,200
+    Coconut Milk,400
+    Chicken,300
+  instructions[2]:
+    - stepNumber: 1
+      instruction: Sauté the green curry paste in coconut milk until fragrant.
+      seconds: 30
+    - stepNumber: 2
+      instruction: Add chicken and cook until browned.
+      seconds: 60
+  metadata:
+    cuisine: Thai
+    difficulty: easy
+    servings: 4
+  nutrition:
+    calories: 450
+    fat: 25
+    carbohydrates: 35

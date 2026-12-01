@@ -1,0 +1,55 @@
+<creatureProfile>
+  <creature>
+    <name>Zephyra</name>
+    <species>Sylph</species>
+    <age>347</age>
+    <habitat>
+      <region>Whispering Highlands</region>
+      <climate>Temperate, Windy</climate>
+      <resources>Rare herbs, Sky Crystals, Thermal Vents</resources>
+    </habitat>
+    <abilities>
+      <ability>
+        <type>Flight</type>
+        <level>10</level>
+        <description>Masterful aerial maneuverability and incredible speed.</description>
+      </ability>
+      <ability>
+        <type>Wind Manipulation</type>
+        <level>8</level>
+        <description>Can summon and control powerful gusts of wind.</description>
+      </ability>
+      <ability>
+        <type>Illusion Casting</type>
+        <level>6</level>
+        <description>Creates realistic illusions to deceive and confuse.</description>
+      </ability>
+    </abilities>
+    <appearance>
+      <color>Azure</color>
+      <size>6ft wingspan, 5ft tall</size>
+      <distinctiveMarkings>Swirling patterns resembling clouds on wings.</distinctiveMarkings>
+    </appearance>
+    <history>
+      <origin>Born from a convergence of storm clouds and ancient magic.</origin>
+      <legend>Said to guide lost travelers through treacherous mountain passes.</legend>
+    </history>
+    <relationships>
+      <relationship>
+        <relatedTo>Old Man Tiber</relatedTo>
+        <relationshipType>Mentor</relationshipType>
+        <duration>120 years</duration>
+      </relationship>
+      <relationship>
+        <relatedTo>Grolak the Stone Giant</relatedTo>
+        <relationshipType>Rival</relationshipType>
+        <duration>Centuries</duration>
+      </relationship>
+      <relationship>
+        <relatedTo>The Elder Tree</relatedTo>
+        <relationshipType>Protector</relationshipType>
+        <duration>Eternal</duration>
+      </relationship>
+    </relationships>
+  </creature>
+</creatureProfile>

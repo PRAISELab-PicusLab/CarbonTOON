@@ -1,0 +1,15 @@
+title: Spaghetti Bolognese
+description: Classic Italian pasta with meat sauce
+cuisine: Italian
+servings: 4
+prepTime: PT15M
+cookTime: PT45M
+ingredients[1]{name,quantity,unit,optional}:
+  Flour,200,grams,false
+steps[1]{order,instruction,duration}:
+  1,Mix the flour and water.,PT5M
+nutrition:
+  calories: 500
+  protein: 25.5
+  fat: 12.3
+  carbohydrates: 60

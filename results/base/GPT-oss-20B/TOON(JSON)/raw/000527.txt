@@ -1,0 +1,22 @@
+ecosystem:
+  name: "Verdant Expanse"
+  location:
+    region: "Southeast Asian Lowlands"
+    coordinates:
+      latitude: 3.5
+      longitude: 98.7
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27
+    rainfall_mm_per_year: 2500
+  species[1]:
+    - common_name: "Golden Langur"
+      scientific_name: "Trachypithecus geei"
+      population_estimate: 12000
+      conservation_status: "Vulnerable"
+      diet:
+        primary_foods[3]: leaves, fruits, flowers
+      habitat:
+        description: "Dense lowland rainforests, often near riverbanks."
+        area_sq_km: 150
+      notable_behaviors[2]: "Nocturnal foraging", "Social grooming"

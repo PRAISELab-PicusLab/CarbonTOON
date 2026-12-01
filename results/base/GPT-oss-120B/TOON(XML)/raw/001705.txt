@@ -1,0 +1,20 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: John Doe
+    contact: john.doe@example.com
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    lastUpdated: "2023-08-01T12:00:00Z"
+  nutrition:
+    calories: 850
+    fat: 30
+    protein: 25
+    carbohydrates: 90
+  ingredients[2]{name,quantity,unit}:
+    Spaghetti,200,g
+    Pancetta,100,g
+  steps[2]{description,duration,tools}:
+    "Boil water, add spaghetti, and cook until al dente.",10,"pot, stove"
+    "Fry pancetta until crisp, then mix with pasta and sauce.",15,"pan, spatula"

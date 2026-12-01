@@ -1,0 +1,44 @@
+exhibit:
+  name: "Impressionist Visions"
+  curator:
+    full_name: "Dr. Eleanor Vance"
+    contact:
+      email: "e.vance@museum.org"
+      phone: "+1-555-123-4567"
+  artworks:
+    - id: "A001"
+      artist: "Claude Monet"
+      title: "Impression, Sunrise"
+      year: 1872
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 68
+        width_cm: 92
+      provenance:
+        owner: "Private Collection"
+        acquisition_date: "1920-05-10"
+    - id: "A002"
+      artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.66
+        width_cm: 92.1
+      provenance:
+        owner: "National Gallery"
+        acquisition_date: "1937-11-22"
+    - id: "A003"
+      artist: "Pierre-Auguste Renoir"
+      title: "Bal du moulin de la Galette"
+      year: 1876
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 77.3
+        width_cm: 91.4
+      provenance:
+        owner: "Smith Family Trust"
+        acquisition_date: "1955-03-15"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-30"

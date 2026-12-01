@@ -1,0 +1,46 @@
+brewery:
+  name: Golden Hop Brewery
+  location:
+    city: Portland
+    country: USA
+    address: 123 Main St
+    zip: 97201
+  founded_year: 2010
+  owner: Emily J. Lee
+  beers:
+    - name: Hoppy Delight
+      style: IPA
+      abv: 6.2
+      awards:
+        - title: Gold Medal
+          year: 2015
+          organization: International Beer Competition
+    - name: Dark Knight
+      style: Stout
+      abv: 5.5
+      awards:
+        - title: Silver Medal
+          year: 2018
+          organization: National Beer Awards
+    - name: Summer Ale
+      style: Pale Ale
+      abv: 4.8
+      awards:
+        - title: Bronze Medal
+          year: 2020
+          organization: Regional Beer Festival
+  tours:
+    available: true
+    schedule:
+      days:
+        - Monday
+        - Wednesday
+        - Friday
+      times:
+        - "10:00"
+        - "14:00"
+        - "16:00"
+    languages_supported:
+      - English
+      - Spanish
+      - French

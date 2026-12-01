@@ -1,0 +1,39 @@
+exhibit:
+  title: "Impressionist Visions: A Retrospective of Monet and Renoir"
+  curator:
+    name: Dr. Evelyn Reed
+    contact_email: evelyn.reed@artinstitute.edu
+  schedule:
+    opening_date: "2024-03-15T09:00:00Z"
+    closing_date: "2024-06-30T17:00:00Z"
+  location:
+    address: "321 Cultural Lane, Gallery A, New York, NY 10001"
+  admission_fee: "25 USD"
+artworks[2]:
+  - artist: Claude Monet
+    title: "Impression, Sunrise"
+    year_created: 1872
+    medium: Oil on canvas
+    dimensions:
+      height_cm: 68
+      width_cm: 95
+    provenance:
+      description: "Acquired from the estate of Madame Monet-Cassou in 1925."
+      previous_owners[3]: Paul Durand-Ruel, Gertrude Stein, National Gallery of Art
+      acquisition_date: "1925-06-20T10:30:00Z"
+    awards[1]{name,year}:
+      Salon Prize, 1874
+  - artist: Pierre-Auguste Renoir
+    title: "Bal au moulin de la Galette"
+    year_created: 1876
+    medium: Oil on canvas
+    dimensions:
+      height_cm: 81
+      width_cm: 116
+    provenance:
+      description: "Purchased by the Louvre Museum in 1918."
+      previous_owners[2]: Art Dealer, Private Collector
+      acquisition_date: "1918-12-12T14:15:00Z"
+    awards[2]{name,year}:
+      Prix de Rome, 1875
+      Salon Prize, 1880

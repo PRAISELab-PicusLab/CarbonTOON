@@ -1,0 +1,28 @@
+<s> artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ptolemaic Egypt"
+    period: "Hellenistic"
+  materials:
+    primary: "granodiorite"
+    secondary: ["paint"]
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  current_location:
+    museum: "British Museum"
+    room: "Room 4"
+    display_case: "Case 1"
+  inscriptions:
+    - language: "Ancient Egyptian"
+      text: "ἐπιγραμμάτων"
+      translation: "Decree of Memphis"
+  provenance:
+    history:
+      - owner: "French Army"
+        date_acquired: "1799-07-15"
+        method_of_acquisition: "excavation"
+      - owner: "British Army"
+        date_acquired: "1801-09-18"
+        method_of_acquisition: "capture" [/INST]

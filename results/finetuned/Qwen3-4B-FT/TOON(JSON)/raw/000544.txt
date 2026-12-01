@@ -1,0 +1,15 @@
+planet.name: Kepler-22b-47  
+planet.discovery.year: 2023  
+planet.discovery.method: transit  
+planet.orbital_parameters.semi_major_axis: 0.5  
+planet.orbital_parameters.eccentricity: 0.1  
+planet.orbital_parameters.inclination: 15  
+planet.atmosphere.composition.primary_gas: hydrogen  
+planet.atmosphere.composition.trace_gases[2]: methane,ammonia  
+planet.atmosphere.pressure: 20  
+planet.moons[2]{name,diameter_km,orbit.period_days,orbit.distance_km}:
+  Athena,1200,2.5,150000
+  Tycho,800,3,220000  
+planet.rings[2]{name,radius_inner_km,radius_outer_km}:
+  Aurora Ring,10000,50000
+  Dusk Ring,15000,60000

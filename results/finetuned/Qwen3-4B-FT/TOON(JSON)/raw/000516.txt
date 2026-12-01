@@ -1,0 +1,39 @@
+exhibit:
+  title: Contemporary Realisms: Modern Interpretations
+  curator:
+    name: "Dr. Eleanor Marlowe"
+    contact:
+      email: "emarlowe@artcurator.org"
+      phone: "+1 555 123 4567"
+  artworks[2]:
+    -
+      artist: Pablo Picasso
+      title: "The Persistence of Memory"
+      year_created: 1931
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 77
+        width_cm: 73
+        depth_cm: 3
+      provenance[2]:
+        - owner: Picasso, Pablo
+          acquisition_date: "1931-04-16"
+        - owner: The Art Institute of Chicago
+          acquisition_date: "1999-05-01"
+    -
+      artist: Joan Miró
+      title: "The Persistence of Memory II"
+      year_created: 1942
+      medium: Mixed media
+      dimensions:
+        height_cm: 88
+        width_cm: 80
+        depth_cm: 4
+      provenance[2]:
+        - owner: Miró, Joan
+          acquisition_date: "1942-09-10"
+        - owner: Museum of Modern Art
+          acquisition_date: "2005-11-15"
+  schedule:
+    opening_date: "2025-01-15"
+    closing_date: "2025-03-31"

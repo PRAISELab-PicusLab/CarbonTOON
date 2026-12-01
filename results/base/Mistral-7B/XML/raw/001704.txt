@@ -1,0 +1,59 @@
+<recipe>
+  <title>Avocado and Quinoa Salad</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>
+      <email>sarah.johnson@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>2</quantity>
+      <unit>whole</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Quinoa</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook quinoa according to package instructions and let it cool.</description>
+      <duration_minutes>15</duration_minutes>
+      <tools>
+        <tool>
+          <name>Pot</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Colander</name>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Cut the avocados into small cubes.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>
+          <name>Knife</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>20.5</fat_grams>
+    <protein_grams>12.3</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Healthy</tag>
+    <tag>Vegetarian</tag>
+    <tag>Quick</tag>
+  </tags>
+</recipe>

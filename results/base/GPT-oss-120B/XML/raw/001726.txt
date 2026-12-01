@@ -1,0 +1,84 @@
+<recipe>
+  <title>Spicy Coconut Curry</title>
+  <author>
+    <name>Alexandra Rivera</name>
+    <contact>
+      <email>alex.rivera@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red curry paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chicken breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell pepper</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh basil</name>
+      <quantity>0.25</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Heat a large pan over medium heat and add the red curry paste.</instruction>
+      <duration>PT5M</duration>
+      <tip>Stir continuously to prevent burning.</tip>
+    </step>
+    <step>
+      <instruction>Add coconut milk and bring to a gentle simmer.</instruction>
+      <duration>PT7M</duration>
+      <tip>Scrape the bottom of the pan to incorporate the paste fully.</tip>
+    </step>
+    <step>
+      <instruction>Add diced chicken and cook until no longer pink.</instruction>
+      <duration>PT10M</duration>
+      <tip>Cut chicken into uniform bite‑size pieces for even cooking.</tip>
+    </step>
+    <step>
+      <instruction>Stir in sliced bell pepper and simmer for another 5 minutes.</instruction>
+      <duration>PT5M</duration>
+      <tip>Keep the pepper slightly crisp for texture.</tip>
+    </step>
+    <step>
+      <instruction>Finish with fresh basil, season with salt, and serve.</instruction>
+      <duration>PT2M</duration>
+      <tip>Remove from heat before adding basil to preserve its aroma.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>22</fat>
+    <protein>35</protein>
+    <carbohydrates>12</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <tags>
+      <tag>
+        <label>spicy</label>
+      </tag>
+      <tag>
+        <label>gluten‑free</label>
+      </tag>
+      <tag>
+        <label>dinner</label>
+      </tag>
+    </tags>
+  </metadata>
+</recipe>

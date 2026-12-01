@@ -1,0 +1,39 @@
+{
+  "creature": {
+    "name": "Aetherial Skywyrm",
+    "species": "Draconid Aether",
+    "stats": {
+      "height_cm": 450,
+      "weight_kg": 1200,
+      "lifespan_years": 500
+    },
+    "habitat": {
+      "type": "mountain peaks",
+      "location": "Celestial Range",
+      "climate": "temperate"
+    },
+    "abilities": [
+      {
+        "name": "Wind Surge",
+        "description": "Unleashes a powerful gust of magical wind that can lift objects and disorient foes.",
+        "power_level": 9
+      },
+      {
+        "name": "Luminescent Breath",
+        "description": "Exhales a radiant plume of light that heals allies and blinds enemies.",
+        "power_level": 7
+      }
+    ],
+    "diet": {
+      "primary_foods": [
+        "crystal insects",
+        "high-altitude moss"
+      ],
+      "is_carnivorous": false
+    },
+    "social_behavior": {
+      "group_size": 2,
+      "hierarchy": "pair bond"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+the_modern_canvas:
+  exhibit_title: A Spectrum of Innovation
+  curator:
+    name: Dr. Eleanor Vance
+    contact:
+      email: eleanor.vance@artinstitute.edu
+      phone: +1-555-123-4567
+  opening_date: "2024-03-15"
+  closing_date: "2024-06-30"
+  rooms[2]:
+    - name: Contemporary Explorations
+      theme: "The Shifting Landscape of Expression"
+      artworks[3]{title,artist,year,medium,dimensions,provenance}:
+        Deconstructed Reality,Julian Reed,2021,Mixed Media,150,Public Collection
+        Ephemeral Echoes,Seraphina Bellwether,2022,Oil on Canvas,80,Private Collection
+        Fragmented Silence,Lucien Moreau,2023,Bronze Sculpture,100,Paris Museum
+    - name: Digital Visions
+      theme: "Technology's Impact on Art"
+      artworks[2]{title,artist,year,medium,dimensions,provenance}:
+        Virtual Reverie,Kai Ito,2023,Projection Mapping,200
+        Glitch in the System,Ava Sterling,2022,AI-Generated Video,180

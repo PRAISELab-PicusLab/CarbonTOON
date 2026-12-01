@@ -1,0 +1,37 @@
+<recipe>
+  <title>Chicken Fajitas</title>
+  <author>
+    <name>Jane Doe</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cut the chicken into thin strips and season with fajita seasoning.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Cook the chicken and bell peppers in a large skillet over medium-high heat until the chicken is cooked through and the peppers are tender.</description>
+      <duration_minutes>20</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <protein_grams>35.0</protein_grams>
+    <fat_grams>20.0</fat_grams>
+    <carbs_grams>25.0</carbs_grams>
+  </nutrition>
+</recipe>

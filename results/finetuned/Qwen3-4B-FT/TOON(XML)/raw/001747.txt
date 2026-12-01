@@ -1,0 +1,23 @@
+planet:
+  name: TOI-715 b
+  type: terrestrial
+  discovery:
+    date: "2023-05-15"
+    method: transit
+    telescope: TESS
+  orbit:
+    period: 27.3
+    eccentricity: 0.12
+    semi_major_axis: 0.05
+  atmosphere:
+    composition: "Nitrogen,Carbon Dioxide,Argon,Methane"
+    pressure: 28.5
+  moons[2]{name,diameter,discovery.year,discovery.composition}:
+    Theia: 1350:2024:Iron
+    Phlegeton: 980:2025:Rocky
+  rings:
+    present: true
+    count: 5
+    details[2]{material,width}:
+      Ice: 1000
+      Rocks: 500

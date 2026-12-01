@@ -1,0 +1,28 @@
+recipe:
+  title: Grilled Chicken with Roasted Vegetables
+  author:
+    name: Emily Wilson
+    contact:
+      email: emily.wilson@example.com
+      phone: +1 123 456 7890
+  ingredients[5]{name,quantity,unit}:
+    Chicken Breast,4,pounds
+    Carrots,2,cups
+    Broccoli,3,cups
+    Potatoes,1,pound
+    Olive Oil,1/4,cup
+  instructions[5]{order,description,duration}:
+    1,Preheat the oven to 425°F (220°C),{minutes: 10}
+    2,Season the chicken breast with salt, pepper, and herbs,{minutes: 5}
+    3,Grill the chicken for 5-6 minutes per side,{minutes: 10}
+    4,Toss the carrots, broccoli, and potatoes with olive oil, salt, and pepper,{minutes: 5}
+    5,Roast the vegetables in the oven for 20-25 minutes,{minutes: 20}
+  nutrition:
+    calories: 1200
+    fat:
+      grams: 20
+      type: unsaturated
+    carbohydrates:
+      grams: 60
+    protein:
+      grams: 50

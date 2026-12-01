@@ -1,0 +1,116 @@
+<recipe>
+  <title>Classic Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <profileUrl>https://example.com/janedoe</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Granulated sugar</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Brown sugar</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Unsalted butter</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Vanilla extract</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Baking soda</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate chips</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <instruction>
+      <stepNumber>1</stepNumber>
+      <description>Preheat the oven to 190°C (375°F) and line a baking sheet with parchment paper.</description>
+      <timer>
+        <durationMinutes>10</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>2</stepNumber>
+      <description>In a bowl, whisk together flour, baking soda, and salt.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>3</stepNumber>
+      <description>In another bowl, beat butter, granulated sugar, and brown sugar until light and fluffy. Add eggs one at a time, then stir in vanilla extract.</description>
+      <timer>
+        <durationMinutes>3</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>4</stepNumber>
+      <description>Gradually mix the dry ingredients into the wet mixture, then fold in chocolate chips.</description>
+      <timer>
+        <durationMinutes>2</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>5</stepNumber>
+      <description>Drop rounded tablespoons of dough onto the prepared baking sheet and bake for 12 minutes, or until edges are golden.</description>
+      <timer>
+        <durationMinutes>12</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>6</stepNumber>
+      <description>Let the cookies cool on the sheet for 5 minutes before transferring to a wire rack to cool completely.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </instruction>
+  </instructions>
+  <nutrition>
+    <calories>200</calories>
+    <fat>10</fat>
+    <carbohydrates>30</carbohydrates>
+    <protein>3</protein>
+  </nutrition>
+  <tags>
+    <tag>dessert</tag>
+    <tag>cookies</tag>
+    <tag>baking</tag>
+    <tag>chocolate</tag>
+  </tags>
+</recipe>

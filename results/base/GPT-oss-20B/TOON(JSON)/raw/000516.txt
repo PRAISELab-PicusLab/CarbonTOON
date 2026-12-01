@@ -1,0 +1,22 @@
+exhibit:
+  title: The Dawn of Color
+  curator:
+    name: Dr. Elena Martinez
+    contact:
+      email: elena.martinez@artgallery.org
+      phone: +1-202-555-0143
+  artworks[1]:
+    - artist: Vincent van Gogh
+      title: Starry Night
+      year_created: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+        depth_cm: 0
+      provenance[1]:
+        - owner: Museum of Modern Art
+          acquisition_date: 1941-01-01
+  schedule:
+    opening_date: 2026-02-01
+    closing_date: 2026-05-31

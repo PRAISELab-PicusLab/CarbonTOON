@@ -1,0 +1,33 @@
+artifact {
+  name: "Ceremonial Obsidian Knife"
+  origin {
+    civilization: "Aztec"
+    era: "Post-Classic"
+  }
+  materials {
+    primary: "Obsidian"
+    secondary: "Jade, Gold"
+  }
+  dimensions {
+    height_cm: 25
+    width_cm: 8
+    depth_cm: 3
+  }
+  features {
+    - description: "Intricately carved with depictions of rain gods and feathered serpents."
+      type: "Engraving"
+    - description: "A small, circular depression on the blade's edge, possibly for applying incense."
+      type: "Ritualistic Mark"
+  }
+  provenance {
+    previous_owners {
+      - name: "Private Collection, London"
+        acquisition_year: 1928
+      - name: "National Museum of Anthropology, Mexico City"
+    }
+    discovery {
+      location: "Templo Mayor, Tenochtitlan"
+      date: "1928-11-15"
+    }
+  }
+}

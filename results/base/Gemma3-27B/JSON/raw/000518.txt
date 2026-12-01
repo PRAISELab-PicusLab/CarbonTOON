@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone Replica",
+    "period": "Ptolemaic Period",
+    "materials": [
+      "granodiorite",
+      "paint"
+    ],
+    "origin": {
+      "civilization": "Egyptian",
+      "region": "Egypt"
+    },
+    "discovery": {
+      "date": "1799-07-15",
+      "location": {
+        "latitude": 31.6864,
+        "longitude": 32.5313
+      }
+    },
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "inscriptions": [
+      {
+        "language": "Hieroglyphic",
+        "text": "𓋹𓏭𓏌𓏤𓋹",
+        "translation": "Beginning of the reign of Ptolemy",
+        "condition": "intact"
+      },
+      {
+        "language": "Demotic",
+        "text": "𓐍𓐰𓐠𓐴𓐠",
+        "translation": "Decree issued by the priests",
+        "condition": "slightly eroded"
+      }
+    ]
+  }
+}

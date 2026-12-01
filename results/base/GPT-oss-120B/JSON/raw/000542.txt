@@ -1,0 +1,32 @@
+{
+  "recipe": {
+    "title": "Mango Coconut Curry Risotto",
+    "cuisine": "Fusion",
+    "difficulty": "medium",
+    "prep_time_minutes": 20,
+    "cook_time_minutes": 35,
+    "ingredients": [
+      {
+        "name": "Arborio rice",
+        "quantity": 200,
+        "unit": "grams"
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Sauté shallots in coconut oil until translucent, then add Arborio rice and toast for 2 minutes.",
+        "duration_minutes": 5,
+        "tools": [
+          "saucepan",
+          "wooden spoon"
+        ]
+      }
+    ],
+    "nutrition": {
+      "calories": 620,
+      "protein_grams": 12.5,
+      "carbs_grams": 95,
+      "fat_grams": 18
+    }
+  }
+}

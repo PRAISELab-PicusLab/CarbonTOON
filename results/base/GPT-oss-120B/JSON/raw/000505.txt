@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disk",
+    "discovery_date": "2023-07-15",
+    "origin": {
+      "civilization": "Minoan",
+      "era": "Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 98.5
+      },
+      {
+        "type": "Lapis Lazuli",
+        "purity": 92.0
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.3,
+      "width_cm": 12.3,
+      "depth_cm": 2.5
+    },
+    "inscriptions": [
+      {
+        "language": "Linear A",
+        "translation": "Sun deity blessing"
+      },
+      {
+        "language": "Greek",
+        "translation": "Offerings to the sun"
+      }
+    ],
+    "current_location": {
+      "museum": "National Archaeological Museum, Athens",
+      "display_case": "Hall B, Case 4"
+    }
+  }
+}

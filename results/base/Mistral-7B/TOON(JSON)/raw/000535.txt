@@ -1,0 +1,23 @@
+artifact:
+  name: "Neolithic Ceremonial Axe"
+  type: "tool"
+  materials:
+    - "flint"
+    - "bone"
+  dimensions:
+    height_cm: 15.3
+    width_cm: 5.2
+    depth_cm: 2.1
+  discovery:
+    date: "2023-05-15"
+    location:
+      latitude: 45.123
+      longitude: -72.456
+    team[1]:
+      - member_name: "Dr. Emily Carter"
+        role: "archaeologist"
+        experience_years: 12
+  hypotheses[1]:
+    - theory: "Used in ritualistic ceremonies for crop fertility"
+      proposed_by: "Dr. Carter's team"
+      evidence: "Similar axes found in other ceremonial sites with agricultural motifs"

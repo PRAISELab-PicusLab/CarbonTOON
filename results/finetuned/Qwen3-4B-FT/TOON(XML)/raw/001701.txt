@@ -1,0 +1,23 @@
+planet:
+  name: Zorath Prime
+  type: terrestrial
+  discovery:
+    year: 2145
+    method: radio astronomy
+    observer: Dr. Elara Voss
+  moons[2]:
+    - name: Lirion
+      diameter: 7890.0
+      orbit_period: 3.5
+    - name: Solthar
+      diameter: 5420.0
+      orbit_period: 1.8
+  atmosphere:
+    composition: nitrogen,carbon_dioxide,oxygen
+    pressure: 101325
+    temperature: 22
+  rings[2]:
+    - width: 200000
+      composition: ice,rock
+    - width: 150000
+      composition: dust,salt_crystals

@@ -1,0 +1,25 @@
+artifact:
+  name: Sunstone Disc of Xylos
+  origin:
+    civilization: Xylossian Empire
+    estimated_age: 3200
+  materials[2]:
+    - type: Bronze
+      provenance: Deposits around the River Aethel in Xylos
+    - type: Obsidian
+      provenance: Volcanic Fields near Xylos
+  dimensions:
+    height_cm: 25.1
+    width_cm: 18.5
+    depth_cm: 7.8
+  inscriptions[2]:
+    - language: Ancient Xylossian
+      text: "Guidance of the Sun.  Balance, peace, prosperity."
+    - language: Eldrin
+      text: "The shadow of the Sunfall. Return to the Light."
+  current_location:
+    museum: National Museum of Ancient Cultures, Solara
+    display_case: Case 7B
+  discovery:
+    date: "2023-10-27T09:15:00Z"
+    location: The Lost City of Xylos, Solara Plateau

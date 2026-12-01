@@ -1,0 +1,26 @@
+mysteryBox:
+  name: The Glimmering Vault
+  origin: a reclusive alchemist in 17th-century Venice
+  discovery:
+    date: 2023-04-15
+    location: a sunken galleon in the Venetian lagoon
+  contents:
+    - itemName: The Star of Aeternum
+      itemType: ancient artifact
+      properties:
+        weight: 12.3
+        isMagical: true
+        material: obsidian and gold
+      history:
+        - event: discovered by a Venetian merchant
+          year: 1612
+        - event: stolen by a French noble
+          year: 1785
+        - event: recovered by a British archaeologist
+          year: 1843
+  seal:
+    isIntact: true
+    sealedBy: a silver sigil with a dragon's head
+    dateSealed: 1645-03-14
+  estimatedValue:
+    currency: Venetian ducats

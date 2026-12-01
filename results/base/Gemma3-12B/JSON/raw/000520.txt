@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "The Sunstone Diadem",
+    "origin": {
+      "civilization": "Solarian Empire",
+      "era": "Golden Age of Solaria"
+    },
+    "description": "An intricately carved diadem believed to have been worn by Solarian high priests during celestial ceremonies. It is thought to hold symbolic significance related to solar worship and royal authority.",
+    "discovery": {
+      "date": "2024-07-26",
+      "location": {
+        "latitude": 34.0522,
+        "longitude": -118.2437
+      },
+      "team": [
+        {
+          "member_name": "Dr. Aris Thorne",
+          "role": "Lead Archaeologist"
+        },
+        {
+          "member_name": "Lena Hanson",
+          "role": "Geologist"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "percentage": 75
+      },
+      {
+        "type": "Lapis Lazuli",
+        "percentage": 15
+      },
+      {
+        "type": "Obsidian",
+        "percentage": 10
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 20.0,
+      "depth_cm": 5.0
+    }
+  }
+}

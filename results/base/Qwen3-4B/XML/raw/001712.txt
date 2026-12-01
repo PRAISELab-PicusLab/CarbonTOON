@@ -1,0 +1,32 @@
+<creature>
+  <name>Zyloth the Starbound</name>
+  <species>Xylothian Driftform</species>
+  <origin>
+    <planet>Virellis-7</planet>
+    <galaxy>Orion's Arm</galaxy>
+  </origin>
+  <stats>
+    <height>320</height>
+    <weight>150</weight>
+    <age>120</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Starweave</name>
+      <power_level>95</power_level>
+      <type>telepathy</type>
+    </ability>
+    <ability>
+      <name>Graviton Rush</name>
+      <power_level>85</power_level>
+      <type>strength</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Kryla the Luminous</name>
+      <species>Luminar Symbiont</species>
+      <role>Companionship</role>
+    </companion>
+  </companions>
+</creature>

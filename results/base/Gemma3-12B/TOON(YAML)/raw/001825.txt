@@ -1,0 +1,29 @@
+creature:
+  species: "Luminavis Stellaris"
+  habitat:
+    region: "Xylos Nebula"
+    climate: "Radiant, with fluctuating energy fields"
+  appearance:
+    color: "Iridescent blue and silver"
+    size: 1.2
+  abilities:
+    primary: "Bioluminescent flight"
+    secondary: "Minor temporal distortion"
+  diet:
+    type: "Energy-based"
+    frequency: "Continuously absorbs ambient energy"
+  behavior:
+    social_structure: "Solitary, except during mating cycles"
+    active_hours: "Nocturnal"
+  offspring:
+    count: 2
+    list[2]:
+      - name: "Lyra"
+        age: 6
+        traits[3]: astral, shimmering, curious, swift
+      - name: "Orion"
+        age: 4
+        traits[3]: resilient, observant, cautious, agile
+  discovery:
+    year: 2347
+    discoverer: "Dr. Aris Thorne Expedition"

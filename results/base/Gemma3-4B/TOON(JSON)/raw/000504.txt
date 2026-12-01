@@ -1,0 +1,34 @@
+creature:
+  key: Sylvanius Umbra
+  habitat:
+    region: Whispering Woods
+    climate: temperate
+    features:
+      - Ancient trees with bioluminescent moss
+      - Subterranean fungal networks
+  appearance:
+    size: 1.8
+    color:
+      primary: emerald green
+      secondary: sapphire blue
+  abilities:
+    - name: Shadow Blend
+      power_level: 7
+      cooldown_seconds: 5
+    - name: Root Manipulation
+      power_level: 6
+      cooldown_seconds: 10
+    - name: Bioluminescent Pulse
+      power_level: 4
+      cooldown_seconds: 2
+  behavior:
+    diet:
+      type: herbivore
+      favorite_foods:
+        - Lumina Root
+    social:
+      is_social: true
+      group_size: 3
+  discovery:
+    date: 2024-10-27
+    discoverer: Dr. Evelyn Reed

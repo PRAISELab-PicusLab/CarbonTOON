@@ -1,0 +1,107 @@
+<recipe>
+  <title>Spicy Shrimp Scampi with Linguine</title>
+  <author>
+    <name>Giada De Laurentiis</name>
+    <contact>
+      <email>giada@example.com</email>
+      <phone>555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>White Wine</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parsley</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Cook linguine according to package directions.</description>
+      <timer>
+        <duration>PT8M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook for 1 minute.</description>
+      <timer>
+        <duration>PT1M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Add shrimp and cook until pink, about 3-5 minutes.</description>
+      <timer>
+        <duration>PT4M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Pour in white wine and lemon juice; simmer for 2 minutes.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Add cooked linguine and parsley to the skillet; toss to coat.</description>
+      <timer>
+        <duration>PT1M</duration>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <fat>25</fat>
+    <protein>30</protein>
+  </nutrition>
+  <tags>
+    <label>Seafood</label>
+    <label>Pasta</label>
+    <label>Spicy</label>
+    <label>Italian</label>
+  </tags>
+  <metadata>
+    <createdDate>2023-10-27</createdDate>
+    <prepTime>PT15M</prepTime>
+    <cookTime>PT20M</cookTime>
+    <totalTime>PT35M</totalTime>
+    <servings>4</servings>
+  </metadata>
+</recipe>

@@ -1,0 +1,29 @@
+recipe:
+  title: Spiced Roasted Veggie Quiche
+  author: Chef Emma Whitmore
+  cuisine: American
+  servings: 6
+  prep_time_minutes: 30
+  cook_time_minutes: 45
+  ingredients[3]:
+    - name: "Organic Eggs"
+      quantity: 4
+      unit: "Large Eggs"
+      - name: "Butter"
+        quantity: 0.1
+        unit: "Cup"
+    - name: "Mixed Vegetables (carrots, celery, bell peppers)"
+      quantity: 2
+      unit: "Cups"
+  steps[3]:
+    - description: "Preheat oven to 400°F (200°C). Grease a 9-inch round tart shell."
+      duration_minutes: 5
+    - description: "Whisk eggs in a large bowl with a pinch of salt and pepper. Melt butter, add to egg mixture."
+      duration_minutes: 8
+    - description: "Pour egg mixture into tart shell. Top with chopped vegetables. Bake until firm and golden, about 45 minutes."
+      duration_minutes: 15
+  nutrition:
+    calories: 220
+    fat_grams: 15
+    protein_grams: 17
+    carbohydrates_grams: 18

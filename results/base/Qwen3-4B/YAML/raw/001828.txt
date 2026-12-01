@@ -1,0 +1,36 @@
+artifact:
+  metadata:
+    name: "Uruk Stele of the Twin Kings"
+    discovery_date: "2023-04-17"
+    origin_civilization: "Sumerian"
+    current_location: "National Museum of Iraq, Baghdad"
+  specifications:
+    dimensions:
+      length_cm: 135.2
+      width_cm: 68.4
+      height_cm: 42.7
+    materials:
+      - "limestone"
+      - "gold inlay"
+      - "copper"
+    age_years: 3600
+  analysis:
+    hypotheses:
+      - summary: "This stele marks a pivotal moment in Sumerian royal succession."
+        confidence_score: 0.92
+      - summary: "It may serve as a ritual object for celestial alignment ceremonies."
+        confidence_score: 0.71
+    researchers:
+      - name: "Dr. Lila M. Carter"
+        institution: "University of Pennsylvania"
+        contribution: "Conducted radiocarbon dating and material analysis"
+      - name: "Prof. Rajiv J. Sharma"
+        institution: "Indian Institute of Technology"
+        contribution: "Provided contextual insights on Sumerian script"
+      - name: "Dr. Amina B. El-Sayed"
+        institution: "Cairo University"
+        contribution: "Interpreted inscriptions using computational linguistics"
+  related_artifacts:
+    - "Uruk Clay Tablet 127"
+    - "Sumerian Royal Seal of Enlil-kish"
+    - "Cyclone Relief Vessel (Sumerian)"

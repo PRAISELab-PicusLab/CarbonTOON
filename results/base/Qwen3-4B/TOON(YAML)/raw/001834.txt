@@ -1,0 +1,20 @@
+creature:
+  name: Zyloth the Starborn
+  species: Celestial Aetherian
+  origin:
+    planet: Virellion-7
+    galaxy: Trion
+  abilities:
+    - type: Energy Resonance
+      strength: 9
+    - type: Graviton Manipulation
+      strength: 7
+  companions:
+    - name: Lirien
+      species: Quantum Symbiote
+      bond_level: 8
+  artifacts:
+    - name: Aetheric Core
+      power_level: 10
+    - name: Singularity Lens
+      power_level: 6

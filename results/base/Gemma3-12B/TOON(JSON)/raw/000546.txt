@@ -1,0 +1,37 @@
+ecosystem:
+  name: Amazon Rainforest
+  location:
+    latitude: -3.1781
+    longitude: -60.0085
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+  flora[2]:
+    - species: Victoria amazonica
+      population_estimate: 100000
+      is_endangered: false
+    - species: Hevea brasiliensis
+      population_estimate: 5000000
+      is_endangered: false
+  fauna[2]:
+    - species: Panthera onca
+      population_estimate: 17000
+      is_nocturnal: true
+    - species: Ara macao
+      population_estimate: 50000
+      is_nocturnal: false
+  researchers[3]:
+    - name: Alexander von Humboldt
+      field_of_study: Botany
+      years_active: 5
+    - name: Charles Darwin
+      field_of_study: Zoology
+      years_active: 2
+    - name: Rachel Carson
+      field_of_study: Ecology
+      years_active: 10
+  historical_events[2]:
+    - year: 1541
+      description: Francisco de Orellana explores the Amazon River
+    - year: 1960
+      description: Construction of the Trans-Amazonian Highway begins

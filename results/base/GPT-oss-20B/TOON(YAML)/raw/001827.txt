@@ -1,0 +1,26 @@
+expedition:
+  team:
+    name: "Alpha Expedition"
+    members[1]:
+      - full_name: "Dr. Jane Doe"
+        role: pilot
+        skills[2]: navigation,engineering
+        equipment[1]:
+          - item: "Oxygen Tank"
+            quantity: 2
+  destination:
+    planet: Mars
+    coordinates:
+      latitude: 4.5
+      longitude: 137.4
+  objectives:
+    primary: "Establish a research outpost"
+    secondary[3]: "Collect soil samples","Deploy solar arrays","Test life support systems"
+  timeline:
+    departure_date: "2025-07-01T00:00:00Z"
+    estimated_arrival: "2025-07-15T00:00:00Z"
+  resources:
+    supplies:
+      food_kg: 5000
+      water_liters: 12000
+    vehicles[2]: Shuttle,Rover

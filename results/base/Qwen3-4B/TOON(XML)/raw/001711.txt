@@ -1,0 +1,29 @@
+creature:
+  name: Lumina
+  species: Sylphid
+  age: 1000
+  habitat:
+    region: Crimson Glade
+    climate: temperate
+    resources: crystalline spores, moonlight
+  abilities[2]:
+    - type: light manipulation
+      level: 7
+      description: "Sends out ethereal threads to create prismatic effects"
+    - type: shimmering form
+      level: 5
+      description: "Shimmers in a soft, undulating glow"
+  appearance:
+    color: luminescent blue
+    size: 10 feet
+    distinctiveMarkings: "Gossamer threads that shift in color with mood"
+  history:
+    origin: "Elders of the Moon"
+    legend: "The Starling of the First Dawn, who wove the first constellations"
+  relationships[2]:
+    - relatedTo: "The Starling of the First Dawn"
+      relationshipType: ally
+      duration: "centuries"
+    - relatedTo: "The Shadowed Warden"
+      relationshipType: rival
+      duration: "centuries"

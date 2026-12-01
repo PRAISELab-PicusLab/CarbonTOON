@@ -1,0 +1,32 @@
+<planet name="Elysium" type="terrestrial">
+  <atmosphere composition="nitrogen, oxygen, carbon dioxide" pressure="101.3" habitable="true">
+    <temperature min="-10" max="35" unit="celsius"/>
+  </atmosphere>
+  <satellites>
+    <satellite name="Luna Prime" diameter="3474">
+      <orbit period="27.3" distance="384400" eccentricity="0.0012"/>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform>
+      <species>Elysian Primates</species>
+      <population>5000000</population>
+      <intelligence="sentient"/>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>water</type>
+      <quantity unit="km3">1000000</quantity>
+    </resource>
+    <resource>
+      <type>minerals</type>
+      <quantity unit="tons">5000000000</quantity>
+    </resource>
+  </resources>
+  <physical_properties>
+    <mass unit="kg">5.972e24</mass>
+    <radius unit="km">6371</radius>
+    <rotation_period unit="hours">24</rotation_period>
+  </physical_properties>
+</planet>

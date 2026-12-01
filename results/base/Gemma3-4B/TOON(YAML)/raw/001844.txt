@@ -1,0 +1,35 @@
+creature {
+  name: "Xylar-7"
+  species: "Chronomite"
+  age: 347
+  origin {
+    planet: "Aethel"
+    galaxy: "Andromeda-Prime"
+  }
+  appearance {
+    color: "Iridescent Azure"
+    size: "Large"
+    limbs {
+      count: 6
+      types: ["Quadrupedal", "Prehensile", "Stabilizing", "Sensory", "Manipulative", "Propulsive"]
+    }
+  }
+  abilities {
+    type: "Temporal Manipulation"
+    power_level: 85
+  }
+  abilities {
+    type: "Energy Projection"
+    power_level: 62
+  }
+  companions {
+    name: "Rix"
+    species: "Silvan"
+    role: "Navigator & Scout"
+  }
+  companions {
+    name: "Zylara"
+    species: "Glimmerwing"
+    role: "Medic & Analyst"
+  }
+}

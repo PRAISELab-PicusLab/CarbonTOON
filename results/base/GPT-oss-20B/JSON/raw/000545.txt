@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Sarcophagus of the High Priestess",
+    "origin": {
+      "civilization": "Etruscan",
+      "epoch": "Early Iron Age"
+    },
+    "materials": [
+      {
+        "type": "bronze",
+        "provenance": "local ore from Monte Amiata"
+      },
+      {
+        "type": "ivory",
+        "provenance": "imported from North Africa"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 80,
+      "depth_cm": 60
+    },
+    "features": [
+      {
+        "description": "engraved bas-relief of a goddess",
+        "estimated_age_years": 2500
+      },
+      {
+        "description": "inlaid gold filigree",
+        "estimated_age_years": 2500
+      }
+    ],
+    "inscriptions": {
+      "language": "Etruscan",
+      "text": "𐌓𐌓𐌓",
+      "translation": "To the goddess, may you guard the dead."
+    }
+  }
+}

@@ -1,0 +1,30 @@
+artifact:
+  metadata:
+    name: "Sarcophagus of the Lost King"
+    discovery_date: "2023-07-15"
+    origin_civilization: "Ancient Nubia"
+    current_location: "Museum of Antiquities, Cairo"
+  specifications:
+    dimensions:
+      length_cm: 120
+      width_cm: 45
+      height_cm: 30
+    materials[3]: bronze, stone, gold
+    age_years: 3500
+  analysis:
+    hypotheses[2]:
+      - summary: "The artifact served as a burial container for a high-ranking individual."
+        confidence_score: 0.85
+      - summary: "It functioned as a ceremonial altar for religious rites."
+        confidence_score: 0.60
+    researchers[3]:
+      - name: "Dr. Amina Hassan"
+        institution: "University of Alexandria"
+        contribution: "Lead archaeologist, excavation and initial analysis."
+      - name: "Prof. John Smith"
+        institution: "University of Oxford"
+        contribution: "Materials scientist, conducted metallurgical tests."
+      - name: "Dr. Li Wei"
+        institution: "Beijing Institute of Cultural Heritage"
+        contribution: "Iconographic specialist, interpreted symbolic motifs."
+  related_artifacts[2]: "Tomb of the Pharaoh","Royal Seal of the Nile"

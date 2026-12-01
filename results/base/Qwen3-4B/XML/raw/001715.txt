@@ -1,0 +1,54 @@
+<creature>
+  <name>Zyphorion the Shrouded</name>
+  <species>Xylophorans</species>
+  <origin>
+    <planet>Vortys-7</planet>
+    <galaxy>Orion's Arm</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Light Absorption</type>
+      <description>Can absorb and re-emit bioluminescent energy from its environment.</description>
+      <level>8</level>
+    </ability>
+    <ability>
+      <type>Telepathic Resonance</type>
+      <description>Can project thought waves across interstellar distances.</description>
+      <level>7</level>
+    </ability>
+    <ability>
+      <type>Nebular Tendrils</type>
+      <description>Can extend and manipulate threads of dark matter for physical manipulation.</description>
+      <level>9</level>
+    </ability>
+  </abilities>
+  <physical_traits>
+    <height>250</height>
+    <weight>120</weight>
+    <eye_color>bioluminescent green</eye_color>
+    <limbs>
+      <count>4</count>
+      <type>tentacle</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <birth_date>2025-01-10</birth_date>
+    <events>
+      <event>
+        <title>First Contact with Earth</title>
+        <year>2023</year>
+        <impact>Initiated interstellar diplomatic protocols with human species.</impact>
+      </event>
+      <event>
+        <title>Discovery of Xylophoran Bioluminescence</title>
+        <year>2024</year>
+        <impact>Revolutionized deep-space communication technologies.</impact>
+      </event>
+      <event>
+        <title>Mating Rituals in the Deep</title>
+        <year>2025</year>
+        <impact>Expedition to the Vortys-7 sub-layers revealed unique reproductive cycles.</impact>
+      </event>
+    </events>
+  </history>
+</creature>

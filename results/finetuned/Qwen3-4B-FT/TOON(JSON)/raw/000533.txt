@@ -1,0 +1,29 @@
+planet:
+  name: TOON-Exoplanet-001
+  type: Terrestrial
+  discovery:
+    year: 2023
+    method: Transit
+  atmosphere:
+    composition[3]: Nitrogen,Oxygen,Methane
+    pressure: 25.3
+  moons[2]:
+    - name: Luna Prime
+      diameter_km: 1000
+      orbital_period_days: 7.5
+      features[2]:
+        - type: Crater
+          description: Large impact crater
+        - type: Volcano
+          description: Active volcanic fissures
+    - name: Luna Second
+      diameter_km: 800
+      orbital_period_days: 5.0
+      features[2]:
+        - type: Canyon
+          description: A deep canyon system
+        - type: Lake
+          description: Contains a saline lake
+  surface:
+    temperature_c: -50
+    gravity_ms2: 9.81

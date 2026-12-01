@@ -1,0 +1,22 @@
+A dragon named Emberwing, 500 years old, stands 12 meters tall with shimmering gold scales. It can breathe fire and fly at incredible speeds. Emberwing lives in the volcanic mountains of the northern region, where the climate is harsh and arid. The mountains are rich in rare minerals. Emberwing is accompanied by a griffin named Skyclaw, with whom it shares a deep bond, and a small, mischievous imp named Pebble, who often causes trouble. [/INST] creature:
+  name: Emberwing
+  species: dragon
+  age: 500
+  attributes:
+    height: 1200
+    color: gold
+    abilities:
+      - breathe fire
+      - fly at incredible speeds
+  habitat:
+    location: volcanic mountains of the northern region
+    climate: arid
+    resources:
+      - rare minerals
+  companions:
+    - name: Skyclaw
+      species: griffin
+      bond_level: 10
+    - name: Pebble
+      species: imp
+      bond_level: 7

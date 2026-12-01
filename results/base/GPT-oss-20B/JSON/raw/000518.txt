@@ -1,0 +1,41 @@
+{
+  "artifact": {
+    "name": "Stone Tablet of Nefertari",
+    "period": "New Kingdom (13th Century BCE)",
+    "origin": {
+      "civilization": "Egyptian",
+      "region": "Upper Egypt, Nile Delta"
+    },
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 29.9792,
+        "longitude": 31.1342
+      }
+    },
+    "materials": [
+      "stone",
+      "copper",
+      "gold leaf"
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 80,
+      "depth_cm": 5
+    },
+    "inscriptions": [
+      {
+        "language": "Egyptian Hieroglyphs",
+        "text": "𓂋𓏏𓊪𓏏𓊪𓏏",
+        "translation": "The king's heart is pure",
+        "condition": "intact"
+      },
+      {
+        "language": "Greek",
+        "text": "Ἀνὴρ ἔννοια",
+        "translation": "Man of thought",
+        "condition": "eroded"
+      }
+    ]
+  }
+}

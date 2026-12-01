@@ -1,0 +1,35 @@
+<creature>
+  <key>Luminara</key>
+  <anatomy>
+    <limbs>
+      <count>6</count>
+      <type>wings</type>
+    </limbs>
+    <senses>
+      <sense>
+        <name>bioluminescence</name>
+        <range>100 meters</range>
+      </sense>
+    </senses>
+  </anatomy>
+  <habitat>
+    <region>Northern Cloud Peaks</region>
+    <climate>perpetual twilight</climate>
+    <features>floating islands, glowing flora</features>
+  </habitat>
+  <behavior>
+    <diet>nectar</diet>
+    <activity_cycle>crepuscular</activity_cycle>
+    <social_structure>groups</social_structure>
+  </behavior>
+  <abilities>
+    <ability>
+      <name>aerial dance</name>
+      <description>creates mesmerizing light patterns in flight</description>
+      <rarity>common</rarity>
+    </ability>
+  </abilities>
+  <discovery>
+    <discovery_date>2023-11-15</discovery_date>
+  </discovery>
+</creature>

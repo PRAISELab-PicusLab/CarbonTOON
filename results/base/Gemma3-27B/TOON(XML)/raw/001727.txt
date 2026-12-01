@@ -1,0 +1,36 @@
+recipe:
+  name: Spaghetti Carbonara
+  author: Mario Batali
+  cuisine: Italian
+  prepTime: 15
+  cookTime: 20
+  servings: 4
+  ingredients[4]:
+    - name: Spaghetti
+      quantity: 400
+      unit: grams
+    - name: Guanciale
+      quantity: 150
+      unit: grams
+    - name: Egg Yolks
+      quantity: 4
+      unit: count
+    - name: Pecorino Romano Cheese
+      quantity: 50
+      unit: grams
+  instructions[5]:
+    - order: 1
+      description: Bring a large pot of salted water to a boil. Add spaghetti and cook according to package directions.
+    - order: 2
+      description: While pasta is cooking, dice the guanciale and cook in a large skillet over medium heat until crispy.
+    - order: 3
+      description: In a bowl, whisk together the egg yolks and Pecorino Romano cheese.
+    - order: 4
+      description: Drain the spaghetti, reserving about 1/2 cup of pasta water.
+    - order: 5
+      description: Add the spaghetti to the skillet with the guanciale. Remove from heat and quickly pour in the egg yolk mixture, tossing to coat. Add pasta water as needed to create a creamy sauce.
+  nutrition:
+    calories: 600
+    protein: 25
+    fat: 30
+    carbohydrates: 60

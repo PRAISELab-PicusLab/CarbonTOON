@@ -1,0 +1,19 @@
+recipe:
+  title: "Classic Margherita Pizza"
+  author:
+    name: "John Doe"
+    contact:
+      email: john.doe@example.com
+      phone: +1234567890
+  ingredients[2]:
+    - name: "Flour", quantity: 250, unit: "grams"
+      name: "Tomato", quantity: 200, unit: "grams"
+  instructions[2]:
+    - description: "Preheat oven to 200°C. Mix flour, yeast, salt, and water to create a dough."
+      duration_minutes: 15
+    - description: "Form dough into a round shape, place tomato slices on top, and bake for approximately 20 minutes or until golden brown."
+      duration_minutes: 25
+  nutrition:
+    calories: 500
+    fat_grams: 10.5
+    carbohydrates_grams: 90

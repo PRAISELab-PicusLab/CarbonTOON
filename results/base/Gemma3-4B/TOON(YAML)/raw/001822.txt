@@ -1,0 +1,33 @@
+creature {
+  name: "Xylar-7"
+  species: "Silicate Sentient"
+  origin {
+    planet: "Kryll Prime"
+    galaxy: "Andromeda-Theta"
+  }
+  abilities[1]{
+    type: "Bio-luminescence"
+    description: "Emits a focused beam of light for communication and defense."
+    energy_cost: 15
+  }
+  abilities[2]{
+    type: "Geokinetic Manipulation"
+    description: "Can manipulate surrounding rock and minerals."
+    energy_cost: 25
+  }
+  appearance {
+    height_cm: 180
+    skin_color: "Obsidian"
+    eye_count: 3
+  }
+  inventory {
+    - {
+      item_name: "Kryllite Shard"
+      quantity: 5
+    }
+    - {
+      item_name: "Sonic Resonator"
+      quantity: 1
+    }
+  }
+}

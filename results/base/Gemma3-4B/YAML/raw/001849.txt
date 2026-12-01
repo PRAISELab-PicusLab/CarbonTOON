@@ -1,0 +1,59 @@
+game:
+  title: "Echoes of the Void"
+  release_year: 2024
+  genre: "Action RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "Spanish"
+        - "French"
+        - "German"
+    - name: "PlayStation 5"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "Spanish"
+        - "French"
+        - "German"
+        - "Japanese"
+        - "Korean"
+        - "Russian"
+    - name: "Xbox Series X/S"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "Spanish"
+        - "French"
+        - "German"
+        - "Japanese"
+        - "Korean"
+        - "Russian"
+  developer:
+    name: "Starlight Studios"
+    founded: 2018
+    location:
+      city: "Silverwood"
+      country: "United States"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 8.5
+      date: "2024-03-10"
+      comment: "A stunning action RPG with a captivating story and engaging combat."
+    - reviewer: "IGN"
+      score: 9.0
+      date: "2024-03-12"
+      comment: "Echoes of the Void sets a new standard for the genre, offering a vast world and memorable characters."
+    - reviewer: "PC Gamer"
+      score: 7.8
+      date: "2024-03-14"
+      comment: "Excellent graphics and smooth performance, but the story could be more complex."
+  expansions:
+    - title: "Shadows of the Past"
+      release_year: 2025
+      features:
+        - "New storyline exploring the origins of the Void."
+        - "Expanded character customization options."
+        - "Two new playable classes."
+        - "Additional regions to explore."

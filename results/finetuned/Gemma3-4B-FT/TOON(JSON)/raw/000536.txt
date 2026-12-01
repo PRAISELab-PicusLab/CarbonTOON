@@ -1,0 +1,37 @@
+ecosystem:
+  name: Whispering Glade
+  location:
+    latitude: 34.56
+    longitude: -118.23
+  climate:
+    type: Temperate
+    average_temperature_celsius: 15.2
+  dominant_species: Silverleaf Fern
+  plant_species[3]:
+    - scientific_name: Pteridium aequatorium
+      common_name: Silverleaf Fern
+      population_estimate: 120000
+    - scientific_name: Quercus agrifolia
+      common_name: Coast Live Oak
+      population_estimate: 500000
+    - scientific_name: Pinus radiata
+      common_name: Monterey Pine
+      population_estimate: 350000
+  animal_species:
+    - scientific_name: Panthera leo
+      common_name: Mountain Lion
+      conservation_status: Vulnerable
+      average_lifespan_years: 15
+      diet: Carnivore
+    - scientific_name: Ursus americanus
+      common_name: Black Bear
+      conservation_status: Least Concern
+      average_lifespan_years: 20
+      diet: Omnivore
+  environmental_threats[2]:
+    - scientific_name: Chromatiumin river
+      common_name: River Pollution
+      severity: Medium
+    - scientific_name: Habitat Fragmentation
+      common_name: Logging
+      severity: High

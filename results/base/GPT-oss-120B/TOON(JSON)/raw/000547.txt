@@ -1,0 +1,19 @@
+creature:
+  name: Glimmerwing
+  species: Luminopteridae
+  age: 4
+  habitat:
+    region: Misty Canopy
+    climate: humid
+  abilities[2]{type,power_level}:
+    luminescence,8
+    echo_shield,6
+  appearance:
+    size: medium
+    color_pattern: iridescent teal with silver speckles
+  diet:
+    primary_foods[3]: nectar,pollen,fruit
+    hunting_methods[2]: hover_feeding,night_ambush
+  social_behavior:
+    group_size: 12
+    hierarchy_level: alpha

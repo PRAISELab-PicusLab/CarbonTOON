@@ -1,0 +1,27 @@
+<s> species:
+  name: "Frostfang"
+  habitat:
+    type: "boreal forest"
+    climate: "cold"
+    continents: ["North America", "Europe", "Asia"]
+  lifespan:
+    average_years: 12
+    max_recorded: 15
+  diet:
+    primary: "small mammals"
+    secondary: ["birds", "insects"]
+  appearance:
+    size:
+      length_cm: 120
+      weight_kg: 15
+    coloration:
+      primary_colors: ["white", "gray"]
+  behavior:
+    migration_patterns: "seasonal movements between forest and tundra"
+    social_structure: "solitary"
+  discovery:
+    discovery_date: "1892-05-15"
+    discoverers:
+      - name: "Dr. Eleanor Whitmore"
+        affiliation: "Royal Zoological Society"
+        contribution: "first documented specimen and behavioral observations"

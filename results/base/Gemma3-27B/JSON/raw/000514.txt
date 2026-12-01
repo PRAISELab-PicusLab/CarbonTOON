@@ -1,0 +1,42 @@
+{
+  "ecosystem": {
+    "name": "The Crystalline Forests of Xylos",
+    "location": {
+      "planet": "Xylos",
+      "region": "The Azure Basin"
+    },
+    "climate": {
+      "average_temperature_celsius": 18.5,
+      "rainfall_mm_per_year": 1200
+    },
+    "flora": [
+      {
+        "species": "Lumiflora crystallis",
+        "population_estimate": 500000,
+        "conservation_status": "least concern",
+        "height_meters": 12.3
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Skymanta radiata",
+        "average_weight_kg": 85.7,
+        "diet_type": "herbivore",
+        "conservation_status": "vulnerable",
+        "wingspan_meters": 7.2
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Aris Thorne",
+        "specialization": "Xenobotany",
+        "years_active": 15
+      },
+      {
+        "name": "Lena Hanson",
+        "specialization": "Xenozoology",
+        "years_active": 8
+      }
+    ]
+  }
+}

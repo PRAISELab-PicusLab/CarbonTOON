@@ -1,0 +1,24 @@
+creature:
+  name: Zyx-7
+  species: Vorathian
+  origin:
+    planet: Xypharion
+    galaxy: Andromeda
+  abilities:
+    - type: Telepathic Projection
+      description: Can project thoughts into the minds of others within a 50-meter radius
+      energy_cost: 15
+    - type: Plasma Regeneration
+      description: Can heal wounds by converting plasma energy into cellular repair
+      energy_cost: 20
+  appearance:
+    height_cm: 210
+    skin_color: iridescent violet
+    eye_count: 6
+  inventory:
+    - item_name: Neural Disruptor
+      quantity: 2
+    - item_name: Plasma Core
+      quantity: 1
+    - item_name: Bio-Scanners
+      quantity: 3

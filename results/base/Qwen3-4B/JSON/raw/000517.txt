@@ -1,0 +1,36 @@
+{
+  "creature": {
+    "name": "Aetheris the Luminous",
+    "species": "Crystalline Symbiote",
+    "stats": {
+      "height_cm": 210,
+      "weight_kg": 145,
+      "lifespan_years": 120
+    },
+    "habitat": {
+      "type": "Auroral",
+      "location": "Eldertide Expanse",
+      "climate": "Tidally Cyclic"
+    },
+    "abilities": [
+      {
+        "name": "Luminal Symbiosis",
+        "description": "Symbiotic relationship with bioluminescent algae, creating a living light source that illuminates the surrounding environment.",
+        "power_level": 8
+      },
+      {
+        "name": "Auroral Resonance",
+        "description": "Emits low-frequency vibrations that can influence the behavior of nearby aquatic life, including creating temporary bioluminescent fields.",
+        "power_level": 6
+      }
+    ],
+    "diet": {
+      "primary_foods": ["Auroral spores", "Luminescent plankton", "Mist-veined nectar"],
+      "is_carnivorous": false
+    },
+    "social_behavior": {
+      "group_size": 3,
+      "hierarchy": "Symbiotic Communal"
+    }
+  }
+}

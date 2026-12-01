@@ -1,0 +1,25 @@
+exhibit:
+  title: Masterpieces of Contemporary Art
+  curator:
+    name: Emily J. Miller
+    email: emily.miller@museum.org
+  artworks[1]:
+    - artist: Jackson Pollock
+      title: Mural on Indian Red Ground
+      year_created: 1950
+      medium: Oil and enamel paint on canvas
+      dimensions:
+        height_cm: 182.88
+        width_cm: 457.2
+        depth_cm: 0
+      provenance:
+        previous_owners[2]: 
+          - Peggy Guggenheim
+          - Nelson Rockefeller
+        acquisition_date: 1952-02-10
+      on_display: true
+      tags[3]: 
+        - Abstract Expressionism
+        - Action Painting
+        - 20th Century Art
+  opening_date: 2024-03-15

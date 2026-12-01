@@ -1,0 +1,27 @@
+expedition:
+  mission_name: "Stellar Horizon"
+  leader:
+    name: "Dr. Eleanor Carter"
+    rank: "Mission Commander"
+    contact:
+      email: "eleanor.carter@stellarhorizon.org"
+      phone: "+1-202-555-1234"
+  crew[2]:
+    - name: "Dr. Marcus Chen"
+      role: "Chief Scientist"
+      skills[3]: "Astrobiology,Exoplanet Research,Data Analysis"
+    - name: "Lt. Sofia Rodriguez"
+      role: "Pilot/Engineer"
+      skills[4]: "Aerospace Engineering,Navigation,Repair Operations,Emergency Protocols"
+  destination:
+    planet: "Proxima Centauri b"
+    coordinates:
+      latitude: -49.3
+      longitude: 17.2
+  supply_list[3]:
+    - item: "Oxygen Tanks"
+      quantity: 12
+    - item: "Food Rations"
+      quantity: 300
+    - item: "Medical Supplies"
+      quantity: 5

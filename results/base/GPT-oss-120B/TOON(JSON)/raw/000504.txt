@@ -1,0 +1,24 @@
+creature:
+  species: Luminara draconis
+  habitat:
+    region: Northern Highlands
+    climate: temperate
+    features[2]: crystalline caves,luminescent flora
+  appearance:
+    size: 3.5
+    color:
+      primary: emerald green
+      secondary: null
+  abilities[2]{name,power_level,cooldown_seconds}:
+    Skyflare,8,120
+    Nightshade,6,90
+  behavior:
+    diet:
+      type: carnivore
+      favorite_foods[1]: glowing algae
+    social:
+      is_social: true
+      group_size: 5
+  discovery:
+    discovery_date: 2025-07-14
+    discoverer: Dr. Aurelia Finch

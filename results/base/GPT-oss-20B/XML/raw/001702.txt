@@ -1,0 +1,88 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>giovanni.rossi@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Bring a large pot of salted water to a boil.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>pot, stove</tools>
+    </step>
+    <step>
+      <description>Add spaghetti and cook until al dente, about 8 minutes.</description>
+      <duration_minutes>8</duration_minutes>
+      <tools>pot, spoon</tools>
+    </step>
+    <step>
+      <description>While pasta cooks, heat a pan over medium heat and fry pancetta until crisp.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, stove</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk eggs, grated Parmesan, black pepper, and a pinch of salt.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>bowl, whisk</tools>
+    </step>
+    <step>
+      <description>Drain pasta, reserving a cup of pasta water. Toss pasta with pancetta and remove from heat.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>pot, spoon</tools>
+    </step>
+    <step>
+      <description>Quickly stir in the egg mixture, adding reserved pasta water as needed to create a creamy sauce.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>pan, spoon</tools>
+    </step>
+    <step>
+      <description>Serve immediately, garnished with extra Parmesan if desired.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>plate, fork</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <prep_time>PT10M</prep_time>
+    <cook_time>PT15M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>550</calories>
+    <fat>22</fat>
+    <protein>25</protein>
+  </nutrition>
+</recipe>

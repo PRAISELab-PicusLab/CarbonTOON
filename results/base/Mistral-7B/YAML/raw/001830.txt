@@ -1,0 +1,38 @@
+artifact:
+  name: "Rosetta Stone"
+  origin:
+    culture: "Ptolemaic Egypt"
+    period: "Hellenistic"
+  materials:
+    primary: "granodiorite"
+    secondary:
+      - "paint"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  current_location:
+    museum: "British Museum"
+    room: "Room 4"
+    display_case: "Case 1"
+  inscriptions:
+    - language: "Ancient Egyptian"
+      text: "ἡ ἐπιγραφή αὕτη"
+      translation: "This decree"
+    - language: "Demotic"
+      text: "ἡ ἐπιγραφή αὕτη"
+      translation: "This decree"
+    - language: "Ancient Greek"
+      text: "ἡ ἐπιγραφή αὕτη"
+      translation: "This decree"
+  provenance:
+    history:
+      - owner: "Ptolemaic Dynasty"
+        date_acquired: "196-197 BCE"
+        method_of_acquisition: "royal decree"
+      - owner: "British Army"
+        date_acquired: "1799-07-15"
+        method_of_acquisition: "military seizure"
+      - owner: "British Museum"
+        date_acquired: "1802-03-01"
+        method_of_acquisition: "purchase"

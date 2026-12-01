@@ -1,0 +1,40 @@
+recipe:
+  title: Chocolate Chip Cookies
+  metadata:
+    cuisine: American
+    difficulty: Medium
+    lastUpdated: "2024-01-26T12:00:00.000Z"
+  author:
+    name: Alice Wonderland
+    contact: alice@example.com
+  nutrition:
+    calories: 150
+    fat: 8
+    protein: 2
+    carbohydrates: 18
+  ingredients[3]:
+    - name: Butter
+      quantity: 1
+      unit: cup
+    - name: Sugar
+      quantity: 0.75
+      unit: cup
+    - name: Chocolate Chips
+      quantity: 2
+      unit: cups
+  steps[5]:
+    - description: Preheat oven to 375°F (190°C).
+      duration: 5
+      tools: oven
+    - description: Cream together the butter and sugar.
+      duration: 3
+      tools: mixer, bowl
+    - description: Beat in the eggs one at a time.
+      duration: 2
+      tools: mixer
+    - description: Gradually add the dry ingredients.
+      duration: 2
+      tools: mixer
+    - description: Stir in the chocolate chips.
+      duration: 1
+      tools: spoon, bowl

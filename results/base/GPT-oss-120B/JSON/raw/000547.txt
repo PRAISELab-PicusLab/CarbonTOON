@@ -1,0 +1,40 @@
+{
+  "creature": {
+    "name": "Luminaris drake",
+    "species": "Draconidae lumina",
+    "age": 7,
+    "habitat": {
+      "region": "Glowing Crystal Canyons",
+      "climate": "Cool misty evenings with bioluminescent flora"
+    },
+    "abilities": [
+      {
+        "type": "Bioluminescent Pulse",
+        "power_level": 8
+      },
+      {
+        "type": "Crystal Shard Projection",
+        "power_level": 6
+      }
+    ],
+    "appearance": {
+      "size": "large",
+      "color_pattern": "Translucent teal with iridescent speckles"
+    },
+    "diet": {
+      "primary_foods": [
+        "Glowing moss",
+        "Crystal insects",
+        "Mineral-rich algae"
+      ],
+      "hunting_methods": [
+        "Ambush from luminous cliffs",
+        "Aerial swoops during twilight"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 4,
+      "hierarchy_level": "alpha"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: "Golden Sun Disc"
+  type: "disc"
+  discovery_date: "2022-09-07"
+  origin:
+    civilization: "Minoan"
+    era: "Bronze Age"
+    location:
+      latitude: 35.3387
+      longitude: 25.1442
+  materials:
+    - name: "Gold"
+      percentage: 85
+    - name: "Electrum"
+      percentage: 15
+  dimensions:
+    height_cm: 2.5
+    width_cm: 30.0
+  features:
+    - description: "Intricate sunburst pattern"
+      significance: "Symbolizes solar worship in Minoan culture"
+    - description: "Central raised emblem"
+      significance: "Possibly used in ceremonial rites"

@@ -1,0 +1,47 @@
+brewery:
+  name: "The Golden Barrel Brew Co."
+  founded_year: 2010
+  owner: "Elias Thorne"
+  location:
+    city: "Oakhaven"
+    country: "United States"
+  beers:
+    - name: "Oakhaven IPA"
+      style: "IPA"
+      abv: 6.8
+      ingredients:
+        hops:
+          - "Cascade"
+          - "Centennial"
+          - "Citra"
+        malts:
+          - "Pale Malt"
+          - "Crystal Malt"
+          - "Vienna Malt"
+        yeast: "Wyeast 1056"
+      awards:
+        - title: "Best IPA - Regional"
+          year: 2022
+        - title: "Gold Medal - State Competition"
+          year: 2023
+    - name: "Darkstone Stout"
+      style: "Stout"
+      abv: 5.5
+      ingredients:
+        hops:
+          - "East Kent Goldings"
+        malts:
+          - "Roasted Barley"
+          - "Black Malt"
+          - "Chocolate Malt"
+        yeast: "Safale US-05"
+      awards: []
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "11:00"
+        duration_minutes: 60
+      - day: "Sunday"
+        start_time: "14:00"
+        duration_minutes: 45

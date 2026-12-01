@@ -1,0 +1,47 @@
+{
+  "ecosystem": {
+    "name": "Amazon Rainforest",
+    "location": {
+      "region": "South America",
+      "coordinates": {
+        "latitude": -2.5,
+        "longitude": -62.0
+      }
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.0,
+      "rainfall_mm_per_year": 2000.0
+    },
+    "species": [
+      {
+        "common_name": "Jaguar",
+        "scientific_name": "Panthera onca",
+        "population_estimate": 15000,
+        "conservation_status": "Near Threatened",
+        "diet": {
+          "primary_foods": ["Peccaries", "Capypbaras", "Turtles"]
+        },
+        "habitat": {
+          "description": "Tropical rainforest with dense foliage and access to water sources",
+          "area_sq_km": 5000.0
+        },
+        "notable_behaviors": ["Solitary animals", "Excellent swimmers", "Apex predators"]
+      },
+      {
+        "common_name": "Poison Dart Frog",
+        "scientific_name": "Dendrobates spp.",
+        "population_estimate": 100000,
+        "conservation_status": "Vulnerable",
+        "diet": {
+          "primary_foods": ["Insects", "Spiders", "Small invertebrates"]
+        },
+        "habitat": {
+          "description": "Humid, tropical environments near water sources",
+          "area_sq_km": 2000.0
+        },
+        "notable_behaviors": ["Toxic secretions", "Bright coloration for warning", "Diurnal activity"]
+      }
+    ]
+  }
+}

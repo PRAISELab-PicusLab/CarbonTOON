@@ -1,0 +1,29 @@
+"creature":
+  species: "Aetherwing Wyrm"
+  habitat:
+    region: "The Azure Peaks of Xylos"
+    climate: "subarctic"
+    features[2]:
+      - "Possesses bioluminescent scales that generate a calming aura."
+      - "Constructs nests from crystallized ice and moss."
+    geological_composition: Igneous rock formations rich in rare earth elements.
+  appearance:
+    size: 12.5
+    color:
+      primary: "Prismatic Blue"
+      secondary: "Emerald Green"
+  abilities[3]{name,power_level,cooldown_seconds}:
+    Aether Sight,7,60
+    Frost Breath,8,90
+    Adaptive Camouflage,6,45
+  behavior:
+    diet:
+      type: omnivore
+      favorite_foods[2]: Glowing Fungus,Frozen Berries
+    social:
+      is_social: true
+      group_size: 5 - 10
+    communication: Emits complex melodic warbling.
+  discovery:
+    date: "2024-03-15"
+    discoverer: The Xylos Expedition Team

@@ -1,0 +1,15 @@
+The Grand Museum of Antiquities, located in the heart of Athens, Greece, was established in 1857. Under the leadership of Dr. Sophia Petrakis, who has served as director for 8 years, the museum houses several notable collections. The Ancient Artifacts collection, curated by Dr. Elias Papadopoulos, contains 1,245 items and features a prominent item: the Athenian Vase, originating from 5th-century BC Athens, described as a masterpiece of ancient pottery. The Medieval Relics collection, overseen by Dr. Maria Koumarianos, includes 873 items and highlights the Byzantine Cross, a 12th-century religious artifact from Constantinople, noted for its intricate goldwork. The museum attracts 1.5 million visitors annually, with statistics last updated on 2023-10-15. [/INST] museum:
+  name: The Grand Museum of Antiquities
+  location:
+    city: Athens
+    country: Greece
+  established_year: 1857
+  director:
+    full_name: Dr. Sophia Petrakis
+    tenure_years: 8
+  collections[2]{title,category,items_count,curator}:
+    Ancient Artifacts,Ancient Artifacts,1245,Dr. Elias Papadopoulos
+    Medieval Relics,Medieval Relics,873,Dr. Maria Koumarianos
+  visitor_statistics:
+    annual_visitors: 1500000
+    last_updated: 2023-10-15

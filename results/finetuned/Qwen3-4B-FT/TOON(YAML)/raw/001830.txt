@@ -1,0 +1,25 @@
+artifact:
+  name: Terracotta Warrior
+  origin:
+    culture: Ancient Greek
+    period: Classical Period
+  materials:
+    primary: Terracotta
+    secondary[2]: Paint,Gold Inlay
+  dimensions:
+    height_cm: 178
+    width_cm: 89
+    depth_cm: 75
+  current_location:
+    museum: The British Museum
+    room: Room 12
+    display_case: 3
+  inscriptions[1]:
+    - language: Ancient Greek
+      text: "Αγαθή Ἀρετή"
+      translation: "Good Virtue"
+  provenance:
+    history[1]:
+      owner: John Smith
+      date_acquired: 2020-01-15
+      method_of_acquisition: Purchase

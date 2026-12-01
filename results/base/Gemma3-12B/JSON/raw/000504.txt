@@ -1,0 +1,54 @@
+{
+  "creature": {
+    "species": "Luminavis Stellaris",
+    "habitat": {
+      "region": "Andean Highlands, Peru",
+      "climate": "High-altitude temperate",
+      "features": [
+        "Glacial valleys",
+        "Lush cloud forests"
+      ]
+    },
+    "appearance": {
+      "size": 1.8,
+      "color": {
+        "primary": "Iridescent silver",
+        "secondary": "Deep violet"
+      }
+    },
+    "abilities": [
+      {
+        "name": "Starlight Emission",
+        "power_level": 8,
+        "cooldown_seconds": 60
+      },
+      {
+        "name": "Sonic Resonance",
+        "power_level": 6,
+        "cooldown_seconds": 30
+      },
+      {
+        "name": "Camouflage",
+        "power_level": 4,
+        "cooldown_seconds": 10
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "Herbivore",
+        "favorite_foods": [
+          "Skybloom nectar",
+          "Moonpetal leaves"
+        ]
+      },
+      "social": {
+        "is_social": true,
+        "group_size": 7
+      }
+    },
+    "discovery": {
+      "discovery_date": "2023-11-15",
+      "discoverer": "Dr. Aris Thorne Expedition"
+    }
+  }
+}

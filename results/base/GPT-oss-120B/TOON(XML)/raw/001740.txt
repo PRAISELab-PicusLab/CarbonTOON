@@ -1,0 +1,24 @@
+creature:
+  name: Zyra
+  species: Draconian
+  age: 120
+  habitat:
+    type: forest
+    location: "Emerald Forest"
+    temperature: 22.5
+  abilities[3]{name,level,cooldown}:
+    "Fire Breath",8,12.5
+    "Wing Flap",5,3
+    Healing,7,20
+  appearance:
+    height: 250
+    color: "emerald green"
+    markings: "striped tail"
+  history:
+    origin: "Mount Azure"
+    majorEvents[2]{eventName,year}:
+      Birth,1023
+      "Battle of Dawn",1050
+  relationships[2]{relationType,individual}:
+    ally,Aria
+    rival,Drake

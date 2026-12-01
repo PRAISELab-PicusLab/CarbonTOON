@@ -1,0 +1,20 @@
+creature:
+  name: Luminoth
+  species: Bioluminescent Symbiote
+  age: 142
+  traits:
+    color: "violet"
+    size: "titanic"
+    abilities:
+      - name: "Glowweave"
+        power_level: 9
+      - name: "Mistveil"
+        power_level: 7
+  habitat:
+    region: "Auroran Tundras"
+    climate: "temperate"
+    features:
+      - type: "Luminous Pools"
+        description: "Eldertree-illuminated water sources that serve as both nurseries and energy reservoirs."
+      - type: "Frosted Caves"
+        description: "Subterranean sanctuaries with bioluminescent mineral deposits, used for hibernation and secret meetings."

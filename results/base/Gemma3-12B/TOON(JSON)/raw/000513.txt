@@ -1,0 +1,28 @@
+artifact:
+  name: Sunstone Amulet
+  discovery_date: "2024-07-15"
+  origin:
+    civilization: Xylos
+    location: "Valley of Whispers, Eldoria"
+  materials[2]{type,purity}:
+    - type: "Gold"
+      purity: 99.9
+    - type: "Lapis Lazuli"
+      purity: 85.2
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.7
+    depth_cm: 3.1
+  features[3]:
+    - description: "Intricate carvings depicting celestial beings"
+      estimated_age_years: 3500
+    - description: "Presence of rare luminescent minerals"
+      estimated_age_years: 2800
+    - description: "Unique resonance when exposed to moonlight"
+      estimated_age_years: 1500
+  current_location:
+    museum: "Eldorian National Museum"
+    display_case: "Hall of Ancient Relics, Case 7"
+  historical_significance:
+    summary: "Believed to be a key artifact in Xylosian solar rituals, potentially holding clues to their advanced astronomical knowledge."
+    references[1]: "Xylosian Chronicles, Vol. III, pg. 147"

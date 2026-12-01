@@ -1,0 +1,31 @@
+book:
+  title: "The Shadow Weaver's Legacy"
+  author:
+    name: "Isabelle Moreau"
+    nationality: French
+  publication:
+    year: 2024
+    publisher: "Black Fox Publishing"
+  metadata:
+    isbn: "978-1-64008143-2"
+    genres[3]: Fantasy,Mystery,Romance
+  chapters[3]:
+    - title: "The Awakening"
+      pages: 120
+      sections[2]:
+        heading: The Village of Shadow Creek
+        paragraphs: 5
+        keyConcepts[3]: Ancient Magic,Hidden Artifacts,Prophecy
+    - title: "The Journey Begins"
+      pages: 90
+      sections[2]:
+        heading: Across the Misty Moors
+        paragraphs: 3
+        keyConcepts[3]: Courage,Friendship,Loss
+    - title: "Secrets in the Ruins"
+      pages: 150
+      sections[2]{heading,paragraphs,keyConcepts}:
+        The Lost Temple,4,Sacrifice,Betrayal
+  appendices[1]:
+    - topic: "Glossary of Terms"
+      pageStart: 200

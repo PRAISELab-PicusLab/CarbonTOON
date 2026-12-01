@@ -1,0 +1,35 @@
+<creature>
+  <species>Luminocton</species>
+  <habitat>
+    <region>Auroran Tundras</region>
+    <climate>Polar and Tundra</climate>
+    <features>Frosted Geysers, Bioluminescent Flora, Perpetual Snowfall</features>
+  </habitat>
+  <anatomy>
+    <limbs>
+      <count>4</count>
+      <type>Tentacles</type>
+    </limbs>
+    <senses>
+      <sense>
+        <name>Luminescent Vision</name>
+        <range>100 meters</range>
+      </sense>
+    </senses>
+  </anatomy>
+  <behavior>
+    <diet>Omnivore</diet>
+    <activity_cycle>Nocturnal</activity_cycle>
+    <social_structure>Solitary</social_structure>
+  </behavior>
+  <abilities>
+    <ability>
+      <name>Bioluminescent Camouflage</name>
+      <description>Adapts body color to match surrounding light conditions for stealth.</description>
+      <rarity>Rare</rarity>
+    </ability>
+  </abilities>
+  <discovery>
+    <discovery_date>2026-01-10</discovery_date>
+  </discovery>
+</creature>

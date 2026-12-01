@@ -1,0 +1,40 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Cook the spaghetti in boiling salted water until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a separate pan, fry the pancetta until crispy.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat_grams>30</fat_grams>
+    <protein_grams>25</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>Pasta</tag>
+  </tags>
+</recipe>

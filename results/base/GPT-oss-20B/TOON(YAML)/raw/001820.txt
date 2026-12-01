@@ -1,0 +1,29 @@
+ecosystem:
+  name: Amazonian Rainforest
+  location:
+    region: South America
+    latitude: -3.4653
+    longitude: -62.2159
+  climate:
+    type: tropical
+    average_temperature_celsius: 27
+    rainfall_mm_per_year: 2000
+  species[2]:
+    - common_name: Jaguar
+      scientific_name: Panthera onca
+      population_estimate: 5000
+      conservation_status: vulnerable
+      diet: Carnivore
+      notable_adaptations[3]: Sharp claws,Excellent night vision,Powerful jaws
+      sightings[1]:
+        - date: "2025-07-12T08:30:00Z"
+          location_description: Near the river bend
+    - common_name: Harpy Eagle
+      scientific_name: Harpia harpyja
+      population_estimate: 2000
+      conservation_status: endangered
+      diet: Carnivore
+      notable_adaptations[3]: Large talons,Long wingspan,Sharp eyesight
+      sightings[1]:
+        - date: "2025-06-20T10:15:00Z"
+          location_description: In the canopy

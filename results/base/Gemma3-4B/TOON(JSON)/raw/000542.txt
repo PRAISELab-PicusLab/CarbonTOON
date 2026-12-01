@@ -1,0 +1,91 @@
+recipe[1]:
+  name: Spicy Mango Salsa Chicken
+  cuisine: Mexican
+  difficulty: medium
+  prep_time_minutes: 20
+  cook_time_minutes: 30
+  ingredients[1]:
+    name: Chicken Breast
+    quantity: 1.5
+    unit: lbs
+    instruction: "Cut into 1-inch cubes."
+    duration_minutes: 5
+    tools: ["Cutting board", "Knife"]
+  ingredients[2]:
+    name: Mango
+    quantity: 2
+    unit: medium
+    instruction: "Dice into 1/2-inch pieces."
+    duration_minutes: 7
+    tools: ["Cutting board", "Knife"]
+  ingredients[3]:
+    name: Red Onion
+    quantity: 1/2
+    unit: medium
+    instruction: "Finely chop."
+    duration_minutes: 3
+    tools: ["Cutting board", "Knife"]
+  ingredients[4]:
+    name: Jalapeño
+    quantity: 1
+    unit: medium
+    instruction: "Remove seeds and finely chop."
+    duration_minutes: 4
+    tools: ["Cutting board", "Knife"]
+  ingredients[5]:
+    name: Cilantro
+    quantity: 1/4
+    unit: cup
+    instruction: "Chop finely."
+    duration_minutes: 2
+    tools: ["Cutting board", "Knife"]
+  ingredients[6]:
+    name: Lime Juice
+    quantity: 2
+    unit: tbsp
+    instruction: "Squeeze juice from limes."
+    duration_minutes: 1
+    tools: ["Lime"]
+  ingredients[7]:
+    name: Chili Powder
+    quantity: 1
+    unit: tsp
+    instruction: "Measure chili powder."
+    duration_minutes: 0
+    tools: ["Measuring spoon"]
+  ingredients[8]:
+    name: Cumin
+    quantity: 1/2
+    unit: tsp
+    instruction: "Measure cumin."
+    duration_minutes: 0
+    tools: ["Measuring spoon"]
+  steps[1]:
+    instruction: "Season chicken with chili powder and cumin."
+    duration_minutes: 5
+    tools: ["Mixing bowl", "Spoon"]
+  steps[2]:
+    instruction: "Heat a skillet over medium-high heat. Add chicken and cook until browned on all sides."
+    duration_minutes: 15
+    tools: ["Skillet", "Spatula"]
+  steps[3]:
+    instruction: "Remove chicken from skillet and set aside."
+    duration_minutes: 2
+    tools: []
+  steps[4]:
+    instruction: "Add red onion and jalapeño to the skillet and cook until softened, about 5 minutes."
+    duration_minutes: 5
+    tools: ["Skillet", "Spatula"]
+  steps[5]:
+    instruction: "Stir in mango, cilantro, and lime juice."
+    duration_minutes: 3
+    tools: ["Skillet", "Spoon"]
+  steps[6]:
+    instruction: "Return chicken to the skillet and heat through."
+    duration_minutes: 5
+    tools: ["Skillet", "Spatula"]
+  nutrition:
+    calories: 450
+    protein_grams: 40
+    carbs_grams: 30
+    fat_grams: 20

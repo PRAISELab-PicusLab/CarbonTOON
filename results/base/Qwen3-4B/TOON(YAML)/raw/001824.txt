@@ -1,0 +1,21 @@
+artifact:
+  name: "The Celestial Vase"
+  origin:
+    civilization: "Cypriot Bronze Age"
+    estimated_age: 3450
+  materials[2]{type,provenance}:
+    bronze: "Cypriot mining region"
+    clay: "Etruscan trade network"
+  dimensions:
+    height_cm: 42.3
+    width_cm: 28.7
+    depth_cm: 14.1
+  inscriptions[2]{language,text}:
+    ancient_ellenic: "Olympos, the watchful eye, guards the hearth of the gods"
+    cuneiform: "Hormos, the great scribe, etched the will of the sky"
+  current_location:
+    museum: "The British Museum"
+    display_case: "S1001-01"
+  discovery:
+    date: "2023-04-05"
+    location: "Sicilian coast, 12 miles from Palermo"

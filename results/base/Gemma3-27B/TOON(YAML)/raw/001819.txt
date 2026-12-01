@@ -1,0 +1,34 @@
+exhibit:
+  title: "Echoes of the Past: A Retrospective of Modern Masters"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact_email: "eleanor.vance@artinstitute.org"
+  opening_date: "2024-03-15"
+  closing_date: "2024-08-26"
+  artworks[1]:
+    - artist: "Pablo Picasso"
+      title: "Guernica"
+      year_created: 1937
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 349.3
+        width_cm: 776.6
+      provenance:
+        previous_owners: "Spanish Republic, Museum of Modern Art, New York"
+        acquisition_date: "1985-05-10"
+      on_loan: false
+      gallery_location:
+        room_number: "201"
+    - artist: "Frida Kahlo"
+      title: "The Two Fridas"
+      year_created: 1939
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 173.0
+        width_cm: 139.0
+      provenance:
+        previous_owners: "Diego Rivera, Jacques and Natasha Gelman Collection"
+        acquisition_date: "1990-11-22"
+      on_loan: true
+      gallery_location:
+        room_number: "202"

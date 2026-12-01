@@ -1,0 +1,33 @@
+<recipe>
+  <title>Spicy Citrus Quiche</title>
+  <author>
+    <name>Dr. Elena Voss</name>
+    <profileUrl>https://veniceai.com/author/12345</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient[0]>
+      <name>Whole grain bread</name>
+      <quantity>4</quantity>
+      <unit>loaves</unit>
+      <optional>false</optional>
+    </ingredient[0]>
+  </ingredients>
+  <steps>
+    <step[0]>
+      <order>1</order>
+      <instruction>Preheat oven to 375°F (190°C). Whisk bread, eggs, and citrus juice until smooth.</instruction>
+      <seconds>120</seconds>
+      <notes>Use a non-stick baking dish for even browning.</notes>
+    </step[0]>
+  </steps>
+  <metadata>
+    <cuisine>French</cuisine>
+    <prepTimeMinutes>45</prepTimeMinutes>
+    <tags>
+      <tag[0]>Lightly sweet</tag[0]
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>320</calories>
+  </nutrition>
+</recipe>

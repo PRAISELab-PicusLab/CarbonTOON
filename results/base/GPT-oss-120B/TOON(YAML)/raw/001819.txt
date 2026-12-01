@@ -1,0 +1,21 @@
+exhibit:
+  title: Imagined Horizons
+  curator:
+    name: Dr. Elena Marquez
+    contact_email: elena.marquez@example.org
+  opening_date: 2025-06-01
+  closing_date: 2025-09-30
+  artworks[1]:
+    - artist: Liam O'Connor
+      title: Ethereal Dawn
+      year_created: 2018
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85
+      provenance:
+        previous_owners[2]: Private Collection of A. Smith,Modern Art Gallery
+        acquisition_date: 2025-01-15
+      on_loan: false
+      gallery_location:
+        room_number: Gallery 3A

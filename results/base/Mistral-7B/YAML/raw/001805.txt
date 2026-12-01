@@ -1,0 +1,39 @@
+brewery:
+  name: "Hop Haven Brewing Co."
+  location:
+    city: "Portland"
+    country: "USA"
+  established_year: 2015
+  specialties:
+    - "West Coast IPAs"
+    - "Barrel-Aged Stouts"
+  master_brewer:
+    name: "Ethan Malone"
+    experience_years: 12
+    awards:
+      - title: "Master Brewer of the Year"
+        year: 2020
+  beers:
+    - name: "Cascade Crusader"
+      style: "IPA"
+      abv: 6.8
+      ingredients:
+        malts:
+          - "Pale Ale Malt"
+          - "Caramel Malt"
+        hops:
+          - "Cascade"
+          - "Centennial"
+      release_dates:
+        - "2016-03-15"
+    - name: "Oak Aged Porter"
+      style: "Porter"
+      abv: 6.2
+      ingredients:
+        malts:
+          - "Munich Malt"
+          - "Chocolate Malt"
+        hops:
+          - "Willamette"
+      release_dates:
+        - "2017-11-20"

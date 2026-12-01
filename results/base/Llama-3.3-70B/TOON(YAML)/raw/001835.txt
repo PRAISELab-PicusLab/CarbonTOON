@@ -1,0 +1,22 @@
+exhibit:
+  title: Curated Art Exhibit
+  curator:
+    name: Emily J. Miller
+    contact_email: emily.miller@example.com
+  artworks[1]:
+    - artist: John Doe
+      title: Sunrise Over Mountains
+      year_created: 2010
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 120
+        width_cm: 180
+      provenance:
+        previous_owners[2]: Alice Smith, Bob Johnson
+        acquisition_date: 2015-02-15
+      awards[1]:
+        - name: Artistic Excellence Award
+          year: 2012
+  schedule:
+    opening_date: 2024-03-01
+    closing_date: 2024-05-31

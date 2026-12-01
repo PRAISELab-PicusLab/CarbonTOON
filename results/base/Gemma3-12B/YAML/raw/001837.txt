@@ -1,0 +1,40 @@
+ecosystem:
+  name: "The Whispering Glades"
+  location:
+    region: "Appalachian Mountains"
+    country: "United States"
+  climate:
+    type: "Temperate"
+    average_temperature_celsius: 12.5
+  flora:
+    - species: "American Beech (Fagus grandifolia)"
+      population_estimate: 125000
+      conservation_status: "Least Concern"
+    - species: "Pink Lady's Slipper (Cypripedium acaule)"
+      population_estimate: 5000
+      conservation_status: "Vulnerable"
+  fauna:
+    - species: "Eastern Black Bear (Ursus americanus)"
+      population_estimate: 350
+      diet: "Omnivore"
+      notable_behaviors:
+        - "Hibernation"
+        - "Foraging for berries and nuts"
+        - "Climbing trees"
+    - species: "Red-tailed Hawk (Buteo jamaicensis)"
+      population_estimate: 75
+      diet: "Carnivore"
+      notable_behaviors:
+        - "Soaring flight"
+        - "Sharp eyesight"
+        - "Nest building"
+  research_projects:
+    - title: "Impact of Climate Change on Beech Tree Populations"
+      lead_scientist: "Dr. Evelyn Reed"
+      start_year: 2018
+    - title: "Black Bear Movement Patterns and Habitat Use"
+      lead_scientist: "Dr. Samuel Chen"
+      start_year: 2022
+    - title: "Avian Biodiversity Assessment"
+      lead_scientist: "Dr. Maria Rodriguez"
+      start_year: 2023

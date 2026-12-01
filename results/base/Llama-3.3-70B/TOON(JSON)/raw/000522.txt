@@ -1,0 +1,31 @@
+expedition:
+  mission_name: Aurora Deep Space Expedition
+  leader:
+    name: Captain Jaxon Vash
+    rank: Commander
+    contact:
+      email: jaxon.vash@galacticmission.org
+      phone: +1 202 555 0144
+  crew[2]:
+    - name: Lieutenant Maya Singh
+      role: Chief Engineer
+      skills[3]: mechanical engineering, astrophysics, exoplanetary geology
+    - name: Dr. Liam Chen
+      role: Chief Scientist
+      skills[4]: astrobiology, planetary science, materials physics, quantum mechanics
+  destination:
+    planet: Kepler-62f
+    coordinates:
+      latitude: 43.7232
+      longitude: 122.3821
+  supply_list[5]:
+    - item: Oxygen Tanks
+      quantity: 20
+    - item: Space Suits
+      quantity: 5
+    - item: Communication Equipment
+      quantity: 3
+    - item: Food Packs
+      quantity: 50
+    - item: Medical Kits
+      quantity: 10

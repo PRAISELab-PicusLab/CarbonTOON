@@ -1,0 +1,25 @@
+artifact:
+  name: Official Artifact Designation
+  origin:
+    civilization: Ancient Civilization Name
+    era: Historical Period of Origin
+  discovery:
+    date: 2022-01-01T00:00:00Z
+    location:
+      latitude: 37.7749
+      longitude: -122.4194
+  materials[2]:
+    - type: Material Type 1
+      percentage: 50
+    - type: Material Type 2
+      percentage: 50
+  inscriptions[2]:
+    - language: Language of Inscription 1
+      translation: Translation of Inscription 1
+    - language: Language of Inscription 2
+      translation: Translation of Inscription 2
+  condition:
+    status: Current Physical Condition
+    restoration:
+      last_date: 2022-01-01
+      notes: Remarks about Restoration Work

@@ -1,0 +1,33 @@
+game:
+  title: "Elden Court: The Chronicles"
+  release_year: 2023
+  genre: "RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-05-15"
+      supported_languages:
+        - "English"
+        - "French"
+        - "Spanish"
+  developer:
+    name: "Lumina Games"
+    founded: 2005
+    location:
+      city: "Rome"
+      country: "Italy"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 9.5
+      date: "2023-04-01"
+      comment: "A masterclass in narrative-driven adventure, with stunning visuals and a deeply engaging world."
+    - reviewer: "IGN"
+      score: 8.5
+      date: "2023-03-20"
+      comment: "A solid expansion that adds new content but doesn't quite match the original's depth."
+  expansions:
+    - title: "Elden Court: The Chronicles"
+      release_year: 2024
+      features:
+        - "New open-world areas with procedurally generated terrain"
+        - "Introduce 12 new character classes with unique abilities"
+        - "A major story quest that recontextualizes the main game's events"

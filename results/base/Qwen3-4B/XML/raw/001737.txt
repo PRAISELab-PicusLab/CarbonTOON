@@ -1,0 +1,39 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <metadata>
+    <author>
+      <name>John Doe</name>
+      <contact>
+        <email>john.doe@example.com</email>
+        <phone>+1234567890</phone>
+      </contact>
+    </author>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato sauce</name>
+      <quantity>300</quantity>
+      <unit>ml</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil spaghetti in salted water until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Cook tomato sauce on low heat for 15 minutes.</description>
+      <duration_minutes>15</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>10.5</fat_grams>
+    <carbohydrates_grams>60.2</carbohydrates_grams>
+  </nutrition>
+</recipe>

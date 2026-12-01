@@ -1,0 +1,23 @@
+title: Spicy Thai Noodles
+author:
+  name: Lena Nguyen
+  profileUrl: "https://example.com/chefs/lena"
+ingredients[3]{name,quantity,unit}:
+  rice noodles,200,grams
+  tofu,150,grams
+  chili sauce,2,tablespoons
+steps[4]{order,instruction,durationMinutes}:
+  1,Soak noodles in warm water,5
+  2,Stir-fry tofu until golden,7
+  3,Add sauce and noodles,3
+  4,Serve hot,0
+nutrition:
+  calories: 450
+  fat: 12
+  protein: 18
+  carbohydrates: 60
+metadata:
+  cuisine: Thai
+  difficulty: medium
+  servings: 2
+  created: "2023-08-15T10:30:00Z"

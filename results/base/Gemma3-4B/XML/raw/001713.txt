@@ -1,0 +1,82 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <id>123</id>
+    <name>Jane Doe</name>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <duration_minutes>15</duration_minutes>
+    </step>
+    <step>
+      <description>Season chicken breasts with salt and pepper.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Bake chicken for 20-25 minutes, or until cooked through.</description>
+      <duration_minutes>25</duration_minutes>
+    </step>
+    <step>
+      <description>Dice mango, red onion, and jalapeño.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Combine diced mango, red onion, jalapeño, cilantro, and lime juice in a bowl.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <description>Serve chicken over salsa.</description>
+      <duration_minutes>0</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>15</fat_grams>
+    <protein_grams>30</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Mexican</tag>
+    <tag>Chicken</tag>
+    <tag>Salsa</tag>
+    <tag>Spicy</tag>
+  </tags>
+</recipe>

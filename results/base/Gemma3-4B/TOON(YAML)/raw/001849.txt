@@ -1,0 +1,43 @@
+game:
+  title: "Echoes of the Void"
+  release_year: 2024
+  genre: "Sci-Fi RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2024-03-15"
+      supported_languages:
+        - "English"
+        - "French"
+        - "German"
+        - "Spanish"
+    - name: "PS5"
+      release_date: "2024-03-22"
+      supported_languages:
+        - "English"
+        - "French"
+        - "German"
+        - "Spanish"
+  developer:
+    name: "Nova Studios"
+    founded: 2018
+    city: "San Francisco"
+    country: "USA"
+  location:
+    city: "San Francisco"
+    country: "USA"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 8.5
+      date: "2024-03-10"
+      comment: "A stunning RPG with a captivating story and engaging combat."
+    - reviewer: "IGN"
+      score: 9.0
+      date: "2024-03-12"
+      comment: "Echoes of the Void sets a new standard for immersive sci-fi RPGs."
+  expansions:
+    - title: "Shadows of the Past"
+      release_year: 2025
+      features:
+        - "New storyline and characters"
+        - "Expanded world map"
+        - "Improved combat mechanics"

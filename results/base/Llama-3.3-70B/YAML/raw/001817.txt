@@ -1,0 +1,25 @@
+artifact:
+  name: Ancient Vase
+  origin:
+    civilization: Egyptian
+    era: New Kingdom
+  composition:
+    materials:
+      - type: Ceramic
+        percentage: 80
+      - type: Gold
+        percentage: 20
+  dimensions:
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 15
+  discovery:
+    location:
+      country: Egypt
+      site: Valley of the Kings
+    date: 1922-11-04
+  features:
+    - description: Intricate hieroglyphic patterns
+      is_unique: true
+    - description: Golden accents on the handle
+      is_unique: false

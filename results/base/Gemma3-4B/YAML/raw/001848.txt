@@ -1,0 +1,38 @@
+museum:
+  name: "The Grand Art Museum"
+  city: "Veridia"
+  country: "Aethelgard"
+  founded_year: 1888
+  director:
+    name: "Evelyn Reed"
+    tenure_years: 15
+  exhibitions:
+    - title: "Renaissance Masters"
+      year: 1925
+      artworks:
+        - title: "The Lady with the Pearl Earring"
+          artist: "Johannes Vermeer"
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 77
+            width_cm: 53
+          on_loan: false
+        - title: "Starry Night Over the Rhône"
+          artist: "Vincent van Gogh"
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 72
+            width_cm: 92
+          on_loan: true
+    - title: "Ancient Civilizations"
+      year: 2001
+      artworks:
+        - title: "The Rosetta Stone Replica"
+          artist: "Unknown"
+          medium: "Granodiorite"
+          dimensions:
+            height_cm: 115
+            width_cm: 78
+          on_loan: false
+  visitor_statistics:
+    annual_visitors: 250000

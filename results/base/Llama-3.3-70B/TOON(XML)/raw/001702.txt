@@ -1,0 +1,38 @@
+recipe:
+  title: Creative Delight
+  author:
+    name: John Doe
+    contact: johndoe@example.com
+  ingredients[3]:
+    - name: Chicken Breast
+      quantity: 500
+      unit: grams
+    - name: Mixed Vegetables
+      quantity: 200
+      unit: grams
+    - name: Olive Oil
+      quantity: 30
+      unit: milliliters
+  steps[4]:
+    - description: Prepare the ingredients by washing and chopping the vegetables.
+      duration_minutes: 10
+      tools: Knife,Chopping Board
+    - description: Season the chicken breast with salt and pepper.
+      duration_minutes: 5
+      tools: Salt Shaker,Pepper Mill
+    - description: Heat the olive oil in a pan over medium heat.
+      duration_minutes: 5
+      tools: Pan,Stove
+    - description: Cook the chicken and vegetables in the pan.
+      duration_minutes: 20
+      tools: Spatula,Tongs
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    prep_time: PT00H15M
+    cook_time: PT00H30M
+  nutrition:
+    calories: 420
+    fat: 25
+    protein: 35

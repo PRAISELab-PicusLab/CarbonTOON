@@ -1,0 +1,76 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>sarah.johnson@example.com</contact>
+  </author>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>Chicken breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Green curry paste</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Basil leaves</name>
+      <quantity>10</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Cut the chicken breast into bite-sized pieces.</description>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Heat a pan over medium heat and add the green curry paste.</description>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Add the coconut milk and stir well to combine.</description>
+      <timer>
+        <seconds>180</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Add the chicken pieces and simmer until cooked through.</description>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Stir in the basil leaves just before serving.</description>
+      <timer>
+        <seconds>30</seconds>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <fat>25</fat>
+    <carbohydrates>15</carbohydrates>
+  </nutrition>
+</recipe>

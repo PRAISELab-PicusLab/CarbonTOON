@@ -1,0 +1,32 @@
+recipe:
+  name: Spaghetti Bolognese
+  author: Chef Marco Rossi
+  cuisine: Italian
+  prepTime: 20
+  cookTime: 45
+  servings: 4
+  ingredients[4]:
+    - name: Spaghetti
+      quantity: 500
+      unit: grams
+    - name: Ground Beef
+      quantity: 500
+      unit: grams
+    - name: Onion
+      quantity: 1
+      unit: small
+    - name: Garlic
+      quantity: 2
+      unit: cloves
+  instructions[3]:
+    - order: 1
+      description: Cook spaghetti according to package instructions.
+    - order: 2
+      description: Cook ground beef with onion and garlic until browned.
+    - order: 3
+      description: Combine seasoned beef mixture with cooked spaghetti.
+  nutrition:
+    calories: 300
+    protein: 20.5
+    fat: 10.2
+    carbohydrates: 50

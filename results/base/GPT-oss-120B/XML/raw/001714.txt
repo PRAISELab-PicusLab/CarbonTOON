@@ -1,0 +1,30 @@
+<planet>
+  <name>Xenora</name>
+  <type>terrestrial</type>
+  <discovery>
+    <year>2245</year>
+    <method>space telescope</method>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunara</name>
+      <diameter>3400</diameter>
+      <discovery_date>2246-03-12</discovery_date>
+      <features>
+        <feature>
+          <type>crater</type>
+          <description>A massive impact crater spanning 150 km</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>120000</radius>
+    </ring>
+  </rings>
+</planet>

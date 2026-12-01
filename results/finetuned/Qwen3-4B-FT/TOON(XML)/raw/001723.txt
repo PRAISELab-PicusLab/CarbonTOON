@@ -1,0 +1,35 @@
+recipe:
+  title: "Spicy Lemon Herb Chicken Skillet"
+  author:
+    name: "Chef Olivia Morgan"
+    profileUrl: "https://www.chefoliviamorgan.com"
+  ingredients[3]:
+    - name: boneless chicken breast
+      quantity: 4
+      unit: pounds
+    - name: red bell pepper
+      quantity: 2
+      unit: large
+    - name: fresh lemon juice
+      quantity: 1
+      unit: large
+  steps[3]:
+    - order: 1
+      instruction: Preheat oven to 375°F (190°C). Season chicken breasts with salt, pepper, and lemon juice.
+      durationMinutes: 5
+    - order: 2
+      instruction: Heat olive oil in a large skillet over medium-high heat. Add chicken breasts and cook for 5-7 minutes until golden brown.
+      durationMinutes: 10
+    - order: 3
+      instruction: Transfer chicken to oven-safe dish, top with red bell pepper chunks, and bake for 20-25 minutes.
+      durationMinutes: 10
+  nutrition:
+    calories: 250
+    fat: 20
+    protein: 35
+    carbohydrates: 10
+  metadata:
+    cuisine: Mexican-inspired
+    difficulty: Easy
+    servings: 4
+    created: "2024-01-01T12:00:00Z"

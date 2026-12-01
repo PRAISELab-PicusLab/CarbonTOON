@@ -1,0 +1,59 @@
+<recipe>
+  <title>Spicy Mango Salsa</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Dice the mango and combine with chopped red onion, cilantro, and lime juice.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>
+          <name>Chef's Knife</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Mixing Bowl</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Season with salt and serve chilled.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>
+          <name>Spoon</name>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>150</calories>
+    <fat_grams>0.5</fat_grams>
+    <protein_grams>1.2</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Appetizer</tag>
+    <tag>Vegan</tag>
+    <tag>Gluten-Free</tag>
+  </tags>
+</recipe>

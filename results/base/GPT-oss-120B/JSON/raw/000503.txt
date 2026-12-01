@@ -1,0 +1,85 @@
+{
+  "recipe": {
+    "title": "Spiced Mango Coconut Risotto",
+    "author": "Lena Hart",
+    "cuisine": "Fusion",
+    "servings": 4,
+    "prep_time_minutes": 15,
+    "cook_time_minutes": 30,
+    "ingredients": [
+      {
+        "name": "Arborio rice",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Coconut milk",
+        "quantity": 2,
+        "unit": "cups"
+      },
+      {
+        "name": "Ripe mango, diced",
+        "quantity": 1,
+        "unit": "cup"
+      },
+      {
+        "name": "Lime zest",
+        "quantity": 1,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Fresh ginger, grated",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Vegetable broth",
+        "quantity": 3,
+        "unit": "cups"
+      },
+      {
+        "name": "Olive oil",
+        "quantity": 2,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Salt",
+        "quantity": 0.5,
+        "unit": "teaspoon"
+      },
+      {
+        "name": "Black pepper",
+        "quantity": 0.25,
+        "unit": "teaspoon"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Heat olive oil in a large pan over medium heat, add the Arborio rice and toast for 2 minutes until lightly translucent.",
+        "duration_minutes": 2
+      },
+      {
+        "description": "Gradually stir in the vegetable broth, one cup at a time, allowing the rice to absorb each addition before adding more.",
+        "duration_minutes": 12
+      },
+      {
+        "description": "Pour in the coconut milk, ginger, and lime zest; continue stirring until the rice is creamy and al dente.",
+        "duration_minutes": 8
+      },
+      {
+        "description": "Fold in the diced mango, season with salt and pepper, and cook for another 2 minutes to warm the fruit.",
+        "duration_minutes": 2
+      },
+      {
+        "description": "Serve hot, garnished with extra mango cubes and a drizzle of coconut cream if desired.",
+        "duration_minutes": 1
+      }
+    ],
+    "nutrition": {
+      "calories": 420,
+      "fat_grams": 12,
+      "protein_grams": 8,
+      "carbohydrates_grams": 70
+    }
+  }
+}

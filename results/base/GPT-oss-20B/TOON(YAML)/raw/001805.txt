@@ -1,0 +1,27 @@
+brewery:
+  name: The Hopsmith Brewery
+  city: Portland
+  country: USA
+  established_year: 2010
+  specialties[3]: IPA,Stout,Barrel-aged
+  master_brewer:
+    name: Elena Martinez
+    experience_years: 12
+    awards[1]:
+      - title: Best Master Brewer
+        year: 2018
+  beers[2]:
+    - name: Golden Ale
+      style: Pale Ale
+      abv: 5.2
+      ingredients:
+        malts[2]: Pale Malt,Caramel Malt
+        hops[2]: Cascade,Simcoe
+      release_dates[2]: 2022-05-01,2023-01-01
+    - name: Midnight Stout
+      style: Stout
+      abv: 7.5
+      ingredients:
+        malts[2]: Roasted Barley,Chocolate Malt
+        hops[1]: Fuggles
+      release_dates[1]: 2021-11-15

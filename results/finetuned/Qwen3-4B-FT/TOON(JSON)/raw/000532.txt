@@ -1,0 +1,37 @@
+museum:  
+  name: The National History & Archaeology Museum  
+  location:  
+    city: London  
+    country: United Kingdom  
+  founded_year: 1889  
+  director:  
+    name: Dr. Eleanor Thompson  
+    tenure_years: 12  
+  collections[3]:  
+    - title: "Ancient Civilizations"  
+      era: Ancient  
+      items[1]:  
+        - name: Rosetta Stone  
+          type: artifact  
+          origin_country: Egypt  
+          year_acquired: 1822  
+          on_display: true  
+    - title: "Industrial Revolution Artifacts"  
+      era: 19th Century  
+      items[1]:  
+        - name: "Great Exhibition Model"  
+          type: model  
+          origin_country: United Kingdom  
+          year_acquired: 1851  
+          on_display: false  
+    - title: "Modern Sculptures"  
+      era: 20th Century  
+      items[1]:  
+        - name: "David's Statue Replica"  
+          type: sculpture  
+          origin_country: France  
+          year_acquired: 1980  
+          on_display: true  
+  visitor_stats:  
+    annual_visitors: 250000  
+    most_popular_collection: "Ancient Civilizations"

@@ -1,0 +1,44 @@
+{
+  "mysteryBox": {
+    "name": "The Obsidian Enigma",
+    "origin": "Ancient Order of the Veiled Ones",
+    "discovery": {
+      "date": "1998-05-15",
+      "location": "Ruins of Vorthas, Northern Wastes"
+    },
+    "contents": [
+      {
+        "itemName": "The Whispering Orb",
+        "itemType": "Arcane Artifact",
+        "properties": {
+          "weight": 2.3,
+          "isMagical": true,
+          "material": "Blackened Obsidian with Silver Veins"
+        },
+        "history": [
+          {
+            "event": "Created during the Great Conjunction of 1234",
+            "year": 1234
+          },
+          {
+            "event": "Stolen from the Temple of the Seven Moons",
+            "year": 1567
+          },
+          {
+            "event": "Lost in the Catacombs of Xal'thar",
+            "year": 1892
+          }
+        ]
+      }
+    ],
+    "seal": {
+      "isIntact": true,
+      "sealedBy": "High Arcanist Elrond Veyne",
+      "dateSealed": "1998-05-16"
+    },
+    "estimatedValue": {
+      "amount": 1500000,
+      "currency": "Golden Sovereigns"
+    }
+  }
+}

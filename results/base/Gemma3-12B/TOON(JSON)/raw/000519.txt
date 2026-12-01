@@ -1,0 +1,24 @@
+creature:
+  name: Xylar
+  species: Kryllian
+  origin:
+    planet: Zylthos
+    galaxy: Andromeda
+  abilities[2]{type,description,power_level}:
+    - type: Telepathy
+      description: Can read and project thoughts.
+      power_level: 95
+    - type: Energy Blast
+      description: Fires concentrated beams of energy.
+      power_level: 78
+  appearance:
+    height_cm: 250.5
+    skin_color: Indigo
+    eye_count: 3
+  history:
+    first_sighting: "2077-03-15T12:00:00Z"
+    known_encounters[2]{location,date}:
+      - location: Kepler-186f
+        date: "2077-03-15T12:00:00Z"
+      - location: Proxima Centauri b
+        date: "2077-04-20T08:30:00Z"

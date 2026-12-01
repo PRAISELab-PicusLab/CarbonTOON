@@ -1,0 +1,55 @@
+exhibit:
+  title: "Ephemeral Echoes"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact_email: "eleanor.vance@artinstitute.org"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-06-22"
+  artworks:
+    - artist: "Isabelle Moreau"
+      title: "Crimson Bloom"
+      year_created: 1967
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 75.5
+        width_cm: 60.0
+      provenance:
+        previous_owners:
+          - "Private Collection, Paris"
+          - "The Beaumont Gallery"
+        acquisition_date: "2023-11-01"
+      awards:
+        - name: "Prix de l'Art Moderne"
+          year: 1968
+        - name: "National Arts Council Grant"
+          year: 1970
+    - artist: "Kenji Tanaka"
+      title: "Silent Stream"
+      year_created: 2005
+      medium: "Watercolor on Paper"
+      dimensions:
+        height_cm: 40.0
+        width_cm: 50.0
+      provenance:
+        previous_owners:
+          - "Artist's Studio"
+          - "Gallery Shizen"
+        acquisition_date: "2024-01-10"
+      awards:
+        - name: "Tanaka Arts Award"
+          year: 2006
+    - artist: "Anya Petrova"
+      title: "Urban Fragments"
+      year_created: 2018
+      medium: "Mixed Media Installation"
+      dimensions:
+        height_cm: 200.0
+        width_cm: 150.0
+      provenance:
+        previous_owners:
+          - "Petrova Art Collective"
+        acquisition_date: "2023-09-20"
+      awards:
+        - name: "Emerging Artist Prize"
+          year: 2019

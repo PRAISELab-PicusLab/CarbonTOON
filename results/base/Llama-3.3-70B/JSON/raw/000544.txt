@@ -1,0 +1,51 @@
+{
+  "planet": {
+    "name": "Kepler-62f",
+    "discovery": {
+      "year": 2013,
+      "method": "transit"
+    },
+    "orbital_parameters": {
+      "semi_major_axis": 16.55,
+      "eccentricity": 0.15,
+      "inclination": 89.9
+    },
+    "atmosphere": {
+      "composition": {
+        "primary_gas": "Nitrogen",
+        "trace_gases": ["Oxygen", "Argon", "Carbon Dioxide"]
+      },
+      "pressure": 2.5
+    },
+    "moons": [
+      {
+        "name": "Nyx",
+        "diameter_km": 2500,
+        "orbit": {
+          "period_days": 3.7,
+          "distance_km": 150000
+        }
+      },
+      {
+        "name": "Luna",
+        "diameter_km": 1800,
+        "orbit": {
+          "period_days": 2.1,
+          "distance_km": 100000
+        }
+      }
+    ],
+    "rings": [
+      {
+        "name": "Alpha Ring",
+        "radius_inner_km": 50000,
+        "radius_outer_km": 70000
+      },
+      {
+        "name": "Beta Ring",
+        "radius_inner_km": 80000,
+        "radius_outer_km": 100000
+      }
+    ]
+  }
+}

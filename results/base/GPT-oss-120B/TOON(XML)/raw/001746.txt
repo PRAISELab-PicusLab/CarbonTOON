@@ -1,0 +1,15 @@
+recipe:
+  name: Spaghetti Bolognese
+  author: Chef Luigi
+  cuisine: Italian
+  prepTime: PT30M
+  cookTime: PT1H
+  servings: 4
+  ingredients[1]{name,quantity,unit}:
+    Tomato,2,pcs
+  instructions[1]{order,description,duration}:
+    1,Chop tomatoes,PT5M
+  nutrition:
+    calories: 250
+    protein: 12
+    fat: 8

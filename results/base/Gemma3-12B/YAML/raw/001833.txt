@@ -1,0 +1,32 @@
+planet:
+  name: "Aethelgard"
+  type: "Terrestrial"
+  discovery:
+    year: 2342
+    method: "Telescope Observation"
+  atmosphere:
+    composition:
+      - "Nitrogen"
+      - "Oxygen"
+      - "Argon"
+      - "Carbon Dioxide"
+    pressure: 101.3
+    temperature: 290.15
+  moons:
+    - name: "Lyra"
+      diameter_km: 3200
+      orbital_period_days: 7.8
+      surface_features:
+        - feature_type: "Crater"
+          description: "A large impact crater with a visible central peak."
+          coordinates: "15.2N, 48.7E"
+        - feature_type: "Mountain Range"
+          description: "A chain of jagged peaks composed of silicate rock."
+          coordinates: "62.1S, 12.9W"
+    - name: "Corvus"
+      diameter_km: 1500
+      orbital_period_days: 12.5
+      surface_features:
+        - feature_type: "Volcanic Plain"
+          description: "Extensive plains of solidified lava flows."
+          coordinates: "22.5N, 75.3E"

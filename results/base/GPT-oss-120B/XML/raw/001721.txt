@@ -1,0 +1,93 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>30</prep_time_minutes>
+    <tags>
+      <tag>pasta</tag>
+      <tag>vegetarian</tag>
+      <tag>main course</tag>
+    </tags>
+  </metadata>
+  <title>Spaghetti Aglio e Olio</title>
+  <author>
+    <name>Giulia Rossi</name>
+    <contact>
+      <email>giulia.rossi@example.com</email>
+      <phone>+39-06-12345678</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>4</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Extra Virgin Olive Oil</name>
+      <quantity>60</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parsley</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Boil water in a large pot, add salt, and cook spaghetti until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>
+        <tool>Large pot</tool>
+        <tool>Colander</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Sauté minced garlic in olive oil over medium heat until fragrant, being careful not to burn.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>
+        <tool>Skillet</tool>
+        <tool>Spatula</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Drain spaghetti, reserving a cup of cooking water. Add spaghetti to the skillet with garlic and oil.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>
+        <tool>Skillet</tool>
+        <tool>Tongs</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Stir in red pepper flakes and parsley, adding reserved water as needed to create a light sauce.</description>
+      <duration_minutes>3</duration_minutes>
+      <tools>
+        <tool>Skillet</tool>
+        <tool>Wooden spoon</tool>
+      </tools>
+    </step>
+    <step>
+      <description>Season with salt and pepper to taste, then serve immediately.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>
+        <tool>Plate</tool>
+      </tools>
+    </step>
+  </steps>
+</recipe>

@@ -1,0 +1,23 @@
+creature:
+  name: "Xylar the Nebulous"
+  species: "Aetherian"
+  origin:
+    planet: "Ky'than Prime"
+    galaxy: "Andromeda-7"
+  abilities:
+    - type: "Energy Manipulation"
+      strength: 95
+    - type: "Dimensional Shifting"
+      strength: 78
+  companions:
+    - name: "Zorgon"
+      species: "Grolak"
+      bond_level: 8
+    - name: "Lyra"
+      species: "Sylvani"
+      bond_level: 6
+  artifacts:
+    - name: "The Orb of Xylos"
+      power_level: 100
+    - name: "Shard of the Void"
+      power_level: 65

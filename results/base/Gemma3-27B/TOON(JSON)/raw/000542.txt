@@ -1,0 +1,45 @@
+recipe:
+  title: Lavender Honey Glazed Duck with Fig & Pistachio Pilaf
+  cuisine: French-Mediterranean
+  difficulty: medium
+  prep_time_minutes: 45
+  cook_time_minutes: 180
+  ingredients[3]:
+    - name: Duck Breast
+      quantity: 2
+      unit: count
+    - name: Dried Figs
+      quantity: 100
+      unit: grams
+    - name: Pistachios
+      quantity: 50
+      unit: grams
+  steps[5]:
+    - instruction: Score the duck skin in a crosshatch pattern and season generously with salt and pepper.
+      duration_minutes: 10
+      tools:
+        - knife
+        - cutting board
+    - instruction: Render the duck fat over medium-low heat, skin-side down, for about 15-20 minutes.
+      duration_minutes: 20
+      tools:
+        - skillet
+    - instruction: Prepare the pilaf by sautéing shallots, then adding the rice and toasting lightly.
+      duration_minutes: 10
+      tools:
+        - saucepan
+    - instruction: Combine lavender honey, balsamic vinegar, and Dijon mustard in a small bowl.
+      duration_minutes: 5
+      tools:
+        - small bowl
+        - whisk
+    - instruction: Glaze the duck during the last 30 minutes of roasting, basting frequently.
+      duration_minutes: 30
+      tools:
+        - brush
+        - oven
+  nutrition:
+    calories: 850
+    protein_grams: 45
+    carbs_grams: 60
+    fat_grams: 50

@@ -1,0 +1,43 @@
+tooon
+recipe:
+  title: Spicy Thai Green Curry
+  author:
+    name: Pailin Lee
+    role: Chef
+  metadata:
+    cuisine: Thai
+    difficulty: Medium
+    servings: 4
+    tags[3]: Thai,Curry,Spicy
+  ingredients[4]:
+    - name: Green Curry Paste
+      quantity: 80
+      unit: grams
+    - name: Coconut Milk
+      quantity: 400
+      unit: milliliters
+    - name: Chicken Thighs
+      quantity: 600
+      unit: grams
+    - name: Bamboo Shoots
+      quantity: 200
+      unit: grams
+  steps[4]:
+    - instruction: "Sauté the curry paste in a large pot until fragrant."
+      duration_minutes: 5
+      tools: Large pot,Spatula
+    - instruction: "Add the chicken and cook until browned."
+      duration_minutes: 8
+      tools: Large pot,Spatula
+    - instruction: "Pour in the coconut milk and bring to a simmer."
+      duration_minutes: 10
+      tools: Large pot
+    - instruction: "Add the bamboo shoots and simmer for 15 minutes until tender."
+      duration_minutes: 15
+      tools: Large pot
+  nutrition:
+    calories: 650
+    macros:
+      protein: 30
+      carbohydrates: 60
+      fat: 25

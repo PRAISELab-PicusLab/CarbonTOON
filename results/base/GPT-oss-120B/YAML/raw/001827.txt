@@ -1,0 +1,44 @@
+expedition:
+  team:
+    name: "Astra Nova Expeditionary Crew"
+    members:
+      - full_name: "Dr. Elena Ramirez"
+        role: "biologist"
+        skills:
+          - "genetic sequencing"
+          - "exobiology analysis"
+          - "field sampling"
+        equipment:
+          - item: "Portable Gene Analyzer"
+            quantity: 2
+          - item: "Environmental Sensor Suite"
+            quantity: 1
+      - full_name: "Commander Jax Orion"
+        role: "pilot"
+        skills:
+          - "orbital navigation"
+          - "zero-g maneuvering"
+        equipment:
+          - item: "Flight Helmet"
+            quantity: 1
+  destination:
+    planet: "Kepler-442b"
+    coordinates:
+      latitude: 12.3456
+      longitude: -98.7654
+  objectives:
+    primary: "Investigate potential biosignatures in the planet's subsurface ocean."
+    secondary:
+      - "Map mineral composition of the northern plateau."
+      - "Test new solar sail propulsion in interstellar medium."
+  timeline:
+    departure_date: "2045-07-01T08:00:00Z"
+    estimated_arrival: "2045-12-15T14:30:00Z"
+  resources:
+    supplies:
+      food_kg: 3500
+      water_liters: 4200
+    vehicles:
+      - "Solar Sailcraft Aurora"
+      - "All-Terrain Rover X-9"
+      - "Submersible Explorer"

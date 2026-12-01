@@ -1,0 +1,50 @@
+planet:
+  name: Xylos
+  type: terrestrial
+  mass: 6.8e24 kg
+  radius_km: 7200
+  year: 2347
+  discovery:
+    method: telescope
+    observatory: Kepler-186f
+    year: 2347
+    notes: "Initial detection based on transit photometry."
+  atmosphere:
+    composition:
+      - nitrogen
+      - methane
+      - argon
+      - trace_helium
+    pressure: 120
+    temperature: 280
+  surface:
+    color: "deep_purple"
+    geology: "volcanically active, with extensive crystal formations"
+  moons:
+    - name: Lyra
+      diameter_km: 1500
+      orbital_period_days: 45
+      surface_features:
+        - feature_type: crater
+          description: "Large impact crater with iridescent mineral deposits."
+          coordinates: "34.5N, 12.8W"
+        - feature_type: mountain_range
+          description: "The 'Serpent's Spine' – a chain of towering crystal mountains."
+          coordinates: "42.1N, 8.3W"
+    - name: Orion
+      diameter_km: 800
+      orbital_period_days: 70
+      surface_features:
+        - feature_type: canyon
+          description: "The 'Echoing Chasm' – a vast canyon system with unusual acoustic properties."
+          coordinates: "21.9N, 15.2W"
+        - feature_type: lake
+          description: "Lake Xylos – a body of liquid methane."
+          coordinates: "18.7N, 9.1W"
+    - name: Vega
+      diameter_km: 350
+      orbital_period_days: 90
+      surface_features:
+        - feature_type: plains
+          description: "Vast plains covered in shimmering silicate dust."
+          coordinates: "5.3N, 23.6W"

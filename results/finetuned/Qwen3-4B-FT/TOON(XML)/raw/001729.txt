@@ -1,0 +1,26 @@
+creature:
+  name: Zorathis
+  species: Xelkari Dominion
+  origin:
+    planet: Vorthos-9
+    galaxy: Orion's Nebula
+  physiology:
+    height: 350
+    weight: 450
+    limbs: 5
+  abilities[2]:
+    - name: Quantum Tendril
+      powerLevel: 85
+      type: psychic
+      cooldownSeconds: 120
+    - name: Gravitic Surge
+      powerLevel: 70
+      type: elemental
+      cooldownSeconds: 240
+  equipment:
+    item[1]:
+      itemName: Nullifier Lens
+      rarity: legendary
+      acquiredFrom: Celestial Archive
+      enchantments[1]:
+        effect: Projected reality distortion, causing spatial anomalies.

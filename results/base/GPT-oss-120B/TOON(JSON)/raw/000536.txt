@@ -1,0 +1,21 @@
+ecosystem:
+  name: Verdant Basin
+  location:
+    latitude: -12.34
+    longitude: 45.67
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.5
+  dominant_species: Emerald Treefrog
+  plant_species[1]:
+    - scientific_name: Ficus verdensis
+      common_name: Verdant Fig
+      population_estimate: 120000
+  animal_species[1]:
+    - scientific_name: Panthera sylvatica
+      conservation_status: endangered
+      average_lifespan_years: 15
+      diet: carnivore
+  environmental_threats[1]:
+    - type: habitat loss
+      severity: high

@@ -1,0 +1,25 @@
+artifact:
+  name: The Chronarium of Veridia
+  origin: Verdian Empire
+  dimensions:
+    height_cm: 225
+    width_cm: 150
+    depth_cm: 80
+  materials[5]: Obsidian,Veridian Bronze,Star-Metal,Luminescent Crystal,Silicate Mesh
+  inscriptions[2]:
+    - language: Ancient Verdian
+      text: "The sands of time flow not within, but between."
+    - language: Lost Dialect of Astra
+      text: “To unlock the echoes, one must align with the celestial current.”
+  restorations[3]:
+    - year: 1927
+      description: Initial stabilization and surface cleaning.
+    - year: 1989
+      description: Consolidation of the Luminescent Crystal matrix.
+    - year: 2015
+      description: Replacement of damaged Star-Metal components.
+  current_location: Museum of Antiquarian Wonders
+  city: Silverhaven
+  discovery:
+    date: "2023-11-15T14:30:00Z"
+    location: Veridian Ruins, Eastern Highlands

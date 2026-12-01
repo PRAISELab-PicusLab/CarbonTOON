@@ -1,0 +1,26 @@
+artifact:
+    name: "Crescent of Aethel"
+    origin:
+      civilization: "Aethelian Kingdom"
+      era: "Bronze Age (1200–1000 BCE)"
+    materials:
+      primary: "bronze"
+      secondary: "gold inlay"
+    dimensions:
+      height_cm: 14.2
+      width_cm: 8.5
+      depth_cm: 3.1
+    features:
+      - type: "engraving"
+        description: "Crescent-shaped symbols in Aethelian script"
+      - type: "mechanism"
+        description: "Sculpted spiral that aligns with lunar cycles"
+    provenance:
+      previous_owners:
+        - name: "Aethelian Royal Museum"
+          acquisition_year: 1892
+        - name: "Eurasian Archaeological Society"
+          acquisition_year: 1976
+      discovery:
+        location: "Sault of Aethel, Central Aethelian Range"
+        date: "1923-04-17"

@@ -1,0 +1,22 @@
+novel:
+  title: The Lost Kingdom
+  author:
+    name: Eleanor Finch
+    birth_year: 1978
+  publication:
+    year: 2015
+    publisher: Horizon Press
+  genres[3]: fantasy, adventure, mystery
+  characters[2]:
+    - name: Arin
+      role: protagonist
+      traits[3]: brave, curious, witty
+    - name: Liora
+      role: antagonist
+      traits[2]: cunning, ruthless
+  chapters[2]:
+    - title: Dawn of the Quest
+      word_count: 12000
+      events[2]: meets mentor, discovers secret
+    - title: Shadows in the Forest
+      word_count: 15000

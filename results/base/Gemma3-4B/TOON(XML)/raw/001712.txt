@@ -1,0 +1,28 @@
+creature:
+  name: "Xylar'thos the Wanderer"
+  species: "Silvanian Shimmerwing"
+  origin:
+    planet: "Aethelgard-7"
+    galaxy: "Andromeda Prime"
+  stats:
+    height: 2.15
+    weight: 110.5
+    age: 347
+  abilities:
+    ability[0]:
+      name: "Chromatic Shift"
+      power_level: 85
+      type: "illusion"
+    ability[1]:
+      name: "Sonic Resonance"
+      power_level: 72
+      type: "energy"
+  companions:
+    companion[0]:
+      name: "Pipkin"
+      species: "Glimmerbug"
+      role: "Navigator"
+    companion[1]:
+      name: "Rix"
+      species: "Stoneback Beetle"
+      role: "Guardian"

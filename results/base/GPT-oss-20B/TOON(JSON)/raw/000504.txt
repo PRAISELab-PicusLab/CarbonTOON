@@ -1,0 +1,31 @@
+creature:
+  species: Aetherwing
+  habitat:
+    region: Northern Misty Mountains
+    climate: arctic
+    features[2]: forest,misty
+  appearance:
+    size: 3.5
+    color:
+      primary: emerald green
+      secondary: null
+  abilities[3]:
+    - name: Flight
+      power_level: 8
+      cooldown_seconds: 120
+    - name: Invisibility
+      power_level: 6
+      cooldown_seconds: 300
+    - name: Ice Breath
+      power_level: 9
+      cooldown_seconds: 180
+  behavior:
+    diet:
+      type: carnivore
+      favorite_foods[1]: frost wolves
+    social:
+      is_social: true
+      group_size: 5
+  discovery:
+    discovery_date: 2025-07-14
+    discoverer: Dr. Elena Voss

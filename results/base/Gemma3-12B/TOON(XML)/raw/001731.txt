@@ -1,0 +1,46 @@
+recipe:
+  title: Spicy Shrimp Scampi with Linguine
+  author:
+    name: Isabella Rossi
+    contact:
+      email: isabella.rossi@example.com
+      phone: "+15551234567"
+  ingredients[4]:
+    name: Shrimp, peeled and deveined
+    quantity: 1
+    unit: lb
+    - name: Linguine pasta
+      quantity: 12
+      unit: oz
+    - name: Garlic, minced
+      quantity: 6
+      unit: cloves
+    - name: Butter
+      quantity: 0.5
+      unit: cup
+    - name: White wine
+      quantity: 0.5
+      unit: cup
+  steps[5]:
+    instruction: Cook linguine according to package directions.
+    duration_minutes: 8
+    - instruction: While pasta cooks, melt butter in a large skillet over medium heat.
+      duration_minutes: 2
+    - instruction: Add garlic and cook until fragrant, about 1 minute.
+      duration_minutes: 1
+    - instruction: Add shrimp and cook until pink and opaque, about 3-4 minutes.
+      duration_minutes: 4
+    - instruction: Stir in white wine and cook until reduced slightly, about 2 minutes.
+      duration_minutes: 2
+    - instruction: Toss pasta with shrimp scampi sauce. Serve immediately.
+      duration_minutes: 1
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    tags[3]: Seafood, Pasta, Quick
+  nutrition:
+    calories: 650
+    fat_grams: 25
+    protein_grams: 40
+    carbs_grams: 70

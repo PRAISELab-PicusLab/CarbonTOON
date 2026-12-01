@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disk",
+    "origin": {
+      "civilization": "Minoan",
+      "era": "Bronze Age"
+    },
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 35.1234,
+        "longitude": 25.6789
+      }
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "percentage": 78.5
+      },
+      {
+        "type": "Copper",
+        "percentage": 21.5
+      }
+    ],
+    "inscriptions": [
+      {
+        "language": "Linear A",
+        "translation": "Sun deity blessing"
+      },
+      {
+        "language": "Greek",
+        "translation": "Offerings to the sun"
+      }
+    ],
+    "condition": {
+      "status": "Fragmented but stable",
+      "restoration": {
+        "last_date": "2025-03-01",
+        "notes": "Consolidated cracks with epoxy resin"
+      }
+    }
+  }
+}

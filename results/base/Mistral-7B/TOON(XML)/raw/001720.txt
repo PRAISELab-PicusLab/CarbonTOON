@@ -1,0 +1,17 @@
+book:
+  title: "The Whispering Shadows"
+  author:
+    name: "Eleanor Voss"
+    birthYear: 1982
+  publication:
+    year: 2023
+    publisher: "Blackwood Press"
+  genres[2]{name,popularity}:
+    "Fantasy",85
+    "Mystery",72
+  chapters[2]{title,pages}:
+    "The Forgotten Prophecy",120
+    "The Shadow's Lament",98
+  reviews[2]{reviewer,rating,date}:
+    "Alex Carter","4.5","2023-11-15"
+    "Maria Lopez","5","2023-12-03"

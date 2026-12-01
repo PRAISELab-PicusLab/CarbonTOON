@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Eldrin",
+    "species": "Drake",
+    "age": 120,
+    "attributes": {
+      "height": 250,
+      "color": "emerald green",
+      "abilities": [
+        "fire-breath",
+        "flight",
+        "invisibility"
+      ]
+    },
+    "habitat": {
+      "location": "Crystal Caverns",
+      "climate": "temperate",
+      "resources": [
+        "crystal shards",
+        "rare herbs",
+        "ancient relics"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Liora",
+        "species": "Sylph",
+        "bond_level": 8
+      },
+      {
+        "name": "Gorak",
+        "species": "Golem",
+        "bond_level": 6
+      }
+    ]
+  }
+}

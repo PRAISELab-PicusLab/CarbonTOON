@@ -1,0 +1,36 @@
+recipe:
+  title: "Spicy Fusion Noodles"
+  author:
+    name: "Alex Rivera"
+    contact:
+      email: alex.rivera@example.com
+  ingredients[3]{name,quantity,unit}:
+    Noodles,200,grams
+    "Chili Sauce",50,ml
+    "Green Onions",30,grams
+  steps[2]:
+    - description: "Boil noodles until al dente."
+      duration:
+        minutes: 8
+      tools[1]:
+        - toolName: Pot
+          required: true
+    - description: "Stir-fry noodles with sauce and garnish."
+      duration:
+        minutes: 5
+      tools[2]:
+        - toolName: Wok
+          required: true
+        - toolName: Spatula
+          required: false
+  nutrition:
+    calories: 450
+    fat:
+      grams: 12
+    protein:
+      grams: 15
+  metadata:
+    cuisine: Fusion
+    difficulty: medium
+    published:
+      date: 2023-09-15

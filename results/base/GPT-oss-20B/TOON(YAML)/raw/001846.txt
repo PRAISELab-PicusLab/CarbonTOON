@@ -1,0 +1,24 @@
+artifact:
+  name: The Golden Scepter
+  origin:
+    civilization: Aurelian Empire
+    era: 3rd Century BCE
+  materials:
+    primary: bronze
+    secondary: gold leaf
+  dimensions:
+    height_cm: 45
+    width_cm: 12
+    depth_cm: 3
+  features[2]:
+    - type: engraving
+      description: Intricate spirals etched along the shaft
+    - type: mechanism
+      description: Hidden compartment accessed by rotating the base
+  provenance:
+    previous_owners[1]:
+      - name: Royal Museum of Alexandria
+        acquisition_year: 1892
+    discovery:
+      location: "Valley of the Kings, Egypt"
+      date: 1923-07-15

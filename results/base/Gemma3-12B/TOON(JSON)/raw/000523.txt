@@ -1,0 +1,22 @@
+to
+creature:
+  name: Xylar-7
+  type: "Sentient Gastropod"
+  origin:
+    planet: "Kryll"
+    galaxy: "Andromeda"
+  abilities[2]{name,power_level}:
+    - name: "Bio-luminescence"
+      power_level: 7.2
+    - name: "Temporal Distortion"
+      power_level: 3.8
+  habitat:
+    environment: "Subterranean Caves"
+    temperature_range: "-20C to 15C"
+    resources[2]:
+      - "Crystalline Minerals"
+      - "Geothermal Energy"
+  appearance:
+    color: "Iridescent Blue"
+    size: "1.5 meters"
+    distinctive_feature: "Possesses three retractable eyestalks"

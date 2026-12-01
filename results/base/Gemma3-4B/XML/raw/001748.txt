@@ -1,0 +1,91 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>alice.johnson@email.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </item>
+    <item>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </item>
+    <item>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </item>
+    <item>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </item>
+    <item>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+  </ingredients>
+  <instructions>
+    <item>
+      <stepNumber>1</stepNumber>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <seconds>0</seconds>
+    </item>
+    <item>
+      <stepNumber>2</stepNumber>
+      <description>Season chicken breasts with salt and pepper.</description>
+      <seconds>0</seconds>
+    </item>
+    <item>
+      <stepNumber>3</stepNumber>
+      <description>Heat olive oil in an oven-safe skillet over medium-high heat. Sear chicken for 2-3 minutes per side.</description>
+      <seconds>120</seconds>
+    </item>
+    <item>
+      <stepNumber>4</stepNumber>
+      <description>Transfer skillet to the preheated oven and bake for 20-25 minutes, or until chicken is cooked through.</description>
+      <seconds>1800</seconds>
+    </item>
+    <item>
+      <stepNumber>5</stepNumber>
+      <description>While chicken is baking, dice mango, red onion, and jalapeño.</description>
+      <seconds>60</seconds>
+    </item>
+    <item>
+      <stepNumber>6</stepNumber>
+      <description>In a bowl, combine diced mango, red onion, jalapeño, cilantro, and lime juice.</description>
+      <seconds>90</seconds>
+    </item>
+    <item>
+      <stepNumber>7</stepNumber>
+      <description>Once chicken is cooked, let it rest for 5 minutes before slicing. Serve with mango salsa.</description>
+      <seconds>300</seconds>
+    </item>
+  </instructions>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>easy</difficulty>
+    <servings>4</servings>
+    <nutrition>
+      <calories>350</calories>
+      <fat>10</fat>
+      <carbohydrates>40</carbohydrates>
+    </nutrition>
+  </metadata>
+</recipe>

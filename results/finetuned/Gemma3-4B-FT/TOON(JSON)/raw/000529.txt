@@ -1,0 +1,16 @@
+creature:
+  name: Xylos-7
+  species: Silurian Kryll
+  origin:
+    planet: Kryll Prime
+    galaxy: Andromeda VI
+  abilities[2]{type,strength,cooldown_seconds}:
+    Kinetic Burst,75,15
+    Temporal Shift,30,60
+  appearance:
+    color: iridescent blue-green
+    size_meters: 2.1
+    features[2]: bioluminescent antennae,six-faceted eyes
+  companions[2]{name,species,role}:
+    Zylara,Crystalline Hivemind,Guardian
+    Raxus,Rockworm Drone,Scout

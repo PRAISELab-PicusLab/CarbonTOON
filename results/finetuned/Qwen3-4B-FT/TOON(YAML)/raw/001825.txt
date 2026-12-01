@@ -1,0 +1,24 @@
+creature:
+  species: Glimmerwing
+  habitat:
+    region: Verdant Misty Valley
+    climate: Temperate with frequent fog and heavy rainfall
+  appearance:
+    color: Shimmering emerald
+    size: 100 cm
+  abilities:
+    primary: Bioluminescent camouflage
+    secondary: Regenerative tissue healing
+  diet:
+    type: Herbivore
+    frequency: Every 24 hours
+  behavior:
+    social_structure: Solitary
+    active_hours: Nocturnal
+  offspring:
+    count: 2
+    list[2]{name,age,traits}:
+      Lumina,1,[Sharp senses, Iridescent feathers]
+  discovery:
+    year: 2034
+    discoverer: The Verdant Explorers

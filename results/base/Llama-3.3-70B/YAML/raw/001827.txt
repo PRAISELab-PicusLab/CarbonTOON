@@ -1,0 +1,49 @@
+yml
+expedition:
+  team:
+    name: Interplanetary Expedition Team Alpha
+    members:
+      - full_name: John Doe
+        role: pilot
+        skills:
+          - Navigation
+          - Mechanical Engineering
+          - Space Survival
+        equipment:
+          - item: Oxygen Tank
+            quantity: 2
+          - item: Space Suit
+            quantity: 1
+      - full_name: Jane Smith
+        role: biologist
+        skills:
+          - Xenobiology
+          - Ecology
+          - Sample Collection
+        equipment:
+          - item: Microscope
+            quantity: 1
+          - item: Sample Containers
+            quantity: 10
+  destination:
+    planet: Kepler-62f
+    coordinates:
+      latitude: 43.7232
+      longitude: 122.3833
+  objectives:
+    primary: Search for signs of extraterrestrial life
+    secondary:
+      - Conduct thorough geological survey
+      - Analyze atmospheric composition
+      - Establish temporary base camp
+  timeline:
+    departure_date: 2024-03-15T00:00:00Z
+    estimated_arrival: 2024-06-20T00:00:00Z
+  resources:
+    supplies:
+      food_kg: 5000
+      water_liters: 10000
+    vehicles:
+      - Mars Lander
+      - Terrain Rover
+      - Space Shuttle

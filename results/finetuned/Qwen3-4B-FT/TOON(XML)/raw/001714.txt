@@ -1,0 +1,19 @@
+data:
+  planet:
+    name: TerraNova
+    type: Gas Giant
+    discovery:
+      year: 2085
+      method: Radio Telescopes
+    atmosphere:
+      composition: Nitrogen,Argon,Oxygen
+      pressure: 25.0
+    moons[1]:
+      - name: LunaPrime
+        diameter: 15000
+        discovery_date: "2085-03-15"
+        features[1]:
+          - type: Crater
+            description: "A large impact crater formed by a meteor shower millions of years ago"
+    rings[1]:
+      radius: 300000

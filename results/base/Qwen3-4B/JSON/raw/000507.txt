@@ -1,0 +1,39 @@
+{
+  "mysteryBox": {
+    "name": "The Glimmering Enigma",
+    "origin": "Ancient Norse Artifact",
+    "discovery": {
+      "date": "2023-04-15",
+      "location": "Midgard's Hollow"
+    },
+    "contents": [
+      {
+        "itemName": "Crystal Compass",
+        "itemType": "Ancient Artifact",
+        "properties": {
+          "weight": 2.3,
+          "isMagical": true,
+          "material": "Obsidian-encrusted crystal"
+        }
+      }
+    ],
+    "history": [
+      {
+        "event": "Discovered by a Viking in 842 AD",
+        "year": 842
+      },
+      {
+        "event": "Bought by a museum in 1923",
+        "year": 1923
+      }
+    ],
+    "seal": {
+      "isIntact": true,
+      "sealedBy": "The High Council of Asgard",
+      "dateSealed": "2022-06-10"
+    },
+    "estimatedValue": {
+      "currency": "Golden Hreid"
+    }
+  }
+}

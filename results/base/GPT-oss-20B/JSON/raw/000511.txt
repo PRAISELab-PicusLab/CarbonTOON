@@ -1,0 +1,36 @@
+{
+  "exhibit": {
+    "title": "Echoes of the Renaissance",
+    "curator": {
+      "name": "Dr. Elena Martinez",
+      "email": "elena.martinez@museum.org"
+    },
+    "artworks": [
+      {
+        "artist": "Leonardo da Vinci",
+        "title": "The Last Supper",
+        "year_created": 1498,
+        "medium": "Tempera and oil on plaster",
+        "dimensions": {
+          "height_cm": 460,
+          "width_cm": 880,
+          "depth_cm": 0
+        },
+        "provenance": {
+          "previous_owners": [
+            "Monastery of Santa Maria delle Grazie",
+            "Museum of Fine Arts, Boston"
+          ],
+          "acquisition_date": "2021-06-15"
+        },
+        "on_display": true,
+        "tags": [
+          "Renaissance",
+          "Religious",
+          "Mural"
+        ]
+      }
+    ],
+    "opening_date": "2024-09-01"
+  }
+}

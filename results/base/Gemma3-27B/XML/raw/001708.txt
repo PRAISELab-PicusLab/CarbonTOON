@@ -1,0 +1,46 @@
+<creature>
+  <name>Xylar</name>
+  <species>Gloomfang</species>
+  <age>250</age>
+  <origin>
+    <planet>Ky'than</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Psionic Blast</type>
+      <level>8</level>
+      <description>Emits a powerful energy burst from the mind.</description>
+    </ability>
+    <ability>
+      <type>Shadow Meld</type>
+      <level>6</level>
+      <description>Can blend seamlessly into shadows and darkness.</description>
+    </ability>
+    <ability>
+      <type>Telekinesis</type>
+      <level>4</level>
+      <description>Moves objects with the power of the mind.</description>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Zorp</name>
+      <species>Flitterwing</species>
+      <bondStrength>0.95</bondStrength>
+    </companion>
+    <companion>
+      <name>K'tarr</name>
+      <species>Stoneback</species>
+      <bondStrength>0.62</bondStrength>
+    </companion>
+  </companions>
+  <physiology>
+    <height>180.5</height>
+    <weight>95.2</weight>
+    <coloration>
+      <primary>Indigo</primary>
+      <secondary>Silver</secondary>
+    </coloration>
+  </physiology>
+</creature>

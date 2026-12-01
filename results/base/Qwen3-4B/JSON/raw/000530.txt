@@ -1,0 +1,29 @@
+{
+  "creature": {
+    "name": "Zypharion",
+    "species": "Starborn Phoenix",
+    "age": 123,
+    "attributes": {
+      "height": 285,
+      "color": "cerulean",
+      "abilities": ["telepathic resonance", "elemental manipulation"]
+    },
+    "habitat": {
+      "location": "Eclipse Wastes",
+      "climate": "temperate",
+      "resources": ["starlight crystals", "ancient lore scrolls"]
+    },
+    "companions": [
+      {
+        "name": "Thalassia",
+        "species": "Tidal Wraith",
+        "bond_level": 8
+      },
+      {
+        "name": "Vireo",
+        "species": "Shadowspire Fox",
+        "bond_level": 6
+      }
+    ]
+  }
+}

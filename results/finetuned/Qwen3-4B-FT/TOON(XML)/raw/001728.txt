@@ -1,0 +1,24 @@
+recipe:
+  title: Spicy Chicken Skewers
+  author:
+    name: Sarah Johnson
+    role: Celebrity Chef
+  ingredients[5]{name,quantity,unit}:
+    Chicken Breast,300,grams
+    Bell Peppers,2,cups
+    Olive Oil,25,ml
+    Cumin,0.5,teaspoon
+    Paprika,0.25,teaspoon
+  steps[3]{instruction,duration_minutes,tools}:
+    - Marinate chicken with spices and let rest for 30 minutes.,30,"Large Bowl,Skewer"
+    - Grill skewers on a charcoal grill for 20 minutes.,20,"Grill Pan,Tongs"
+    - Add fresh cilantro and serve.,10,"Platter,Cutting Board"
+  nutrition:
+    calories: 150
+    protein_grams: 20
+    fat_grams: 10
+    carbohydrates_grams: 5
+  metadata:
+    cuisine: International Fusion
+    difficulty: Intermediate
+    published_date: "2024-01-25"

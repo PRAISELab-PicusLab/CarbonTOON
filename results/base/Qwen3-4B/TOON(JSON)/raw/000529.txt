@@ -1,0 +1,30 @@
+creature:
+  name: Xyloth
+  species: Xylothian
+  origin:
+    planet: Xyloth
+    galaxy: Andromeda
+  abilities[2]:
+    0:
+      type: telekinesis
+      strength: 80
+      cooldown_seconds: 120
+    1:
+      type: bioluminescence
+      strength: 60
+      cooldown_seconds: 300
+  appearance:
+    color: sapphire
+    size_meters: 2.5
+    features[2]:
+      0: crystalline exoskeleton
+      1: bioluminescent patterns
+  companions[2]:
+    0:
+      name: Zylo
+      species: Symbiote
+      role: symbiotic partner
+    1:
+      name: Vex
+      species: Sentient Fungus
+      role: ectoplasmic ally

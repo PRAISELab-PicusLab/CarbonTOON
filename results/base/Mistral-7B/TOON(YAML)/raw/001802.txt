@@ -1,0 +1,21 @@
+name: Lumis
+species: Noctilucis
+habitat:
+  region: Northern Everfrost
+  climate: Perpetual twilight
+  features[2]: Glowing ice caves, Bioluminescent flora, Underground rivers
+abilities[2]:
+  - type: Light manipulation
+    description: Can bend and shape light to create illusions or blinding flashes
+    power_level: 8
+  - type: Cryokinesis
+    description: Generates and controls ice formations with precise temperature regulation
+    power_level: 7
+appearance:
+  size: Large
+  color: Pale blue
+  distinctive_marks[2]: Iridescent scales, Glowing veins
+history:
+  discovery_date: 1987-11-13
+  discoverer: Dr. Elara Voss
+  legend: Said to guide lost travelers with its soft glow

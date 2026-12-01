@@ -1,0 +1,14 @@
+planet[1]:
+  name: Kepler-186f
+  mass: 1.05
+  atmosphere:
+    composition: Nitrogen,Argon,Krypton,Helium
+    pressure: 4.2
+    layers[1]{name,altitude_range,temperature}:
+      Troposphere,"0-12",15
+  moons[1]{name,diameter,discovered_by,discovery_date}:
+    Kepler-186f-1,2.5,"Dr. Jane Smith","2025-03-24T14:30:00Z"
+  orbital_period: 180
+  distance_from_star: 0.38
+  rings[1]{composition,radius}:
+    Ice,50000

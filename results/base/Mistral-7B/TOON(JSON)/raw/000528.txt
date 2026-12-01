@@ -1,0 +1,28 @@
+artifact:
+  name: Minoan Snake Goddess Figurine
+  origin:
+    culture: Minoan
+    period: Late Minoan I
+  materials:
+    primary: Faience
+    secondary: Gold
+  dimensions:
+    height_cm: 12.5
+    width_cm: 5.2
+    depth_cm: 2.1
+  location:
+    current_museum: Heraklion Archaeological Museum
+    room: Room 15
+  provenance:
+    history[1]:
+      - event: Discovered
+        date: 1908-03-15
+        location: Knossos Palace
+      - event: Donated
+        date: 1910-05-20
+        location: Heraklion
+  images[1]:
+    - url: https://example.com/minoan-figurine-1.jpg
+      description: Front view of the figurine showing the detailed faience work
+    - url: https://example.com/minoan-figurine-2.jpg
+      description: Close-up of the gold inlays on the figurine's headpiece

@@ -1,0 +1,48 @@
+{
+  "planet.name": "Xylos-7b",
+  "planet.discovery": {
+    "year": 2042,
+    "method": "transit"
+  },
+  "planet.orbital_parameters": {
+    "semi_major_axis": 1.25,
+    "eccentricity": 0.15,
+    "inclination": 28.5
+  },
+  "planet.atmosphere": {
+    "composition": {
+      "primary_gas": "Helium",
+      "trace_gases": [
+        "Neon",
+        "Argon",
+        "Methane"
+      ]
+    },
+    "pressure": 1.8
+  },
+  "planet.moons": [
+    {
+      "name": "Luna Xylos",
+      "diameter_km": 1200,
+      "orbit": {
+        "period_days": 72,
+        "distance_km": 3500
+      }
+    },
+    {
+      "name": "Silvanus",
+      "diameter_km": 850,
+      "orbit": {
+        "period_days": 144,
+        "distance_km": 5200
+      }
+    }
+  ],
+  "planet.rings": [
+    {
+      "name": "Aether Ring",
+      "radius_inner_km": 2500,
+      "radius_outer_km": 4000
+    }
+  ]
+}

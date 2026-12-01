@@ -1,0 +1,71 @@
+{
+  "recipe": {
+    "title": "Lavender Honey Glazed Duck with Fig & Pistachio Couscous",
+    "author": "Anya Petrova",
+    "cuisine": "French-Mediterranean Fusion",
+    "servings": 4,
+    "prep_time_minutes": 45,
+    "cook_time_minutes": 120,
+    "ingredients": [
+      {
+        "name": "Duck Breast",
+        "quantity": 4,
+        "unit": "pieces"
+      },
+      {
+        "name": "Lavender Honey",
+        "quantity": 6,
+        "unit": "tablespoons"
+      },
+      {
+        "name": "Dried Figs",
+        "quantity": 1,
+        "unit": "cup, chopped"
+      },
+      {
+        "name": "Pistachios",
+        "quantity": 0.5,
+        "unit": "cup, shelled"
+      },
+      {
+        "name": "Couscous",
+        "quantity": 1.5,
+        "unit": "cups"
+      },
+      {
+        "name": "Orange Zest",
+        "quantity": 1,
+        "unit": "tablespoon"
+      }
+    ],
+    "steps": [
+      {
+        "description": "Score the duck skin in a crosshatch pattern. Season with salt and pepper.",
+        "duration_minutes": 15
+      },
+      {
+        "description": "Render the duck fat over medium-low heat, skin-side down, for 10-12 minutes until crispy.",
+        "duration_minutes": 15
+      },
+      {
+        "description": "Flip and cook for another 5-7 minutes to desired doneness.",
+        "duration_minutes": 10
+      },
+      {
+        "description": "Glaze with lavender honey during the last 2 minutes of cooking.",
+        "duration_minutes": 2
+      },
+      {
+        "description": "Prepare couscous according to package directions. Stir in figs, pistachios, and orange zest.",
+        "duration_minutes": 15
+      }
+    ],
+    "nutrition": {
+      "calories": 650,
+      "fat_grams": 40,
+      "protein_grams": 45,
+      "carbohydrates_grams": 50
+    },
+    "notes": "Pair with a dry Rosé wine. Garnish with sprigs of fresh lavender."
+  }
+}

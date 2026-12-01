@@ -1,0 +1,48 @@
+recipe:
+  name: "Spicy Thai Green Curry"
+  author: "Chef Anya Sharma"
+  cuisine: "Thai"
+  prepTime: "PT15M"
+  cookTime: "PT30M"
+  servings: 4
+  ingredients:
+    - name: "Coconut Milk"
+      quantity: 4
+      unit: "cups"
+      optional: false
+    - name: "Green Curry Paste"
+      quantity: 2
+      unit: "tablespoons"
+      optional: false
+    - name: "Thai Basil"
+      quantity: 1
+      unit: "bunch"
+      optional: false
+    - name: "Green Chilies"
+      quantity: 2
+      unit: "finely chopped"
+      optional: true
+    - name: "Fish Sauce"
+      quantity: 2
+      unit: "tablespoons"
+      optional: false
+    - name: "Lime Juice"
+      quantity: 1
+      unit: "tablespoon"
+      optional: false
+  instructions:
+    - order: 1
+      description: "Heat coconut milk in a large pot over medium heat."
+      duration: "PT5M"
+    - order: 2
+      description: "Stir in green curry paste and cook for 1 minute."
+    - order: 3
+      description: "Add fish sauce, lime juice, and green chilies. Simmer for 5 minutes."
+    - order: 4
+      description: "Stir in Thai basil and serve over rice."
+      duration: "PT2M"
+  nutrition:
+    calories: 350
+    fat: 20
+    protein: 15
+    carbohydrates: 30

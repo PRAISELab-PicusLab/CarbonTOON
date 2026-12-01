@@ -1,0 +1,21 @@
+<s> creature:
+  name: Zyxthar the Devourer
+  species: Xylophagor
+  origin:
+    planet: Xylophagor Prime
+    galaxy: Andromeda
+  physiology:
+    height: 250
+    weight: 180
+    limbs: 6
+  abilities[1]:
+    - name: Plasma Vortex
+      powerLevel: 85
+      type: elemental
+      cooldownSeconds: 120
+  equipment[1]:
+    - itemName: Voidblade
+      rarity: legendary
+      acquiredFrom: Ancient Ruins of Xylophagor
+      enchantments[1]:
+        - effect: Absorbs 10% of enemy health on hit

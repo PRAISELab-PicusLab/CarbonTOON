@@ -1,0 +1,23 @@
+artifact:
+  name: Example Artifact
+  origin:
+    culture: Ancient Civilization
+    estimated_period: Late Bronze Age
+  materials[2]: bronze,stone
+  dimensions:
+    height_cm: 120
+    width_cm: 45
+    depth_cm: 30
+  provenance:
+    previous_owners[2]:
+      - name: Museum A
+        acquisition_year: 1950
+      - name: Private Collector B
+        acquisition_year: 1985
+  restoration_history[1]:
+    - date: 2001-06-15
+      description: Cleaned and stabilized surface
+      restorer: Restorations Inc.
+  exhibition_records[2]:
+    - venue: National Museum
+    - venue: World Expo

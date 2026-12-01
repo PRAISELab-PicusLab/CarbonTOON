@@ -1,0 +1,74 @@
+<recipe>
+  <name>Classic Spaghetti Carbonara</name>
+  <author>Chef Mario Rossi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>eggs</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>parmesan cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>black pepper</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>salt</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Boil water in a large pot, add a pinch of salt, and cook spaghetti until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>While spaghetti cooks, whisk eggs and parmesan together in a bowl.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Fry pancetta until crisp.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, reserve some pasta water, and combine with pancetta and egg mixture, stirring quickly to create a creamy sauce.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Season with black pepper and serve immediately.</description>
+      <duration>PT2M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <fat>22</fat>
+    <protein>25</protein>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+</recipe>

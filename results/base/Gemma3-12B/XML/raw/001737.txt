@@ -1,0 +1,107 @@
+<recipe>
+  <title>Classic Chocolate Chip Cookies</title>
+  <metadata>
+    <author>
+      <name>Jane Doe</name>
+      <contact>
+        <email>jane.doe@example.com</email>
+        <phone>+1-555-123-4567</phone>
+      </contact>
+    </author>
+    <prep_time_minutes>15</prep_time_minutes>
+    <cook_time_minutes>12</cook_time_minutes>
+    <total_time_minutes>27</total_time_minutes>
+    <servings>24</servings>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>All-Purpose Flour</name>
+      <quantity>2.25</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Baking Soda</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Unsalted Butter</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Granulated Sugar</name>
+      <quantity>0.75</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Brown Sugar</name>
+      <quantity>0.75</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Large Eggs</name>
+      <quantity>2</quantity>
+      <unit/>
+    </ingredient>
+    <ingredient>
+      <name>Vanilla Extract</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate Chips</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <description>In a small bowl, whisk together flour, baking soda, and salt.</description>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <description>In a large bowl, cream together butter, granulated sugar, and brown sugar until smooth.</description>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <description>Beat in eggs one at a time, then stir in vanilla.</description>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <description>Gradually add the dry ingredients to the wet ingredients, mixing until just combined.</description>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <description>Stir in chocolate chips.</description>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <description>Drop by rounded tablespoons onto ungreased baking sheets.</description>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <description>Bake for 9-11 minutes, or until golden brown.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Let cool on baking sheets for a few minutes before transferring to a wire rack to cool completely.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat_grams>15</fat_grams>
+    <carbohydrates_grams>35</carbohydrates_grams>
+    <protein_grams>5</protein_grams>
+  </nutrition>
+</recipe>

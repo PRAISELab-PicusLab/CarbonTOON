@@ -1,0 +1,30 @@
+artifact:
+  metadata:
+    name: "Rosetta Stone Replica"
+    discovery_date: "1799-07-15"
+    origin_civilization: "Ancient Egypt"
+    current_location: "British Museum, London"
+  specifications:
+    dimensions:
+      length_cm: 112.3
+      width_cm: 75.7
+      height_cm: 28.4
+    materials[3]: "Granodiorite", "Basalt", "Diorite"
+    age_years: 2200
+  analysis:
+    hypotheses[2]:
+      - summary: "The stone is a decree issued at Memphis in 196 BC on behalf of King Ptolemy V."
+        confidence_score: 0.95
+      - summary: "The stone may have been a votive offering or a commemorative piece."
+        confidence_score: 0.6
+    researchers[3]:
+      - name: "Jean-François Champollion"
+        institution: "Collège de France"
+        contribution: "Deciphered the hieroglyphic script."
+      - name: "Thomas Young"
+        institution: "King's College London"
+        contribution: "Made initial progress in deciphering the Demotic script."
+      - name: "Giovanni Battista Belzoni"
+        institution: "Independent Explorer"
+        contribution: "Transported the stone to England."
+  related_artifacts[2]: "Canopus Decree", "Philae Decree"

@@ -1,0 +1,17 @@
+planet:
+  name: Xylophia-IV
+  type: Ice Giant
+  orbitalPeriod: 374.35
+  discovery:
+    year: 2087
+    method: Direct Imaging
+    discoverer: Dr. Maria Rodriguez
+  atmosphere:
+    composition: Methane, Ammonia, Water Vapor
+    pressure: 2.5
+  moons[2]{name,diameter,hasSubsurfaceOcean}:
+    Xylo-1,2574,true
+    Xylo-2,982,false
+  rings[1]{width,composition}:
+    3000,Icy Particles
+  hasRings: true

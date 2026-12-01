@@ -1,0 +1,24 @@
+museum:
+  name: "The Grand Historical Archive"
+  founded_year: 1888
+  location:
+    city: "Aethelburg"
+    country: "Eldoria"
+  curators:
+    - name: "Professor Armitage Blackwood"
+      specialty: "Ancient Eldorian Artifacts"
+      years_of_experience: 25
+  exhibits:
+    - title: "The Sunstone Diadem"
+      artist: "Unknown Eldorian Artisan"
+      year_created: 742
+      medium: "Gold, Sunstone, Inlaid Gems"
+      dimensions:
+        height_cm: 15.2
+        width_cm: 20.3
+      on_display: true
+      provenance:
+        previous_owners:
+          - "King Oberon the Just"
+          - "The Order of the Silver Dawn"
+          - "Lady Isolde Fairweather"

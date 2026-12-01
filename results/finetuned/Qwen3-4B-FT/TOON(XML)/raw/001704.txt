@@ -1,0 +1,32 @@
+recipe:
+  title: "Roasted Veggie Quinoa Bowl"
+  author:
+    name: "Alice Johnson"
+    contact:
+      email: alice.johnson@example.com
+  ingredients[3]:
+    - name: Quinoa
+      quantity: 1.5
+      unit: cups
+      optional: false
+    - name: Cherry Tomatoes
+      quantity: 20
+      unit: pieces
+      optional: true
+    - name: Cumin
+      quantity: 0.5
+      unit: teaspoons
+      optional: false
+  instructions[1]:
+    description: Roast vegetables and cook quinoa. Combine and serve.
+    duration_minutes: 45
+    tools[2]:
+      - name: Roasting Pan
+        required: true
+      - name: Mixing Bowl
+        required: true
+  nutrition:
+    calories: 420
+    fat_grams: 10.0
+    protein_grams: 18.5
+  tags[1]: healthy

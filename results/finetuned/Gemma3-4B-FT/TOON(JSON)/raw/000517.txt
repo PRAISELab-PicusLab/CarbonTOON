@@ -1,0 +1,33 @@
+tooon
+creature:
+  name: Nightshade Whisperer
+  species: Umbraspirit (Umbra Nocturna)
+  stats:
+    height_cm: 185
+    weight_kg: 75
+    lifespan_years: 120
+  habitat:
+    type: Forest
+    location: Shadowwood Vale, Eldoria
+    climate: Temperate
+  diet:
+    is_carnivorous: true
+    primary_foods[3]: Dire Wolves, Shadow Deer, Dusk Hawks
+  social_behavior:
+    group_size: 2-8
+    hierarchy: Pack
+  abilities[2]:
+    ability1:
+      name: Shadowmeld
+      description: The creature can seamlessly blend into shadows, achieving near-invisibility in low-light conditions.
+      power_level: 7
+    ability2:
+      name: Venomous Bite
+      description: Possesses a potent venom delivered through its razor-sharp bite, causing paralysis and eventual death in prey.
+      power_level: 9
+  classification: Magical Beast
+  lore:
+    origin: Ancient Shadowwood groves
+    legends: Guardian of lost paths. Often seeks out those lost within the Vale.
+    rarity: Rare
+  defense_mechanisms[2]: Venom, Camouflage

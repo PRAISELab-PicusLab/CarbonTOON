@@ -1,0 +1,30 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  civilization: "Aztec"
+  era: "Post-Classic"
+  primary: "Jade"
+  secondary: "Gold, Obsidian"
+  height_cm: 12
+  width_cm: 8
+  depth_cm: 5
+  features[1] {
+    type: "Inscription"
+    description: "Depicts a feathered serpent, associated with Quetzalcoatl."
+    preservation_state: "Good, some minor erosion"
+  }
+  features[2] {
+    type: "Ornamentation"
+    description: "Features intricate gold filigree and obsidian inlays."
+    preservation_state: "Fair, some discoloration"
+  }
+  discovery {
+    date_found: "2023-11-15"
+    country: "Mexico"
+    location {
+      coordinates {
+        latitude: 19.4326
+        longitude: -99.1332
+      }
+    }
+  }
+}

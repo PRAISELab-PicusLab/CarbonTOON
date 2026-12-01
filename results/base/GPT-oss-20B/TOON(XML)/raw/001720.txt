@@ -1,0 +1,17 @@
+book:
+  title: The Great Adventure
+  author:
+    name: John Doe
+    birthYear: 1975
+  publication:
+    year: 2023
+    publisher: Acme Publishing
+  genres[2]{name,popularity}:
+    Fantasy,80
+    Adventure,60
+  chapters[2]{title,pages}:
+    The Beginning,30
+    The Journey,45
+  reviews[2]{reviewer,rating,date}:
+    Alice,5,2023-01-01
+    Bob,4,2023-02-15

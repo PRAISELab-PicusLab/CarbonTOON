@@ -1,0 +1,24 @@
+ecosystem:
+  name: Xylophia-IV Tropical Forest
+  location:
+    planet: Xylophia-IV
+    region: Northern Hemisphere
+  climate:
+    average_temperature_celsius: 25.5
+    rainfall_mm_per_year: 3200
+  flora[1]:
+    - species: Xylophian Bloom
+      population_estimate: 1000000
+      conservation_status: vulnerable
+  fauna[1]:
+    - species: Xylophian Skypaw
+      average_weight_kg: 2.5
+      diet_type: omnivore
+      conservation_status: endangered
+  researchers[2]:
+    - name: Dr. Maria Rodriguez
+      specialization: Xenobotany
+      years_active: 15
+    - name: Dr. John Taylor
+      specialization: Planetary Ecology
+      years_active: 20

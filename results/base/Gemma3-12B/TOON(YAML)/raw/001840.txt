@@ -1,0 +1,15 @@
+museum:
+  name: "The Grand Art Gallery"
+  location:
+    city: "New York"
+    country: "USA"
+  founded_year: 1925
+  curators[1]{name,specialty,years_of_experience}:
+    Alice Johnson,Renaissance Art,15
+  exhibits[1]{title,artist,year_created,medium,dimensions,provenance,on_display}:
+    "The Starry Night",Vincent van Gogh,1889,Oil on canvas,
+      height_cm: 73.7
+      width_cm: 92.1
+    - "Paul Durand-Ruel"
+    - "J.B. Neumann"
+    true

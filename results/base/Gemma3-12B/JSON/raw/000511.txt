@@ -1,0 +1,60 @@
+{
+  "exhibit": {
+    "title": "A Retrospective of Modern Landscapes",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "email": "eleanor.vance@museum.edu"
+    },
+    "opening_date": "2024-03-15",
+    "artworks": [
+      {
+        "artist": "Julian Bellweather",
+        "title": "Crimson Dusk",
+        "year_created": 1958,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 75.2,
+          "width_cm": 100.5,
+          "depth_cm": 2.5
+        },
+        "provenance": {
+          "previous_owners": [
+            "Arthur Finch",
+            "Estate of Beatrice Sterling"
+          ],
+          "acquisition_date": "2010-11-03"
+        },
+        "on_display": true,
+        "tags": [
+          "landscape",
+          "modernism",
+          "expressionism"
+        ]
+      },
+      {
+        "artist": "Seraphina Moreau",
+        "title": "Urban Echoes",
+        "year_created": 2003,
+        "medium": "mixed media",
+        "dimensions": {
+          "height_cm": 120.0,
+          "width_cm": 90.0,
+          "depth_cm": 5.0
+        },
+        "provenance": {
+          "previous_owners": [
+            "Galerie Lumiere",
+            "Private Collection"
+          ],
+          "acquisition_date": "2018-06-22"
+        },
+        "on_display": false,
+        "tags": [
+          "urban",
+          "contemporary",
+          "abstract"
+        ]
+      }
+    ]
+  }
+}

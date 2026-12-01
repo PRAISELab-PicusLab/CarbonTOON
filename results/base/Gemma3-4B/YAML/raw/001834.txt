@@ -1,0 +1,23 @@
+creature:
+  name: "Xylar the Shimmering"
+  species: "Lumiflora"
+  origin:
+    planet: "Aethelgard"
+    galaxy: "Andromeda Prime"
+  abilities:
+    - type: "Light Manipulation"
+      strength: 8
+    - type: "Telepathic Communication"
+      strength: 6
+  companions:
+    - name: "Zephyr"
+      species: "Sylvani"
+      bond_level: 9
+    - name: "Roric"
+      species: "Grolak"
+      bond_level: 7
+  artifacts:
+    - name: "The Prism of Echoes"
+      power_level: 10
+    - name: "Shard of Silent Stars"
+      power_level: 7

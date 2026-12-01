@@ -1,0 +1,32 @@
+museum:
+  name: "The Art Horizons Museum"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1892
+  director:
+    full_name: "Dr. Elena Moretti"
+    tenure_years: 15
+  collections[2]:
+    title: "Imperial Artifacts"
+    category: "Historical"
+    items_count: 1200
+    curator: "Dr. Marco Bellini"
+    highlighted_items[1]:
+      name: "Sofia's Crown"
+      origin: "Byzantine Empire"
+      year: "632"
+      description: "A 10th-century gold circlet, symbolizing the Byzantine Empire's power and religious significance."
+  collections[1]:
+    title: "Modern Sculptures"
+    category: "Contemporary"
+    items_count: 345
+    curator: "Dr. Laura Vittori"
+    highlighted_items[1]:
+      name: "The Unseen"
+      origin: "Cretan School"
+      year: "1932"
+      description: "A 1930s abstract sculpture, representing the interplay of light and shadow in modern art."
+  visitor_statistics:
+    annual_visitors: 250000
+    last_updated: "2026-01-10"

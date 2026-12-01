@@ -1,0 +1,18 @@
+creature:
+  name: "Xel'ra the Wanderer"
+  species: Zyglian
+  origin:
+    planet: Nebulon
+    galaxy: Andromeda
+  abilities[2]{ability_name,power_level,cooldown_seconds}:
+    "Phase Shift",85,30
+    "Quantum Blast",70,45
+  appearance:
+    height_cm: 210
+    skin_color: "iridescent teal"
+    eye_count: 3
+  inventory[1]{item_name,quantity,rarity}:
+    "Stellar Crystal",5,rare
+  allies[2]{name,relationship}:
+    Kara,friend
+    Morlok,mentor

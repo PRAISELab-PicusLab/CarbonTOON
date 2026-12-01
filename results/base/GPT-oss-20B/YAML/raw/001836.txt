@@ -1,0 +1,29 @@
+artifact:
+  name: "Golden Scepter of Nefertari"
+  origin: "Ancient Egypt, Valley of the Kings"
+  discovery:
+    year: 1922
+    discoverer: "Howard Carter"
+  materials:
+    - "gold"
+    - "lapis lazuli"
+    - "carved ivory"
+  dimensions:
+    height_cm: 120.0
+    width_cm: 15.0
+    depth_cm: 5.0
+  features:
+    - type: "ornament"
+      description: "Intricate filigree with hieroglyphic motifs"
+      condition: "well-preserved, minor corrosion"
+    - type: "engraving"
+      description: "Depicts the pharaoh's reign and divine lineage"
+  provenance:
+    previous_owners:
+      - "Royal Family of Egypt"
+      - "British Museum"
+      - "Private Collector John Smith"
+    auction_history:
+      - date: "2021-06-15"
+        price_usd: 3500000
+        auction_house: "Sotheby's"

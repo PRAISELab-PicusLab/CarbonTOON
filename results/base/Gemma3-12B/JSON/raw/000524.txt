@@ -1,0 +1,58 @@
+{
+  "exhibit": {
+    "title": "Ancient Civilizations",
+    "description": "A journey through the art and artifacts of ancient cultures.",
+    "start_date": "2024-03-15",
+    "end_date": "2025-01-05",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "bio": "Expert in ancient history and archaeology.",
+      "contact": {
+        "email": "eleanor.vance@museum.edu",
+        "phone": "+15551234567"
+      }
+    },
+    "artifacts": [
+      {
+        "id": "artifact-123",
+        "name": "The Rosetta Stone Replica",
+        "artist": "Unknown",
+        "year": -196,
+        "medium": "Granodiorite",
+        "provenance": {
+          "previous_owners": [
+            "Ptolemy V",
+            "British Museum"
+          ],
+          "acquisition_date": "1802-07-15"
+        },
+        "on_display": true,
+        "dimensions": {
+          "height_cm": 112.3,
+          "width_cm": 75.7,
+          "depth_cm": 28.4
+        }
+      },
+      {
+        "id": "artifact-456",
+        "name": "Terracotta Warrior Fragment",
+        "artist": "Qin Dynasty Artisans",
+        "year": -210,
+        "medium": "Terracotta",
+        "provenance": {
+          "previous_owners": [
+            "Emperor Qin Shi Huang",
+            "Chinese Government"
+          ],
+          "acquisition_date": "1974-03-29"
+        },
+        "on_display": false,
+        "dimensions": {
+          "height_cm": 60.0,
+          "width_cm": 30.0,
+          "depth_cm": 20.0
+        }
+      }
+    ]
+  }
+}

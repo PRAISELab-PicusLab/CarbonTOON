@@ -1,0 +1,28 @@
+artifact:
+  metadata:
+    name: "Xantus Monolith"
+    discovery_date: "2024-03-15"
+    origin_civilization: "Zylthari"
+    current_location: "National Archaeological Museum, Veridia"
+  specifications:
+    dimensions:
+      length_cm: 150.7
+      width_cm: 75.2
+      height_cm: 42.1
+    materials:
+      - "Obsidian"
+      - "Quartzite"
+      - "Unknown Alloy"
+    age_years: 7842
+  analysis:
+    hypotheses[2]{summary,confidence_score}:
+      "Ritualistic Marker",0.85
+      "Celestial Observatory",0.62
+    researchers[3]{name,institution,contribution}:
+      Dr. Aris Thorne,Veridian University,Lead Excavation and Initial Analysis
+      Professor Lyra Nova,Zylthari Institute,Material Composition Analysis
+      Jaxon Reed,National Archaeological Society,3D Modeling and Documentation
+  related_artifacts:
+    - "Zylthari Sun Disc"
+    - "Veridian Tablets"
+    - "Xantus Fragments"

@@ -1,0 +1,32 @@
+<creature>
+  <name>Xylar of the Crimson Nebula</name>
+  <species>Nebulonid</species>
+  <origin>
+    <planet>Ky'than Prime</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <stats>
+    <height>250</height>
+    <weight>180.5</weight>
+    <age>342</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Cosmic Manipulation</name>
+      <power_level>95</power_level>
+      <type>Energy</type>
+    </ability>
+    <ability>
+      <name>Temporal Shift</name>
+      <power_level>78</power_level>
+      <type>Time</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Zorgon the Steadfast</name>
+      <species>Grolak</species>
+      <role>Guardian</role>
+    </companion>
+  </companions>
+</creature>

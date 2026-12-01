@@ -1,0 +1,40 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "era": "Ptolemaic Period"
+    },
+    "materials": {
+      "primary": "Granodiorite",
+      "secondary": "None"
+    },
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "type": "Inscription",
+        "description": "Contains three versions of a decree written in Ancient Egyptian hieroglyphs, Demotic script, and Ancient Greek.",
+        "preservation_state": "Good, some erosion"
+      },
+      {
+        "type": "Polished Surface",
+        "description": "The stone's surface was carefully polished to provide a smooth writing surface.",
+        "preservation_state": "Excellent"
+      }
+    ],
+    "discovery": {
+      "date_found": "1799-07-15",
+      "location": {
+        "country": "Egypt",
+        "coordinates": {
+          "latitude": 31.6883,
+          "longitude": 32.5333
+        }
+      }
+    }
+  }
+}

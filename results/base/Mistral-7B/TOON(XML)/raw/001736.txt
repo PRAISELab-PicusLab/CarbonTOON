@@ -1,0 +1,26 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  author:
+    id: "A123"
+    name: "Chef Mario Rossi"
+  ingredients:
+    ingredient[2]:
+      - name: "Spaghetti"
+        quantity: 400
+        unit: "grams"
+        optional: false
+      - name: "Pancetta"
+        quantity: 150
+        unit: "grams"
+        optional: false
+  instructions:
+    step[2]:
+      - description: "Cook the spaghetti in boiling salted water until al dente, about 8-10 minutes."
+        duration_minutes: 10
+      - description: "In a separate pan, fry the pancetta until crispy, then add it to the drained spaghetti and mix with eggs and pecorino cheese."
+        duration_minutes: 5
+  nutrition:
+    calories: 650
+    protein_grams: 25
+    fat_grams: 30
+    carbs_grams: 70

@@ -1,0 +1,21 @@
+creature:
+  name: Zorblax
+  species: Astraon
+  origin:
+    planet: Vryllan-9
+    galaxy: Andromeda Core
+  abilities[2]:
+    - type: Quantum Symbiosis
+      strength: 85
+      cooldown_seconds: 30
+    - type: Gravitic Rift
+      strength: 92
+      cooldown_seconds: 120
+  appearance:
+    color: Deep Cerulean (emissive)
+    size_meters: 4.2
+    features[2]: Bioluminescent Veins,Pulsating Energy Core
+  companions[3]{name,species,role}:
+    Krelis,Felisian,Pilot
+    Tharnis,Thalassian,Navigator
+    Lirien,Skyborn,Combat Specialist

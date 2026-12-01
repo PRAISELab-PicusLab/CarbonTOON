@@ -1,0 +1,25 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  type: "amulet"
+  discovery_date: "1928-07-15"
+  origin:
+    civilization: "Olmec"
+    era: "Preclassic"
+    location:
+      latitude: 17.3456
+      longitude: -92.6789
+  materials:
+    - name: "Jade"
+      percentage: 85
+    - name: "Gold"
+      percentage: 15
+  dimensions:
+    height_cm: 7.2
+    width_cm: 3.1
+  features:
+    - description: "Intricately carved serpent head with inlaid obsidian eyes."
+      significance: "Symbol of fertility and power in Olmec religion."
+    - description: "Suspension loop made of gold wire."
+      significance: "Indicates the amulet was designed for wearing."
+    - description: "Evidence of ritual use, including traces of cinnabar pigment."
+      significance: "Suggests the amulet was used in ceremonies."

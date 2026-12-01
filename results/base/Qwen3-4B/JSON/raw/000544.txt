@@ -1,0 +1,26 @@
+{
+"planet.name": "KIC-123456b",
+"planet.discovery.year": 2023,
+"planet.discovery.method": "transit",
+"planet.orbital_parameters.semi_major_axis": 0.12,
+"planet.orbital_parameters.eccentricity": 0.15,
+"planet.orbital_parameters.inclination": 85,
+"planet.atmosphere.composition.primary_gas": "hydrogen",
+"planet.atmosphere.composition.trace_gases": ["methane", "carbon dioxide"],
+"planet.atmosphere.pressure": 10.3,
+"planet.moons": [
+  {
+    "name": "Lunea",
+    "diameter_km": 1000,
+    "orbit.period_days": 10.5,
+    "orbit.distance_km": 100000
+  }
+],
+"planet.rings": [
+  {
+    "name": "Annulus Prime",
+    "radius_inner_km": 50000,
+    "radius_outer_km": 100000
+  }
+]
+}

@@ -1,0 +1,29 @@
+expedition:
+  mission_name: Eos-Alpha Exploration Mission
+  leader:
+    name: Captain Alex Morgan
+    rank: Command Pilot
+    contact:
+      email: "leader@example.com"
+      phone: "+14155550199"
+  crew[2]:
+    - name: Captain Alex Morgan
+      role: Command Pilot
+      skills[3]: Navigation,Engineering,First Aid
+    - name: Dr. Lila Chen
+      role: Scientist
+      skills[3]: Botany,Chemistry,Data Analysis
+  destination:
+    planet: Eos-Alpha
+    coordinates:
+      latitude: -35.6895
+      longitude: -75.4128
+  supply_list[4]:
+    - item: O2 Tanks
+      quantity: 10
+    - item: Food Rations
+      quantity: 50
+    - item: Water Purification Units
+      quantity: 5
+    - item: Solar Panels
+      quantity: 3

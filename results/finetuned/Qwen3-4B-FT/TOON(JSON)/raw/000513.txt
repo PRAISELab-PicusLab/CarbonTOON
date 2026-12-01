@@ -1,0 +1,25 @@
+artifact:
+  name: "Crown of Sennacherib"
+  discovery_date: "2022-05-17T08:30:00Z"
+  origin:
+    civilization: Assyrian
+    location: "Nineveh, Near Nineveh, Iraq"
+  materials[2]{type,purity}:
+    gold,78.5
+    lapis lazuli,45
+  dimensions:
+    height_cm: 35
+    width_cm: 22
+    depth_cm: 10
+  features[2]{description,estimated_age_years}:
+    "Intricate gold filigree work with enameled blue accents", 2500
+    "Evidence of ritual use, with a small inscription","2800"
+  current_location:
+    museum: British Museum
+    display_case: "Case 12A - Ancient Near East"
+  historical_significance:
+    summary: "Reveals insight into Assyrian coronation rituals and their cultural sophistication."
+    references[1]: "D. L. Henshaw, "Assyrian Royal Regalia" (2015, page 112–117)"
+  materials[2]{type,purity}:
+    gold,78.5
+    lapis lazuli,45

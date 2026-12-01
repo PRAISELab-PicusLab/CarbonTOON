@@ -1,0 +1,24 @@
+museum:
+  name: The Grand Art Gallery
+  founded_year: 1888
+  location:
+    city: New York
+    country: USA
+  director:
+    name: Eleanor Vance
+    tenure_years: 7
+  exhibitions[2]:
+    - title: "Modern Visions"
+      year: 2023
+      artworks[3]:
+        - title: "Crimson Bloom"
+          artist: Anya Petrova
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 120.5
+            width_cm: 90.2
+          on_loan: false
+    - title: "Ancient Echoes"
+      year: 2022
+  visitor_statistics:
+    annual_visitors: 750000

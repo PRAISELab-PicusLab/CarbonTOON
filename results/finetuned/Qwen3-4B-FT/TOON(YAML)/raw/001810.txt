@@ -1,0 +1,37 @@
+exhibit:
+  title: "Modern Visionary: Art of the 21st Century"
+  curator:
+    name: Dr. Emily Roberts
+    contact:
+      email: emily.roberts@example.org
+      phone: +1234567890
+  opening_date: 2024-11-15
+  closing_date: 2024-12-31
+  rooms[1]:
+    - name: "Sensory Reimagined"
+      theme: "Exploration of Emotion and Perception"
+      artworks[3]:
+        - artist: David Lin
+          title: "Echoes of the Past"
+          year: 2023
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 120
+            width_cm: 180
+          provenance: "Acquired from a private collection in 2023."
+        - artist: Leila Farooq
+          title: "Horizons Beyond Reality"
+          year: 2022
+          medium: Digital installation
+          dimensions:
+            height_cm: 150
+            width_cm: 200
+          provenance: "Commissioned for a major exhibition in Dubai, 2022."
+        - artist: Carlos Mendez
+          title: "Morphing Reflections"
+          year: 2020
+          medium: Mixed media
+          dimensions:
+            height_cm: 80
+            width_cm: 100
+          provenance: "Gifted to the collection by the artist's family."

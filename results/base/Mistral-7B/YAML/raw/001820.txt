@@ -1,0 +1,44 @@
+ecosystem:
+  name: "Veridian Rainforest"
+  location:
+    region: "South America"
+    latitude: -12.34
+    longitude: -56.78
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 2500
+  species:
+    - common_name: "Jaguar"
+      scientific_name: "Panthera onca"
+      population_estimate: 1200
+      conservation_status: "near threatened"
+      diet: "carnivorous"
+      notable_adaptations:
+        - "powerful bite force"
+        - "excellent swimmer"
+      sightings:
+        - date: "2023-10-15"
+          location_description: "near the riverbank"
+    - common_name: "Harpy Eagle"
+      scientific_name: "Harpia harpyja"
+      population_estimate: 350
+      conservation_status: "vulnerable"
+      diet: "carnivorous"
+      notable_adaptations:
+        - "strong talons"
+        - "keen eyesight"
+      sightings:
+        - date: "2023-09-22"
+          location_description: "high canopy"
+    - common_name: "Blue Morpho Butterfly"
+      scientific_name: "Morpho menelaus"
+      population_estimate: 50000
+      conservation_status: "least concern"
+      diet: "nectar"
+      notable_adaptations:
+        - "iridescent wings"
+        - "fast flight"
+      sightings:
+        - date: "2023-11-03"
+          location_description: "sunlit forest clearing"

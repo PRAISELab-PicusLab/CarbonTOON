@@ -1,0 +1,17 @@
+book:
+  title: The Obsidian Labyrinth
+  author:
+    name: Elara Blackwood
+    birthYear: 1985
+  publication:
+    year: 2023
+    publisher: Shadowfall Publishing
+  genres[2]{name,popularity}:
+    Fantasy,85
+    Mystery,62
+  chapters[2]{title,pages}:
+    The Whispering Gate,25
+    Echoes of the Past,48
+  reviews[2]{reviewer,rating,date}:
+    A. Thorne,"4.5","2024-01-15"
+    L. Sterling,"3.8","2024-02-20"

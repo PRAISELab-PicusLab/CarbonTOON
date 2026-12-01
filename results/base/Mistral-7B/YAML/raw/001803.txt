@@ -1,0 +1,36 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: "Paris"
+    country: "France"
+  founded_year: 1892
+  director:
+    full_name: "Dr. Élodie Moreau"
+    tenure_years: 5
+  galleries:
+    - title: "Modern Masters Gallery"
+      floor: 2
+      artworks:
+        - artist: "Pablo Picasso"
+          title: "The Old Guitarist"
+          year_created: 1903
+          medium: "Oil on canvas"
+          on_display: true
+        - artist: "Frida Kahlo"
+          title: "Self-Portrait with Thorn Necklace and Hummingbird"
+          year_created: 1940
+          medium: "Oil on canvas"
+          on_display: true
+    - title: "Ancient Civilizations Gallery"
+      floor: 1
+      artworks:
+        - artist: "Unknown"
+          title: "Terracotta Warrior"
+          year_created: 210
+          medium: "Terracotta"
+          on_display: true
+        - artist: "Unknown"
+          title: "Egyptian Sarcophagus"
+          year_created: 1200
+          medium: "Wood and gold"
+          on_display: false

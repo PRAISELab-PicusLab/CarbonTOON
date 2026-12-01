@@ -1,0 +1,34 @@
+recipe:
+  title: "Spaghetti Bolognese"
+  author:
+    name: "Mario Rossi"
+    contact: "mario.rossi@example.com"
+  ingredients[3]{name,quantity,unit}:
+    - name: "spaghetti"
+      quantity: 200
+      unit: "grams"
+    - name: "ground beef"
+      quantity: 500
+      unit: "grams"
+    - name: "tomato sauce"
+      quantity: 400
+      unit: "milliliters"
+  steps[3]{description,duration,tools}:
+    - description: "Sauté garlic and onion in a large pot over medium heat."
+      duration: 2
+      tools: "wok, pan"
+    - description: "Add water, salt, and the beef, then cook until browned."
+      duration: 10
+      tools: "large pot, pan"
+    - description: "Stir in the tomato sauce and cook for 15 minutes."
+      duration: 15
+      tools: "large pot"
+  nutrition:
+    calories: 450
+    fat: 20
+    protein: 15
+    carbohydrates: 30
+  metadata:
+    cuisine: "Italian"
+    difficulty: "Medium"
+    lastUpdated: "2026-01-10T00:00:00Z"

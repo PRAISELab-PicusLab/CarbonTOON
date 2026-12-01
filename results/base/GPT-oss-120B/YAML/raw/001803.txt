@@ -1,0 +1,31 @@
+museum:
+  name: "Aurora Art Museum"
+  location:
+    city: "Luminara"
+    country: "Eldoria"
+  founded_year: 1923
+  director:
+    full_name: "Dr. Selene Voss"
+    tenure_years: 8
+  galleries:
+    - title: "Hall of Light"
+      floor: 2
+      artworks:
+        - artist: "Marin Delacroix"
+          title: "Eternal Dawn"
+          year_created: 1887
+          medium: "Oil on canvas"
+          on_display: true
+        - artist: "Aiko Tanaka"
+          title: "Silk Whisper"
+          year_created: 2005
+          medium: "Silk tapestry"
+          on_display: false
+    - title: "Sculpture Atrium"
+      floor: "Ground"
+      artworks:
+        - artist: "Lars Gunnarsson"
+          title: "Stone Echoes"
+          year_created: 1972
+          medium: "Granite"
+          on_display: true

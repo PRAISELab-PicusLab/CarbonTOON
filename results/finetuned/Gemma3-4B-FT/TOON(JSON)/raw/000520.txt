@@ -1,0 +1,25 @@
+artifact:
+  name: Sunstone of Aerilon
+  civilization: Aerilonian
+  era: Late Bronze Age
+  description: A highly polished disc of unknown composition, believed to have been used for ceremonial purposes. Shows evidence of intricate carvings depicting avian figures.
+  materials[3]:
+    - type: Obsidian
+      percentage: 45
+    - type: Gold
+      percentage: 35
+    - type: Jade
+      percentage: 20
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.7
+    depth_cm: 3.2
+discovery:
+  date: "2024-07-18T10:30:00Z"
+  location:
+    latitude: 34.052223
+    longitude: -118.243683
+    coordinates_system: WGS84
+team[2]{member_name,role}:
+  Eleanor Vance,Archaeologist
+  David Chen,Gemologist

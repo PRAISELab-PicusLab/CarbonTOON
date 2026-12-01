@@ -1,0 +1,24 @@
+exhibit:
+  title: "Echoes of the Ancient World"
+  opening_date: "2024-05-01"
+  closing_date: "2024-10-31"
+  curator:
+    name: "Dr. Amelia Hartmann"
+    contact:
+      email: "amelia.hartmann@museum.org"
+      phone: "+1-555-123-4567"
+  artifacts:
+    - name: "Bronze Statue of Athena"
+      origin: "Ancient Greece"
+      year: -500
+      materials:
+        - bronze
+        - gold leaf
+      dimensions:
+        height_cm: 120.5
+        width_cm: 45.0
+        depth_cm: 30.2
+      on_loan: true
+      loan_info:
+        institution: "National Archaeological Museum, Athens"
+        return_date: "2025-01-15"

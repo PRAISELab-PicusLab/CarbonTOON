@@ -1,0 +1,98 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>
+      <email>alice.johnson@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 375°F (190°C).</instruction>
+      <duration>PT5M</duration>
+      <tip>Line a baking sheet with parchment paper for easy cleanup.</tip>
+    </step>
+    <step>
+      <instruction>Season chicken breasts with salt and pepper.</instruction>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <instruction>Bake chicken for 20-25 minutes, or until cooked through.</instruction>
+      <duration>PT25M</duration>
+    </step>
+    <step>
+      <instruction>While chicken is baking, dice mango, red onion, and jalapeño.</instruction>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <instruction>In a bowl, combine diced mango, red onion, jalapeño, cilantro, and lime juice.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <instruction>Once chicken is cooked, let it rest for 5 minutes before slicing.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <instruction>Serve chicken topped with mango salsa.</instruction>
+      <duration>PT2M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>10</fat>
+    <protein>30</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Mexican</cuisine>
+    <difficulty>easy</difficulty>
+    <tags>
+      <tag>chicken</tag>
+      <tag>salsa</tag>
+      <tag>spicy</tag>
+      <tag>summer</tag>
+    </tags>
+  </metadata>
+</recipe>

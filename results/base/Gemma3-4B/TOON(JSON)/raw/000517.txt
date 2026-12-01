@@ -1,0 +1,30 @@
+creature {
+  name: "Gloomfang"
+  species: "Umbral Stalker"
+  stats {
+    height_cm: 180
+    weight_kg: 120
+    lifespan_years: 80
+  }
+  habitat {
+    type: "forest"
+    location: "Shadowfen Marshes"
+    climate: "Temperate"
+  }
+  abilities {
+    name: "Shadow Blend"
+    description: "The Gloomfang can seamlessly merge with shadows, becoming nearly invisible in dimly lit areas."
+    power_level: 8
+    name: "Venomous Bite"
+    description: "Its bite delivers a potent neurotoxin that causes paralysis."
+    power_level: 9
+  }
+  diet {
+    primary_foods: ["Giant Insects", "Small Mammals"]
+    is_carnivorous: true
+  }
+  social_behavior {
+    group_size: 2
+    hierarchy: "Solitary"
+  }
+}

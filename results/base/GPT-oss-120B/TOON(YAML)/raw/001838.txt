@@ -1,0 +1,23 @@
+artifact:
+  name: Golden Mask of Tutankhamun
+  origin:
+    culture: Egyptian
+    era: New Kingdom
+    discovery_date: 1922-11-04
+  dimensions:
+    height_cm: 54.5
+    width_cm: 39.2
+  materials[3]: gold,lapis lazuli,glass
+  condition:
+    status: intact
+    restoration_history[1]:
+      - date: 2005-06-15
+        description: Cleaned surface and applied protective coating
+  exhibitions[1]:
+    - location: "Egyptian Museum, Cairo"
+      start_date: 2006-01-01
+      end_date: 2008-12-31
+      visitor_count: 2500000
+  references[2]:
+    - citation: "Smith, J. (2010). The Treasures of the Pharaohs. Oxford University Press."
+    - citation: "Doe, A. (2015). Ancient Egyptian Artifacts. Cambridge Scholars Publishing."

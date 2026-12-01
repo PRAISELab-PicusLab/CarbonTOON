@@ -1,0 +1,16 @@
+recipe:
+  title: Chicken Fajitas
+  author:
+    name: John Doe
+    contact: johndoe@example.com
+  ingredients[2]{name,quantity,unit,optional}:
+    Chicken Breast,1.5,pounds,false
+    Bell Peppers,2,cups,true
+  instructions[2]{description,duration}:
+    Cook the chicken in a pan,PT10M
+    Add bell peppers and cook,PT5M
+  nutrition:
+    calories: 500
+    protein: 35
+    fat: 20
+    carbohydrates: 30

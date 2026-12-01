@@ -1,0 +1,22 @@
+creature:
+  name: Aetherwing
+  species: Draconic
+  habitat:
+    type: mountain
+    region: "Skyreach Peaks"
+    climate: temperate
+  abilities[2]:
+    - name: "Wind Surge"
+      description: "Unleashes a gust that pushes enemies back up to 10 meters."
+      cooldown_seconds: 30
+    - name: "Sky Dive"
+      description: "Dives from height, dealing damage on impact."
+      cooldown_seconds: 45
+  stats:
+    size_meters: 12.5
+    weight_kg: 850
+    lifespan_years: 200
+    diet: carnivore
+  discovery:
+    discovered_by: "Professor Lira Kestrel"
+    discovery_date: 2023-07-14

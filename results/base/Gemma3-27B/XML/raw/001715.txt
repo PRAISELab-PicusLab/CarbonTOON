@@ -1,0 +1,56 @@
+<alien_creature_profile>
+  <creature>
+    <name>Xylar'thos Vorn</name>
+    <species>Ky'than</species>
+    <origin>
+      <planet>Aethel</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <abilities>
+      <ability>
+        <type>Telekinesis</type>
+        <description>Ability to move objects with the mind.</description>
+        <level>8</level>
+      </ability>
+      <ability>
+        <type>Energy Projection</type>
+        <description>Can project beams of concentrated energy.</description>
+        <level>6</level>
+      </ability>
+      <ability>
+        <type>Shapeshifting</type>
+        <description>Limited ability to alter physical form.</description>
+        <level>4</level>
+      </ability>
+    </abilities>
+    <physical_traits>
+      <height>210</height>
+      <weight>85.5</weight>
+      <eye_color>Violet</eye_color>
+      <limbs>
+        <count>6</count>
+        <type>Tentacle</type>
+      </limbs>
+    </physical_traits>
+    <history>
+      <birth_date>2342-07-15</birth_date>
+      <events>
+        <event>
+          <title>First Contact</title>
+          <year>2365</year>
+          <impact>Established diplomatic relations with the Zargonian Collective.</impact>
+        </event>
+        <event>
+          <title>The Great Migration</title>
+          <year>2378</year>
+          <impact>Led the Ky'than people to a new habitable system.</impact>
+        </event>
+        <event>
+          <title>Discovery of Xylarium</title>
+          <year>2390</year>
+          <impact>Uncovered a powerful energy source on a remote moon.</impact>
+        </event>
+      </events>
+    </history>
+  </creature>
+</alien_creature_profile>

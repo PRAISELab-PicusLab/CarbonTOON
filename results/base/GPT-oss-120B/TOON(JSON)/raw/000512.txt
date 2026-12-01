@@ -1,0 +1,24 @@
+puzzle:
+  title: The Missing Number
+  description: Find the hidden number based on given clues.
+  difficulty:
+    level: hard
+    estimated_time_minutes: 45
+  author:
+    name: Jane Doe
+    contact:
+      email: jane@example.com
+      website: https://janedoe.com
+  hints[2]:
+    - text: Consider the sum of the visible numbers.
+      relevance_score: 0.8
+    - text: Look at the parity of the positions.
+      relevance_score: 0.6
+  steps[2]:
+    - instruction: Identify the numbers that are multiples of 3.
+      expected_answer: 12, 15, 18
+    - instruction: Subtract the smallest from the largest.
+      expected_answer: 6
+  metadata:
+    tags[3]: logic,math,grid
+    date_created: 2023-08-15

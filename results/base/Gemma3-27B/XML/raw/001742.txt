@@ -1,0 +1,80 @@
+<ecosystem>
+  <planet>
+    <name>Aethel</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>365.25</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>1.0</pressure>
+      <temperature>288.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna Aethelis</name>
+        <diameter>3475</diameter>
+        <hasWater>true</hasWater>
+        <discovery method="Telescopic Observation" year="1609"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Aethelian Sylph</species>
+        <population>1000000</population>
+        <intelligenceLevel>Sentient</intelligenceLevel>
+        <firstObserved date="2342-05-15"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Xylos</name>
+    <type>Gas Giant</type>
+    <orbitalPeriod>84.0</orbitalPeriod>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Methane</composition>
+      <pressure>200.0</pressure>
+      <temperature>85.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Xylos Prime</name>
+        <diameter>5268</diameter>
+        <hasWater>false</hasWater>
+        <discovery method="Space Probe" year="2150"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Xylossian Leviathan</species>
+        <population>5000</population>
+        <intelligenceLevel>Non-Sentient</intelligenceLevel>
+        <firstObserved date="2152-11-03"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Veridia</name>
+    <type>Ocean Planet</type>
+    <orbitalPeriod>182.5</orbitalPeriod>
+    <atmosphere>
+      <composition>Water Vapor, Oxygen, Carbon Dioxide</composition>
+      <pressure>5.0</pressure>
+      <temperature>295.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Coralia</name>
+        <diameter>2700</diameter>
+        <hasWater>true</hasWater>
+        <discovery method="Orbital Scan" year="2200"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Veridian Cetacean</species>
+        <population>250000</population>
+        <intelligenceLevel>Semi-Sentient</intelligenceLevel>
+        <firstObserved date="2205-07-20"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</ecosystem>

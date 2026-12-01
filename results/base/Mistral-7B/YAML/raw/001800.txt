@@ -1,0 +1,22 @@
+creature:
+  name: "Luminara"
+  species: "Luminis Draconis"
+  habitat:
+    type: "mountain"
+    region: "The Shimmering Peaks"
+    climate: "alpine"
+  abilities:
+    - name: "Solar Flare"
+      description: "Emits a blinding burst of light that disorients enemies within 50 meters"
+      cooldown_seconds: 120
+    - name: "Crystal Shield"
+      description: "Generates a translucent barrier that absorbs 75% of incoming damage for 10 seconds"
+      cooldown_seconds: 180
+  stats:
+    size_meters: 8.5
+    weight_kg: 1200
+    lifespan_years: 250
+    diet: "omnivore"
+  discovery:
+    discovered_by: "Dr. Elara Voss"
+    discovery_date: "2042-07-15"

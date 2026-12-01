@@ -1,0 +1,67 @@
+<planetSystem>
+  <planet>
+    <name>Xylos</name>
+    <orbitalPeriod>450.2</orbitalPeriod>
+    <discovery year="2342" method="Transit Photometry" telescope="Kepler-186f Observatory"/>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon, Trace Methane</composition>
+      <pressure>105.3</pressure>
+      <temperature>298.15</temperature>
+    </atmosphere>
+    <surface>
+      <features>
+        <feature>
+          <type>Volcanic Caldera</type>
+          <coordinates>12.5N, 34.8W</coordinates>
+        </feature>
+        <feature>
+          <type>Impact Crater</type>
+          <coordinates>-5.2S, 101.1E</coordinates>
+        </feature>
+      </features>
+    </surface>
+    <moons>
+      <moon>
+        <name>Lumara</name>
+        <diameter>3475</diameter>
+        <orbitalPeriod>7.89</orbitalPeriod>
+        <discoveredBy>Dr. Aris Thorne</discoveredBy>
+        <discoveryDate>2345-03-15</discoveryDate>
+      </moon>
+      <moon>
+        <name>Nyx</name>
+        <diameter>1820</diameter>
+        <orbitalPeriod>2.1</orbitalPeriod>
+        <discoveredBy>Jana Volkov</discoveredBy>
+        <discoveryDate>2347-11-01</discoveryDate>
+      </moon>
+    </moons>
+  </planet>
+  <planet>
+    <name>Aethel</name>
+    <orbitalPeriod>780.5</orbitalPeriod>
+    <discovery year="2355" method="Radial Velocity" telescope="Very Large Telescope"/>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Ammonia</composition>
+      <pressure>250.0</pressure>
+      <temperature>85.0</temperature>
+    </atmosphere>
+    <surface>
+      <features>
+        <feature>
+          <type>Methane Lake</type>
+          <coordinates>45.0N, 180.0W</coordinates>
+        </feature>
+      </features>
+    </surface>
+    <moons>
+      <moon>
+        <name>Io</name>
+        <diameter>2000</diameter>
+        <orbitalPeriod>1.5</orbitalPeriod>
+        <discoveredBy>Kenji Sato</discoveredBy>
+        <discoveryDate>2356-07-22</discoveryDate>
+      </moon>
+    </moons>
+  </planet>
+</planetSystem>

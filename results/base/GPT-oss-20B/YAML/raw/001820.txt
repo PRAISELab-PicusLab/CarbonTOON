@@ -1,0 +1,33 @@
+ecosystem:
+  name: "Verdant Vale"
+  location:
+    region: "Northern Hemisphere, Subtropical Zone"
+    latitude: 23.5
+    longitude: -45.2
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27
+    rainfall_mm_per_year: 1800
+  species:
+    - common_name: "Golden-winged Parrot"
+      scientific_name: "Amazona aurata"
+      population_estimate: 12000
+      conservation_status: "least concern"
+      diet: "fruits, seeds, nuts"
+      notable_adaptations:
+        - "bright plumage for mate attraction"
+        - "strong beak for cracking hard nuts"
+      sightings:
+        - date: "2025-07-14"
+          location_description: "near the eastern canopy edge"
+    - common_name: "Riverine Crocodile"
+      scientific_name: "Crocodylus niloticus"
+      population_estimate: 350
+      conservation_status: "vulnerable"
+      diet: "fish, amphibians, mammals"
+      notable_adaptations:
+        - "camouflaged skin for ambush hunting"
+        - "powerful tail for swift swimming"
+      sightings:
+        - date: "2025-06-22"
+          location_description: "upstream of the central waterfall"

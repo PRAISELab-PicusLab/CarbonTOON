@@ -1,0 +1,33 @@
+exhibit:
+  title: "Impressionist Masterpieces"
+  curator:
+    name: "Dr. Emily Thompson"
+    contact:
+      email: "emthompson@museum.org"
+      phone: "+1-202-555-0198"
+  schedule:
+    opening_date: "2026-01-10"
+    closing_date: "2026-01-17"
+  artworks:
+    - id: "A001"
+      artist: "Claire Vautrin"
+      title: "Dawn at the Seashore"
+      year: 1895
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 72.5
+        width_cm: 96.3
+      provenance:
+        - owner: "The National Art Collection"
+          acquisition_date: "1987-03-15"
+    - id: "A002"
+      artist: "Léon Bollard"
+      title: "The Red Window"
+      year: 1902
+      medium: "Acrylic on wood"
+      dimensions:
+        height_cm: 45.2
+        width_cm: 60.4
+      provenance:
+        - owner: "Private Collection of J. R. White"
+          acquisition_date: "2001-11-22"

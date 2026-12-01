@@ -1,0 +1,55 @@
+recipe:
+  title: "Classic Beef Stew"
+  author:
+    name: "Chef Martha Stewart"
+    profileUrl: "https://www.marthastewart.com"
+  ingredients[4]{name,quantity,unit}:
+    - name: " beef chuck"
+      quantity: 2
+      unit: "lbs"
+    - name: " onion"
+      quantity: 2
+      unit: "cloves"
+    - name: " carrot"
+      quantity: 1
+      unit: "medium"
+    - name: " garlic"
+      quantity: 4
+      unit: "cloves"
+  instructions[5]{stepNumber,description,timer}:
+    - stepNumber: 1
+      description: "Dice beef chuck into 1-inch cubes."
+      timer:
+        durationMinutes: 5
+        optional: false
+    - stepNumber: 2
+      description: "Sauté onions, carrots, and garlic in a large pot until softened."
+      timer:
+        durationMinutes: 10
+        optional: true
+    - stepNumber: 3
+      description: "Add broth and seasonings to the pot."
+      timer:
+        durationMinutes: 3
+        optional: true
+    - stepNumber: 4
+      description: "Bring to a simmer and let cook for 2 hours."
+      timer:
+        durationMinutes: 120
+        optional: false
+    - stepNumber: 5
+      description: "Season with salt and pepper before serving."
+      timer:
+        durationMinutes: 2
+        optional: true
+  nutrition:
+    calories: 450
+    fat: 25
+    carbohydrates: 30
+    protein: 35
+  tags:
+    - "slow cooker"
+    - "comfort food"
+    - "classic recipe"
+    - "beef"
+    - "stew"

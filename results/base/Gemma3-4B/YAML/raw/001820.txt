@@ -1,0 +1,55 @@
+ecosystem:
+  name: "Whispering Pines Preserve"
+  location:
+    region: "Northwestern United States"
+    latitude: 45.52
+    longitude: -122.68
+  climate:
+    type: "Temperate"
+    average_temperature_celsius: 10.5
+    rainfall_mm_per_year: 950
+  species:
+    - common_name: "Douglas Fir"
+      scientific_name: "Pseudotsuga menziesii"
+      population_estimate: 85000000
+      conservation_status: "Least Concern"
+      diet: "Photosynthesis"
+      notable_adaptations:
+        - "Conical shape for snow shedding"
+        - "Extensive root system for stability"
+      sightings:
+        - date: "2023-10-26"
+          location_description: "Mature trees along the western ridge"
+    - common_name: "American Pika"
+      scientific_name: "Ochotona princeps"
+      population_estimate: 150000
+      conservation_status: "Vulnerable"
+      diet: "Mosses, lichens, and wildflowers"
+      notable_adaptations:
+        - "Dense fur for insulation"
+        - "Burrowing behavior for protection"
+      sightings:
+        - date: "2024-01-15"
+          location_description: "Rock talus slope near the creek"
+    - common_name: "Northern Spotted Owl"
+      scientific_name: "Strix occidentalis caurina"
+      population_estimate: 50000
+      conservation_status: "Endangered"
+      diet: "Small mammals, birds, and reptiles"
+      notable_adaptations:
+        - "Silent flight for hunting"
+        - "Specialized hearing for detecting prey"
+      sightings:
+        - date: "2023-12-03"
+          location_description: "Old-growth forest canopy"
+    - common_name: "Red Fox"
+      scientific_name: "Vulpes vulpes"
+      population_estimate: 25000
+      conservation_status: "Least Concern"
+      diet: "Small mammals, birds, and insects"
+      notable_adaptations:
+        - "Sharp hearing"
+        - "Excellent sense of smell"
+      sightings:
+        - date: "2024-02-28"
+          location_description: "Edge of the forest near the meadow"

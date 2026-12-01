@@ -1,0 +1,19 @@
+creature:
+  name: Lumina
+  species: Aetherial Drake
+  age: 127
+  habitat:
+    region: Celestial Peaks
+    climate: Temperate mist
+  abilities[2]{type,description,power_level}:
+    Skyward Surge,Unleashes a burst of wind to lift allies,8
+    Luminous Pulse,Emits a blinding flash that stuns foes,9
+  appearance:
+    color: iridescent silver
+    size:
+      height_cm: 250
+      weight_kg: 340
+  behavior[3]:
+    - patterns: soaring patrols at dawn
+    - patterns: collecting crystal shards
+    - patterns: nesting in high cliffs

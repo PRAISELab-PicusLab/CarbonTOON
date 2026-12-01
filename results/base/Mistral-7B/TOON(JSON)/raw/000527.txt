@@ -1,0 +1,22 @@
+ecosystem:
+  name: "Verdant Expanse"
+  location:
+    region: "Tropical Rainforest"
+    coordinates:
+      latitude: 4.5
+      longitude: -74.0
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27.0
+    rainfall_mm_per_year: 3000
+  species[1]:
+    - common_name: "Emerald Glider"
+      scientific_name: "Chloris volans"
+      population_estimate: 15000
+      conservation_status: "Vulnerable"
+      diet:
+        primary_foods[3]: "nectar, fruits, insects"
+      habitat:
+        description: "Upper canopy of primary rainforest"
+        area_sq_km: 250
+      notable_behaviors[2]: "gliding between trees, nocturnal foraging"

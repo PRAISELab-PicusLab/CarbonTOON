@@ -1,0 +1,44 @@
+<creature>
+  <name>Stellara-9</name>
+  <species>Intergalactic Bioluminescent Symbiote</species>
+  <origin>
+    <planet>Thalassar-7</planet>
+    <galaxy>Orionis</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>bioluminescence</type>
+      <description>Emits blue-violet light to communicate and deter predators</description>
+      <rarity>exotic</rarity>
+    </trait>
+    <trait>
+      <type>adaptive camouflage</type>
+      <description>Changes color to match surrounding environment</description>
+      <rarity>uncommon</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>light burst</name>
+      <level>7</level>
+      <cooldown>120.5</cooldown>
+    </ability>
+    <ability>
+      <name>shimmer shield</name>
+      <level>5</level>
+      <cooldown>60.2</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>1.8</height>
+    <color>bioluminescent</color>
+    <appendages>
+      <count>4</count>
+      <type>tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2026-01-10</date>
+    <discovered_by>Exo-Explorers V-11</discovered_by>
+  </discovery>
+</creature>

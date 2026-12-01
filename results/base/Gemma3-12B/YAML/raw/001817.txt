@@ -1,0 +1,25 @@
+artifact:
+  name: "The Sunstone Diadem"
+  origin:
+    civilization: "Aztec"
+    era: "Post-Classic Period"
+  composition:
+    materials:
+      - type: "Gold"
+        percentage: 85
+      - type: "Jade"
+        percentage: 15
+  dimensions:
+    height_cm: 15.2
+    width_cm: 22.9
+    depth_cm: 7.6
+  discovery:
+    location:
+      country: "Mexico"
+      site: "Templo Mayor, Mexico City"
+    date: "2023-10-27"
+  features:
+    - description: "Intricate carvings depicting Quetzalcoatl."
+      is_unique: true
+    - description: "A central sunstone inlaid with obsidian."
+      is_unique: false

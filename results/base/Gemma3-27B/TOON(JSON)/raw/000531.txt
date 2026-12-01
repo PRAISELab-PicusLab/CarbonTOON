@@ -1,0 +1,31 @@
+creature:
+  name: Lumiflora
+  habitat:
+    region: The Sunken Grotto of Aethel
+    climate: Perpetual twilight, humid
+    terrain: Bioluminescent fungal forests, underground rivers
+  appearance:
+    color: Iridescent blues and greens, shifting with light
+    size: 1.5 meters tall, 80 kilograms
+    distinctive_features:
+      - Large, petal-like ears that filter sound
+      - Bioluminescent markings that pulse with emotion
+      - Prehensile tail covered in soft moss
+      - Delicate, insect-like wings
+  abilities:
+    primary: Empathic bioluminescence - can project emotions as visible light
+    secondary: Limited telepathy - can sense surface thoughts
+    limitations: Vulnerable to loud noises and strong emotions
+  behavior:
+    patterns: Nocturnal, spends most of the day absorbing energy from fungal blooms
+    social_structure: Small, matriarchal clans led by the oldest female
+  diet:
+    type: Fungivore
+    favorite_foods:
+      - Glowcap mushrooms
+      - Lumina spores
+  lore:
+    origin_story: Born from the tears of the moon goddess, they were created to safeguard the dreams of the sleeping world.
+    legends:
+      - title: The Weaver of Lost Memories
+        summary: A Lumiflora is said to be able to restore lost memories by weaving them into patterns of light.

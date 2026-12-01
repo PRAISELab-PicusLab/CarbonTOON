@@ -1,0 +1,27 @@
+{
+  "recipe.title": "Creamy Shrimp and Mushroom Pasta",
+  "recipe.author": "Emma Taylor",
+  "recipe.cuisine": "Italian",
+  "recipe.servings": 4,
+  "recipe.prep_time_minutes": 20,
+  "recipe.cook_time_minutes": 15,
+  "recipe.ingredients": [
+    {
+      "ingredients[0].name": "fettuccine",
+      "ingredients[0].quantity": 250.0,
+      "ingredients[0].unit": "grams"
+    }
+  ],
+  "recipe.steps": [
+    {
+      "steps[0].description": "Bring a large pot of salted water to a boil and cook the fettuccine according to the package instructions.",
+      "steps[0].duration_minutes": 8
+    }
+  ],
+  "recipe.nutrition": {
+    "nutrition.calories": 420,
+    "nutrition.fat_grams": 22,
+    "nutrition.protein_grams": 35,
+    "nutrition.carbohydrates_grams": 25
+  }
+}

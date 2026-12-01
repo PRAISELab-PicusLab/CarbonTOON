@@ -1,0 +1,29 @@
+creature:
+  name: "Luminara"
+  species: "Luminis"
+  age: 150
+  habitat:
+    type: "crystal caverns"
+    location: "The Shimmering Depths"
+    features:
+      - "bioluminescent formations"
+      - "geothermal vents"
+      - "rare mineral deposits"
+  abilities:
+    - name: "Lightweaving"
+      description: "Manipulates ambient light to create illusions or temporary barriers"
+      power_level: 8
+    - name: "Crystal Resonance"
+      description: "Communicates with and influences nearby crystalline structures"
+      power_level: 6
+  diet:
+    primary_food: "crystal-infused nectar"
+    secondary_foods:
+      - "luminous algae"
+      - "geothermal moss"
+    feeding_times:
+      - "03:00"
+      - "15:30"
+  social_behavior:
+    group_size: 7
+    hierarchy: "alpha-led"

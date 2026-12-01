@@ -1,0 +1,54 @@
+<creature>
+  <name>Zorvath Xylon</name>
+  <species>Xyloxian</species>
+  <origin>
+    <planet>Xylophia-IV</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telekinesis</type>
+      <description>Ability to move objects with the mind</description>
+      <level>8</level>
+    </ability>
+    <ability>
+      <type>Telepathy</type>
+      <description>Ability to read and communicate through thoughts</description>
+      <level>9</level>
+    </ability>
+    <ability>
+      <type>Energy Projection</type>
+      <description>Ability to project energy blasts from the hands</description>
+      <level>7</level>
+    </ability>
+  </abilities>
+  <physical_traits>
+    <height>210</height>
+    <weight>80</weight>
+    <eye_color>Blue-Green</eye_color>
+    <limbs>
+      <count>4</count>
+      <type>Tentacle</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <birth_date>1990-02-15T00:00:00Z</birth_date>
+    <events>
+      <event>
+        <title>First Contact</title>
+        <year>2010</year>
+        <impact>Established diplomatic relations with Earth</impact>
+      </event>
+      <event>
+        <title>Galactic Ambassador</title>
+        <year>2015</year>
+        <impact>Appointed as ambassador to the Galactic Council</impact>
+      </event>
+      <event>
+        <title>Intergalactic Conflict</title>
+        <year>2020</year>
+        <impact>Played a key role in resolving the conflict between warring planets</impact>
+      </event>
+    </events>
+  </history>
+</creature>

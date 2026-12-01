@@ -1,0 +1,79 @@
+recipe:
+  title: "Spicy Shrimp Scampi with Linguine"
+  author:
+    name: "Isabella Rossi"
+    profile_url: "https://www.example.com/isabellarossi"
+  metadata:
+    cuisine: "Italian"
+    difficulty: "Medium"
+    servings: 4
+    tags:
+      - "seafood"
+      - "pasta"
+      - "spicy"
+      - "dinner"
+  ingredients:
+    - name: "Shrimp"
+      quantity: 1
+      unit: "lb"
+      optional: false
+    - name: "Linguine"
+      quantity: 16
+      unit: "oz"
+      optional: false
+    - name: "Garlic"
+      quantity: 6
+      unit: "cloves"
+      optional: false
+    - name: "Butter"
+      quantity: 0.5
+      unit: "cup"
+      optional: false
+    - name: "White Wine"
+      quantity: 0.5
+      unit: "cup"
+      optional: true
+    - name: "Red Pepper Flakes"
+      quantity: 1
+      unit: "tsp"
+      optional: true
+    - name: "Lemon Juice"
+      quantity: 2
+      unit: "tbsp"
+      optional: false
+    - name: "Parsley"
+      quantity: 0.25
+      unit: "cup"
+      optional: true
+  steps:
+    - instruction: "Cook linguine according to package directions."
+      duration_minutes: 10
+      tools:
+        - "Large pot"
+        - "Colander"
+    - instruction: "While pasta cooks, melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook until fragrant, about 1 minute."
+      duration_minutes: 2
+      tools:
+        - "Large skillet"
+        - "Spatula"
+    - instruction: "Add shrimp to the skillet and cook until pink and opaque, about 3-4 minutes."
+      duration_minutes: 4
+      tools:
+        - "Large skillet"
+        - "Spatula"
+    - instruction: "Pour in white wine (if using) and lemon juice. Bring to a simmer and cook for 1 minute."
+      duration_minutes: 1
+      tools:
+        - "Large skillet"
+        - "Spatula"
+    - instruction: "Add cooked linguine to the skillet and toss to coat. Stir in parsley."
+      duration_minutes: 2
+      tools:
+        - "Large skillet"
+        - "Tongs"
+  nutritional_info:
+    calories: 550
+    macros:
+      protein: 35
+      fat: 25
+      carbohydrates: 60

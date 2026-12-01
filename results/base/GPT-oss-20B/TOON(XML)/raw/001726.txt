@@ -1,0 +1,25 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Giovanni Rossi
+    contact:
+      email: giovanni.rossi@example.com
+  ingredients[3]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Pancetta,100,grams
+    Egg yolks,4,units
+  steps[3]{instruction,duration,tip}:
+    Boil water and cook spaghetti until al dente,PT10M,Use a large pot to avoid sticking.
+    Fry pancetta until crisp,PT5M,Keep heat moderate to avoid burning.
+    Whisk eggs with cheese and combine with pasta,PT3M,Stir quickly to prevent scrambling.
+  nutrition:
+    calories: 650
+    fat: 25
+    protein: 20
+    carbohydrates: 80
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags[2]{label}:
+      Quick
+      Classic

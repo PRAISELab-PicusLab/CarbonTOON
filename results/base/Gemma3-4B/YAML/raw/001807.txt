@@ -1,0 +1,30 @@
+creature:
+  name: "Xylar"
+  species: "Chrysalidoid"
+  origin:
+    planet: "Aethel"
+    galaxy: "Andromeda-Prime"
+  abilities:
+    - type: "Bio-luminescence"
+      description: "Xylar can emit intense, shifting patterns of light from its body, used for communication and defense."
+      power_level: 8
+    - type: "Temporal Distortion"
+      description: "Xylar can briefly manipulate the flow of time around itself, creating localized distortions."
+      power_level: 6
+  physical_traits:
+    height_cm: 210
+    coloration: "Iridescent teal with shifting violet patterns"
+    limbs:
+      count: 6
+      types: ["arm", "tentacle", "leg", "tentacle", "leg", "arm"]
+  history:
+    first_sighting:
+      date: "2347-03-15"
+      location: "Proxima Centauri b, Observation Post 7"
+    known_encounters:
+      - date: "2352-11-02"
+        description: "Initial contact with the Terran Exploration Fleet resulted in a brief, non-hostile exchange of information."
+      - date: "2361-07-28"
+        description: "A scouting party encountered a large Xylar colony, observing their complex social structures."
+      - date: "2375-05-10"
+        description: "A research vessel detected unusual temporal fluctuations near Aethel, linked to Xylar activity."

@@ -1,0 +1,29 @@
+creature:
+  species: Lumiflora Sylvani
+  habitat:
+    region: Redwood National and State Parks, California
+    climate: Temperate rainforest
+  appearance:
+    color: Bioluminescent teal and emerald
+    size: 1.5m
+  abilities:
+    primary: Photosynthesis and limited teleportation via root systems
+    secondary: Empathic communication with plant life
+  diet:
+    type: Herbivore
+    frequency: Daily, supplemented by atmospheric moisture
+  behavior:
+    social_structure: Solitary, with occasional communal root networks
+    active_hours: Primarily nocturnal
+  offspring:
+    count: 2
+    list[2]:
+      - name: Lyra
+        age: 6
+        traits[3]: resilient, quick-growing, vibrant glow
+      - name: Orion
+        age: 6
+        traits[2]: cautious, strong roots, muted luminescence
+  discovery:
+    year: 2023
+    discoverer: Dr. Vivian Holloway and the Redwood Ecology Team

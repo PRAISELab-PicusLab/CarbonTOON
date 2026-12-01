@@ -1,0 +1,19 @@
+creature:
+  name: Zyphor
+  species: Xel'Naga
+  age: 142
+  origin:
+    planet: Vespera
+    galaxy: Andromeda
+  abilities[2]{type,power_level}:
+    telepathy,85
+    graviton,70
+  appearance:
+    color: emerald
+    size: large
+    limbs:
+      count: 8
+      types[3]: tentacle,claw,wing
+  companions[2]{name,species,role}:
+    Luna,Stellar,Guardian
+    Kairo,Quantum,Scout

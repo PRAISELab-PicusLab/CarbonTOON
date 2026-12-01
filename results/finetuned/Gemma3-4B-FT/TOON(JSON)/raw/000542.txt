@@ -1,0 +1,68 @@
+recipe:
+  name: Emerald Citrus Salmon with Forbidden Rice & Pistachio Dust
+  cuisine: Mediterranean-inspired
+  difficulty: medium
+  prep_time_minutes: 30
+  cook_time_minutes: 25
+  ingredients:
+    - name: Fresh Salmon Fillet
+      quantity: 450
+      unit: grams
+    - name: Forbidden Rice
+      quantity: 1
+      unit: cup
+    - name: Blood Orange Juice
+      quantity: 1
+      unit: cup
+    - name: Lemon Juice
+      quantity: 2
+      unit: tablespoons
+    - name: Olive Oil
+      quantity: 2
+      unit: tablespoons
+    - name: Fresh Thyme
+      quantity: 1
+      unit: tablespoon
+    - name: Pistachios
+      quantity: 1/2
+      unit: cup
+    - name: Salt
+      quantity: 1/2
+      unit: teaspoon
+    - name: Black Pepper
+      quantity: 1/4
+      unit: teaspoon
+  steps[7]:
+    - step_number: 1
+      instruction: Preheat oven to 400°F (200°C).
+      duration_minutes: 2
+      tools[1]: Oven
+    - step_number: 2
+      instruction: Place salmon fillets on a baking sheet lined with parchment paper.
+      duration_minutes: 3
+      tools[1]: Baking sheet
+    - step_number: 3
+      instruction: Drizzle with olive oil, lemon juice, and thyme. Season with salt and pepper.
+      duration_minutes: 5
+      tools[1]: Spoon
+    - step_number: 4
+      instruction: Bake for 12-15 minutes, or until salmon is cooked through.
+      duration_minutes: 10
+      tools[1]: Oven
+    - step_number: 5
+      instruction: While salmon is baking, rinse and drain the Forbidden Rice. Cook according to package instructions.
+      duration_minutes: 25
+      tools[1]: Pot with Lid
+    - step_number: 6
+      instruction: Prepare the Pistachio Dust: Pulse pistachios in a food processor until finely ground.
+      duration_minutes: 5
+      tools[1]: Food Processor
+    - step_number: 7
+      instruction: Serve salmon over a bed of Forbidden Rice, garnished with a sprinkle of Pistachio Dust and an extra squeeze of lemon.
+      duration_minutes: 2
+      tools[1]: Serving Spoon
+  nutrition:
+    calories: 450
+    protein_grams: 40
+    carbs_grams: 50
+    fat_grams: 30

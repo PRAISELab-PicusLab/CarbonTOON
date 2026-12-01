@@ -1,0 +1,43 @@
+<book>
+  <title>The Obsidian Labyrinth</title>
+  <author>
+    <name>Evelyn Blackwood</name>
+    <birthYear>1985</birthYear>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Starlight Publishing</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Fantasy</name>
+      <popularity>88</popularity>
+    </genre>
+    <genre>
+      <name>Mystery</name>
+      <popularity>75</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>The Whispering Gate</title>
+      <pages>32</pages>
+    </chapter>
+    <chapter>
+      <title>Shadows of the Past</title>
+      <pages>45</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Amelia Stone</reviewer>
+      <rating>4.5</rating>
+      <date>2024-03-15</date>
+    </review>
+    <review>
+      <reviewer>Daniel Hayes</reviewer>
+      <rating>3.8</rating>
+      <date>2024-03-20</date>
+    </review>
+  </reviews>
+</book>

@@ -1,0 +1,25 @@
+brewery:
+  name: "Copper Kettle Brews"
+  location:
+    city: Asheville
+    country: United States
+  founded_year: 1998
+  owner: "Eleanor Vance"
+  tours:
+    available: true
+    schedule[2]:
+      - Monday
+      - Wednesday
+  tours_2:
+      duration: "1 hour"
+      group_size_limit: 15
+      cost: 15.00
+  languages_supported[2]: English,Spanish
+  tours_1:
+    duration: "60 minutes"
+    type: Brewery Experience
+    description: Private, in-depth tour focusing on brewing methods and barrel aging.
+  awards[3]{title,year,organization}:
+    Best Small Brewery,2022,Asheville Beer Association
+    Golden Pint Award,2021,"Regional Beer Critic"
+    Craft Brewery of the Year,2020,U.S. Beer Ratings

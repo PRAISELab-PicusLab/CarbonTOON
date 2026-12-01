@@ -1,0 +1,23 @@
+recipe:
+  title: Spaghetti Bolognese
+  author:
+    name: Mario Rossi
+    contact:
+      email: mario.rossi@example.com
+      phone: +1-555-123-4567
+  ingredients[1]{name,quantity,unit}:
+    spaghetti,200,grams
+  instructions[1]:
+    - order: 1
+      description: Cook spaghetti according to package instructions.
+      duration:
+        minutes: 10
+  nutrition:
+    calories: 850
+    fat:
+      grams: 25.5
+      type: saturated
+    carbohydrates:
+      grams: 95
+    protein:
+      grams: 40

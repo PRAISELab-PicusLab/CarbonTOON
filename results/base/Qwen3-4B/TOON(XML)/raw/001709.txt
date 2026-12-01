@@ -1,0 +1,25 @@
+creature:
+  key: Glimmerwisp
+  habitat:
+    region: Aurora Tundra
+    climate: Polar climate with high winds and low temperatures
+    features[2]:
+      - Frosted bioluminescent flora
+      - Fissure-lit geysers
+  anatomy:
+    limbs:
+      count: 4
+      type: Tentacles
+    senses[1]:
+      - name: Echolocation
+        range: 100 meters
+  behavior:
+    diet: Carnivore
+    activity_cycle: Nocturnal
+    social_structure: Solitary
+  abilities[1]:
+    - name: Luminous Maw
+      description: Emits a blinding light to disorient prey
+      rarity: Rare
+  discovery:
+    discovery_date: 2025-12-15T08:00:00Z

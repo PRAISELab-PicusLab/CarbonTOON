@@ -1,0 +1,28 @@
+artifact:
+  name: The Sunstone of Quetzal
+  origin: Mesoamerica, Teotihuacan
+  materials:
+    - Obsidian
+    - Jade
+    - Gold
+  discovery:
+    year: 1938
+    discoverer: Dr. Emilia Hernandez
+  dimensions:
+    height_cm: 25.5
+    width_cm: 18.2
+    depth_cm: 7.1
+  features:
+    - type: Solar Disk
+      description: A meticulously carved obsidian disk depicting the sun god.
+      condition: Excellent
+    - type: Hieroglyphic Inscriptions
+      description: Complex glyphs detailing calendrical cycles and royal lineage.
+  provenance:
+    previous_owners:
+      - Private Collection, Mexico City
+      - Lord Ashworth, England
+    auction_history:
+      - date: "1972-05-15T00:00:00Z"
+        price_usd: 125000.00
+        auction_house: Sotheby's, London

@@ -1,0 +1,32 @@
+creature{
+  name: "Silvanus Nocturne"
+  biology:
+    skin_type: "Chitinous, iridescent"
+    size: "Approximately 1.5 meters tall"
+    lifespan: "Estimated 80-120 years"
+    reproduction: "Oviparous, lays clutches of 3-5 eggs"
+  anatomy:
+    limbs[2]{
+      count: 2
+      type: "Legs"
+    }
+    sensory_organs{
+      name: "Echolocation"
+      range: "Up to 500 meters"
+    }
+    eyes: "Large, forward-facing, sensitive to low light"
+  habitat:
+    region: "The Whispering Caves of Aethelgard"
+    climate: "Cool, humid, with frequent subterranean streams"
+    features: "Luminescent fungi, intricate cave formations, high mineral content"
+  behavior:
+    diet: "Carnivorous, primarily feeds on cave insects and small reptiles"
+    activity_cycle: "Nocturnal"
+    social_structure: "Solitary"
+  abilities:
+    name: "Shadow Meld"
+    description: "Can briefly blend into shadows, becoming nearly invisible."
+    rarity: "Rare"
+  discovery:
+    discovery_date: "2024-03-15T14:30:00Z"
+}

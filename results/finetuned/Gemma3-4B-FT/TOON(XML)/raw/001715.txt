@@ -1,0 +1,21 @@
+tooon
+name: Xylar'thul'gon Prime
+species: Silurian Prime
+origin:
+  planet: Kryll'voss
+  galaxy: Andromeda-Theta
+abilities[3]{type,description,level}:
+  Biokinesis,Control of biological processes in living organisms.,9
+  Phase Shifting,The ability to transition between solid and gaseous states.,8
+  Telepathic Communication,Capable of communicating directly with the minds of other beings.,7
+history[3]{title,year,impact}:
+  Origin Ceremony,2400,Established the Silurian Prime Council.
+  First Contact with the Zylon Collective,2512,Led to a complex technological and cultural exchange.
+  Emergence of the Shadow Plague,2585,Caused widespread casualties and forced the Silurians into seclusion.
+physical_traits:
+  height: 220
+  weight: 75
+  eye_color: Amethyst
+  limbs[2]{count,type}:
+    3,Multiple Tentacles
+    2.0,Biomimetic Wings

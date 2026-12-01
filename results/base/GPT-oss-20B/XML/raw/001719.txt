@@ -1,0 +1,51 @@
+<recipe>
+  <title>Classic Lasagna</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Lasagna Noodles</name>
+      <quantity>12</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Ground Beef</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat the oven to 375°F (190°C).</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Cook the lasagna noodles according to package instructions.</description>
+      <duration>
+        <minutes>8</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat>
+      <grams>35</grams>
+      <type>saturated</type>
+    </fat>
+    <carbohydrates>
+      <grams>60</grams>
+    </carbohydrates>
+    <protein>
+      <grams>40</grams>
+    </protein>
+  </nutrition>
+</recipe>

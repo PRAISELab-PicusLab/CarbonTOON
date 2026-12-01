@@ -1,0 +1,35 @@
+<creature>
+  <name>Thalassar the Everbloom</name>
+  <species>Hydranaut</species>
+  <age>1,200</age>
+  <habitat>
+    <region>Perpetual Tides</region>
+    <climate>Temperate with year-round mist</climate>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Elemental Breath</name>
+      <powerLevel>85</powerLevel>
+      <element>fire</element>
+    </ability>
+    <ability>
+      <name>Tidal Surge</name>
+      <powerLevel>70</powerLevel>
+      <element>water</element>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>2.3</height>
+    <color>emerald green</color>
+    <features>
+      <feature>
+        <type>horn</type>
+        <description>Curved, bioluminescent spire at the head</description>
+      </feature>
+      <feature>
+        <type>tail</type>
+        <description>Whip-like appendage with alternating color patterns</description>
+      </feature>
+    </features>
+  </appearance>
+</creature>

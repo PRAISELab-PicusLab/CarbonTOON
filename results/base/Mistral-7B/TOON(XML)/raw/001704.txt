@@ -1,0 +1,37 @@
+<recipe>
+    <title>Spaghetti Carbonara</title>
+    <author>
+        <name>Maria Rossi</name>
+        <contact>
+            <email>maria.rossi@example.com</email>
+        </contact>
+    </author>
+    <ingredients>
+        <ingredient>
+            <name>Spaghetti</name>
+            <quantity>400</quantity>
+            <unit>grams</unit>
+            <optional>false</optional>
+        </ingredient>
+    </ingredients>
+    <instructions>
+        <step>
+            <description>Boil water in a large pot and add a pinch of salt.</description>
+            <duration_minutes>5</duration_minutes>
+            <tools>
+                <tool>
+                    <name>Large pot</name>
+                    <required>true</required>
+                </tool>
+            </tools>
+        </step>
+    </instructions>
+    <nutrition>
+        <calories>650</calories>
+        <fat_grams>25.3</fat_grams>
+        <protein_grams>28.5</protein_grams>
+    </nutrition>
+    <tags>
+        <tag>Italian</tag>
+    </tags>
+</recipe>

@@ -1,0 +1,24 @@
+artifact:
+  name: Artifact Name
+  origin:
+    civilization: Ancient Civilization
+    era: Historical Era
+  materials[2]:
+    - type: Primary Material
+      provenance: Geographical Provenance
+    - type: Secondary Material
+      provenance: Historical Provenance
+  dimensions:
+    height_cm: 50
+    width_cm: 30
+    depth_cm: 10
+  inscriptions[1]:
+    - language: Ancient Language
+      translation: English Translation
+      position: Physical Location
+  current_location:
+    museum: Museum Name
+    display_case: Display Case
+  discovery:
+    date: 2022-01-01
+    discoverer: Discoverer Name

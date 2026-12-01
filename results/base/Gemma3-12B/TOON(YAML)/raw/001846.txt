@@ -1,0 +1,24 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin:
+    civilization: "Zargothian"
+    era: "Age of Whispers"
+  materials:
+    primary: "Obsidian"
+    secondary: "Silver"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.1
+  features[2]:
+    - description: "Intricate carvings of serpentine figures adorn the surface."
+      type: "Engraving"
+    - description: "A small, rotating mechanism is embedded within the amulet."
+      type: "Mechanism"
+  provenance:
+    previous_owners[1]:
+      name: "Lord Valerius Thorne"
+      acquisition_year: 1928
+    discovery:
+      location: "Ruins of Xylos, Southern Desert"
+      date: "2023-11-15"

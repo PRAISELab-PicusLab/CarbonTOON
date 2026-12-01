@@ -1,0 +1,53 @@
+<creature>
+  <name>Aurelia the Sky Serpent</name>
+  <species>Celestial Serpent</species>
+  <age>842</age>
+  <habitat>
+    <region>Floating Isles of Zephyria</region>
+    <climate>Temperate with perpetual aurora winds</climate>
+    <resources>Crystaline mist, luminous flora, floating mineral deposits</resources>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Flight</type>
+      <level>10</level>
+      <description>Glides effortlessly through the upper atmosphere, creating gusts with a flick of its tail.</description>
+    </ability>
+    <ability>
+      <type>Invisibility</type>
+      <level>7</level>
+      <description>Can become unseen to the naked eye by refracting surrounding light through its scales.</description>
+    </ability>
+    <ability>
+      <type>Storm Summoning</type>
+      <level>9</level>
+      <description>Summons thunderclouds and directs lightning bolts toward foes or to nourish the isles.</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>Opalescent silver</color>
+    <size>Length: 150 meters, Wingspan: 200 meters</size>
+    <distinctiveMarkings>Glowing rune patterns along the spine that pulse with each heartbeat.</distinctiveMarkings>
+  </appearance>
+  <history>
+    <origin>Born from the first sunrise over the primordial sea.</origin>
+    <legend>It is said that Aurelia once wrapped her coils around the moon, slowing its descent and granting the world an extra night of harvest.</legend>
+  </history>
+  <relationships>
+    <relationship>
+      <relatedTo>Lord Zephyrus, Wind Guardian</relatedTo>
+      <relationshipType>Ally</relationshipType>
+      <duration>centuries</duration>
+    </relationship>
+    <relationship>
+      <relatedTo>Obsidian Drake of the Abyss</relatedTo>
+      <relationshipType>Rival</relationshipType>
+      <duration>500 years</duration>
+    </relationship>
+    <relationship>
+      <relatedTo>Celestial Council of Stars</relatedTo>
+      <relationshipType>Protector</relationshipType>
+      <duration>centuries</duration>
+    </relationship>
+  </relationships>
+</creature>

@@ -1,0 +1,71 @@
+<recipe>
+  <title>Creamy Avocado Pasta</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>
+      <email>sarah.johnson@example.com</email>
+      <phone>+1 555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon juice</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>2</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook pasta according to package instructions until al dente. Drain and set aside.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>In a blender, combine avocado, lemon juice, garlic, and olive oil. Blend until smooth to create the avocado sauce.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Toss the cooked pasta in the avocado sauce until well coated.</instruction>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <instruction>Garnish with fresh herbs and serve immediately.</instruction>
+      <duration_minutes>2</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Mediterranean</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Vegan</tag>
+      <tag>Quick</tag>
+      <tag>Dairy-Free</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>18</fat_grams>
+    <protein_grams>8</protein_grams>
+    <carbs_grams>42</carbs_grams>
+  </nutrition>
+</recipe>

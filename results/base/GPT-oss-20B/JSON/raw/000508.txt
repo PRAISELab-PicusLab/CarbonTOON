@@ -1,0 +1,41 @@
+{
+  "species": {
+    "name": "Glowing Reef Turtle",
+    "habitat": {
+      "type": "ocean",
+      "climate": "tropical",
+      "continents": ["Asia", "Australia"]
+    },
+    "lifespan": {
+      "average_years": 80,
+      "max_recorded": 120
+    },
+    "diet": {
+      "primary": "seaweed",
+      "secondary": ["small fish", "crustaceans"]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 150,
+        "weight_kg": 200
+      },
+      "coloration": {
+        "primary_colors": ["emerald green", "golden"]
+      }
+    },
+    "behavior": {
+      "migration_patterns": null,
+      "social_structure": "solitary"
+    },
+    "discovery": {
+      "discovery_date": "2023-07-15",
+      "discoverers": [
+        {
+          "name": "Dr. Elena Marquez",
+          "affiliation": "Marine Biology Institute, University of Barcelona",
+          "contribution": "identified and documented the species during a coral reef survey"
+        }
+      ]
+    }
+  }
+}

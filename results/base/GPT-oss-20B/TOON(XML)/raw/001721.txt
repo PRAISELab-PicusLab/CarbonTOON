@@ -1,0 +1,18 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Mario Rossi
+    contact:
+      email: mario.rossi@example.com
+      phone: +39 123 456 7890
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    prep_time_minutes: 30
+    tags[4]: Italian,Pasta,Quick,Classic
+  ingredients[1]{name,quantity,unit,optional}:
+    Spaghetti,200,grams,false
+  steps[1]:
+    - description: Cook the spaghetti in salted boiling water until al dente.
+      duration_minutes: 10
+      tools[2]: pot,stove

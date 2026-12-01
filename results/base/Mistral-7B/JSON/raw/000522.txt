@@ -1,0 +1,46 @@
+{
+  "expedition": {
+    "mission_name": "Stellar Horizon",
+    "leader": {
+      "name": "Dr. Eleanor Voss",
+      "rank": "Mission Commander",
+      "contact": {
+        "email": "e.voss@stellarhorizon.gov",
+        "phone": "+12025551234"
+      }
+    },
+    "crew": [
+      {
+        "name": "Lieutenant Marcus Kane",
+        "role": "Chief Engineer",
+        "skills": ["Propulsion Systems", "AI Integration", "Emergency Repairs"]
+      },
+      {
+        "name": "Dr. Priya Desai",
+        "role": "Exobiologist",
+        "skills": ["Microbiology", "Planetary Geology", "Field Sampling"]
+      }
+    ],
+    "destination": {
+      "planet": "Proxima Centauri b",
+      "coordinates": {
+        "latitude": 45.321,
+        "longitude": -120.456
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Oxygen Tanks",
+        "quantity": 50
+      },
+      {
+        "item": "Emergency Rations",
+        "quantity": 200
+      },
+      {
+        "item": "Medical Supplies",
+        "quantity": 15
+      }
+    ]
+  }
+}

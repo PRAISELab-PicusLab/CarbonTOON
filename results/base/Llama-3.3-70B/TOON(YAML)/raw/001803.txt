@@ -1,0 +1,41 @@
+museum:
+  name: National Art Museum
+  location:
+    city: New York
+    country: USA
+  founded_year: 1920
+  director:
+    full_name: Emily J. Miller
+    tenure_years: 10
+  galleries[2]:
+    - title: Modern Art
+      floor: 2
+      artworks[3]:
+        - artist: Claude Monet
+          title: Water Lilies
+          year_created: 1919
+          medium: Oil on canvas
+          on_display: true
+        - artist: Pablo Picasso
+          title: Guernica
+          year_created: 1937
+          medium: Oil on canvas
+          on_display: false
+        - artist: Vincent van Gogh
+          title: Starry Night
+          year_created: 1889
+          medium: Oil on canvas
+          on_display: true
+    - title: Contemporary Art
+      floor: 3
+      artworks[2]:
+        - artist: Andy Warhol
+          title: Campbell's Soup Cans
+          year_created: 1962
+          medium: Silkscreen
+          on_display: true
+        - artist: Frida Kahlo
+          title: The Two Fridas
+          year_created: 1939
+          medium: Oil on canvas
+          on_display: true

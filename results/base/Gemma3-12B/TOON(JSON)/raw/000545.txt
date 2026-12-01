@@ -1,0 +1,25 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    civilization: Ancient Egyptian
+    epoch: Ptolemaic Period
+  materials[2]:
+    - type: Granodiorite
+      provenance: Aswan quarries
+    - type: Pigment
+      provenance: Unknown
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[3]:
+    - description: Hieroglyphic text
+      estimated_age_years: 2500
+    - description: Demotic script
+      estimated_age_years: 2500
+    - description: Greek text
+      estimated_age_years: 2500
+  inscriptions:
+    language: Greek
+    text: "Decree issued at Memphis, year 19 of Ptolemy V"
+    translation: "Decree issued at Memphis, year 19 of Ptolemy V"

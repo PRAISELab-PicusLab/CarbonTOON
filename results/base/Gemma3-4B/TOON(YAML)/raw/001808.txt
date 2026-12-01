@@ -1,0 +1,23 @@
+creature:
+  name: "Zephyr"
+  species: "Sky Serpent"
+  age: 157
+  habitat:
+    region: "The Azure Peaks"
+    climate: "Temperate, with frequent high winds"
+  abilities:
+    - type: "Aerokinesis"
+      description: "Zephyr can manipulate air currents, creating gusts, shields, and even short bursts of flight."
+      power_level: 8
+    - type: "Echo Location"
+      description: "Using high-pitched sonic pulses, Zephyr can map its surroundings and detect prey or predators."
+      power_level: 7
+  appearance:
+    color: "Cerulean Blue"
+    size:
+      height_cm: 2.5
+      weight_kg: 85
+  behavior:
+    - "Solitary and territorial"
+    - "Obsessive collector of shiny objects"
+    - "Vocalizes with melodic whistles"

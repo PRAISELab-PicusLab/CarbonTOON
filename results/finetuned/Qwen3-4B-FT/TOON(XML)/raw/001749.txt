@@ -1,0 +1,23 @@
+planet:
+  name: Thalassia-9
+  type: Ice Giant
+  orbitalPeriod: 365
+  discovery:
+    year: 2088
+    method: Direct Imaging
+    discoverer: "Exoplanet Discovery Team, JPL"
+  atmosphere:
+    composition: Nitrogen,Hydrogen,Helium,Ammonia
+    pressure: 7.8
+  moons[2]:
+    - name: Thalassia-IX
+      diameter: 2500
+      hasSubsurfaceOcean: true
+    - name: Thalassia-X
+      diameter: 2000
+      hasSubsurfaceOcean: false
+  rings:
+    hasRings: true
+    ring[2]:
+      width[2]: 10000,20000
+      composition: Ice,Rock,Metal,Carbonaceous Material

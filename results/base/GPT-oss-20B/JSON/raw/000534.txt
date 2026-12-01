@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "Bronze Sword of the Hittites",
+    "origin": {
+      "culture": "Hittite",
+      "estimated_period": "Late Bronze Age"
+    },
+    "materials": [
+      "bronze",
+      "iron",
+      "wood"
+    ],
+    "dimensions": {
+      "height_cm": 70,
+      "width_cm": 5,
+      "depth_cm": 2
+    },
+    "provenance": {
+      "previous_owners": [
+        {
+          "name": "Dr. Emily Carter",
+          "acquisition_year": 1998
+        },
+        {
+          "name": "National Museum of Antiquities",
+          "acquisition_year": 2005
+        }
+      ]
+    },
+    "restoration_history": [
+      {
+        "date": "2010-06-15",
+        "description": "Reinforced handle and cleaned patina",
+        "restorer": "Archaeological Conservation Lab"
+      }
+    ],
+    "exhibition_records": [
+      {
+        "venue": "Museum of Ancient Civilizations"
+      },
+      {
+        "venue": "International Heritage Expo"
+      }
+    ]
+  }
+}

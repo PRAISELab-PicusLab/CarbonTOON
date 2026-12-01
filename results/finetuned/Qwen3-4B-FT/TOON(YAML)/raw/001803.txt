@@ -1,0 +1,36 @@
+museum:
+  name: The Great Art Repository
+  location:
+    city: Veridonia
+    country: Elarion
+    founded_year: 1892
+  director:
+    full_name: Dr. Lysandra Viremont
+    tenure_years: 35
+  galleries[2]:
+    - title: Classical Masterpieces
+      floor: 1
+      artworks[3]:
+        - artist: Vincent van Gogh
+          title: "The Starry Night"
+          year_created: 1889
+          medium: Oil on canvas
+          on_display: true
+        - artist: Salvador Dalí
+          title: The Persistence of Memory
+          year_created: 1931
+          medium: Oil on canvas
+          on_display: false
+    - title: Modern Innovations
+      floor: 2
+      artworks[2]:
+        - artist: Pablo Picasso
+          title: Les Demoiselles d'Avignon
+          year_created: 1907
+          medium: Oil on canvas
+          on_display: true
+        - artist: Jackson Pollock
+          title: Number 1A, 1948
+          year_created: 1948
+          medium: Drip painting
+          on_display: true

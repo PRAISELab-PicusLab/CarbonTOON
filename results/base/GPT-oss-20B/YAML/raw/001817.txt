@@ -1,0 +1,25 @@
+artifact:
+  name: Golden Sarcophagus of Tutankhamun
+  origin:
+    civilization: Ancient Egypt
+    era: New Kingdom
+  composition:
+    materials:
+      - type: Gold
+        percentage: 95
+      - type: Lapis Lazuli
+        percentage: 5
+  dimensions:
+    height_cm: 120
+    width_cm: 60
+    depth_cm: 30
+  discovery:
+    date: 1922-11-02
+    location:
+      country: Egypt
+      site: Valley of the Kings
+  features:
+    - description: Intricate hieroglyphic carvings
+      is_unique: true
+    - description: Embedded with rare gemstones
+      is_unique: false

@@ -1,0 +1,21 @@
+museum:
+  name: The Aethelred Museum of Historical Antiquities
+  city: Oakhaven
+  country: Eldoria
+  established_year: 1888
+  location:
+    street: 123 Silverwood Lane
+    zip_code: 99123
+  director:
+    full_name: Lady Beatrice Hawthorne
+    tenure_years: 27
+  visitor_statistics:
+    annual_visitors: 125000
+    last_updated: "2024-10-27T10:30:00Z"
+collections[3]{title,category,items_count,curator}:
+  Ancient Eldorian Artifacts,Archaeological,872,Professor Eldrin Blackwood
+  Renaissance Art & Sculpture,Art History,356,Ms. Seraphina Thorne
+  Folklore & Mythology Archive,Cultural Studies,149,Mr. Silas Finch
+  highlights[2]{name,origin,year,description}:
+    The Crimson Crown of King Aethelred I,Eldoria,1260-"A stunning example of Elven craftsmanship, believed to have magical properties."
+    The Weaver's Loom of Silverwood,"Silverwood Region",1795-Used by Master Weaver Lyra Blackwood to create the tapestry depicting the founding of Oakhaven.

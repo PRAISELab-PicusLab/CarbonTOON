@@ -1,0 +1,25 @@
+exhibit:
+  title: "Echoes of the Past"
+  curator:
+    name: "Dr. Eleanor Vance"
+    email: "eleanor.vance@museum.edu"
+  artworks[1]:
+    artist: "Renoir, Pierre-Auguste"
+    title: "Dance at Le Moulin de la Galette"
+    year_created: 1876
+    medium: "oil on canvas"
+    dimensions:
+      height_cm: 122
+      width_cm: 148
+      depth_cm: 0
+    provenance:
+      previous_owners:
+        - "Alfred Chauchard"
+        - "Paul Durand-Ruel"
+      acquisition_date: "1928-05-15"
+    on_display: true
+    tags:
+      - "Impressionism"
+      - "Dance"
+      - "Parisian Life"
+  opening_date: "2024-11-20"

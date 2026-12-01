@@ -1,0 +1,27 @@
+artifact:
+  metadata:
+    name: Official Artifact Designation
+    discovery_date: 2022-01-01
+    origin_civilization: Ancient Civilization Name
+    current_location: Museum or Storage Location
+  specifications:
+    dimensions:
+      length_cm: 10
+      width_cm: 5
+      height_cm: 2
+    materials[2]: Material 1, Material 2
+    age_years: 2000
+  analysis:
+    hypotheses[2]:
+      - summary: Initial Hypothesis Summary
+        confidence_score: 0.8
+      - summary: Alternative Hypothesis Summary
+        confidence_score: 0.2
+    researchers[2]:
+      - name: Researcher 1 Full Name
+        institution: Researcher 1 Institution
+        contribution: Researcher 1 Contribution
+      - name: Researcher 2 Full Name
+        institution: Researcher 2 Institution
+        contribution: Researcher 2 Contribution
+  related_artifacts[2]: Related Artifact 1, Related Artifact 2

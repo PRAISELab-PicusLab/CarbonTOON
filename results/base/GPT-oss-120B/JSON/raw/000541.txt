@@ -1,0 +1,55 @@
+{
+  "museum": {
+    "name": "National Art Gallery",
+    "established_year": 1925,
+    "director": "Dr. Eleanor Whitaker",
+    "location": {
+      "city": "Metropolis",
+      "country": "Freedonia"
+    },
+    "opening_hours": {
+      "weekdays": "09:00-18:00",
+      "weekends": "10:00-17:00"
+    },
+    "exhibits": [
+      {
+        "title": "Sunset Over the Harbor",
+        "artist": "Liam Ortega",
+        "year_created": 1987,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 85.5,
+          "width_cm": 120.0
+        },
+        "on_display": true,
+        "provenance": [
+          {
+            "owner": "Private Collector – Maria Delgado",
+            "acquisition_date": "1990-04-15"
+          },
+          {
+            "owner": "National Art Gallery",
+            "acquisition_date": "1992-09-01"
+          }
+        ]
+      },
+      {
+        "title": "Abstract Forms",
+        "artist": "Aisha Khan",
+        "year_created": 2003,
+        "medium": "Acrylic on mixed media",
+        "dimensions": {
+          "height_cm": 150,
+          "width_cm": 200
+        },
+        "on_display": false,
+        "provenance": [
+          {
+            "owner": "Modern Art Fund",
+            "acquisition_date": "2005-06-20"
+          }
+        ]
+      }
+    ]
+  }
+}

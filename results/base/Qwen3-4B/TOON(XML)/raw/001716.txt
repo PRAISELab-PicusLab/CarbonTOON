@@ -1,0 +1,39 @@
+recipe:
+  title: "Spicy Garlic Butter Shrimp"
+  author:
+    name: "Mia Johnson"
+    email: "mia.johnson@example.com"
+    phone: "555-123-4567"
+    contact:
+      email: "mia.johnson@example.com"
+      phone: "555-123-4567"
+  ingredients[3]{name,quantity,unit}:
+    "Coarsely chopped garlic": 3, "clove"
+    "Unsalted butter": 2, "tablespoons"
+    "Shrimp (peeled, deveined)": 12, "count"
+  instructions[4]{stepNumber,description, timer}:
+    - stepNumber: 1
+      description: "In a large pot, heat 1/4 cup of water over medium heat until it comes to a gentle boil."
+      timer:
+        duration: "PT2M"
+    - stepNumber: 2
+      description: "Add the garlic and sauté for 1-2 minutes until fragrant, but not browned."
+      timer:
+        duration: "PT3M"
+    - stepNumber: 3
+      description: "Stir in the butter and continue cooking for 1-2 minutes until the butter is fully melted and fragrant."
+      timer:
+        duration: "PT4M"
+    - stepNumber: 4
+      description: "Add the shrimp to the pot and cook for 2-3 minutes, just until the shells turn pink and the flesh is just beginning to turn opaque."
+      timer:
+        duration: "PT5M"
+  nutrition:
+    calories: 200
+    fat: 12.5
+    protein: 10.2
+  tags[2]{label}:
+    "Seafood"
+    "Low-carb"
+  metadata:
+    createdDate: "2026-01-10"

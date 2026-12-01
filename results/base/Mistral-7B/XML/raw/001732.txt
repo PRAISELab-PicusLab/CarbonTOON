@@ -1,0 +1,37 @@
+<recipe>
+  <title>Spicy Coconut Shrimp Curry</title>
+  <author>
+    <name>Maria Rodriguez</name>
+    <contact>
+      <email>maria.rodriguez@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Heat oil in a pan and sauté onions until golden brown.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <description>Add shrimp and cook until they turn pink, then pour in coconut milk and spices.</description>
+      <duration>PT15M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat>35</fat>
+    <protein>40</protein>
+  </nutrition>
+</recipe>

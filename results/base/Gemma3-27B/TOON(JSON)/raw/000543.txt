@@ -1,0 +1,25 @@
+artifact:
+  name: The Sunstone of Quetzal
+  origin:
+    civilization: Aztec
+    era: Postclassic Period
+  discovery:
+    date: "1925-03-15T00:00:00Z"
+    location:
+      latitude: 19.4326
+      longitude: -99.1332
+  materials[2]:
+    - type: Obsidian
+      percentage: 60.0
+    - type: Jade
+      percentage: 30.0
+  inscriptions[2]:
+    - language: Nahuatl
+      translation: "The sun demands tribute."
+    - language: Classical Mayan
+      translation: "A gift for the feathered serpent."
+  condition:
+    status: Fragmentary, but stable
+    restoration:
+      last_date: "2018-11-01T00:00:00Z"
+      notes: "Consolidated loose fragments and applied protective coating."

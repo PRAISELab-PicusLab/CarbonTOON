@@ -1,0 +1,25 @@
+creature:
+  name: Sylphara
+  species: Starweaver
+  age: 12000
+  attributes:
+    height: 210.5
+    color: emerald
+    abilities:
+      - teleportation
+      - elemental control
+      - time perception
+  habitat:
+    location: Eldertide Forest
+    climate: temperate
+    resources:
+      - drain
+      - mystic energy
+      - elemental essence
+  companions[2]:
+    - name: Thalor
+      species: Moonshard
+      bond_level: 7
+    - name: Virel
+      species: Sunspire
+      bond_level: 5

@@ -1,0 +1,17 @@
+creature:
+  name: Zorgath the Celestial Leviathan
+  species: Stellar Serpent
+  origin:
+    planet: Zephyria-9
+    galaxy: Andromeda
+  abilities[2]:
+    - type: "Luminous Tidal Surge"
+      strength: 85
+    - type: "Celestial Gravitic Lock"
+      strength: 120
+  companions[2]{name,species,bond_level}:
+    - Quelgar,Binary Starborn,7
+    - Nymara,Quantum Drifter,5
+  artifacts[2]{name,power_level}:
+    - Aetherium Core,150
+    - Graviton Lattice,220

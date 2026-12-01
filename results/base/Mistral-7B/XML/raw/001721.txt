@@ -1,0 +1,57 @@
+<recipe>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>30</prep_time_minutes>
+    <tags>
+      <tag>pasta</tag>
+      <tag>dinner</tag>
+      <tag>homemade</tag>
+    </tags>
+  </metadata>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <contact>
+      <email>maria.rossi@example.com</email>
+      <phone>+39 333 1234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+      <tools>large pot, colander</tools>
+    </step>
+    <step>
+      <description>In a bowl, whisk together eggs, grated Parmesan, and a pinch of black pepper.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>bowl, whisk</tools>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserving some pasta water, and toss it with the egg mixture.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>colander, spatula</tools>
+    </step>
+  </steps>
+</recipe>

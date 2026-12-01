@@ -1,0 +1,35 @@
+creature {
+  name: "Silvanus"
+  species: "Lumiflora"
+  age: 78
+  habitat {
+    type: "Forest"
+    location: "Whispering Glade"
+    features[2]:
+      - "Glows with bioluminescence"
+      - "Produces a calming scent"
+  }
+  abilities[2]{
+    name: "Photosynthetic Burst"
+    description: "Can rapidly accelerate photosynthesis to generate a blinding flash of light."
+    power_level: 8
+  }
+  abilities[2]{
+    name: "Empathic Resonance"
+    description: "Capable of sensing and subtly influencing the emotions of nearby creatures."
+    power_level: 6
+  }
+  diet {
+    primary_food: "Moonpetal nectar"
+    secondary_foods[2]:
+      - "Forest fungi"
+      - "Dewdrops"
+    feeding_times[2]:
+      - "22:00"
+      - "06:00"
+  }
+  social_behavior {
+    group_size: 3
+    hierarchy: "Egalitarian"
+  }
+}

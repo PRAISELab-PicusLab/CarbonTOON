@@ -1,0 +1,27 @@
+creatureProfile:
+  name: Lumina Sylvanius
+  species: Sylvanius Lumina
+  age: 347
+  habitat:
+    region: Emerald Forest, Valerian Highlands
+    climate: Temperate with frequent rainfall
+    features[2]
+      - type: River
+        description: A bioluminescent river flowing through the forest, vital for the creature's health.
+      - type: Grove
+        description: A dense grove of ancient trees teeming with magical energy.
+  diet:
+    primaryFood: Lumina Berries
+    secondaryFoods[3]: Deep Root Fungus,Glowworm Nectar,Twilight Moss
+  abilities[3]{name,level,cooldownSeconds}:
+    Bioluminescence,9,180
+    Camouflage,7,90
+    Shapeshifting,5,60
+  appearance:
+    color: Emerald Green
+    size: Large
+    distinctiveMarks[1]{location,markType}:
+      Head,Single Horn
+  intelligence:
+    wisdom: 8
+    reasoning: 7

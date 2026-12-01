@@ -1,0 +1,24 @@
+exhibit:
+  title: "Modern Visions: A Contemporary Art Survey"
+  curator:
+    name: "Dr. Elena R. Vincenzi"
+    contact:
+      email: "curator@artmuseum.org"
+      phone: "+1-202-555-0198"
+  artworks[1]:
+    - artist: "Lina M. Torres"
+      title: "Echoes of the Unseen"
+      year_created: 2023
+      medium: "acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 160.2
+        depth_cm: 3.5
+      provenance[2]:
+        - owner: "The Metropolitan Art Foundation"
+          acquisition_date: "2018-03-15T00:00:00Z"
+        - owner: "The National Art Collection"
+          acquisition_date: "2005-09-22T00:00:00Z"
+  schedule:
+    opening_date: "2026-01-10T00:00:00Z"
+    closing_date: "2026-01-17T00:00:00Z"

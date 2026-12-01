@@ -1,0 +1,26 @@
+<s> ecosystem:
+  name: "Veridian Rainforest"
+  location:
+    latitude: -12.34
+    longitude: 45.67
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27.5
+  flora[1]:
+    - species: "Dendrobium veridianum"
+      population_estimate: 15000
+      is_endangered: true
+  fauna[1]:
+    - species: "Panthera veridiana"
+      population_estimate: 80
+      is_nocturnal: true
+  researchers[2]:
+    - name: "Dr. Elara Voss"
+      field_of_study: "botany"
+      years_active: 15
+    - name: "Prof. Kael Thorne"
+      field_of_study: "zoology"
+      years_active: 20
+  historical_events[1]:
+    - year: 1987
+      description: "First scientific expedition to document the ecosystem"

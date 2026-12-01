@@ -1,0 +1,23 @@
+galaxy:
+  name: Cygnus X-1
+  discoveryYear: 2342
+  type: Spiral
+  stars[3]:
+    - name: Sirius A
+      spectralClass: A1V
+      ageMillionYears: 9.9
+      massSolar: 1.91
+    - name: Sirius B
+      spectralClass: D
+      ageMillionYears: 9.9
+      massSolar: 0.009
+    - name: Polaris
+      spectralClass: F5V
+      ageMillionYears: 10
+      massSolar: 2.25
+  planets[2]{planetName,hasLife,orbitalPeriod,atmosphere}:
+    Kepler-186b,true,0.84,N2,O2
+    Proxima Centauri b,"false",0.18,N2
+  moons[2]{moonName,diameterKm}:
+    Europa,1374
+    Ganymede,13740

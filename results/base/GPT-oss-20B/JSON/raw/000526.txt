@@ -1,0 +1,35 @@
+{
+  "museum": {
+    "name": "Luminous Arts Museum",
+    "location": {
+      "city": "Veridian",
+      "country": "Eldoria"
+    },
+    "established_year": 1923,
+    "director": {
+      "name": "Dr. Aurelia Voss",
+      "tenure_years": 5
+    },
+    "exhibits": [
+      {
+        "title": "Eclipse of Dawn",
+        "artist": "Mara Kestrel",
+        "year_created": 1898,
+        "medium": "oil on canvas",
+        "dimensions": {
+          "height_cm": 120.5,
+          "width_cm": 90.0
+        },
+        "on_display": true,
+        "provenance": {
+          "previous_owners": [
+            "Sir Edmund Harrow",
+            "The Harrow Collection",
+            "National Gallery of Eldoria"
+          ],
+          "acquisition_date": "2005-06-15"
+        }
+      }
+    ]
+  }
+}

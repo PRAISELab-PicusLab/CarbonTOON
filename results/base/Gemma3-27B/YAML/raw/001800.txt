@@ -1,0 +1,22 @@
+creature:
+  name: "Lumiflora"
+  species: "Crystalline Flora"
+  habitat:
+    type: "Cave"
+    region: "Glimmering Depths, Xylos"
+    climate: "Humid, Bioluminescent"
+  abilities:
+    - name: "Light Bloom"
+      description: "Emits a blinding flash of light, stunning nearby creatures."
+      cooldown_seconds: 15
+    - name: "Crystal Shard"
+      description: "Launches a sharp shard of crystal at a target."
+      cooldown_seconds: 5
+  stats:
+    size_meters: 0.8
+    weight_kg: 30
+    lifespan_years: 150
+    diet: "Geothermal Energy & Minerals"
+  discovery:
+    discovered_by: "Dr. Aris Thorne"
+    discovery_date: "2023-10-27"

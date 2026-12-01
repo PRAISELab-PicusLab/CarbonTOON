@@ -1,0 +1,34 @@
+creature:
+  name: "Zorvath the Voidweaver"
+  species: "Nebulon"
+  origin:
+    planet: "Xypharion"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Void Manipulation"
+      description: "Can absorb and redirect cosmic energy, creating localized voids"
+      power_level: 8
+    - type: "Dimensional Phasing"
+      description: "Can briefly phase through solid matter, leaving behind a spectral echo"
+      power_level: 6
+  physical_traits:
+    height_cm: 320
+    coloration: "Deep violet with bioluminescent silver veins"
+    limbs:
+      count: 6
+      types:
+        - "upper arm"
+        - "lower arm"
+        - "tentacle"
+        - "upper leg"
+        - "lower leg"
+        - "tail"
+  history:
+    first_sighting:
+      date: "1987-05-15"
+      location: "Near the Bermuda Triangle, Earth"
+    known_encounters:
+      - date: "2003-11-22"
+        description: "Encountered by a deep-sea research vessel, causing equipment malfunctions"
+      - date: "2015-07-08"
+        description: "Briefly observed in the aurora borealis over Alaska, leaving strange energy signatures"

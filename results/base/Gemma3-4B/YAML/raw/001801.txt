@@ -1,0 +1,47 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: "New York"
+    country: "USA"
+  founded_year: 1888
+  director:
+    name: "Eleanor Vance"
+    tenure_years: 15
+  exhibits:
+    - title: "Impressionist Landscapes"
+      artist: "Claude Monet"
+      year: 1874
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 75
+        width_cm: 100
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Private Collection, Paris"
+          - "Auction House, London"
+        acquisition_date: "1922-05-10"
+    - title: "Ancient Egyptian Treasures"
+      artist: "Unknown"
+      year: 1292
+      medium: "Stone, Gold, Lapis Lazuli"
+      dimensions:
+        height_cm: 150
+        width_cm: 80
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Royal Tomb, Thebes"
+        acquisition_date: "1955-11-22"
+    - title: "Modern Abstract Art"
+      artist: "Jackson Pollock"
+      year: 1949
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 90
+        width_cm: 120
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Estate of Jackson Pollock"
+        acquisition_date: "1970-03-15"

@@ -1,0 +1,74 @@
+<recipe>
+  <title>Spiced Apple Crumble</title>
+  <author>
+    <name>Eleanor Vance</name>
+    <contact>
+      <email>eleanor.vance@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Apples</name>
+      <quantity>6</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>75</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cinnamon</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Peel and core the apples.</instruction>
+      <duration>PT5M</duration>
+      <tip>Slice the apples thinly for even cooking.</tip>
+    </step>
+    <step>
+      <instruction>Mix flour, butter, and sugar until crumbly.</instruction>
+      <duration>PT3M</duration>
+      <tip>Use cold butter for a better crumble texture.</tip>
+    </step>
+    <step>
+      <instruction>Arrange apples in a baking dish and sprinkle with cinnamon.</instruction>
+      <duration>PT2M</duration>
+      <tip>Add a squeeze of lemon juice to prevent browning.</tip>
+    </step>
+    <step>
+      <instruction>Top with the crumble mixture and bake.</instruction>
+      <duration>PT30M</duration>
+      <tip>Bake until golden brown and bubbly.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15</fat>
+    <protein>5</protein>
+    <carbohydrates>50</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>British</cuisine>
+    <difficulty>easy</difficulty>
+    <tags>
+      <tag>dessert</tag>
+      <tag>apple</tag>
+      <tag>crumble</tag>
+      <tag>baking</tag>
+    </tags>
+  </metadata>
+</recipe>

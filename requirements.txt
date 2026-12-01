@@ -1,0 +1,12 @@
+# Python 3.11. Versions used for the experiments and for the analyses.
+pyautogen==0.2.27
+openai==2.14.0
+transformers==4.57.3
+tokenizers==0.22.1
+pandas==2.3.3
+numpy==1.26.4
+scipy==1.17.1
+PyYAML==6.0.3
+tqdm==4.67.1
+# TOON reference parser (Python), version 0.9.0b1 at the commit used in the experiments
+toon_format @ git+https://github.com/toon-format/toon-python.git@6b26984a01279defdcf40ab9d09bc418fe8133ac

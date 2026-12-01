@@ -1,0 +1,28 @@
+festival:
+  name: "EchoWave Music Fest"
+  location:
+    city: "San Diego"
+    venue: "Harbor Park Amphitheater"
+  dates:
+    start: "2024-07-15"
+    end: "2024-07-17"
+  lineup:
+    - artist: "The Neon Lights"
+      set_time: "18:30"
+      stage: "Main Stage"
+      special_guests:
+        - "DJ Pulse"
+    - artist: "Sonic Bloom"
+      set_time: "20:45"
+      stage: "Acoustic Stage"
+      special_guests: []
+  tickets:
+    types:
+      - category: "General Admission"
+        price: 75
+        availability: 1200
+  sponsors:
+    main: "WaveTech Industries"
+    secondary:
+      - "Sunrise Energy"
+      - "Blue Horizon Airlines"

@@ -1,0 +1,36 @@
+recipe:
+  title: "Spicy Vegetable Quinoa Bowl"
+  metadata:
+    cuisine: "Mediterranean"
+    difficulty: "medium"
+    servings: 4
+    tags:
+      - "vegetarian"
+      - "high-protein"
+      - "quick"
+  author:
+    name: "Chef Luna"
+    role: "chef"
+  ingredients[3]{name,quantity,unit}:
+    quinoa: 150
+    bell_pepper: 2
+    cherry_tomato: 1
+  steps[4]{instruction,duration_minutes,tools}:
+    - instruction: "Roast vegetables"
+      duration_minutes: 25
+      tools: "oven, baking_sheet"
+    - instruction: "Cook quinoa"
+      duration_minutes: 10
+      tools: "stovetop"
+    - instruction: "Prepare dressing"
+      duration_minutes: 5
+      tools: "mixing_bowl"
+    - instruction: "Assemble bowl"
+      duration_minutes: 5
+      tools: "plate"
+  nutrition:
+    calories: 350
+    macros:
+      protein: 15
+      carbohydrates: 20
+      fat: 10

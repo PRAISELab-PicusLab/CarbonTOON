@@ -1,0 +1,18 @@
+The Museum of Arcane Curiosities
+  location:
+    city: Shadowhaven
+    country: Eldoria
+  established_year: 1842
+  director:
+    name: Seraphina Blackwood
+    tenure_years: 15
+  departments[1]:
+    name: Antiquities & Arcane Artifacts
+    head: Silas Grimm
+    collections[3]{title,year_acquired,artist,medium,on_display}:
+      The Orb of Lost Echoes,1788,"Elara Vance","Obsidian and Moonstone","true"
+      Grimmstone Amulet,"1342","Master Silas Grimm","Star Iron,Dragon Scale","false"
+      Whispering Skull,1600,"Morwen Blackthorn","Quartz and Silver","true"
+  opening_hours:
+    weekdays: 9:00 - 17:00
+    weekends: 10:00 - 16:00

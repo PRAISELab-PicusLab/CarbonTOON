@@ -1,0 +1,28 @@
+planet: Kepler-186f-A
+  type: terrestrial
+  atmosphere: "Nitrogen,Oxygen,Argon"
+  pressure: 101.3
+  habitable: true
+satellites[2]:
+  - name: Luna-Prime
+    diameter: 1000
+    period: 27
+    distance: 500000
+    eccentricity: 0.05
+  - name: Titan-Echo
+    diameter: 2000
+    period: 15
+    distance: 1000000
+    eccentricity: 0.1
+lifeforms[2]:
+  - species: Kryllian
+    population: 5000000000
+    intelligence: sentient
+  - species: Terran_Variant
+    population: 2500000
+    intelligence: non-sentient
+resources[2]:
+  - type: Water
+    quantity: 1e12
+  - type: Minerals
+    quantity: 5e9

@@ -1,0 +1,48 @@
+<recipe>
+  <title>Spicy Chicken Tacos</title>
+  <author>
+    <name>Jane Smith</name>
+    <contact>
+      <email>jane.smith@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken breast</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Spicy sauce</name>
+      <quantity>2</quantity>
+      <unit>teaspoons</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat oven to 180°C (350°F) and place chicken in a baking dish.</description>
+      <duration_minutes>15</duration_minutes>
+      <tools>
+        <tool>
+          <name>oven</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Marinate chicken in spicy sauce for 30 minutes.</description>
+      <duration_minutes>30</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat_grams>10</fat_grams>
+    <protein_grams>30</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>fast</tag>
+    <tag>easy</tag>
+  </tags>
+</recipe>

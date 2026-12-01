@@ -1,0 +1,34 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <author>
+    <name>John Doe</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Tomato sauce</name>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil the spaghetti according to the package instructions.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>Simmer the tomato sauce with the cooked spaghetti for 5 minutes.</description>
+      <duration_minutes>5</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>200</calories>
+    <protein_grams>15.5</protein_grams>
+    <fat_grams>10.2</fat_grams>
+    <carbs_grams>25</carbs_grams>
+  </nutrition>
+</recipe>

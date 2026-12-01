@@ -1,0 +1,46 @@
+{
+  "artifact": {
+    "name": "The Sunstone Diadem",
+    "discovery_date": "2023-10-27",
+    "origin": {
+      "civilization": "Aztec",
+      "location": "Teotihuacan Valley"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 98.5
+      },
+      {
+        "type": "Jade",
+        "purity": 92.1
+      }
+    ],
+    "dimensions": {
+      "height_cm": 15.2,
+      "width_cm": 22.8,
+      "depth_cm": 8.7
+    },
+    "features": [
+      {
+        "description": "Intricate carvings depicting solar deities",
+        "estimated_age_years": 500
+      },
+      {
+        "description": "Presence of rare blue-green jade inlays",
+        "estimated_age_years": 600
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of Anthropology",
+      "display_case": "Hall 3, Case 12"
+    },
+    "historical_significance": {
+      "summary": "Believed to have been worn by a high-ranking priest during solar ceremonies, symbolizing power and divine connection.",
+      "references": [
+        "Caso, A. (1961). Los Dioses Aztecas.",
+        "Coe, S. D. (1984). The Maya Senses: Smell and Taste in Everyday Life."
+      ]
+    }
+  }
+}

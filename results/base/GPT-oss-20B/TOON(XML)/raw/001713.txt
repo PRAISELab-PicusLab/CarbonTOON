@@ -1,0 +1,23 @@
+recipe:
+  title: "Grandma's Apple Pie"
+  author:
+    id: 12345
+    name: "Jane Doe"
+  ingredients[2]:
+    - name: Apples
+      quantity: 3
+      unit: pcs
+      optional: false
+    - name: Sugar
+      quantity: 200
+      unit: grams
+  instructions[2]:
+    - description: Preheat the oven to 180°C.
+      duration_minutes: 10
+    - description: Bake the pie for 45 minutes.
+      duration_minutes: 45
+  nutrition:
+    calories: 350
+    fat_grams: 12.5
+    protein_grams: 3.2
+  tags[2]: dessert, apple

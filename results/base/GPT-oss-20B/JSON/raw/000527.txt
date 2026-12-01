@@ -1,0 +1,41 @@
+{
+  "ecosystem": {
+    "name": "Verdant Vale",
+    "location": {
+      "region": "Southeast Asian lowland rainforest",
+      "coordinates": {
+        "latitude": 3.5,
+        "longitude": 98.7
+      }
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.5,
+      "rainfall_mm_per_year": 2500
+    },
+    "species": [
+      {
+        "common_name": "Golden-winged Babbler",
+        "scientific_name": "Ptilocichla aurea",
+        "population_estimate": 120000,
+        "conservation_status": "Least Concern",
+        "diet": {
+          "primary_foods": [
+            "insects",
+            "fruits",
+            "seeds"
+          ]
+        },
+        "habitat": {
+          "description": "Dense understory of lowland rainforest, often near streams.",
+          "area_sq_km": 150
+        },
+        "notable_behaviors": [
+          "mimics other bird calls",
+          "builds elaborate woven nests",
+          "forages in mixed-species flocks"
+        ]
+      }
+    ]
+  }
+}

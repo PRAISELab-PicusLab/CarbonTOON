@@ -1,0 +1,26 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    id: 123
+  ingredients[2]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+      optional: false
+    - name: Canned Tomatoes
+      quantity: 400
+      unit: grams
+      optional: false
+  instructions[2]:
+    - description: Boil the pasta according to package instructions
+      duration_minutes: 10
+    - description: Heat the canned tomatoes with olive oil and spices
+      duration_minutes: 15
+  nutrition:
+    calories: 500
+    fat_grams: 20
+    protein_grams: 30
+  tags[2]: 
+    - Italian
+    - Pasta

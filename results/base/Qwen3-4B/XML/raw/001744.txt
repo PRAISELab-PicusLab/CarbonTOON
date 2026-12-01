@@ -1,0 +1,42 @@
+<planet>
+  <name>Thalassia-7</name>
+  <orbitalPeriod>412.3</orbitalPeriod>
+  <discovery>
+    <year>2023</year>
+    <method>Transit photometry</method>
+    <telescope>Harvest Observatories 100m</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane, Ammonia</composition>
+    <pressure>62.4</pressure>
+    <temperature>112.7</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Orin-13</name>
+      <diameter>1200</diameter>
+      <orbitalPeriod>14.2</orbitalPeriod>
+      <discoveredBy>Dr. L. Veyra</discoveredBy>
+      <discoveryDate>2023-04-15</discoveryDate>
+    </moon>
+    <moon>
+      <name>Thalass-22</name>
+      <diameter>850</diameter>
+      <orbitalPeriod>28.4</orbitalPeriod>
+      <discoveredBy>Dr. M. Kaelar</discoveredBy>
+      <discoveryDate>2023-05-22</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>Crater</type>
+        <coordinates>12.345, -67.890</coordinates>
+      </feature>
+      <feature>
+        <type>Mountains</type>
+        <coordinates>15.678, 23.456</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

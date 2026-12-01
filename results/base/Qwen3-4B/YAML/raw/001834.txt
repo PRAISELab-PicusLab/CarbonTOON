@@ -1,0 +1,23 @@
+creature:
+  name: "Zyloth the Starweaver"
+  species: "Celestine Nereid"
+  origin:
+    planet: "Virellion-7"
+    galaxy: "Orion's Veil"
+  abilities:
+    - type: "telepathic resonance"
+      strength: 9
+    - type: "time manipulation"
+      strength: 7
+  companions:
+    - name: "Zylo"
+      species: "Crystalline"
+      bond_level: 8
+    - name: "Vex"
+      species: "Nebular"
+      bond_level: 5
+  artifacts:
+    - name: "Aurorion"
+      power_level: 12
+    - name: "Virex"
+      power_level: 15

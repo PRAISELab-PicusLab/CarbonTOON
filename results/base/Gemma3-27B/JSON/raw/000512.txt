@@ -1,0 +1,47 @@
+{
+  "puzzle": {
+    "title": "The Mysterious Island",
+    "description": "A classic logic puzzle involving island inhabitants and their truth-telling habits.",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 45
+    },
+    "author": {
+      "name": "Alice Wonderland",
+      "contact": {
+        "email": "alice@wonderland.com",
+        "website": "https://www.wonderland.com"
+      }
+    },
+    "hints": [
+      {
+        "text": "Consider the implications of a truthful inhabitant's statement.",
+        "relevance_score": 0.7
+      },
+      {
+        "text": "Think about what a liar would say to mislead you.",
+        "relevance_score": 0.85
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Identify the possible types of inhabitants: Truth-tellers and Liars.",
+        "expected_answer": "There are two types of inhabitants: those who always tell the truth and those who always lie."
+      },
+      {
+        "instruction": "Analyze the first inhabitant's statement: 'I am a liar'.",
+        "expected_answer": "The first inhabitant must be a truth-teller, as a liar would not claim to be one."
+      }
+    ],
+    "metadata": {
+      "tags": [
+        "logic",
+        "deduction",
+        "island",
+        "truth-tellers",
+        "liars"
+      ],
+      "date_created": "2024-01-26T10:00:00Z"
+    }
+  }
+}

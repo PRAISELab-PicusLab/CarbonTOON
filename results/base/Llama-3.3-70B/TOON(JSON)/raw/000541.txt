@@ -1,0 +1,32 @@
+museum:
+  name: The Art Museum
+  city: New York
+  country: USA
+  established_year: 1920
+  director: John Doe
+  exhibits[2]:
+    - title: Starry Night
+      artist: Vincent van Gogh
+      year_created: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_display: true
+      provenance[1]:
+        - owner: The Van Gogh Museum
+          acquisition_date: 1900-01-01
+    - title: The Scream
+      artist: Edvard Munch
+      year_created: 1893
+      medium: Tempera and casein on cardboard
+      dimensions:
+        height_cm: 91
+        width_cm: 73.5
+      on_display: false
+      provenance[1]:
+        - owner: The National Gallery of Norway
+          acquisition_date: 1910-05-01
+  opening_hours:
+    weekdays: 10:00 AM - 5:00 PM
+    weekends: 11:00 AM - 6:00 PM

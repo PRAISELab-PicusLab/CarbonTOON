@@ -1,0 +1,39 @@
+{
+  "name": "Ceremonial Mask of the Serpent King",
+  "origin": {
+    "period": "Late Olmec",
+    "region": "Gulf Coast, Mexico"
+  },
+  "materials": [
+    {
+      "type": "Jade",
+      "provenance": "Quetzalpeten Quarry"
+    },
+    {
+      "type": "Obsidian",
+      "provenance": "San Lorenzo Volcano"
+    }
+  ],
+  "dimensions": {
+    "height_cm": 35,
+    "width_cm": 22,
+    "depth_cm": 15
+  },
+  "features": [
+    {
+      "description": "Intricate serpent motif carved into the mask's face.",
+      "condition": "Excellent - minimal surface wear"
+    },
+    {
+      "description": "Polychrome paint depicting celestial symbols.",
+      "condition": "Faded, but discernible"
+    }
+  ],
+  "location": {
+    "latitude": 18.772,
+    "longitude": -95.453
+  },
+  "discovery": {
+    "date_found": "2023-10-26"
+  }
+}

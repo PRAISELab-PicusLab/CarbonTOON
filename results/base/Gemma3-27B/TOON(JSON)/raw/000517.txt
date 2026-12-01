@@ -1,0 +1,24 @@
+creature:
+  name: Gryphon
+  species: Mythical Beast
+  stats:
+    height_cm: 200
+    weight_kg: 250
+    lifespan_years: 80
+  habitat:
+    type: Mountainous Regions
+    location: Drakon Peaks
+    climate: Temperate
+  abilities[2]:
+    - name: Aerial Supremacy
+      description: The Gryphon possesses unmatched flight capabilities, allowing for swift and agile maneuvers in the air.
+      power_level: 9
+    - name: Razor Talons
+      description: Its talons are incredibly sharp and strong, capable of tearing through armor and stone.
+      power_level: 7
+  diet:
+    primary_foods[3]: Mountain Goat, Deer, Large Birds
+    is_carnivorous: true
+  social_behavior:
+    group_size: 2
+    hierarchy: Pair Bonding

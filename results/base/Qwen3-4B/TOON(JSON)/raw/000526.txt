@@ -1,0 +1,23 @@
+museum:
+  name: "The Galleria of Eternity"
+  location:
+    city: "Venice"
+    country: "Italy"
+  established_year: 1892
+  director:
+    name: "Ludovico Velluto"
+    tenure_years: 14
+  exhibits[1]:
+    title: "The Lament of the Tides"
+    artist: "Cesare Malfatti"
+    year_created: 1913
+    medium: "oil on canvas"
+    dimensions:
+      height_cm: 120.5
+      width_cm: 180.3
+    on_display: true
+    provenance:
+      previous_owners:
+        - "Casa Velluto"
+        - "Fondation de l'Arte Contemporaine"
+      acquisition_date: "1997-03-14"

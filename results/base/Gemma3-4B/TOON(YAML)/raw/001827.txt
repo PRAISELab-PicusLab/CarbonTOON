@@ -1,0 +1,53 @@
+expedition {
+  name: "Project Chimera"
+  team {
+    members {
+      name: "Evelyn Reed"
+      full_name: "Evelyn Reed"
+      role: "Geologist"
+      skills: ["Sediment Analysis", "Rock Sampling", "Remote Sensing"]
+    }
+    members {
+      name: "Marcus Chen"
+      full_name: "Marcus Chen"
+      role: "Pilot"
+      skills: ["Navigation", "Flight Control", "Vehicle Maintenance"]
+    }
+    members {
+      name: "Dr. Anya Sharma"
+      full_name: "Dr. Anya Sharma"
+      role: "Biologist"
+      skills: ["Microbiology", "Botany", "Xenobotany"]
+    }
+  }
+  equipment {
+    item: "Geological Scanner"
+    quantity: 1
+  }
+  equipment {
+    item: "Multi-Tool"
+    quantity: 2
+  }
+  destination {
+    planet: "Xylos"
+    coordinates {
+      latitude: -34.567
+      longitude: 112.890
+    }
+  }
+  objectives {
+    primary: "Analyze Xylos's geological formations for signs of past life."
+    secondary: ["Map the planet's surface", "Collect soil samples", "Document indigenous flora"]
+  }
+  timeline {
+    departure_date: "2077-03-15"
+    estimated_arrival: "2077-06-20"
+  }
+  resources {
+    supplies {
+      food_kg: 500
+      water_liters: 1000
+    }
+    vehicles: ["Starhopper Mk. III", "Rover X-5"]
+  }
+}

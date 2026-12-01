@@ -1,0 +1,75 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Anya Sharma</name>
+    <contact>
+      <email>anya.sharma@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Green Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bamboo Shoots</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cut chicken into bite-sized pieces.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>Sauté green curry paste in a pan for 2 minutes.</instruction>
+      <duration_minutes>2</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add chicken and cook until browned.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Pour in coconut milk and bring to a simmer.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add bamboo shoots and bell peppers. Cook for 10 minutes.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Spicy</tag>
+      <tag>Curry</tag>
+      <tag>Gluten-Free</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>20</fat_grams>
+    <protein_grams>30</protein_grams>
+    <carbs_grams>15</carbs_grams>
+  </nutrition>
+</recipe>

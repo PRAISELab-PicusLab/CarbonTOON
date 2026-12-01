@@ -1,0 +1,38 @@
+<s> novel:
+  title: The Shadow of the Wind
+  author:
+    name: Carlos Ruiz Zafón
+    birth_year: 1964
+  publication:
+    year: 2001
+    publisher: Planeta
+  genres:
+    - Historical Fiction
+    - Mystery
+    - Gothic
+  characters[2]:
+    - name: Daniel Sempere
+      role: protagonist
+      traits:
+        - Curious
+        - Compassionate
+        - Determined
+    - name: Fermín Romero de Torres
+      role: mentor
+      traits:
+        - Witty
+        - Resourceful
+        - Loyal
+  chapters[2]:
+    - title: The Cemetery of Forgotten Books
+      word_count: 5421
+      events:
+        - Daniel discovers the Cemetery of Forgotten Books
+        - He selects a mysterious book by Julián Carax
+        - The book leads him to uncover a dark secret
+    - title: The Shadow of the Wind
+      word_count: 4873
+      events:
+        - Daniel learns about the mysterious death of Julián Carax
+        - He meets Fermín for the first time
+        - The two form an unlikely friendship [/s]

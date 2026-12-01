@@ -1,0 +1,26 @@
+artifact:
+  name: "Bronze Mirror of the Zhou"
+  origin:
+    culture: "Zhou Dynasty"
+    era: "Eastern Zhou (770–256 BCE)"
+    discovery_date: "2021-07-15"
+  dimensions:
+    height_cm: 45.3
+    width_cm: 30.7
+  materials:
+    - bronze
+    - gold leaf
+    - lacquer
+  condition:
+    status: "intact"
+    restoration_history:
+      - date: "2022-04-10"
+        description: "Re-polished surface and repaired minor corrosion spots."
+  exhibitions:
+    - location: "National Museum of China, Beijing"
+      start_date: "2023-01-05"
+      end_date: "2023-06-30"
+      visitor_count: 120000
+  references:
+    - citation: "Li, Wei. *Bronze Artifacts of the Zhou Dynasty*. Beijing: Cultural Heritage Press, 2020."
+    - citation: "Smith, John. “The Metallurgy of Ancient China.” *Journal of Archaeological Science* 45 (2018): 112-130."

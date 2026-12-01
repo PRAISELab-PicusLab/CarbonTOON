@@ -1,0 +1,40 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+      phone: +1 123-456-7890
+  ingredients[3]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+    - name: Tomato Sauce
+      quantity: 500
+      unit: milliliters
+    - name: Mozzarella Cheese
+      quantity: 200
+      unit: grams
+  steps[4]:
+    - instruction: Boil water and cook pasta according to package instructions
+      duration:
+        minutes: 10
+      tools: large pot, colander
+    - instruction: Heat tomato sauce in a pan
+      duration:
+        minutes: 5
+      tools: saucepan, spoon
+    - instruction: Combine cooked pasta and tomato sauce
+      duration:
+        minutes: 2
+      tools: large bowl, spoon
+    - instruction: Add mozzarella cheese and serve
+      duration:
+        minutes: 1
+      tools: cheese grater, plate
+  nutrition:
+    calories: 550
+    fat: 20
+    protein: 30
+    carbohydrates: 60
+  tags[3]: pasta, tomato, creamy

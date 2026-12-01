@@ -1,0 +1,23 @@
+artifact:
+  name: Golden Scepter of Ur
+  origin:
+    culture: Sumerian
+    period: Early Bronze Age
+  materials:
+    primary: Gold
+    secondary: ""
+  dimensions:
+    height_cm: 45
+    width_cm: 5
+    depth_cm: 5
+  condition:
+    status: Restored
+    notes: Minor scratches on handle
+  exhibitions[1]:
+    - title: Ancient Treasures Exhibition
+      date_range:
+        start: 2022-03-15
+        end: 2022-09-30
+      location:
+        museum: National Museum of History
+        city: Metropolis

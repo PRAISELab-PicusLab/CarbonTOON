@@ -1,0 +1,28 @@
+book:
+  title: "The Enchanted Realms"
+  author:
+    name: "Elena Voss"
+    nationality: "American"
+  publication:
+    year: 2023
+    publisher: "Lorentz Press"
+  chapters[1]:
+    title: "The Shifting Valleys"
+    pageCount: 127
+    summary: "A journey through the ever-changing landscapes of the Enchanted Realms, where the rules of physics are governed by the whims of the land."
+  chapters[1].sections[1]:
+    heading: "The First Steps"
+    paragraphCount: 3
+    keyConcepts:
+      - "Lore of the Shifting"
+      - "Eldertree Wards"
+      - "Mistbound Pathways"
+  appendices[1]:
+    topic: "The Celestial Map"
+    pageStart: 342
+  metadata:
+    isbn: "978-3-16-148410-0"
+    genres:
+      - "Fantasy"
+      - "Historical"
+      - "Mystical"

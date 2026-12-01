@@ -1,0 +1,31 @@
+expedition:
+  name: "Project Nova Genesis"
+  launch_date: "2077-03-15"
+  destination:
+    planet: "Xylos"
+    moons: "Luna-X, Cygnus, Aurora"
+  crew[2]{role,name,age,skills}:
+    Commander:
+      role: "Commander"
+      name: "Eva Rostova"
+      age: 42
+      skills: "Astrogation, Leadership, Xenolinguistics"
+    Engineer:
+      role: "Engineer"
+      name: "Kenji Tanaka"
+      age: 35
+      skills: "Mechanical Engineering, Robotics, Systems Diagnostics"
+  cargo:
+    supplies:
+      food_kg: 1500.0
+      water_liters: 8000.0
+    equipment[2]{type,quantity}:
+      Scanner:
+        type: "Geological Scanner"
+        quantity: 1
+      Rover:
+        type: "All-Terrain Rover"
+        quantity: 2
+  mission_objectives:
+    primary: "Search for signs of past or present microbial life."
+    secondary: "Map the surface topography, Analyze atmospheric composition, Collect geological samples"

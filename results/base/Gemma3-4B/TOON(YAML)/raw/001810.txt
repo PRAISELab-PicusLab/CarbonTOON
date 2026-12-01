@@ -1,0 +1,78 @@
+exhibition{
+  title: "Chromatic Echoes"
+  curator{
+    name: "Dr. Evelyn Reed"
+    contact{
+      email: "evelyn.reed@artgallery.com"
+      phone: "+1-555-123-4567"
+    }
+  }
+  exhibit{
+    opening_date: "2024-11-15"
+    closing_date: "2025-01-20"
+    rooms[1]{
+      name: "The Dawn Gallery"
+      theme: "Emerging Landscapes"
+      artworks[3]{
+        artist: "Kai Ito"
+        title: "Ephemeral Fields"
+        year: 2023
+        medium: "Digital Painting"
+        dimensions{
+          height_cm: 120
+          width_cm: 180
+        }
+        provenance: "Private Collection, Tokyo"
+      }
+      artworks[2]{
+        artist: "Lena Petrova"
+        title: "Crimson Horizon"
+        year: 2022
+        medium: "Oil on Canvas"
+        dimensions{
+          height_cm: 90
+          width_cm: 120
+        }
+        provenance: "National Gallery, Moscow"
+      }
+      artworks[1]{
+        artist: "David Chen"
+        title: "Silent Bloom"
+        year: 2024
+        medium: "Mixed Media Sculpture"
+        dimensions{
+          height_cm: 60
+          width_cm: 45
+          depth_cm: 30
+        }
+        provenance: "Contemporary Art Fair, Berlin"
+      }
+    }
+    rooms[2]{
+      name: "Abstract Realms"
+      theme: "Geometric Explorations"
+      artworks[2]{
+        artist: "Sofia Ramirez"
+        title: "Fractured Symmetry"
+        year: 2023
+        medium: "Acrylic on Metal"
+        dimensions{
+          height_cm: 75
+          width_cm: 100
+        }
+        provenance: "Galerie Lumière, Paris"
+      }
+      artworks[1]{
+        artist: "Marcus Bell"
+        title: "Chromatic Cascade"
+        year: 2022
+        medium: "Glass Mosaic"
+        dimensions{
+          height_cm: 150
+          width_cm: 200
+        }
+        provenance: "Private Collection, London"
+      }
+    }
+  }
+}

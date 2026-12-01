@@ -1,0 +1,28 @@
+brewery:
+  name: "Hearth & Harp Craft Ales"
+  location:
+    city: "Briarwood"
+    country: "United States"
+  founded_year: 1998
+  owner: "Elena Voss"
+  beers:
+    - name: "Rustic Red"
+      style: "Stout"
+      abv: 6.2
+      awards:
+        - title: "Best of Show 2023"
+          year: 2023
+          organization: "American Homebrewers Association"
+    - name: "Dawn Bitter"
+      style: "Pale Ale"
+      abv: 4.8
+      awards:
+        - title: "Top 10 Regional Brew 2022"
+          year: 2022
+          organization: "National Craft Beer Festival"
+  tours:
+    available: true
+    schedule:
+      days: ["Monday", "Wednesday", "Friday"]
+      times: ["14:00", "15:30", "17:00"]
+    languages_supported: ["English", "Spanish", "German"]

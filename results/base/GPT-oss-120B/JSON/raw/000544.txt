@@ -1,0 +1,42 @@
+{
+  "planet": {
+    "name": "Kepler-442b",
+    "discovery": {
+      "year": 2015,
+      "method": "transit"
+    },
+    "orbital_parameters": {
+      "semi_major_axis": 0.409,
+      "eccentricity": 0.04,
+      "inclination": 89.7
+    },
+    "atmosphere": {
+      "composition": {
+        "primary_gas": "Nitrogen",
+        "trace_gases": [
+          "Oxygen",
+          "Argon",
+          "Carbon Dioxide"
+        ]
+      },
+      "pressure": 1.2
+    },
+    "moons": [
+      {
+        "name": "Luna-1",
+        "diameter_km": 3400,
+        "orbit": {
+          "period_days": 27.3,
+          "distance_km": 384400
+        }
+      }
+    ],
+    "rings": [
+      {
+        "name": "Aurelia Ring",
+        "radius_inner_km": 70000,
+        "radius_outer_km": 140000
+      }
+    ]
+  }
+}

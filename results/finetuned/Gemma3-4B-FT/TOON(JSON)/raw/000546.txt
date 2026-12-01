@@ -1,0 +1,39 @@
+name: Veridian Rainforest
+location:
+  latitude: 4.3
+  longitude: -79.2
+ecosystem:
+  type: rainforest
+  average_temperature_celsius: 28.5
+flora[3]:
+  - scientific_name: Rubus fruticosus
+    population_estimate: 12000
+    is_endangered: false
+  - scientific_name: Heliconia psittacorum
+    population_estimate: 850
+    is_endangered: true
+  - scientific_name: Bromeliaceae spp.
+    population_estimate: 95000
+    is_endangered: false
+fauna[3]:
+  - scientific_name: Chiroptera megadentata
+    population_estimate: 3400
+    is_nocturnal: true
+  - scientific_name: Panthera onca
+    population_estimate: 350
+    is_nocturnal: false
+  - scientific_name: Rhamphocelus jubatus
+    population_estimate: 200
+    is_nocturnal: true
+researchers[2]:
+  - name: Dr. Eleanor Vance
+    field_of_study: Botany
+    years_active: 15
+  - name: Dr. Kenji Tanaka
+    field_of_study: Zoology
+    years_active: 8
+historical_events[2]:
+  - year: 1888
+    description: Initial scientific surveys conducted.
+  - year: 1942
+    description: Illegal logging operations begin, impacting old-growth forest.

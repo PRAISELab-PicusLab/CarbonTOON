@@ -1,0 +1,31 @@
+<planet>
+  <name>Xylophia-IV</name>
+  <mass>2.5</mass>
+  <atmosphere>
+    <composition>nitrogen, oxygen, carbon dioxide</composition>
+    <pressure>1.2</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>15</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Nexar</name>
+      <diameter>1200</diameter>
+      <discovered_by>Astronomer J. Smith</discovered_by>
+      <discovery_date>2022-01-01T00:00:00Z</discovery_date>
+    </moon>
+  </moons>
+  <orbital_period>365.25</orbital_period>
+  <distance_from_star>1.5</distance_from_star>
+  <rings>
+    <ring>
+      <composition>ice particles, rock debris</composition>
+      <radius>50000</radius>
+    </ring>
+  </rings>
+</planet>

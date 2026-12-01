@@ -1,0 +1,45 @@
+expedition:
+  name: "Aurora Deep Space Survey"
+  launch_date: "2035-07-12"
+  destination:
+    planet: "Kepler-442b"
+    moons:
+      - "Luna-1"
+      - "Luna-2"
+  crew:
+    - name: "Dr. Elena Ramirez"
+      role: "Commander"
+      age: 42
+      skills:
+        - "Leadership"
+        - "Astrophysics"
+        - "Piloting"
+    - name: "Mikael Chen"
+      role: "Engineer"
+      age: 35
+      skills:
+        - "Mechanical Engineering"
+        - "Robotics"
+        - "Systems Diagnostics"
+    - name: "Aisha Patel"
+      role: "Biologist"
+      age: 38
+      skills:
+        - "Exobiology"
+        - "Genetics"
+        - "Data Analysis"
+  cargo:
+    supplies:
+      food_kg: 1200.5
+      water_liters: 3000
+    equipment:
+      - type: "Habitat Module"
+        quantity: 2
+      - type: "Rover"
+        quantity: 3
+  mission_objectives:
+    primary: "Search for biosignatures on Kepler-442b"
+    secondary:
+      - "Map surface geology"
+      - "Test new propulsion system"
+      - "Collect atmospheric samples"

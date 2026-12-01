@@ -1,0 +1,18 @@
+exhibit.name: "Impressionist Masterpieces"
+exhibit.curator: Dr. Emily Thompson
+exhibit.opening_date: "2024-10-15T10:00:00Z"
+rooms[1]{title,artworks}:
+  "First Room Title":
+    - title: "The Persistence of Memory"
+      artist: Salvador Dali
+      year: 1931
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 210
+        width_cm: 310
+        depth_cm: null
+      provenance: "Private collection (1945), Museum of Modern Art (1970)"
+      on_loan: true
+        loan_details:
+          lender: "The British Museum"
+          return_date: "2024-12-15T12:00:00Z"

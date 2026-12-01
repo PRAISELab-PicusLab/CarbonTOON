@@ -1,0 +1,57 @@
+<galaxy>
+  <name>Andromeda</name>
+  <discoveryYear>1929</discoveryYear>
+  <type>spiral</type>
+  <stars>
+    <star>
+      <name>Sirius</name>
+      <spectralClass>G</spectralClass>
+      <ageMillionYears>230</ageMillionYears>
+      <massSolar>2.02</massSolar>
+      <planets>
+        <planet>
+          <name>SiriusB</name>
+          <hasLife>false</hasLife>
+          <orbitalPeriod>50.1</orbitalPeriod>
+          <massEarths>1.08</massEarths>
+          <moons>
+            <moon>
+              <name>SiriusB-I</name>
+              <diameterKm>1200</diameterKm>
+              <discoveryDate>2025-03-15</discoveryDate>
+            </moon>
+          </moons>
+          <atmosphere>
+            <composition>Nitrogen, Oxygen, Carbon Dioxide</composition>
+            <pressureAtm>1.2</pressureAtm>
+          </atmosphere>
+        </planet>
+      </planets>
+    </star>
+    <star>
+      <name>Proxima Centauri</name>
+      <spectralClass>M</spectralClass>
+      <ageMillionYears>4800</ageMillionYears>
+      <massSolar>0.12</massSolar>
+      <planets>
+        <planet>
+          <name>Proxima Centauri b</name>
+          <hasLife>true</hasLife>
+          <orbitalPeriod>1.18</orbitalPeriod>
+          <massEarths>1.3</massEarths>
+          <moons>
+            <moon>
+              <name>Proxima b-I</name>
+              <diameterKm>800</diameterKm>
+              <discoveryDate>2030-11-20</discoveryDate>
+            </moon>
+          </moons>
+          <atmosphere>
+            <composition>Hydrogen, Helium, Methane</composition>
+            <pressureAtm>0.9</pressureAtm>
+          </atmosphere>
+        </planet>
+      </planets>
+    </star>
+  </stars>
+</galaxy>

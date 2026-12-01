@@ -1,0 +1,25 @@
+planet:
+  name: "Kaelor-7"
+  type: "ice giant"
+  orbitalPeriod: 245.3
+  discovery:
+    year: 2042
+    method: "transit"
+    discoverer: "International Exoplanet Survey Team"
+  atmosphere:
+    composition: "nitrogen, oxygen, methane"
+    pressure: 12.7
+  moons[2]:
+    moon[0]:
+      name: "Lirath"
+      diameter: 1500
+      hasSubsurfaceOcean: true
+    moon[1]:
+      name: "Zyphor"
+      diameter: 980
+      hasSubsurfaceOcean: false
+  rings[1]:
+    ring[0]:
+      hasRings: true
+      width: 12000
+      composition: "ice, dust, rocky debris"

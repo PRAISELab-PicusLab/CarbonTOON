@@ -1,0 +1,38 @@
+{
+  "name": "Zyxor-7",
+  "species": "Xenomorphis Galactica",
+  "origin": {
+    "planet": "Zorath",
+    "galaxy": "Andromeda"
+  },
+  "abilities": [
+    {
+      "type": "teleportation",
+      "description": "Can instantly transport itself across short distances",
+      "power_level": 75
+    },
+    {
+      "type": "energy_absorption",
+      "description": "Absorbs energy from its surroundings to sustain itself",
+      "power_level": 60
+    }
+  ],
+  "appearance": {
+    "height_cm": 210,
+    "skin_color": "iridescent_blue",
+    "eye_count": 4
+  },
+  "history": {
+    "first_sighting": "2045-03-15",
+    "known_encounters": [
+      {
+        "location": "Mars Colony Alpha",
+        "date": "2045-03-15"
+      },
+      {
+        "location": "Luna Research Station",
+        "date": "2046-11-22"
+      }
+    ]
+  }
+}

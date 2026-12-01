@@ -1,0 +1,41 @@
+{
+  "species": {
+    "name": "Ferrox",
+    "habitat": {
+      "type": "forest",
+      "climate": "temperate",
+      "continents": ["North America", "Europe", "Asia"]
+    },
+    "lifespan": {
+      "average_years": 15,
+      "max_recorded": 25
+    },
+    "diet": {
+      "primary": "herbivore",
+      "secondary": ["insects", "small mammals"]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 120,
+        "weight_kg": 30
+      },
+      "coloration": {
+        "primary_colors": ["brown", "green", "gray"]
+      }
+    },
+    "behavior": {
+      "migration_patterns": "seasonal migration to higher elevations",
+      "social_structure": "pack-living"
+    },
+    "discovery": {
+      "discovery_date": "2020-02-15",
+      "discoverers": [
+        {
+          "name": "Dr. Maria Rodriguez",
+          "affiliation": "University of California",
+          "contribution": "led the expedition and identified the species"
+        }
+      ]
+    }
+  }
+}

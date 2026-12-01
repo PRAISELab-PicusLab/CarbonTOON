@@ -1,0 +1,33 @@
+creature:
+  name: "Xylar-7"
+  species: "Silicoid Sentient"
+  origin:
+    planet: "Ky'than Prime"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Energy Manipulation"
+      description: "Can absorb and redirect ambient energy, creating force fields or energy blasts."
+      power_level: 8
+    - type: "Telepathic Communication"
+      description: "Able to communicate directly with other sentient beings through thought."
+      power_level: 6
+  physical_traits:
+    height_cm: 280
+    coloration: "Iridescent silver with bioluminescent blue markings"
+    limbs:
+      count: 6
+      types:
+        - "Manipulator Arm"
+        - "Stabilizing Leg"
+        - "Sensory Tendril"
+  history:
+    first_sighting:
+      date: "2347-03-15"
+      location: "Lunar Research Station Alpha"
+    known_encounters:
+      - date: "2347-03-16"
+        description: "Brief, non-hostile contact with Lunar Research Station Alpha personnel."
+      - date: "2348-11-02"
+        description: "Observed near the Martian colony, exhibiting signs of advanced technological activity."
+      - date: "2350-07-29"
+        description: "Detected transmitting a complex signal towards a distant star system."

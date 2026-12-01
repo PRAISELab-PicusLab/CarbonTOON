@@ -1,0 +1,54 @@
+<ecosystem>
+  <planet>
+    <name>Xylos</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>385.2</orbitalPeriod>
+    <atmosphere>
+      <composition>Nitrogen, Oxygen, Argon</composition>
+      <pressure>1.2</pressure>
+      <temperature>290.15</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna Prime</name>
+        <diameter>2500</diameter>
+        <hasWater>true</hasWater>
+        <discovery year="2142" method="Telescopic"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Silvanus Arboria</species>
+        <population>12000000</population>
+        <intelligenceLevel>Sentient</intelligenceLevel>
+        <firstObserved date="2245-07-15T10:30:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Aethel</name>
+    <type>Gas Giant</type>
+    <orbitalPeriod>780.5</orbitalPeriod>
+    <atmosphere>
+      <composition>Hydrogen, Helium, Methane</composition>
+      <pressure>5.0</pressure>
+      <temperature>150.0</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Cryos</name>
+        <diameter>1800</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="1998" method="Radar"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Aeroplankton Volantis</species>
+        <population>5000000000</population>
+        <intelligenceLevel>Non-Sentient</intelligenceLevel>
+        <firstObserved date="2301-03-01T05:15:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</ecosystem>

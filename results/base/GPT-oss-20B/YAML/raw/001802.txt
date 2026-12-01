@@ -1,0 +1,27 @@
+creature:
+  name: "Lumina"
+  species: "Aetherwing"
+  habitat:
+    region: "Elderglen Forest"
+    climate: "Temperate rainforest"
+    features:
+      - "Mist-shrouded canopy"
+      - "Bioluminescent flora"
+      - "Perennial waterfalls"
+  abilities:
+    - type: "Flight"
+      description: "Glides silently through the mist, leaving a faint glow."
+      power_level: 8
+    - type: "Healing Aura"
+      description: "Emits a soothing energy that heals nearby flora and fauna."
+      power_level: 7
+  appearance:
+    size: "medium"
+    color: "emerald green"
+    distinctive_marks:
+      - "glowing veins along wings"
+      - "crescent-shaped scar on left wing"
+  history:
+    discovery_date: "2023-07-14"
+    discoverer: "Dr. Liora Vance"
+    legend: "It is said that the Lumina guides lost travelers to safety, but those who chase it are said to be lost forever."

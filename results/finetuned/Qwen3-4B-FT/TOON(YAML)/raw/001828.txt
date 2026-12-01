@@ -1,0 +1,30 @@
+artifact:
+  metadata:
+    name: "Sunken Crown of Zalathor"
+    discovery_date: 2024-10-12T14:30:00Z
+    origin_civilization: Zalathorian Empire
+    current_location: "Smithsonian Museum of Ancient Artifacts, Washington, D.C."
+  specifications:
+    dimensions:
+      length_cm: 35.2
+      width_cm: 18.7
+      height_cm: 14.5
+    materials[3]: gold,copper,silver
+    age_years: 2500
+  analysis:
+    hypotheses[2]:
+      - summary: The crown was used in ritual consecration of the Zalathorian sun god, Solthar.
+        confidence_score: 0.85
+      - summary: May have served as a royal scepter used in diplomatic negotiations.
+        confidence_score: 0.68
+    researchers[3]:
+      - name: Dr. Elara Voss
+        institution: "Cambridge University, Department of Archaeology"
+        contribution: Initial excavation and stratigraphic analysis
+      - name: Dr. Rajesh Patel
+        institution: "Stanford Institute of Ancient Technologies"
+        contribution: Material science assessment of gold alloys
+      - name: Dr. Aisha N'Guyen
+        institution: "University of Kyoto, Archaeological Research Center"
+        contribution: Comparative study with contemporaneous artifacts
+    related_artifacts[3]: Zalathorian Sun Dial,Zalathorian Statue of Solthar,Zalathorian Royal Seal

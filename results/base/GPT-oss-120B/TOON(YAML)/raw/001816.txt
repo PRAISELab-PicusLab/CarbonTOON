@@ -1,0 +1,19 @@
+recipe:
+  title: Spicy Tomato Pasta
+  author:
+    name: Luca Rossi
+    contact:
+      email: luca.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    spaghetti,200,grams
+    tomato sauce,150,ml
+  steps[2]{description,duration_minutes}:
+    Boil water and cook spaghetti until al dente.,10
+    "Heat sauce, combine with pasta, and serve.",5
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    tags[3]: pasta,spicy,vegetarian
+  nutrition:
+    calories: 650
+    protein_grams: 20

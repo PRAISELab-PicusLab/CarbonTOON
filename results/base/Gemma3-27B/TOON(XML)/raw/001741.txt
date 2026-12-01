@@ -1,0 +1,22 @@
+planet:
+  name: Xylos
+  mass: 5.972e24
+  orbit:
+    distance: 1.496
+    period: 365
+  atmosphere:
+    composition: Nitrogen,Oxygen,Argon
+    pressure: 101.325
+  moons[2]:
+    - name: Luna-Xylos
+      radius: 1737.1
+      discovered_by: Dr. Aris Thorne
+      discovery_date: 2042-07-15
+    - name: Sylvana
+      radius: 2600
+      discovered_by: Dr. Lena Hanson
+      discovery_date: 2045-03-20
+  rings[1]:
+    - inner_radius: 70000
+      outer_radius: 140000
+      composition: Ice particles, dust

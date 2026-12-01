@@ -1,0 +1,51 @@
+<recipe>
+  <title>Chicken Fettuccine Alfredo</title>
+  <description>A classic Italian dish made with fettuccine pasta, chicken, and a creamy Alfredo sauce.</description>
+  <cuisine>Italian</cuisine>
+  <servings>4</servings>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Fettuccine Pasta</name>
+      <quantity>250.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>500.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Heavy Cream</name>
+      <quantity>200.0</quantity>
+      <unit>milliliters</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cook the fettuccine pasta according to package instructions.</instruction>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Sauté the chicken breast until cooked through.</instruction>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Prepare the Alfredo sauce by combining heavy cream and Parmesan cheese.</instruction>
+      <duration>PT5M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>550</calories>
+    <protein>35.0</protein>
+    <fat>30.0</fat>
+    <carbohydrates>40.0</carbohydrates>
+  </nutrition>
+</recipe>

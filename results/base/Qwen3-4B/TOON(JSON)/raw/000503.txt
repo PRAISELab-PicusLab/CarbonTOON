@@ -1,0 +1,19 @@
+recipe:
+  title: "Savory Crispy Tofu Bites"
+  author: "Mia Lin"
+  cuisine: "Asian"
+  servings: 4
+  prep_time_minutes: 15
+  cook_time_minutes: 20
+  ingredients[1]:
+    name: "Crispy Tofu"
+    quantity: 1.5
+    unit: "kg"
+  steps[1]:
+    description: "Preheat oven to 180°C (350°F) and line a baking sheet with parchment paper."
+    duration_minutes: 5
+  nutrition:
+    calories: 120
+    fat_grams: 3
+    protein_grams: 10
+    carbohydrates_grams: 5

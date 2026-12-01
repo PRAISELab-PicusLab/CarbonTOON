@@ -1,0 +1,23 @@
+creature:
+  name: Zorvath Xarxos
+  species: Galactic Wyrm
+  origin:
+    planet: Xeridia-IV
+    galaxy: Andromeda
+  stats:
+    height: 250
+    weight: 500
+    age: 500
+  abilities:
+    ability[2]:
+      - name: Cosmic Breath
+        power_level: 90
+        type: Energy Projection
+      - name: Stellar Speed
+        power_level: 80
+        type: Enhanced Velocity
+  companions:
+    companion[1]:
+      - name: Nova Spire
+        species: Celestial Fox
+        role: Trusted Advisor

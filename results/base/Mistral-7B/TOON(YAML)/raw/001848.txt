@@ -1,0 +1,25 @@
+museum:
+  name: The Grand Art Museum
+  location:
+    city: Paris
+    country: France
+  founded_year: 1895
+  director:
+    name: Dr. Élodie Laurent
+    tenure_years: 8
+  exhibitions[2]{title,year}:
+    "Modern Masters",2023
+    "Renaissance Revisited",2022
+  visitor_statistics:
+    annual_visitors: 1500000
+  exhibitions[1]:
+    - title: "Modern Masters"
+      year: 2023
+      artworks[1]:
+        - title: "The Blue Horizon"
+          artist: "Claire Delacroix"
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 180
+            width_cm: 120
+          on_loan: true

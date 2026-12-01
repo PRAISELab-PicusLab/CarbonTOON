@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Xylar-7",
+    "species": "Crystalline Sentient",
+    "origin": {
+      "planet": "Ky'than Prime",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Energy Projection",
+        "strength": 85,
+        "cooldown_seconds": 15
+      },
+      {
+        "type": "Telepathic Communication",
+        "strength": 60,
+        "cooldown_seconds": 5
+      }
+    ],
+    "appearance": {
+      "color": "Iridescent Blue",
+      "size_meters": 2.5,
+      "features": [
+        "Large, multifaceted eyes",
+        "Crystalline exoskeleton"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Zorgon",
+        "species": "Rock Hound",
+        "role": "Guardian"
+      },
+      {
+        "name": "Lira",
+        "species": "Flutterwing",
+        "role": "Scout"
+      }
+    ]
+  }
+}

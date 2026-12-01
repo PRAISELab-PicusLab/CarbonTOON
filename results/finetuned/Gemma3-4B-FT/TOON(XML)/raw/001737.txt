@@ -1,0 +1,25 @@
+recipe:
+  name: Classic Chocolate Brownies
+  description: Rich, fudgy, and decadent chocolate brownies.
+  author:
+    name: Jane Doe
+    contact:
+      email: jane.doe@example.com
+      phone: 123-456-7890
+  ingredients[3]{name,quantity,unit}:
+    Dark Chocolate,200,grams
+    Unsalted Butter,150,grams
+    Granulated Sugar,150,grams
+    Eggs,2
+    Flour,120,grams
+    Cocoa Powder,40,grams
+  instructions[2]:
+    - description: Preheat oven to 180°C (350°F). Grease and flour a 20cm x 20cm square baking pan.
+      duration_minutes: 0
+    - description: Melt butter and chocolate together.  Stir in sugar until well combined.  Add eggs one at a time, mixing until smooth.  Gradually fold in flour and cocoa powder.
+      duration_minutes: 10
+  dietary_information{vegan: false,gluten_free: false,dairy_free: false}:
+  calories: 250
+  fat_grams: 15
+  carbohydrates_grams: 30
+  protein_grams: 5

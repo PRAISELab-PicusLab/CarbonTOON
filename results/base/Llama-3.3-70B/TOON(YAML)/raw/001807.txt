@@ -1,0 +1,30 @@
+creature:
+  name: Xhk'kht
+  species: Xhk'khtian
+  origin:
+    planet: Xeridia
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      description: The ability to project energy blasts from the hands.
+      power_level: 8
+    - type: Telepathy
+      description: The ability to read and communicate through thoughts.
+      power_level: 6
+  physical_traits:
+    height_cm: 250
+    coloration: Iridescent blue and green scales
+    limbs:
+      count: 6
+      types[2]: 
+        - arm
+        - tentacle
+  history:
+    first_sighting:
+      date: 2025-03-15T14:30:00Z
+      location: Planet Kepler-62f
+    known_encounters[2]:
+      - date: 2025-04-20T10:00:00Z
+        description: Initial contact with human explorers, resulting in a peaceful exchange.
+      - date: 2025-05-01T12:00:00Z
+        description: A group of Xhk'khtians were observed helping a stranded human crew repair their ship.

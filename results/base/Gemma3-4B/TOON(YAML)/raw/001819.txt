@@ -1,0 +1,41 @@
+exhibit[1]{
+  title: "Echoes of the Past"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact_email: "evelyn.reed@artgallery.org"
+  opening_date: "2024-03-15T00:00:00.000Z"
+  closing_date: "2024-06-30T23:59:59.999Z"
+  artworks[1]{
+    artist: "Isabelle Moreau"
+    title: "Crimson Reflections"
+    year_created: 1928
+    medium: "Oil on Canvas"
+    dimensions:
+      height_cm: 120
+      width_cm: 90
+    provenance:
+      previous_owners:
+        - "Private Collection, Paris"
+        - "Galerie d'Art Moderne, Geneva"
+      acquisition_date: "1952-07-20T00:00:00.000Z"
+    on_loan: false
+    gallery_location:
+      room_number: "201"
+  }
+  artworks[2]{
+    artist: "Kenji Tanaka"
+    title: "Serene Landscapes"
+    year_created: 2005
+    medium: "Digital Painting"
+    dimensions:
+      height_cm: 60
+      width_cm: 80
+    provenance:
+      previous_owners:
+        - "Tanaka Family Collection"
+      acquisition_date: "2006-01-10T00:00:00.000Z"
+    on_loan: true
+    gallery_location:
+      room_number: "202"
+  }
+}

@@ -1,0 +1,24 @@
+museum:
+  name: "The Grand Antiquity Museum"
+  location:
+    city: "New Alexandria"
+    country: "Elysia"
+  founded_year: 1888
+  director:
+    name: "Dr. Evelyn Reed"
+    tenure_years: 12
+  exhibitions:
+    - title: "Echoes of the Past"
+      year: 2023
+      artworks:
+        - title: "Celestial Bloom"
+          artist: "Anya Petrova"
+          medium: "Oil on Canvas"
+          dimensions:
+            height_cm: 75.5
+            width_cm: 60.0
+          on_loan: false
+    - title: "Modern Visions"
+      year: 2024
+  visitor_statistics:
+    annual_visitors: 450000

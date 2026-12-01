@@ -1,0 +1,40 @@
+{
+  "museum": {
+    "name": "Arcane Arts Museum",
+    "location": {
+      "city": "Eldoria",
+      "country": "Fantasia"
+    },
+    "established_year": 1923,
+    "director": {
+      "name": "Dr. Liora Selwyn",
+      "tenure_years": 8
+    },
+    "departments": [
+      {
+        "name": "Ancient Sculptures",
+        "head": "Marcus Aurelius",
+        "collections": [
+          {
+            "title": "The Whispering Stone",
+            "year_acquired": 1950,
+            "artist": "Unknown",
+            "medium": "Marble",
+            "on_display": true
+          },
+          {
+            "title": "Celestial Guardian",
+            "year_acquired": 1978,
+            "artist": "Elysia Voss",
+            "medium": "Bronze",
+            "on_display": false
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "09:00-17:00",
+      "weekends": "10:00-18:00"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+<planetaryEcosystem>
+  <planets>
+    <planet>
+      <name>Venus Prime</name>
+      <type>terrestrial</type>
+      <orbitalPeriod>225</orbitalPeriod>
+      <atmosphere>
+        <composition>Carbon dioxide, nitrogen</composition>
+        <pressure>92</pressure>
+        <temperature>735</temperature>
+      </atmosphere>
+      <moons>
+        <moon>
+          <name>Phobos</name>
+          <diameter>21</diameter>
+          <hasWater>false</hasWater>
+          <discovery>
+            <year>2023</year>
+            <method>radar imaging</method>
+          </discovery>
+        </moon>
+      </moons>
+      <lifeforms>
+        <lifeform>
+          <species>Xenobios</species>
+          <population>1200000</population>
+          <intelligenceLevel>sentient</intelligenceLevel>
+          <firstObserved>
+            <date>2025-01-10T12:34:56Z</date>
+          </firstObserved>
+        </lifeform>
+      </lifeforms>
+    </planet>
+  </planets>
+</planetaryEcosystem>

@@ -1,0 +1,39 @@
+{
+  "creature": {
+    "name": "Luminae Draconis",
+    "species": "Draconidae",
+    "age": 12,
+    "habitat": {
+      "region": "Eclipsed Vale",
+      "climate": "misty twilight"
+    },
+    "abilities": [
+      {
+        "type": "Photonic Burst",
+        "power_level": 8
+      },
+      {
+        "type": "Shadowmeld",
+        "power_level": 6
+      }
+    ],
+    "appearance": {
+      "size": "large",
+      "color_pattern": "glimmering iridescent scales"
+    },
+    "diet": {
+      "primary_foods": [
+        "luminescent fungi",
+        "night-blooming nectar"
+      ],
+      "hunting_methods": [
+        "ambush",
+        "light manipulation"
+      ]
+    },
+    "social_behavior": {
+      "group_size": 5,
+      "hierarchy_level": "alpha"
+    }
+  }
+}

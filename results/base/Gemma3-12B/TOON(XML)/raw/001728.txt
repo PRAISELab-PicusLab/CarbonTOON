@@ -1,0 +1,24 @@
+recipe[1]{title,author,ingredients,steps,nutrition,metadata}:
+  title: "Spicy Shrimp Scampi"
+  author:
+    name: "Gordon Ramsay"
+    role: "Chef"
+  ingredients[3]{name,quantity,unit}:
+    shrimp: 1,500,grams
+    linguine: 200,grams
+    garlic: 4,cloves
+    butter: 100,grams
+  steps[4]:
+    - instruction: "Cook linguine according to package directions.",duration_minutes: 8,tools: "pot,colander"
+    - instruction: "While pasta cooks, melt butter in a large skillet over medium heat.",duration_minutes: 2,tools: "skillet,spoon"
+    - instruction: "Add garlic and cook until fragrant, about 1 minute.",duration_minutes: 1,tools: "skillet,spoon"
+    - instruction: "Add shrimp and cook until pink and opaque, about 3-4 minutes. Toss with cooked linguine and serve.",duration_minutes: 4,tools: "skillet,tongs"
+  nutrition:
+    calories: 600
+    protein_grams: 40
+    fat_grams: 30
+    carbohydrates_grams: 50
+  metadata:
+    cuisine: "Italian"
+    difficulty: "Intermediate"
+    published_date: "2023-10-27"

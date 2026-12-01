@@ -1,0 +1,40 @@
+{
+  "name": "Xylar-7",
+  "species": "Silvanus Crystallis",
+  "origin": {
+    "planet": "Aethelgard",
+    "galaxy": "Andromeda Prime"
+  },
+  "abilities": [
+    {
+      "type": "Sonic Resonance",
+      "strength": 78,
+      "cooldown_seconds": 5
+    },
+    {
+      "type": "Chrono-Shift",
+      "strength": 32,
+      "cooldown_seconds": 12
+    }
+  ],
+  "appearance": {
+    "color": "Iridescent Azure",
+    "size_meters": 2.1,
+    "features": [
+      "Crystalline Exoskeleton",
+      "Bio-luminescent Tendrils"
+    ]
+  },
+  "companions": [
+    {
+      "name": "Rix",
+      "species": "Gloomfang",
+      "role": "Guardian"
+    },
+    {
+      "name": "Lyra",
+      "species": "Sylvani",
+      "role": "Scout"
+    }
+  ]
+}

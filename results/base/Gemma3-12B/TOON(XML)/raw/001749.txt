@@ -1,0 +1,23 @@
+planet:
+  name: Xylos
+  type: Terrestrial
+  orbitalPeriod: 365.25
+  discovery:
+    year: 2242
+    method: Transit
+    discoverer: Kepler Space Telescope Team
+  atmosphere:
+    composition: Nitrogen, Oxygen, Argon
+    pressure: 1.2
+  moons[2]:
+    - name: Luna-1
+      diameter: 2500
+      hasSubsurfaceOcean: false
+    - name: Titanis
+      diameter: 5150
+      hasSubsurfaceOcean: true
+  rings:
+    hasRings: true
+    ring[1]:
+      width: 50000
+      composition: Ice particles

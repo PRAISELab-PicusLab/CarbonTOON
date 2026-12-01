@@ -1,0 +1,27 @@
+ecosystem:
+  name: Verdant Vale
+  location:
+    latitude: 45.3
+    longitude: -122.1
+  climate:
+    type: temperate
+    average_temperature_celsius: 12.5
+  flora[1]:
+    - species: Giant Sequoia
+      population_estimate: 1500
+      notable_features:
+        - towering height
+        - thick bark
+        - ancient lifespan
+  fauna[1]:
+    - species: Pacific Spotted Owl
+      diet: carnivore
+      population_estimate: 800
+      conservation_status: endangered
+  events[2]:
+    - event_name: Great Fire of 1892
+      date: 1892-07-15
+      impact_summary: Destroyed 30% of the old-growth forest
+    - event_name: National Park Designation
+      date: 1935-05-20
+      impact_summary: Protected the ecosystem from logging and development

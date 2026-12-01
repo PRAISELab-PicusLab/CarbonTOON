@@ -1,0 +1,75 @@
+<recipe>
+  <title>Lemon Garlic Shrimp Pasta</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <contact>
+      <email>sarah.johnson@example.com</email>
+      <phone>+1 123 456 7890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>50</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Bring a large pot of salted water to a boil and cook the spaghetti according to package instructions.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>Peel and mince the garlic, then squeeze the lemons for juice.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Heat olive oil in a large skillet over medium-high heat, add garlic and cook for 1 minute.</instruction>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <instruction>Add the shrimp to the skillet and cook until they are pink and fully cooked, about 2-3 minutes per side.</instruction>
+      <duration_minutes>6</duration_minutes>
+    </step>
+    <step>
+      <instruction>Drain the spaghetti and add it to the skillet with the shrimp, tossing everything together with lemon juice and garlic.</instruction>
+      <duration_minutes>2</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>Seafood</tag>
+      <tag>Pasta</tag>
+      <tag>Lemon</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+    <fat_grams>20</fat_grams>
+    <protein_grams>35</protein_grams>
+    <carbs_grams>30</carbs_grams>
+  </nutrition>
+</recipe>

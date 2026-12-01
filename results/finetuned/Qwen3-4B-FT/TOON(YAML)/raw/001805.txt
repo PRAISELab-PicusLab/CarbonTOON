@@ -1,0 +1,35 @@
+brewery:
+  name: "The Rusty Gourd Brewery"
+  location:
+    city: Vermont
+    country: United States
+  established_year: 2008
+  specialties[3]: "Old Fashioned Ales","Stout","Belgian Tripel"
+  master_brewer:
+    name: "Lila Mott"
+    experience_years: 35
+    awards[2]{title,year}:
+      "Brewery of the Year",2023
+      Innovation in Craft Brewing 2022
+  beers[3]:
+    - name: "Rusty Gourd Classic Ale"
+      style: "Classic Ale"
+      abv: 5.2
+      ingredients:
+        malts[2]: "Maris Otter","Pilsner Malt"
+        hops[2]: "Fuggle","Saaz"
+      release_dates[1]: "2024-01-15"
+    - name: "Rusty Gourd Stout"
+      style: "Stout"
+      abv: 9.5
+      ingredients:
+        malts[2]: "Black Pilsner","Oat Malt"
+        hops[2]: "Cascade","Witbier"
+      release_dates[1]: "2024-02-10"
+    - name: "Rusty Gourd Tripel"
+      style: "Belgian Tripel"
+      abv: 8.7
+      ingredients:
+        malts[2]: "Pilsner Malt","Crystal Malt"
+        hops[2]: "Simcoe","Mosaic"
+      release_dates[1]: "2024-03-05"

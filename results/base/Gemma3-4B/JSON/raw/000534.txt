@@ -1,0 +1,22 @@
+{
+  "artifact.name": "Terracotta Army Soldier",
+  "artifact.origin.culture": "Qin Dynasty",
+  "artifact.origin.estimated_period": "3rd Century BC",
+  "artifact.materials": [
+    "Terracotta",
+    "Wood",
+    "Bronze"
+  ],
+  "artifact.dimensions.height_cm": 180,
+  "artifact.dimensions.width_cm": 60,
+  "artifact.dimensions.depth_cm": 45,
+  "artifact.provenance.previous_owners[0].name": "Lord Qin Shi Huang",
+  "artifact.provenance.previous_owners[0].acquisition_year": 210,
+  "artifact.provenance.previous_owners[1].name": "Emperor Wu of Han",
+  "artifact.provenance.previous_owners[1].acquisition_year": 100,
+  "artifact.restoration_history[0].date": "1974-03-29",
+  "artifact.restoration_history[0].description": "Initial excavation and stabilization.",
+  "artifact.restoration_history[0].restorer": "Chinese Academy of Sciences",
+  "artifact.exhibition_records[0].venue": "The British Museum",
+  "artifact.exhibition_records[1].venue": "National Museum of China"
+}

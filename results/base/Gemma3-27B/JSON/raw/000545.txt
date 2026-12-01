@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone Replica",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "epoch": "Ptolemaic Period"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "provenance": "Aswan quarries, Egypt"
+      },
+      {
+        "type": "Ink",
+        "provenance": "Organic, likely soot-based"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "description": "Three distinct scripts: Hieroglyphic, Demotic, and Ancient Greek",
+        "estimated_age_years": 2200
+      },
+      {
+        "description": "Fragmentary condition with missing sections",
+        "estimated_age_years": 2200
+      }
+    ],
+    "inscriptions": {
+      "language": "Ancient Greek",
+      "text": "Decree of Ptolemy V Epiphanes",
+      "translation": "A decree issued at Memphis in 196 BC on behalf of King Ptolemy V Epiphanes"
+    }
+  }
+}

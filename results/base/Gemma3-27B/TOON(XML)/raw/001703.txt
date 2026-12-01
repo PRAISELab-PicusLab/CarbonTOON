@@ -1,0 +1,42 @@
+recipe:
+  title: Chocolate Avocado Mousse
+  author:
+    name: Alice Wonderland
+    contact:
+      email: alice@wonderland.com
+      phone: +15551234567
+  ingredients[3]:
+    name: Avocado
+    quantity: 2
+    unit: medium
+    name: Cocoa Powder
+    quantity: 0.5
+    unit: cup
+    name: Maple Syrup
+    quantity: 0.25
+    unit: cup
+  steps[4]:
+    instruction: Mash the avocados in a bowl.
+    duration:
+      minutes: 5
+    tools: fork
+    instruction: Add cocoa powder and maple syrup.
+    duration:
+      minutes: 3
+    tools: whisk
+    instruction: Blend until smooth and creamy.
+    duration:
+      minutes: 7
+    tools: blender
+    instruction: Chill for at least 30 minutes before serving.
+    duration:
+      minutes: 30
+    tools: refrigerator
+  nutrition:
+    calories: 250
+    fat: 18
+    protein: 5
+    carbohydrates: 20
+  tags[2]:
+    vegan
+    dessert

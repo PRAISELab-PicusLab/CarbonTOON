@@ -1,0 +1,38 @@
+creature:
+  species: Noctilucis draconis
+  habitat:
+    region: Northern Amazon Rainforest
+    climate: Tropical
+  appearance:
+    color: Bioluminescent green
+    size: 1.2
+  abilities:
+    primary: Bioluminescence
+    secondary: Regenerative scales
+  diet:
+    type: Carnivore
+    frequency: Weekly
+  behavior:
+    social_structure: Solitary
+    active_hours: Nocturnal
+  offspring:
+    count: 3
+    list[3]:
+      - name: Luminara
+        age: 6
+        traits[2]:
+          - Enhanced bioluminescence
+          - Aggressive territorial behavior
+      - name: Vexis
+        age: 4
+        traits[2]:
+          - Dull bioluminescence
+          - Shy temperament
+      - name: Zorath
+        age: 2
+        traits[2]:
+          - Unusual color patterns
+          - Curious nature
+  discovery:
+    year: 2023
+    discoverer: Dr. Elara Voss

@@ -1,0 +1,43 @@
+<book>
+  <title>The Silent Echoes</title>
+  <author>
+    <name>Eleanor Vance</name>
+    <nationality>British</nationality>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Aetheria Publishing</publisher>
+  </publication>
+  <chapters>
+    <chapter>
+      <title>Whispers of the Past</title>
+      <pageCount>32</pageCount>
+      <summary>The story begins with the discovery of a hidden journal, hinting at long-forgotten secrets.</summary>
+      <sections>
+        <section>
+          <heading>The Abandoned Manor</heading>
+          <paragraphCount>15</paragraphCount>
+          <keyConcepts>
+            <concept>Gothic Architecture</concept>
+            <concept>Family History</concept>
+            <concept>Isolation</concept>
+          </keyConcepts>
+        </section>
+      </sections>
+    </chapter>
+  </chapters>
+  <appendices>
+    <appendix>
+      <topic>Genealogical Chart of the Vance Family</topic>
+      <pageStart>285</pageStart>
+    </appendix>
+  </appendices>
+  <metadata>
+    <isbn>978-0655768785</isbn>
+    <genres>
+      <genre>Mystery</genre>
+      <genre>Historical Fiction</genre>
+      <genre>Gothic</genre>
+    </genres>
+  </metadata>
+</book>

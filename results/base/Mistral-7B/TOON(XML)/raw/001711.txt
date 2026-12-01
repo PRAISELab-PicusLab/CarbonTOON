@@ -1,0 +1,21 @@
+creature:
+  name: "Phoenix"
+  species: "Mythical Bird"
+  age: 500
+  habitat:
+    region: "Deserts of the World"
+    climate: "Arid and Hot"
+    resources: "Sunlight, Rare Herbs, Ancient Ruins"
+  abilities[2]{type,level,description}:
+    Flight,10,"Capable of sustained flight with fiery wings"
+    Regeneration,8,"Can heal from near-fatal injuries by bursting into flames and being reborn"
+  appearance:
+    color: "Golden with Crimson Tips"
+    size: "Larger than an Eagle"
+    distinctiveMarkings: "Feathers that glow when in distress"
+  history:
+    origin: "Born from the ashes of a great fire"
+    legend: "Rises from its own ashes every 500 years, symbolizing rebirth"
+  relationships[2]{relatedTo,relationshipType,duration}:
+    "The Sun God", "Ally", "Eternal"
+    "The Dragon King", "Rival", "Centuries"

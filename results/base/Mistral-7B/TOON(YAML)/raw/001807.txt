@@ -1,0 +1,28 @@
+creature:
+  name: Zyxthar
+  species: Xylophidian
+  origin:
+    planet: Xylophos
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Telepathy
+      description: Can read and influence the thoughts of other beings within a 50-meter radius
+      power_level: 7
+    - type: Energy Absorption
+      description: Absorbs and stores energy from various sources, converting it into personal power
+      power_level: 8
+  physical_traits:
+    height_cm: 220
+    coloration: Iridescent blue with silver streaks
+    limbs:
+      count: 6
+      types[3]: arm, tentacle, tail
+  history:
+    first_sighting:
+      date: 2012-07-15
+      location: Pacific Ocean, near Hawaii
+    known_encounters[2]:
+      - date: 2015-03-22
+        description: Encountered by deep-sea research vessel, caused equipment malfunctions
+      - date: 2018-11-04
+        description: Observed near underwater volcanic vents, exhibited aggressive behavior

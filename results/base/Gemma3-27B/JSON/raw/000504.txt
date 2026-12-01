@@ -1,0 +1,57 @@
+{
+  "creature": {
+    "species": "Lumiflora Sylvani",
+    "habitat": {
+      "region": "Amazon Rainforest",
+      "climate": "tropical",
+      "features": [
+        "Giant bioluminescent fungi",
+        "Dense canopy with perpetual twilight"
+      ]
+    },
+    "appearance": {
+      "size": 2.5,
+      "color": {
+        "primary": "deep indigo",
+        "secondary": "silver"
+      },
+      "description": "Resembles a large feline with flowing, plant-like tendrils instead of a mane."
+    },
+    "abilities": [
+      {
+        "name": "Bioluminescence Control",
+        "power_level": 8,
+        "cooldown_seconds": 15
+      },
+      {
+        "name": "Camouflage",
+        "power_level": 9,
+        "cooldown_seconds": 30
+      },
+      {
+        "name": "Sonic Roar",
+        "power_level": 6,
+        "cooldown_seconds": 60
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "omnivore",
+        "favorite_foods": [
+          "Lumifungi spores",
+          "River fish",
+          "Tropical fruits"
+        ]
+      },
+      "social": {
+        "is_social": true,
+        "group_size": 5
+      },
+      "activity_pattern": "Nocturnal"
+    },
+    "discovery": {
+      "discovery_date": "2024-03-15",
+      "discoverer": "Dr. Aris Thorne and the Xenofauna Expedition Team"
+    }
+  }
+}

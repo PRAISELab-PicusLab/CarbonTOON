@@ -1,0 +1,99 @@
+<recipe>
+  <title>Classic Margherita Pizza</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>
+      <email>giovanni.rossi@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Pizza Dough</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mozzarella Cheese</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Basil Leaves</name>
+      <quantity>15</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat the oven to 250°C (482°F) and place a pizza stone inside.</instruction>
+      <duration>PT15M</duration>
+      <tip>Let the stone heat for at least 30 minutes for a crisp crust.</tip>
+    </step>
+    <step>
+      <instruction>Divide the dough into two equal portions and roll each into a 30cm circle.</instruction>
+      <duration>PT10M</duration>
+      <tip>Dust the surface with flour to prevent sticking.</tip>
+    </step>
+    <step>
+      <instruction>Spread tomato sauce evenly over each dough circle.</instruction>
+      <duration>PT5M</duration>
+      <tip>Use a spoon to spread from the center outward.</tip>
+    </step>
+    <step>
+      <instruction>Top with sliced mozzarella and a few basil leaves.</instruction>
+      <duration>PT3M</duration>
+      <tip>Arrange basil leaves on top for a fresh aroma.</tip>
+    </step>
+    <step>
+      <instruction>Drizzle olive oil and sprinkle salt lightly.</instruction>
+      <duration>PT2M</duration>
+      <tip>Use a fine salt for better flavor distribution.</tip>
+    </step>
+    <step>
+      <instruction>Bake each pizza on the preheated stone for 8-10 minutes until golden.</instruction>
+      <duration>PT10M</duration>
+      <tip>Rotate the pizza halfway for even cooking.</tip>
+    </step>
+    <step>
+      <instruction>Remove from oven, slice, and serve hot.</instruction>
+      <duration>PT2M</duration>
+      <tip>Serve immediately to enjoy the best texture.</tip>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <fat>28</fat>
+    <protein>22</protein>
+    <carbohydrates>80</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>easy</difficulty>
+    <tags>
+      <tag>
+        <label>pizza</label>
+      </tag>
+      <tag>
+        <label>vegetarian</label>
+      </tag>
+      <tag>
+        <label>quick</label>
+      </tag>
+    </tags>
+  </metadata>
+</recipe>

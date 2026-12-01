@@ -1,0 +1,24 @@
+brewery:
+  name: "Sunset Bay Craft Ales"
+  location:
+    city: "Cove City"
+    country: "United States"
+  founded_year: 2008
+  owner: "The Bay Syndicate"
+  beers:
+    - name: "Mistral Marque"
+      style: "IPA"
+      abv: 6.1
+      ingredients:
+        hops: ["Columbo", "Nugget"]
+        malts: ["Pale Ale", "Marinade"]
+        yeast: "Wyeast 1056"
+      awards:
+        - title: "Best IPAs 2022"
+          year: 2022
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 90

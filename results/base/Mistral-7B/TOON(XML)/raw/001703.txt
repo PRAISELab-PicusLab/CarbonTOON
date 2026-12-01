@@ -1,0 +1,23 @@
+recipe:
+  title: "Chocolate Chip Cookies"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+      phone: "+1234567890"
+  ingredients[3]{name,quantity,unit}:
+    "Flour",250,grams
+    "Sugar",150,grams
+    "Chocolate Chips",200,grams
+  steps[3]{instruction,minutes,tools}:
+    "Preheat the oven to 350°F and line a baking sheet with parchment paper.",10,"oven,parchment paper"
+    "In a large bowl, mix the flour, sugar, and chocolate chips until well combined.",15,"bowl,spoon"
+    "Drop spoonfuls of the mixture onto the prepared baking sheet and bake for 12-15 minutes.",15,"baking sheet,spoon"
+  nutrition:
+    calories: 250
+    fat: 12
+    protein: 3
+    carbohydrates: 35
+  tags[2]:
+    - "dessert"
+    - "baking"

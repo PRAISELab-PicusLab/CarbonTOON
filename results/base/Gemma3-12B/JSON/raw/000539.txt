@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "name": "The Sunstone of Xylos",
+    "origin": {
+      "civilization": "Xylossian Empire",
+      "era": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "Obsidian",
+        "provenance": "Volcanic Peaks of Mount Cinder"
+      },
+      {
+        "type": "Gold",
+        "provenance": "Riverbeds of the Azure Delta"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 30.5,
+      "width_cm": 22.8,
+      "depth_cm": 15.2
+    },
+    "inscriptions": [
+      {
+        "language": "Xylossian Hieroglyphs",
+        "translation": "By the light of the sun, Xylos shall endure.",
+        "position": "Base of the stone"
+      },
+      {
+        "language": "Xylossian Hieroglyphs",
+        "translation": "A gift to the gods, a symbol of power.",
+        "position": "Central face"
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of Ancient History",
+      "display_case": "Gallery 7: Lost Civilizations"
+    },
+    "discovery": {
+      "date": "1923-07-15",
+      "discoverer": "Dr. Alistair Finch"
+    }
+  }
+}

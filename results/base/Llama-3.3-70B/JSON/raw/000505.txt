@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Artifact X",
+    "discovery_date": "2022-01-01",
+    "origin": {
+      "civilization": "Ancient Civilization",
+      "era": "Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 95.5
+      },
+      {
+        "type": "Copper",
+        "purity": 80.2
+      }
+    ],
+    "dimensions": {
+      "height_cm": 20.5,
+      "width_cm": 15.8,
+      "depth_cm": 5.2
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Language",
+        "translation": "This is a sacred artifact"
+      },
+      {
+        "language": "Another Ancient Language",
+        "translation": "Dedicated to the gods"
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of History",
+      "display_case": "Room 12, Case 3"
+    }
+  }
+}

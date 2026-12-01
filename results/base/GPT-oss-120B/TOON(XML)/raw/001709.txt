@@ -1,0 +1,23 @@
+creature:
+  species: Draconis Sylph
+  habitat:
+    region: Eldritch Highlands
+    climate: Temperate mist
+    features[3]: crystalline cliffs,luminous flora,perpetual twilight
+  anatomy:
+    limbs:
+      count: 4
+      type: wings
+    senses[1]:
+      - name: vision
+        range: 500
+  behavior:
+    diet: omnivore
+    activity_cycle: crepuscular
+    social_structure: groups
+  abilities[1]:
+    - name: Mist Veil
+      description: Envelops surroundings in a dense, concealing mist that obscures vision and dampens sound.
+      rarity: rare
+  discovery:
+    discovery_date: 2023-07-15

@@ -1,0 +1,20 @@
+{"museum":
+  "name": "The Aethel Museum of Renaissance Art",
+  "location":
+    "city": Florence,
+    "country": Italy
+  ,
+  "established_year": 1488,
+  "director":
+    "name": Isabella Rossi,
+    "tenure_years": 12
+  ,
+  "exhibits[2]{title,artist,year_created,medium,dimensions,on_display,provenance}{The Birth of Venus,Sandro Botticelli,1486,Oil on Canvas,245,true[2,385,200],23575},"
+"David,"
+"Michelangelo,"
+"1503,"
+"Soap Stone Sculpture,"
+"258,false[404],"
+"Venus of Urbino,Titian,1538,Oil on Canvas,513,true","
+  "Venus of Urbino,Titian,1538,Oil on Canvas,513,true"
+}:

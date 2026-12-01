@@ -1,0 +1,43 @@
+expedition {
+  name: "Project Nova Dawn"
+  launch_date: "2028-03-15"
+  destination {
+    planet: "Kepler-186f"
+    moons[2]: "Luna Nova"
+    moons[1]: "Silvanus"
+  }
+  crew {
+    1 {
+      role: "Commander"
+      name: "Dr. Evelyn Reed"
+      age: 42
+      skills[2]: "Astrophysics", "Leadership"
+    }
+    2 {
+      name: "Jax Stone"
+      age: 35
+      skills[3]: "Engineering", "Robotics", "Survival"
+    }
+  }
+  cargo {
+    supplies {
+      food_kg: 5000
+      water_liters: 10000
+    }
+    equipment {
+      1 {
+        type: "Scanning Drone"
+        quantity: 2
+      }
+      1 {
+        type: "Habitat Module"
+        quantity: 1
+      }
+    }
+  }
+  mission_objectives {
+    primary: "Analyze atmospheric composition and search for biosignatures"
+    secondary[2]: "Map the surface geology and identify potential landing sites"
+    secondary[1]: "Establish a preliminary research outpost"
+  }
+}

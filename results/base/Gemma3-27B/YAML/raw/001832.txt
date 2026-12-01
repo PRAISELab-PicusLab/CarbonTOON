@@ -1,0 +1,45 @@
+exhibit:
+  title: "Ancient Civilizations of the Nile"
+  opening_date: "2024-03-15"
+  closing_date: "2025-01-05"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "evelyn.reed@museum.org"
+      phone: "+15551234567"
+  artifacts:
+    - name: "Sarcophagus of Amenhotep"
+      origin: "Egypt, Valley of the Kings"
+      year: 1323
+      materials:
+        - "Wood"
+        - "Gold"
+        - "Lapis Lazuli"
+      dimensions:
+        height_cm: 220.0
+        width_cm: 80.0
+        depth_cm: 60.0
+      on_loan: true
+      loan_info:
+        institution: "The Metropolitan Museum of Art"
+        return_date: "2024-12-31"
+    - name: "Canopic Jar"
+      origin: "Egypt"
+      year: 1550
+      materials:
+        - "Alabaster"
+      dimensions:
+        height_cm: 30.0
+        width_cm: 15.0
+        depth_cm: 15.0
+      on_loan: false
+    - name: "Shabti Figure"
+      origin: "Egypt"
+      year: 1295
+      materials:
+        - "Faience"
+      dimensions:
+        height_cm: 20.0
+        width_cm: 8.0
+        depth_cm: 6.0
+      on_loan: false

@@ -1,0 +1,18 @@
+planet:
+  name: Xandar
+  type: terrestrial
+  orbitalPeriod: 365.25
+  discovery:
+    year: 2025
+    method: transit
+    discoverer: "Team Alpha"
+  atmosphere:
+    composition: "nitrogen,oxygen,argon"
+    pressure: 1.02
+  moons[2]{name,diameter,hasSubsurfaceOcean}:
+    Luna,3474,false
+    Selene,3122,true
+  hasRings: true
+  rings:
+    ring[1]{width,composition}:
+      5000,ice

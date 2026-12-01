@@ -1,0 +1,18 @@
+garden:
+  name: "Botanic Valley Conservatory"
+  location:
+    city: "Venice"
+    country: "Italy"
+  size_sq_meters: 125000
+  established_year: 1892
+  sections[1]:
+    section_name: "Riparian Zone"
+    plants[1]:
+      species: "Pinus sylvestris"
+      age_years: 132
+      height_cm: 320
+      is_perennial: false
+      flowering_months: ["April", "May"]
+      care:
+        last_watered: "2025-01-10T08:00:00Z"
+        fertilizer_type: "Organic compost"

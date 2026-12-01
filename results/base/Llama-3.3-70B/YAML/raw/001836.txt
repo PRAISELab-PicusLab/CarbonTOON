@@ -1,0 +1,32 @@
+artifact:
+  name: Artifact X-123
+  origin: Ancient Mesopotamia
+  discovery:
+    year: 1921
+    discoverer: Dr. Jane Smith
+  materials:
+    - Clay
+    - Gold
+    - Lapis Lazuli
+  dimensions:
+    height_cm: 25.5
+    width_cm: 17.8
+    depth_cm: 5.2
+  features:
+    - type: Inscription
+      description: Cuneiform script detailing a royal decree
+      condition: Well-preserved
+    - type: Symbol
+      description: Image of a mythical creature
+      condition: Partially eroded
+  provenance:
+    previous_owners:
+      - The British Museum
+      - Private Collector
+    auction_history:
+      - date: 2010-02-15
+        price_usd: 1500000.0
+        auction_house: Christie's
+      - date: 2015-06-20
+        price_usd: 2000000.0
+        auction_house: Sotheby's

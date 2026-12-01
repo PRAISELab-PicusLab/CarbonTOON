@@ -1,0 +1,30 @@
+recipe:
+  title: "Roasted Vegetable Quiche"
+  author:
+    name: "Emily Smith"
+    contact: emily.smith@example.com
+  ingredients[4]{name,quantity,unit}:
+    "Mixed Greens",2,grams
+    "Sun-Dried Tomatoes",150,grams
+    "Mozzarella Cheese",100,grams
+    "Basil",20,grams
+  steps[3]:
+    - description: Preheat oven to 375°F (190°C) and grease a 9-inch pie dish.
+      duration_minutes: 15
+      tools: oven,greasing brush
+    - description: Layer mixed greens, sun-dried tomatoes, and mozzarella in the pie dish.
+      duration_minutes: 12
+      tools: pie dish
+    - description: Bake for 30 minutes or until golden brown.
+      duration_minutes: 30
+      tools: oven
+  metadata:
+    cuisine: Italian-American
+    difficulty: Medium
+    servings: 4
+    prep_time: "PT15M"
+    cook_time: "PT30M"
+  nutrition:
+    calories: 350
+    fat: 22
+    protein: 18

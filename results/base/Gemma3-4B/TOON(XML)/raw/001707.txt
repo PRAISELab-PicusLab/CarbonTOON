@@ -1,0 +1,26 @@
+creature:
+  name: "Nyxian Shadow Serpent"
+  species: "Umbral Wyrm"
+  age: 375
+  habitat:
+    region: "The Obsidian Peaks"
+    climate: "Perpetual Twilight"
+  abilities:
+    ability:
+      name: "Shadow Weave"
+      powerLevel: 85
+      element: "Shadow"
+    ability:
+      name: "Venomous Strike"
+      powerLevel: 70
+      element: "Poison"
+  appearance:
+    height: 5.5
+    color: "Obsidian Black"
+    features:
+      feature:
+        type: "Horns"
+        description: "Jagged, obsidian horns that channel shadow energy."
+      feature:
+        type: "Wings"
+        description: "Large, membranous wings of pure darkness."

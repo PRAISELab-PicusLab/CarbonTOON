@@ -1,0 +1,41 @@
+recipe:
+  name: Chocolate Chip Cookies
+  author: Grandma's Recipes
+  cuisine: American
+  prepTime: PT15M
+  cookTime: PT12M
+  servings: 24
+  ingredients[3]:
+    - name: Flour
+      quantity: 2.5
+      unit: cups
+      optional: false
+    - name: Butter
+      quantity: 1
+      unit: cup
+      optional: false
+    - name: Chocolate Chips
+      quantity: 2
+      unit: cups
+      optional: false
+  instructions[5]:
+    - order: 1
+      description: Preheat oven to 375°F (190°C).
+      duration: PT0S
+    - order: 2
+      description: Cream together butter and sugar.
+      duration: PT5M
+    - order: 3
+      description: Beat in eggs and vanilla.
+      duration: PT2M
+    - order: 4
+      description: Gradually add flour mixture.
+      duration: PT3M
+    - order: 5
+      description: Stir in chocolate chips.
+      duration: PT1M
+  nutrition:
+    calories: 150
+    fat: 8
+    protein: 2
+    carbohydrates: 18

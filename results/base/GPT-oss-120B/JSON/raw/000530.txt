@@ -1,0 +1,37 @@
+{
+  "creature": {
+    "name": "Eldrin",
+    "species": "Sky Serpent",
+    "age": 127,
+    "attributes": {
+      "height": 450.5,
+      "color": "emerald",
+      "abilities": [
+        "wind glide",
+        "storm breath",
+        "luminescent scales"
+      ]
+    },
+    "habitat": {
+      "location": "Celestial Peaks",
+      "climate": "temperate",
+      "resources": [
+        "crystal quartz",
+        "silverleaf vines",
+        "mountain springs"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Thorn",
+        "species": "Stone Golem",
+        "bond_level": 8
+      },
+      {
+        "name": "Lira",
+        "species": "Moonfire Owl",
+        "bond_level": 6
+      }
+    ]
+  }
+}

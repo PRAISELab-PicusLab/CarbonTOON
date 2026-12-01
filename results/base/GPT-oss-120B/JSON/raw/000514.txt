@@ -1,0 +1,45 @@
+{
+  "ecosystem": {
+    "name": "Aurelia Bioluminescent Forest",
+    "location": {
+      "planet": "Xenora Prime",
+      "region": "Northern Luminous Basin"
+    },
+    "climate": {
+      "average_temperature_celsius": 22.5,
+      "rainfall_mm_per_year": 1800
+    },
+    "flora": [
+      {
+        "species": "Luminara phosphora",
+        "population_estimate": 1200000,
+        "conservation_status": "vulnerable"
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Glintwing Serpent",
+        "average_weight_kg": 45.7,
+        "diet_type": "carnivore",
+        "conservation_status": "endangered"
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Selene Arkwright",
+        "specialization": "Bioluminescent Plant Physiology",
+        "years_active": 12
+      },
+      {
+        "name": "Prof. Malik Voss",
+        "specialization": "Xenofaunal Behavioral Ecology",
+        "years_active": 9
+      },
+      {
+        "name": "Dr. Aisha N'Komo",
+        "specialization": "Planetary Climate Modeling",
+        "years_active": 15
+      }
+    ]
+  }
+}

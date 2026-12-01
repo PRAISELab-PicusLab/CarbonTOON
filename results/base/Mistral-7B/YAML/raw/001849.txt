@@ -1,0 +1,39 @@
+game:
+  title: "Chrono Legends"
+  release_year: 2023
+  genre: "RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-11-15"
+      supported_languages:
+        - "English"
+        - "French"
+        - "German"
+        - "Spanish"
+    - name: "PlayStation 5"
+      release_date: "2023-12-01"
+      supported_languages:
+        - "English"
+        - "Japanese"
+  developer:
+    name: "Timeward Studios"
+    founded: 2010
+    location:
+      city: "Tokyo"
+      country: "Japan"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 9.5
+      date: "2023-11-20"
+      comment: "A masterpiece of time-bending storytelling and combat."
+    - reviewer: "IGN"
+      score: 8.7
+      date: "2023-11-22"
+      comment: "Innovative mechanics but some pacing issues."
+  expansions:
+    - title: "Chrono Echoes"
+      release_year: 2024
+      features:
+        - "New time-travel mechanics"
+        - "Additional playable characters"
+        - "Expanded storylines"

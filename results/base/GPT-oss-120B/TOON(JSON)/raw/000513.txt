@@ -1,0 +1,22 @@
+artifact:
+  name: Golden Sun Disk
+  discovery_date: 2023-04-15
+  origin:
+    civilization: Minoan
+    location: Knossos Palace
+  materials[2]{type,purity}:
+    gold,95
+    lapis_lazuli,80
+  dimensions:
+    height_cm: 12.5
+    width_cm: 12.5
+    depth_cm: 2
+  features[2]{description,estimated_age_years}:
+    Intricate spiraled patterns,4500
+    Embedded amber inlay,4500
+  current_location:
+    museum: National Archaeology Museum
+    display_case: Case A3
+  historical_significance:
+    summary: One of the few surviving examples of Minoan religious iconography, indicating solar worship.
+    references[1]: "Doe, J. (2020). Minoan Artifacts. Archaeology Press."

@@ -1,0 +1,44 @@
+garden:
+  name: "Royal Botanic Garden"
+  location:
+    city: "Kew"
+    country: "United Kingdom"
+  size_sq_meters: 550000
+  established_year: 1848
+  sections:
+    - section_name: "Temperate House"
+      plants:
+        - species: "Camellia japonica"
+          age_years: 50
+          height_cm: 300
+          is_perennial: true
+          flowering_months:
+            - "February"
+            - "March"
+          care:
+            last_watered: "2024-01-26"
+            fertilizer_type: "Slow-release balanced fertilizer"
+    - section_name: "Palm House"
+      plants:
+        - species: "Dypsis lutescens"
+          age_years: 10
+          height_cm: 200
+          is_perennial: true
+          flowering_months:
+            - "May"
+            - "June"
+          care:
+            last_watered: "2024-01-28"
+            fertilizer_type: "Liquid palm fertilizer"
+    - section_name: "Alpine House"
+      plants:
+        - species: "Edelweiss"
+          age_years: 5
+          height_cm: 30
+          is_perennial: true
+          flowering_months:
+            - "July"
+            - "August"
+          care:
+            last_watered: "2024-01-29"
+            fertilizer_type: "Special alpine plant fertilizer"

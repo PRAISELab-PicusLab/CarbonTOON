@@ -1,0 +1,34 @@
+planet:
+  name: Xylophia-IV
+  type: terrestrial
+  discovery:
+    year: 2087
+    method: space probe
+  atmosphere:
+    composition:
+      - oxygen
+      - nitrogen
+      - carbon dioxide
+    pressure: 101.3
+    temperature: 288.15
+  moons:
+    - name: Aethereia
+      diameter_km: 1275.6
+      orbital_period_days: 3.72
+      surface_features:
+        - feature_type: crater
+          description: Large impact crater formed by ancient asteroid collision
+          coordinates: "43.21° N, 12.56° E"
+        - feature_type: mountain
+          description: Tallest peak on Aethereia, formed by tectonic activity
+          coordinates: "21.09° S, 76.43° W"
+    - name: Kyrethia
+      diameter_km: 942.1
+      orbital_period_days: 7.29
+      surface_features:
+        - feature_type: valley
+          description: Extensive valley system carved by ancient rivers
+          coordinates: "56.78° N, 34.12° E"
+        - feature_type: plain
+          description: Large, flat plain formed by volcanic activity
+          coordinates: "11.45° S, 51.67° W"

@@ -1,0 +1,39 @@
+{
+  "name": "Artifact X",
+  "origin": {
+    "period": "Ancient Era",
+    "region": "Mesopotamia"
+  },
+  "materials": [
+    {
+      "type": "Copper",
+      "provenance": "Local Mine"
+    },
+    {
+      "type": "Wood",
+      "provenance": "Imported"
+    }
+  ],
+  "dimensions": {
+    "height_cm": 20.5,
+    "width_cm": 10.2,
+    "depth_cm": 5.0
+  },
+  "features": [
+    {
+      "description": "Intricate carvings",
+      "condition": "Well-preserved"
+    },
+    {
+      "description": "Symbolic markings",
+      "condition": "Faded"
+    }
+  ],
+  "discovery": {
+    "location": {
+      "latitude": 37.1234,
+      "longitude": -115.4567
+    },
+    "date_found": "2022-07-25"
+  }
+}

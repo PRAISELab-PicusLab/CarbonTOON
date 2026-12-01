@@ -1,0 +1,34 @@
+museum:
+  name: The Aethelred Gallery of Fine Arts
+  location:
+    city: Oakhaven
+    country: Eldoria
+    coordinates[2]: 34.56,null
+  founded_year: 1888
+  director:
+    name: Seraphina Blackwood
+    tenure_years: 12
+  visitor_statistics:
+    annual_visitors: 125000
+  exhibitions[2]:
+    - title: "Echoes of the Past"
+      year: 2022
+      artworks[2]:
+        - title: "The Weaver's Lament"
+          artist: Lyra Silversong
+          medium: Mixed Media
+          dimensions:
+            height_cm: 1.85
+            width_cm: 0.92
+          on_loan: false
+        - title: "Crimson Cascade"
+          artist: Marius Thorne
+          medium: Oil on Canvas
+          dimensions:
+            height_cm: 2.3
+            width_cm: 1.6
+          on_loan: true
+    - title: "Chromatic Dreams"
+      year: 2023
+      artworks[1]{title,artist}:
+        "Sunstone Bloom","Elowen Gray"

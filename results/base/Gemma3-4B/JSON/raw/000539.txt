@@ -1,0 +1,44 @@
+{
+  "artifact": {
+    "name": "The Serpent's Eye Amulet",
+    "origin": {
+      "civilization": "Aztec",
+      "era": "Post-Classic"
+    },
+    "materials": [
+      {
+        "type": "Jade",
+        "provenance": "Tzintzuntzan, Michoacán, Mexico"
+      },
+      {
+        "type": "Gold",
+        "provenance": "Teotihuacan, Mexico"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 8.0,
+      "depth_cm": 5.2
+    },
+    "inscriptions": [
+      {
+        "language": "Nahuatl",
+        "translation": "Guardian of the Sacred Path",
+        "position": "Front Center"
+      },
+      {
+        "language": "Nahuatl",
+        "translation": "May the Sun Guide Your Journey",
+        "position": "Right Side"
+      }
+    ],
+    "current_location": {
+      "museum": "National Museum of Anthropology, Mexico City",
+      "display_case": "Case 3B, Gallery 7"
+    },
+    "discovery": {
+      "date": "1987-03-15",
+      "discoverer": "Dr. Elena Ramirez"
+    }
+  }
+}

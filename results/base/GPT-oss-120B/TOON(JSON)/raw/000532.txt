@@ -1,0 +1,29 @@
+museum:
+  name: Grand Imaginary Museum of Wonders
+  location:
+    city: Arcadia
+    country: Utopia
+  founded_year: 1925
+  director:
+    name: Dr. Aurelia Finch
+    tenure_years: 8
+  collections[2]:
+    - title: Ancient Relics
+      era: Bronze Age
+      items[1]:
+        - name: Golden Chalice
+          type: Ceramic
+          origin_country: Eldoria
+          year_acquired: 1998
+          on_display: true
+    - title: Modern Art
+      era: 20th Century
+      items[1]:
+        - name: Abstract Canvas
+          type: Painting
+          origin_country: Novaland
+          year_acquired: 2005
+          on_display: false
+  visitor_stats:
+    annual_visitors: 350000
+    most_popular_collection: Ancient Relics

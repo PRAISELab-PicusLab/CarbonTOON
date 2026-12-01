@@ -1,0 +1,25 @@
+artifact:
+  name: Ancient Vase
+  origin:
+    civilization: Egyptian
+    era: New Kingdom
+  composition:
+    materials[2]:
+      - type: Ceramic
+        percentage: 80
+      - type: Gold
+        percentage: 20
+  dimensions:
+    height_cm: 30
+    width_cm: 20
+    depth_cm: 15
+  discovery:
+    location:
+      country: Egypt
+      site: Thebes
+    date: 1900-01-01
+  features[2]:
+    - description: Intricate hieroglyphics
+      is_unique: true
+    - description: Golden accents
+      is_unique: false

@@ -1,0 +1,19 @@
+ctal
+</think>
+
+museum:
+  name: National Art & Cultural Museum
+  location:
+    city: Paris
+    country: France
+  established_year: 1925
+  director:
+    full_name: Élise Dupont
+    start_date: "2020-01-01"
+  galleries[2]{gallery_name,theme,artworks[2]{title,artist,year_created,medium,dimensions}}:
+    "Impressionist Collection","19th Century Landscape Art":
+      "The Luncheon of the Famished" by Monet,1878,"Oil on canvas",120x80 cm
+      "Starry Night" by Van Gogh,1889,"Oil on canvas",90x70 cm
+    "Modern Art Gallery","20th and 21st Century Abstract Art":
+      "The Persistence of Memory" by Dali,1931,"Oil on canvas",100x70 cm
+      "Blue Poles" by Malevich,1913,"Oil on canvas",95x70 cm

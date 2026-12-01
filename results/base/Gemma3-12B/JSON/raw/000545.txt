@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "The Sunstone Disc",
+    "origin": {
+      "civilization": "Mayan",
+      "epoch": "Classic Period"
+    },
+    "materials": [
+      {
+        "type": "Jade",
+        "provenance": "Guatemalan Highlands"
+      },
+      {
+        "type": "Obsidian",
+        "provenance": "Volcanic deposits, Central Mexico"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 15.2,
+      "width_cm": 20.3,
+      "depth_cm": 3.8
+    },
+    "features": [
+      {
+        "description": "Intricate carvings depicting celestial bodies",
+        "estimated_age_years": 600
+      },
+      {
+        "description": "Central glyph representing the sun god",
+        "estimated_age_years": 700
+      }
+    ],
+    "inscriptions": {
+      "language": "Mayan Hieroglyphs",
+      "text": "Kinich Ahau chak ek'",
+      "translation": "The Sun God walks the sky"
+    }
+  }
+}

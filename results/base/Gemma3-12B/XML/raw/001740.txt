@@ -1,0 +1,63 @@
+<creature>
+  <name>Zephyr</name>
+  <species>Sylvanius Aeris</species>
+  <age>147</age>
+  <habitat>
+    <type>Forest</type>
+    <location>Whispering Woods</location>
+    <temperature>18.5</temperature>
+  </habitat>
+  <appearance>
+    <height>185.2</height>
+    <color>Emerald Green</color>
+    <markings>Iridescent scales along the spine</markings>
+  </appearance>
+  <abilities>
+    <ability>
+      <name>Wind Shear</name>
+      <level>8</level>
+      <cooldown>5.2</cooldown>
+    </ability>
+    <ability>
+      <name>Camouflage</name>
+      <level>6</level>
+      <cooldown>2.8</cooldown>
+    </ability>
+    <ability>
+      <name>Gust Surge</name>
+      <level>9</level>
+      <cooldown>7.1</cooldown>
+    </ability>
+  </abilities>
+  <history>
+    <origin>Born from a convergence of ancient forest magic</origin>
+    <majorEvents>
+      <event>
+        <eventName>First Manifestation</eventName>
+        <year>-50</year>
+      </event>
+      <event>
+        <eventName>The Great Bloom</eventName>
+        <year>75</year>
+      </event>
+      <event>
+        <eventName>Encounter with the Elderwood</eventName>
+        <year>120</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>Friend</relationType>
+      <individual>Lyra</individual>
+    </relationship>
+    <relationship>
+      <relationType>Rival</relationType>
+      <individual>Grimfang</individual>
+    </relationship>
+    <relationship>
+      <relationType>Offspring</relationType>
+      <individual>Aether</individual>
+    </relationship>
+  </relationships>
+</creature>

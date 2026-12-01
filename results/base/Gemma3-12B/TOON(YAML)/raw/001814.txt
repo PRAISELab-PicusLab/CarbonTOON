@@ -1,0 +1,20 @@
+artifact:
+  name: "The Orb of Xylos"
+  discovery_date: "2023-10-27"
+  origin:
+    civilization: "The Sylvani"
+    era: "The Age of Whispers"
+  materials[2]{type,provenance}:
+    Obsidian,Volcanic Peaks of Moria
+    Silver,Mined from the Starfall Caves
+  dimensions:
+    height_cm: 15.2
+    width_cm: 10.8
+    depth_cm: 7.9
+  features[3]{description,condition}:
+    - Intricate carvings depicting celestial events,Slightly worn but largely intact
+    - A single, flawless crystal embedded in the center,Shows minor internal fractures
+    - A faint, pulsing luminescence,Dim and intermittent
+  current_location:
+    museum: "The Grand Athenaeum of Antiquities"
+    display_case: "Exhibit 7B - Lost Civilizations"

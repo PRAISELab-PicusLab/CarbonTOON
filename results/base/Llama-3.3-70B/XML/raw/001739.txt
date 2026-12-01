@@ -1,0 +1,62 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Emily Wilson</name>
+    <profileUrl>https://example.com/emilywilson</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Basil</name>
+      <quantity>1</quantity>
+      <unit>bunch</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Boil the spaghetti in salted water until al dente.</instruction>
+      <timer>
+        <seconds>480</seconds>
+      </timer>
+      <notes>Stir occasionally to prevent sticking.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Heat the tomato sauce in a saucepan over medium heat.</instruction>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+      <notes>Stir occasionally to prevent burning.</notes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Combine the cooked spaghetti and tomato sauce.</instruction>
+      <notes>Add basil leaves for garnish if desired.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTimeMinutes>30</prepTimeMinutes>
+    <tags>
+      <tag>vegetarian</tag>
+      <tag>quick</tag>
+      <tag>pasta</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>750</calories>
+  </nutrition>
+</recipe>

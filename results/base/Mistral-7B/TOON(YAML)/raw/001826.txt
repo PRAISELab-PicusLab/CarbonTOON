@@ -1,0 +1,25 @@
+<s> <s> name: Zyxthar the Devourer
+species: Voidborn
+origin:
+  planet: Nihilon
+  galaxy: Andromeda
+abilities:
+  - ability_name: Shadow Teleportation
+    power_level: 85
+    cooldown_seconds: 120
+  - ability_name: Void Drain
+    power_level: 95
+    cooldown_seconds: 180
+appearance:
+  height_cm: 220
+  skin_color: obsidian
+  eye_count: 4
+inventory:
+  - item_name: Nihilon Shard
+    quantity: 3
+    rarity: legendary
+allies:
+  - name: Vexara the Seer
+    relationship: mentor
+  - name: Korthax the Unseen
+    relationship: friend [/s]

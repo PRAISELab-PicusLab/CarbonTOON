@@ -1,0 +1,16 @@
+recipe:
+  name: "Chocolate Cake"
+  author: "Jane Doe"
+  cuisine: French
+  prepTime: PT30M
+  cookTime: PT1H
+  servings: 8
+  ingredients[1]{name,quantity,unit,optional}:
+    flour,200,grams,false
+  instructions[1]{order,description,duration}:
+    1,"Preheat oven to 180C and mix ingredients",PT15M
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 5
+    carbohydrates: 45

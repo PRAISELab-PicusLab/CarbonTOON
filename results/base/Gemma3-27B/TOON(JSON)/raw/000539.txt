@@ -1,0 +1,33 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    civilization: Ancient Egyptian
+    era: Ptolemaic period
+  materials[2]:
+    - type: Granodiorite
+      provenance: Egypt
+    - type: Pigment
+      provenance: Unknown
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  inscriptions[3]:
+    - language: Hieroglyphic
+      translation: "Ptolemy V, beloved of the gods..."
+      position: Top
+    - language: Demotic
+      translation: "Ptolemy V, the great..."
+      position: Middle
+    - language: Ancient Greek
+      translation: "Decree of Ptolemy V..."
+      position: Bottom
+    - language: Hieratic
+      translation: N/A
+      position: Hidden
+  current_location:
+    museum: British Museum
+    display_case: Room 4
+  discovery:
+    date: 1799-07-15
+    discoverer: Pierre-François Bouchard

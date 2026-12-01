@@ -1,0 +1,34 @@
+creature:
+  name: Thrax
+  species: Luminous Manticore
+  age: 142
+  habitat:
+    type: Abyssal Wastes
+    location: Tidewrack Caverns
+    temperature: -15.7
+  abilities[3]:
+    - name: Lightweaving
+      level: 9
+      cooldown: 240
+    - name: Shadowclaw
+      level: 7
+      cooldown: 180
+    - name: Echoing Roar
+      level: 5
+      cooldown: 300
+  appearance:
+    height: 345
+    color: Azure
+    markings: "Fringed tail and concentric rings"
+  history:
+    origin: "Forged by the First Luminary in the Age of Asphodel"
+    majorEvents[2]:
+      - event: First Encounter
+        year: 1020
+      - event: "Battle of the Twin Luminaries"
+        year: 1134
+  relationships[2]:
+    - relationType: Guardian
+      individual: Starlight Serpent
+    - relationType: Rival
+      individual: Obsidian Wraith

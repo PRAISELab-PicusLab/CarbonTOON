@@ -1,0 +1,23 @@
+exhibit:
+  title: "Gothic Revival: Art and Architecture"
+  curator:
+    name: "Dr. Emily R. Thompson"
+    contact:
+      email: "emily.thompson@museum.org"
+      phone: "+1-202-555-0198"
+  artifacts[1]:
+    id: "AR-00123"
+    name: "St. Michael's Altar"
+    artist: "James W. Hargreaves"
+    year: 1842
+    medium: "Mahogany, gesso, and gilding"
+    provenance:
+      previous_owners:
+        - "Cathedral of St. Michael, 1842-1865"
+        - "Private Collection, 1865-1920"
+      acquisition_date: "1920-03-15"
+    dimensions:
+      height_cm: 120.5
+      width_cm: 75.2
+      depth_cm: 30.4
+    on_display: true

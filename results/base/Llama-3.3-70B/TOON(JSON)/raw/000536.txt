@@ -1,0 +1,21 @@
+ecosystem:
+  name: Tropical Forest Ecosystem
+  location:
+    latitude: 10.5
+    longitude: -60.2
+  climate:
+    type: tropical
+    average_temperature_celsius: 25.1
+  dominant_species: Quercus robur
+  plant_species[1]:
+    - scientific_name: "Mangifera indica"
+      common_name: Mango
+      population_estimate: 5000
+  animal_species[1]:
+    - scientific_name: "Panthera onca"
+      conservation_status: endangered
+      average_lifespan_years: 12.5
+      diet: carnivore
+  environmental_threats[1]:
+    - type: deforestation
+      severity: high

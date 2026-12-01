@@ -1,0 +1,23 @@
+artifact:
+  name: The Star-Whisperer
+  origin: Cult of the Celestial Twin
+  discovery:
+    date: 2023-04-15
+    location: Mistveil Caves, Tidemere
+  dimensions:
+    height_cm: 120
+    width_cm: 80
+  materials: [obsidian, copper, lapis lazuli]
+  inscriptions:
+    - language: Old Tidemerean
+      text: "The Stars are the eyes of the World, and the Twin is the Watcher."
+    - language: Cultic Runes
+      text: "Bless the Sky, and the Sky will give you the Path of the Ancestors."
+  current_location:
+    museum: Cathedral of the Starry Sky
+    city: Aelthor, Tidemere
+  restorations:
+    - year: 2021
+      description: "Restored the obsidian base and copper inlay after 150 years of exposure."
+    - year: 2024
+      description: "Reinforced the lapis lazuli inlay and reinstalled in the Starry Sky display."

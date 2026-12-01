@@ -1,0 +1,22 @@
+creature:
+  name: Glimmerfang
+  species: Luminous Sylph
+  habitat:
+    region: Northern Everbloom Tundra
+    climate: Frosty, with brief periods of melodic wind
+    features[3]: Bioluminescent wing patterns, translucent body, floating ability
+  abilities[2]:
+    - type: Light Manipulation
+      description: Emits a dazzling, healing light to purify contaminated water.
+      power_level: 7
+    - type: Sonic Resonance
+      description: Generates a low-frequency hum that causes vibrations in nearby objects.
+      power_level: 5
+  appearance:
+    size: Large, but lightweight
+    color: Azure with faint glows of gold and violet
+    distinctive_marks[2]: A crescent moon marking on the forehead, swirling patterns above the eye sockets
+  history:
+    discovery_date: "2025-01-15"
+    discoverer: Dr. Elara Morn and the Everbloom Expedition Team
+    legend: "It is said that Glimmerfang is a guardian of the Tundra's ancient magic, guiding lost travelers to safety and punishing those who disturb its sacred waters."

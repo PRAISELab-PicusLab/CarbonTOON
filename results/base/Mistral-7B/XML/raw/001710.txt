@@ -1,0 +1,46 @@
+<planet>
+  <name>Xypharion</name>
+  <mass>1.75</mass>
+  <orbital_period>365.2</orbital_period>
+  <distance_from_star>1.2</distance_from_star>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon, Carbon Dioxide</composition>
+    <pressure>1.013</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>15</temperature>
+      </layer>
+      <layer>
+        <name>Stratosphere</name>
+        <altitude_range>12-50</altitude_range>
+        <temperature>-50</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luminara</name>
+      <diameter>3474</diameter>
+      <discovered_by>Dr. Elara Voss</discovered_by>
+      <discovery_date>1987-05-12</discovery_date>
+    </moon>
+    <moon>
+      <name>Veythari</name>
+      <diameter>1565</diameter>
+      <discovered_by>Dr. Kael Renner</discovered_by>
+      <discovery_date>2003-11-04</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <composition>Water Ice, Dust</composition>
+      <radius>70000</radius>
+    </ring>
+    <ring>
+      <composition>Rocky Debris</composition>
+      <radius>120000</radius>
+    </ring>
+  </rings>
+</planet>

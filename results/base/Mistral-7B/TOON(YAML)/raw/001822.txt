@@ -1,0 +1,24 @@
+creature:
+  name: Zyx-7
+  species: Xylothian
+  origin:
+    planet: Xyloth
+    galaxy: Andromeda
+  appearance:
+    height_cm: 185
+    skin_color: iridescent violet
+    eye_count: 4
+  abilities[2]:
+    - type: bioelectric discharge
+      description: emits a powerful electric shock from its fingertips
+      energy_cost: 15
+    - type: chameleon skin
+      description: can alter its skin color to match surroundings
+      energy_cost: 5
+  inventory[3]:
+    - item_name: plasma cutter
+      quantity: 1
+    - item_name: nutrient gel
+      quantity: 3
+    - item_name: data crystal
+      quantity: 2

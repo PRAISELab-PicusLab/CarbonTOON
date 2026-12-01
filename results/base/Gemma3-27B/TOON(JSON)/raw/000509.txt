@@ -1,0 +1,37 @@
+game:
+  title: "Echoes of Aethelgard"
+  release_year: 2024
+  developer:
+    name: "Celestial Forge Studios"
+    founded: 2010
+  platforms[2]:
+    - name: "PC"
+      release_date: "2024-03-15"
+      features[2]:
+        - feature_name: "Ray Tracing"
+          is_multiplayer_supported: false
+        - feature_name: "Crossplay"
+          is_multiplayer_supported: true
+    - name: "PlayStation 5"
+      release_date: "2024-03-15"
+      features[1]:
+        - feature_name: "DualSense Support"
+          is_multiplayer_supported: false
+  genres[3]: "RPG"
+  genres[1]: "Fantasy"
+  genres[2]: "Adventure"
+  ratings:
+    ESRB: "T"
+    PEGI: "16"
+  awards[2]:
+    - award_name: "Game of the Year"
+      year: 2024
+    - award_name: "Best RPG"
+      year: 2024
+  characters[3]:
+    - name: "Anya Stormblade"
+      role: "Protagonist"
+    - name: "Lord Valerius"
+      role: "Antagonist"
+    - name: "Elara Meadowlight"
+      role: "Companion"

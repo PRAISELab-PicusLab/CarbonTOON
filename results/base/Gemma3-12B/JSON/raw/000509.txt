@@ -1,0 +1,65 @@
+{
+  "game": {
+    "title": "Echoes of the Aetherium",
+    "release_year": 2024,
+    "developer": {
+      "name": "Starlight Studios",
+      "founded": 2015
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2024-03-15",
+        "features": [
+          {
+            "feature_name": "Crossplay",
+            "is_multiplayer_supported": true
+          },
+          {
+            "feature_name": "Ray Tracing",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation 5",
+        "release_date": "2024-04-01",
+        "features": [
+          {
+            "feature_name": "DualSense Haptics",
+            "is_multiplayer_supported": false
+          }
+        ]
+      }
+    ],
+    "genres": [
+      "RPG",
+      "Action",
+      "Adventure"
+    ],
+    "ratings": {
+      "ESRB": "M",
+      "PEGI": "16"
+    },
+    "awards": [
+      {
+        "award_name": "Game of the Year - IGN",
+        "year": 2024
+      },
+      {
+        "award_name": "Best RPG - Gamespot",
+        "year": 2024
+      }
+    ],
+    "characters": [
+      {
+        "name": "Anya Volkov",
+        "role": "protagonist"
+      },
+      {
+        "name": "Kaelen Thorne",
+        "role": "companion"
+      }
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+ecosystem:
+  name: "Aurora Rainforest"
+  location:
+    region: "Northern Hemisphere, Emerald Continent"
+    latitude: 12.3456
+    longitude: -98.7654
+  climate:
+    type: "tropical"
+    average_temperature_celsius: 27.3
+    rainfall_mm_per_year: 2400
+  species:
+    - common_name: "Golden-winged Harpy"
+      scientific_name: "Harpyia aurea"
+      population_estimate: 342
+      conservation_status: "endangered"
+      diet: "Carnivorous, primarily small mammals and birds"
+      notable_adaptations:
+        - "Powerful talons capable of lifting prey up to twice its weight"
+        - "Vivid golden plumage for mating displays"
+        - "Enhanced night vision"
+      sightings:
+        - date: "2025-11-02"
+          location_description: "Canopy near the Crystal Falls"
+        - date: "2025-06-15"
+          location_description: "Upper canopy over the misty lagoon"
+    - common_name: "Silverback River Turtle"
+      scientific_name: "Chelonia argentum"
+      population_estimate: 12800
+      conservation_status: "vulnerable"
+      diet: "Omnivorous, feeds on aquatic plants, insects, and small fish"
+      notable_adaptations:
+        - "Reinforced shell resistant to predators"
+        - "Ability to breathe through cloacal bursae while submerged"
+        - "Long-distance navigation using Earth's magnetic field"
+      sightings:
+        - date: "2025-09-21"
+          location_description: "River bend near the ancient stone bridge"
+    - common_name: "Emerald Tree Frog"
+      scientific_name: "Hyla smaragdina"
+      population_estimate: 56000
+      conservation_status: "least concern"
+      diet: "Insectivorous, consumes flies, moths, and beetles"
+      notable_adaptations:
+        - "Adhesive toe pads for climbing smooth leaves"
+        - "Transparent skin patches for camouflage"
+        - "Seasonal color change to match foliage"
+      sightings:
+        - date: "2025-08-05"
+          location_description: "Leafy understory near the hummingbird grove"

@@ -1,0 +1,20 @@
+creature:
+  name: Zyltharian
+  species: Crystalline Sylph
+  age: 127
+  traits:
+    color: Azure
+    size: Medium
+    abilities[2]:
+      - name: Luminescence
+        power_level: 8
+      - name: Phase Shifting
+        power_level: 5
+  habitat:
+    region: The Shimmering Peaks
+    climate: Temperate
+    features[2]:
+      - type: Crystal Caves
+        description: Vast networks of amethyst and quartz formations that resonate with energy.
+      - type: Floating Islands
+        description: Chunks of the mountain perpetually levitated by unknown magnetic forces.

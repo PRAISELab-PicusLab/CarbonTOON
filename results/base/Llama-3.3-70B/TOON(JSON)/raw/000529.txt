@@ -1,0 +1,26 @@
+creature:
+  name: Xhk'kht
+  species: Ssaratchian
+  origin:
+    planet: Xeridia-IV
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Projection
+      strength: 80
+      cooldown_seconds: 30
+    - type: Stealth Camouflage
+      strength: 90
+      cooldown_seconds: 60
+  appearance:
+    color: Iridescent Blue
+    size_meters: 2.5
+    features[2]:
+      - Bioluminescent Markings
+      - Retractable Claws
+  companions[2]:
+    - name: Zhilak
+      species: Ky'Rhan
+      role: Protector
+    - name: Throkos
+      species: N'Teran
+      role: Scout

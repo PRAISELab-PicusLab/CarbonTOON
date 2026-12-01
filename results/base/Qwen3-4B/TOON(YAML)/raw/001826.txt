@@ -1,0 +1,26 @@
+creature:
+  name: Xyloth
+  species: Stellar Symbiote
+  origin:
+    planet: Virellion-7
+    galaxy: Trisolar
+  abilities:
+    - ability_name: Chrono-Resonance
+      power_level: 95
+      cooldown_seconds: 120
+    - ability_name: Gravitic Siphon
+      power_level: 72
+      cooldown_seconds: 180
+  appearance:
+    height_cm: 2.3
+    skin_color: bioluminescent
+    eye_count: 4
+  inventory:
+    - item_name: Quantum Core
+      quantity: 3
+      rarity: rare
+  allies:
+    - name: Zorgath
+      relationship: mentor
+    - name: Neryx
+      relationship: rival

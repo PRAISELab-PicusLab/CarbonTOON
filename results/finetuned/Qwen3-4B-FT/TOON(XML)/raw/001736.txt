@@ -1,0 +1,16 @@
+recipe:
+  title: "Pasta Alfredo"
+  author:
+    name: "John Doe"
+    id: 12345
+  ingredients[2]{name,quantity,unit,optional}:
+    "Pasta",2,"grams",false
+    "Alfredo Sauce",100,"mL"
+  instructions[2]{description,duration_minutes}:
+    "Cook the pasta according to the package instructions.",10
+    "Mix the pasta with Alfredo sauce and serve.",5
+  nutrition:
+    calories: 300
+    protein_grams: 20.5
+    fat_grams: 15
+    carbs_grams: 40

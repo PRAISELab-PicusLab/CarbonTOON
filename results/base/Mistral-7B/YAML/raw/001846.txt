@@ -1,0 +1,24 @@
+artifact:
+  name: "Ceremonial Scepter of the Sun King"
+  origin:
+    civilization: "Mesoamerican"
+    era: "Classic Period"
+  materials:
+    primary: "obsidian"
+    secondary: "gold leaf"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 8.7
+    depth_cm: 4.3
+  features:
+    - type: "engraving"
+      description: "Intricate sun and jaguar motifs covering the entire surface"
+    - type: "mechanism"
+      description: "Hidden pivot allowing the head to rotate 360 degrees"
+  provenance:
+    previous_owners:
+      - name: "Museo Nacional de Antropología"
+        acquisition_year: 1968
+    discovery:
+      location: "Temple of the Sun, Teotihuacan"
+      date: "1965-03-15"

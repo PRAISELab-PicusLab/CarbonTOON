@@ -1,0 +1,23 @@
+recipe:
+  title: Chocolate Chip Cookies
+  author:
+    name: Alice Wonderland
+    contact:
+      email: alice@example.com
+      phone: "+15551234567"
+  ingredients[2]:
+    - name: Flour
+      quantity: 2.5
+      unit: cups
+    - name: Sugar
+      quantity: 1
+      unit: cup
+  instructions[2]:
+    - description: Preheat oven to 350°F (175°C).
+      duration: PT10M
+    - description: Combine flour, sugar, and chocolate chips.
+      duration: PT5M
+  nutrition:
+    calories: 150
+    fat: 8
+    protein: 2

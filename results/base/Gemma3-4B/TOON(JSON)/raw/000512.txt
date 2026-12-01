@@ -1,0 +1,31 @@
+puzzle {
+  title: "The Curious Case of the Missing Gems"
+  description: "A renowned gem collector has reported several valuable gems missing from his vault. Can you deduce the thief and their method?"
+  difficulty {
+    level: "medium"
+    estimated_time_minutes: 60
+  }
+  author {
+    name: "Dr. Evelyn Reed"
+    contact {
+      email: "evelyn.reed@puzzlemasters.com"
+      website: "https://www.puzzlemasters.com"
+    }
+  }
+  hints {
+    - relevance_score: 0.8
+      text: "The thief was known for their love of shiny objects."
+    - relevance_score: 0.7
+      text: "A single glove was found near the vault entrance."
+  }
+  steps {
+    - instruction: "Examine the security footage."
+      expected_answer: "The footage shows a shadowy figure entering the vault."
+    - instruction: "Analyze the glove's material."
+      expected_answer: "The glove is made of velvet, a favorite material of the museum curator."
+  }
+  metadata {
+    tags[2]: "logic", "mystery", "deduction"
+    date_created: "2024-10-27T10:00:00.000Z"
+  }
+}

@@ -1,0 +1,23 @@
+artifact:
+  name: Sarcophagus of the Forgotten King
+  origin:
+    culture: Etruscan
+    period: Late Bronze Age
+  materials:
+    primary: Marble
+    secondary: ""
+  dimensions:
+    height_cm: 250
+    width_cm: 120
+    depth_cm: 80
+  condition:
+    status: Restored
+    notes: ""
+  exhibitions[1]:
+    - title: Treasures of the Ancient World
+      date_range:
+        start: 2023-05-01
+        end: null
+      location:
+        museum: National Museum of Antiquities
+        city: Rome

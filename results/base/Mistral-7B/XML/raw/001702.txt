@@ -1,0 +1,73 @@
+<recipe>
+  <title>Gourmet Chocolate Lava Cake</title>
+  <author>
+    <name>Chef Marie Dubois</name>
+    <contact>chef.marie@gourmet.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Dark chocolate</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Preheat the oven to 200°C (392°F).</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>Oven</tools>
+    </step>
+    <step>
+      <description>Melt the chocolate and butter together in a double boiler.</description>
+      <duration_minutes>5</duration_minutes>
+      <tools>Double boiler, whisk</tools>
+    </step>
+    <step>
+      <description>Whisk the eggs and sugar together in a separate bowl until light and fluffy.</description>
+      <duration_minutes>3</duration_minutes>
+      <tools>Mixing bowl, electric mixer</tools>
+    </step>
+    <step>
+      <description>Combine the melted chocolate mixture with the egg mixture, then sift in the flour.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>Sieve, spatula</tools>
+    </step>
+    <step>
+      <description>Pour the batter into greased ramekins and bake for 12-14 minutes.</description>
+      <duration_minutes>14</duration_minutes>
+      <tools>Ramekins, baking tray, oven mitts</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>French</cuisine>
+    <difficulty>Medium</difficulty>
+    <servings>4</servings>
+    <prep_time>PT15M</prep_time>
+    <cook_time>PT14M</cook_time>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat>22</fat>
+    <protein>6</protein>
+  </nutrition>
+</recipe>

@@ -1,0 +1,46 @@
+<intergalactic_creature>
+  <creature>
+    <name>Zyxor-7</name>
+    <species>Xenomorphis Galactica</species>
+    <origin>
+      <planet>Nebulon-9</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <traits>
+      <trait>
+        <type>agility</type>
+        <description>Capable of moving at speeds exceeding 300 km/h</description>
+        <rarity>common</rarity>
+      </trait>
+      <trait>
+        <type>camouflage</type>
+        <description>Can blend into surroundings by altering skin pigmentation</description>
+        <rarity>rare</rarity>
+      </trait>
+    </traits>
+    <abilities>
+      <ability>
+        <name>Plasma Beam</name>
+        <level>5</level>
+        <cooldown>120</cooldown>
+      </ability>
+      <ability>
+        <name>Teleportation</name>
+        <level>3</level>
+        <cooldown>60</cooldown>
+      </ability>
+    </abilities>
+    <appearance>
+      <height>250</height>
+      <color>iridescent blue</color>
+      <appendages>
+        <count>6</count>
+        <type>tentacle</type>
+      </appendages>
+    </appearance>
+    <discovery>
+      <date>2023-11-15T14:30:00Z</date>
+      <discovered_by>Dr. Elara Voss</discovered_by>
+    </discovery>
+  </creature>
+</intergalactic_creature>

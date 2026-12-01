@@ -1,0 +1,21 @@
+creature:
+  name: Sylvanius Lumina
+  species: Lumiflora Sylvani
+  age: 127
+  type: Lumifolia Glade
+  location: Whispering Falls Valley, Eldoria
+  features[4]: Bioluminescent foliage, Nocturnal activity, Symbiotic relationship with Glowmoss, Seed dispersal via wind
+abilities[2]:
+  - name: Lightweave
+    description: Generates and manipulates light for camouflage, communication, and defense.
+    power_level: 8
+  - name: Shadowmeld
+    description: Blends seamlessly with shadows, rendering the creature nearly invisible in low-light conditions.
+    power_level: 6
+diet:
+  primary_food: Glowmoss spores
+  secondary_foods[2]: Lumiflora nectar, Cave fungi
+  feeding_times[3]: 02:00, 23:00, 09:00
+social_behavior:
+  group_size: 8
+  hierarchy: Egalitarian

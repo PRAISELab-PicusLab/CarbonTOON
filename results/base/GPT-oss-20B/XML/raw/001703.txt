@@ -1,0 +1,96 @@
+<recipe>
+  <title>Chocolate Chip Banana Bread</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Bananas</name>
+      <quantity>3</quantity>
+      <unit>pcs</unit>
+    </ingredient>
+    <ingredient>
+      <name>All-purpose flour</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate chips</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>2</quantity>
+      <unit>pcs</unit>
+    </ingredient>
+    <ingredient>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Baking powder</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat the oven to 180°C (350°F).</instruction>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+      <tools>Oven, Baking pan</tools>
+    </step>
+    <step>
+      <instruction>In a bowl, mash the bananas until smooth.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>Bowl, Fork</tools>
+    </step>
+    <step>
+      <instruction>Mix in the melted butter, sugar, and eggs.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>Bowl, Whisk</tools>
+    </step>
+    <step>
+      <instruction>Stir in flour, baking powder, and chocolate chips.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>Bowl, Spatula</tools>
+    </step>
+    <step>
+      <instruction>Pour batter into the prepared pan and bake.</instruction>
+      <duration>
+        <minutes>35</minutes>
+      </duration>
+      <tools>Baking pan, Oven</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>12</fat>
+    <protein>6</protein>
+    <carbohydrates>55</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>dessert</tag>
+    <tag>quick</tag>
+    <tag>banana</tag>
+    <tag>chocolate</tag>
+  </tags>
+</recipe>

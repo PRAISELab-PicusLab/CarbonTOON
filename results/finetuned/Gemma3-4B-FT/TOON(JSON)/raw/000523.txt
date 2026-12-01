@@ -1,0 +1,19 @@
+creature:
+  name: Xylar-742b
+  biological_classification: Silicate-based Xenoform
+  origin:
+    planet: Xylos-742b
+    galaxy: Andromeda VII
+  abilities:
+    - name: Bio-luminescence Manipulation
+      power_level: 85
+    - name: Sonic Resonance Projection
+      power_level: 72
+  habitat:
+    environment: Volcanic plains and geothermal vents
+    temperature_range: -80C to 150C
+    resources[2]: Volcanic Crystals, Geothermal Energy
+  appearance:
+    color: Obsidian black with crimson veins
+    size: 3 meters
+    distinctive_feature: Four articulated forelimbs ending in sensory pads.

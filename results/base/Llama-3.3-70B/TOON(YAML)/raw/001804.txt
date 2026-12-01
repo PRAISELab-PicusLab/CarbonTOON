@@ -1,0 +1,18 @@
+garden:
+  name: Botanical Garden of Wonder
+  location:
+    city: New York
+    country: USA
+  size_sq_meters: 50000
+  established_year: 1950
+  sections[1]:
+    - section_name: Rose Garden
+      plants[1]:
+        - species: Rosa gallica
+          age_years: 10
+          height_cm: 150
+          is_perennial: true
+          flowering_months[3]: May, June, July
+          care:
+            last_watered: 2024-09-16T14:30:00Z
+            fertilizer_type: Organic compost

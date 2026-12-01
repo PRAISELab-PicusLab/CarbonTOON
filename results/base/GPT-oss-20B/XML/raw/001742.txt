@@ -1,0 +1,54 @@
+<ecosystem>
+  <planet>
+    <name>Veridian</name>
+    <type>Terrestrial</type>
+    <orbitalPeriod>365</orbitalPeriod>
+    <atmosphere>
+      <composition>78% N2, 21% O2, 1% Ar</composition>
+      <pressure>1.0</pressure>
+      <temperature>288</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Luna</name>
+        <diameter>3474</diameter>
+        <hasWater>false</hasWater>
+        <discovery year="1609" method="telescopic observation"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Veridianian</species>
+        <population>1000000</population>
+        <intelligenceLevel>sentient</intelligenceLevel>
+        <firstObserved date="2025-07-12T00:00:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+  <planet>
+    <name>Zephyrus</name>
+    <type>Gas Giant</type>
+    <orbitalPeriod>4333</orbitalPeriod>
+    <atmosphere>
+      <composition>90% H2, 10% He</composition>
+      <pressure>1000</pressure>
+      <temperature>110</temperature>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Ganymede</name>
+        <diameter>5268</diameter>
+        <hasWater>true</hasWater>
+        <discovery year="1610" method="visual observation"/>
+      </moon>
+    </moons>
+    <lifeforms>
+      <lifeform>
+        <species>Zephyrian</species>
+        <population>0</population>
+        <intelligenceLevel>non-sentient</intelligenceLevel>
+        <firstObserved date="2026-01-01T00:00:00Z"/>
+      </lifeform>
+    </lifeforms>
+  </planet>
+</ecosystem>

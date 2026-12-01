@@ -1,0 +1,44 @@
+brewery:
+  name: "Riverbend Craft Brewery"
+  location:
+    city: "Portland"
+    country: "USA"
+  established_year: 2010
+  specialties:
+    - "Sour Ales"
+    - "Barrel-Aged Stouts"
+    - "Session IPAs"
+  master_brewer:
+    name: "Elena Martinez"
+    experience_years: 15
+    awards:
+      - title: "World Beer Cup Gold – Best Sour Ale"
+        year: 2018
+      - title: "American Brewers Guild Rising Star"
+        year: 2015
+  beers:
+    - name: "Citrus Burst"
+      style: "American Session IPA"
+      abv: 4.7
+      ingredients:
+        malts:
+          - "Pale Ale Malt"
+          - "Wheat Malt"
+        hops:
+          - "Citra"
+          - "Mosaic"
+      release_dates:
+        - "2022-03-15"
+        - "2023-03-15"
+    - name: "Midnight Velvet"
+      style: "Barrel-Aged Imperial Stout"
+      abv: 9.2
+      ingredients:
+        malts:
+          - "Roasted Barley"
+          - "Chocolate Malt"
+          - "Caramel Malt"
+        hops:
+          - "East Kent Goldings"
+      release_dates:
+        - "2021-10-01"

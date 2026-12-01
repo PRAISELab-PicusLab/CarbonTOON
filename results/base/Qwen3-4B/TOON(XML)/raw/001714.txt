@@ -1,0 +1,21 @@
+planet:
+  name: "Tylor-7"
+  type: "gas giant"
+  discovery:
+    year: 2023
+    method: "gravitational lensing"
+  atmosphere:
+    composition: "hydrogen, helium, methane, ammonia"
+    pressure: 220.4
+  moons[1]:
+    0:
+      name: "Lunara"
+      diameter: 1234.5
+      discovery_date: "2023-04-15T08:30:00Z"
+      features[1]:
+        0:
+          type: "crater"
+          description: "Impact site from a distant asteroid"
+  rings[1]:
+    0:
+      radius: 134567.8

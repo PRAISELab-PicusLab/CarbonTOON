@@ -1,0 +1,47 @@
+<recipe>
+  <title>Sunset Citrus Quinoa Salad</title>
+  <author>
+    <name>Elena Martinez</name>
+    <contact>
+      <email>elena.martinez@example.com</email>
+      <phone>+1-415-555-0198</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Quinoa</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Orange Segments</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Feta Cheese</name>
+      <quantity>0.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Rinse the quinoa thoroughly, then combine with 3 cups of water in a saucepan; bring to a boil, reduce heat, and simmer until fluffy.</description>
+      <duration>PT20M</duration>
+    </step>
+    <step>
+      <description>In a large bowl, toss the cooked quinoa with orange segments, olive oil, and feta; season with salt and pepper.</description>
+      <duration>PT10M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat>14</fat>
+    <protein>12</protein>
+  </nutrition>
+</recipe>

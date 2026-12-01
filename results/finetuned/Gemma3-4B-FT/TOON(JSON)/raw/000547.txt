@@ -1,0 +1,25 @@
+creature:
+  name: Sylvanius Umbrata
+  species: Umbracatidae
+  age: 78
+  habitat:
+    region: Whispering Mire
+    climate: Temperate, high humidity, frequent mists
+  appearance:
+    size: medium
+    color_pattern: Deep charcoal with bioluminescent emerald veins
+    "distinguishing_feature": Dorsal fin-like appendages
+  abilities[2]:
+    - type: Shadow Camouflage
+      power_level: 8
+    - type: Bioluminescent Pulse
+      power_level: 5
+  diet:
+    primary_foods[3]: Nocturnal Mushrooms, Luminescent Lichen, Cave Crayfish
+    "feeding_frequency": "Daily"
+  social_behavior:
+    group_size: 5
+    hierarchy_level: alpha
+    communication_method: Ultrasonic pulses and pheromones
+  threat_level: 3
+  conservation_status: Vulnerable

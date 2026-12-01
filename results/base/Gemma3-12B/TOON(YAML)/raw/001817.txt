@@ -1,0 +1,23 @@
+artifact:
+  name: The Obsidian Mirror of Xylos
+  origin:
+    civilization: Xylossian Empire
+    era: Age of Shadow
+  composition:
+    materials[2]{type,percentage}:
+      obsidian,75
+      silver,25
+  dimensions:
+    height_cm: 30.5
+    width_cm: 22.9
+    depth_cm: 4.1
+  discovery:
+    location:
+      country: Peru
+      site: Machu Picchu
+    date: "2023-10-27"
+  features[2]{description,is_unique}:
+    - description: Intricate carvings depicting celestial events
+      is_unique: true
+    - description: Reflects images with distorted clarity
+      is_unique: false

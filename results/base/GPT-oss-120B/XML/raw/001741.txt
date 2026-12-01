@@ -1,0 +1,38 @@
+<planet>
+  <name>Kepler-452b</name>
+  <mass>5.972e24</mass>
+  <orbit>
+    <distance>1.05</distance>
+    <period>365</period>
+  </orbit>
+  <atmosphere>
+    <composition>Nitrogen,Oxygen,Argon</composition>
+    <pressure>101.3</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Lunae</name>
+      <radius>1737.1</radius>
+      <discovered_by>Dr. A. Selene</discovered_by>
+      <discovery_date>2035-07-12</discovery_date>
+    </moon>
+    <moon>
+      <name>Selena</name>
+      <radius>1200.5</radius>
+      <discovered_by>Prof. B. Orion</discovered_by>
+      <discovery_date>2040-03-22</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <inner_radius>70000</inner_radius>
+      <outer_radius>140000</outer_radius>
+      <composition>Ice,Silicate Dust</composition>
+    </ring>
+    <ring>
+      <inner_radius>150000</inner_radius>
+      <outer_radius>200000</outer_radius>
+      <composition>Rocky Debris</composition>
+    </ring>
+  </rings>
+</planet>

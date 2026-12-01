@@ -1,0 +1,28 @@
+<s> creatureProfile:
+  name: "Luminara"
+  species: "Aetherwyrm"
+  age: 150
+  habitat:
+    region: "Celestial Peaks"
+    climate: "Ethereal"
+    features:
+      - type: "Floating Islets"
+        description: "Islands suspended in the sky by mystical energy"
+  abilities:
+    - name: "Starlight Beam"
+      level: 8
+      cooldownSeconds: 60
+    - name: "Celestial Shield"
+      level: 6
+      cooldownSeconds: 30
+  appearance:
+    color: "Iridescent Silver"
+    size: "Large"
+    distinctiveMarks:
+      - location: "Forehead"
+        markType: "Rune"
+  diet:
+    primaryFood: "Moonfruit"
+    secondaryFoods:
+      - "Stardust"
+      - "Aether Nectar"

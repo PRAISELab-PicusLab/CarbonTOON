@@ -1,0 +1,48 @@
+{
+  "exhibit": {
+    "title": "Ancient Civilizations: Echoes of the Past",
+    "opening_date": "2024-11-15",
+    "closing_date": "2025-01-20",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "contact": {
+        "email": "eleanor.vance@museum.edu",
+        "phone": "+1 555-123-4567"
+      }
+    },
+    "artifacts": [
+      {
+        "name": Rosetta Stone Replica - 1995",
+        "origin": "Mediterranean, Egypt",
+        "year": 1967,
+        "materials": [
+          "Granodiorite"
+        ],
+        "dimensions": {
+          "height_cm": 31.1,
+          "width_cm": 22.7,
+          "depth_cm": 10.2
+        },
+        "on_loan": false
+      },
+      {
+        "name": Ancient Egyptian Canopic Jar - 1930s",
+        "origin": "Valley of the Kings, Egypt",
+        "year": 1875,
+        "materials": [
+          "Alabaster"
+        ],
+        "dimensions": {
+          "height_cm": 60,
+          "width_cm": 35,
+          "depth_cm": 20
+        },
+        "on_loan": true,
+        "loan_info": {
+          "institution": "Metropolitan Museum of Art",
+          "return_date": "2024-12-12"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+artifact:
+  name: "The Sunstone of Quetzal"
+  origin:
+    civilization: "Aztec"
+    era: "Postclassic Period"
+  description: "A circular stone disc intricately carved with depictions of the sun god and calendrical glyphs, believed to have been used in religious ceremonies."
+  discovery:
+    date: "2023-10-26"
+    location:
+      latitude: 19.4326
+      longitude: -99.1332
+    team[2]:
+      - member_name: "Dr. Isabella Rodriguez"
+        role: "Archaeologist"
+      - member_name: "Mateo Silva"
+        role: "Linguist"
+  materials[3]:
+    - type: "Obsidian"
+      percentage: 60.0
+    - type: "Jade"
+      percentage: 25.0
+    - type: "Gold"
+      percentage: 15.0
+  dimensions:
+    height_cm: 30.0
+    width_cm: 30.0
+    depth_cm: 5.0

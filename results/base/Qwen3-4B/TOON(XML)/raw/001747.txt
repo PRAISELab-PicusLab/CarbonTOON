@@ -1,0 +1,40 @@
+exoplanet:
+  name: K2-18b
+  type: "terrestrial"
+  discovery:
+    date: "2019-03-15"
+    method: "transit"
+    telescope: "TESS"
+  orbit:
+    period: 31.1
+    eccentricity: 0.023
+    semi_major_axis: 0.143
+  atmosphere:
+    composition: "H2, He, N2, O2"
+    pressure: 2.4
+  moons:
+    1:
+      name: "K2-18b I"
+      diameter: 1200
+      discovery:
+        year: 2020
+        composition: "rocky"
+    2:
+      name: "K2-18b II"
+      diameter: 1500
+      discovery:
+        year: 2021
+        composition: "icy"
+  rings:
+    present: true
+    count: 3
+    details:
+      1:
+        material: "ice"
+        width: 10000
+      2:
+        material: "dust"
+        width: 5000
+      3:
+        material: "rock"
+        width: 8000

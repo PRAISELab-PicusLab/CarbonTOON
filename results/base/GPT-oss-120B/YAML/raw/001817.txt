@@ -1,0 +1,25 @@
+artifact:
+  name: "Sunken Obsidian Scepter"
+  origin:
+    civilization: "Mayan"
+    era: "Late Classic Period"
+  composition:
+    materials:
+      - type: "Obsidian"
+        percentage: 85
+      - type: "Gold"
+        percentage: 15
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 8.0
+  discovery:
+    date: "2023-07-14"
+    location:
+      country: "Guatemala"
+      site: "Lake Atitlán Sunken Temple"
+  features:
+    - description: "Intricate glyphs depicting celestial events"
+      is_unique: true
+    - description: "Hidden compartment containing a jade amulet"
+      is_unique: false

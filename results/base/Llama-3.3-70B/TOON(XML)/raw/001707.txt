@@ -1,0 +1,22 @@
+creature:
+  name: Dragon of Fire
+  species: Wyvern
+  age: 500
+  habitat:
+    region: Mountainous
+    climate: Temperate
+  abilities:
+    ability[2]:
+      - name: Fire Breath
+        powerLevel: 90
+        element: fire
+      - name: Storm Summoning
+        powerLevel: 80
+        element: air
+  appearance:
+    height: 10.5
+    color: Red
+    features:
+      feature[1]:
+        - type: Wings
+          description: Large wings with a span of 20 meters

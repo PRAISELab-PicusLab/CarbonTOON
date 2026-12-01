@@ -1,0 +1,26 @@
+novel:
+  title: "The Obsidian Labyrinth: A Chronicle of Lost Echoes"
+  author:
+    name: Eliza Blackwood
+    birth_year: 1988
+  publication:
+    year: 2023
+    publisher: Whispering Pines Press
+  genres[3]: Fantasy,Mystery,Adventure
+  characters[3]:
+    - name: Lyra Silversong
+      role: Protagonist
+      traits[4]: brave,intelligent,compassionate,resourceful
+    - name: Kael Drakon
+      role: Antagonist
+      traits[3]: cynical,brutal,scheming
+    - name: Elara Meadowbrook
+      role: Friend
+      traits[2]: loyal,kind
+  chapters[2]:
+    - name: The Whispering Wall
+      word_count: 1200
+      events[3]: "Discovery of an ancient map leading to a hidden city.",A mysterious artifact awakens a dormant curse.,The protagonist encounters a cryptic guide.
+    - name: The Shadowed Citadel
+      word_count: 2500
+      events[4]: "Facing a series of traps within the labyrinth.",Encountering a spectral guardian,Unraveling a prophecy related to the city's downfall,A confrontation with Kael Drakon.

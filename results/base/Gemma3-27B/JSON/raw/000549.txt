@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "period": "Ptolemaic Period"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "quantity_grams": 11268
+      },
+      {
+        "type": "Diorite",
+        "quantity_grams": 0
+      }
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "description": "Contains inscriptions in three scripts: Hieroglyphic, Demotic, and Ancient Greek.",
+        "estimated_age_years": 2200
+      },
+      {
+        "description": "Fragmentary condition with missing sections.",
+        "estimated_age_years": 2200
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "room": "Room 4",
+      "display_case": "EA24"
+    }
+  }
+}

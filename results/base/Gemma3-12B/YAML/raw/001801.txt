@@ -1,0 +1,49 @@
+museum:
+  name: "The Grand Art Gallery"
+  location:
+    city: "New York"
+    country: "USA"
+  founded_year: 1925
+  director:
+    name: "Dr. Eleanor Vance"
+    tenure_years: 8
+  exhibits:
+    - title: "Starry Night Over the Rhône"
+      artist: "Vincent van Gogh"
+      year: 1888
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 76.5
+        width_cm: 91.5
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Paul Signac"
+          - "Julien Moreau"
+        acquisition_date: "1952-03-15"
+    - title: "Water Lilies"
+      artist: "Claude Monet"
+      year: 1915
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 92.5
+        width_cm: 122
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Alice Hoschedé Monet"
+          - "Galerie Durand-Ruel"
+        acquisition_date: "1988-11-20"
+    - title: "Guernica"
+      artist: "Pablo Picasso"
+      year: 1937
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 349.5
+        width_cm: 776.6
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Édouard Spillmann"
+          - "Simon Guggenheim"
+        acquisition_date: "1942-06-01"

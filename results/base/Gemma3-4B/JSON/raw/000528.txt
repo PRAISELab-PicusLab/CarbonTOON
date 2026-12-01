@@ -1,0 +1,17 @@
+{
+  "artifact.name": "Ceremonial Obsidian Knife",
+  "artifact.origin.culture": "Aztec",
+  "artifact.origin.period": "Postclassic Period (1300-1521 AD)",
+  "artifact.materials.primary": "Obsidian",
+  "artifact.materials.secondary": "Gold",
+  "artifact.dimensions.height_cm": 22.5,
+  "artifact.dimensions.width_cm": 7.8,
+  "artifact.dimensions.depth_cm": 1.5,
+  "artifact.location.current_museum": "National Museum of Anthropology, Mexico City",
+  "artifact.location.room": "Room 6 - Pre-Columbian Art",
+  "artifact.provenance.history[0].event": "Discovered during excavations at Tlatelolco",
+  "artifact.provenance.history[0].date": "1998-05-12",
+  "artifact.provenance.history[0].location": "Tlatelolco, Mexico City",
+  "artifact.images[0].url": "https://example.com/images/obsidian_knife.jpg",
+  "artifact.images[0].description": "Close-up view of the obsidian blade and gold handle."
+}

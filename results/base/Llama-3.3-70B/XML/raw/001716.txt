@@ -1,0 +1,74 @@
+<recipe>
+  <title>Grilled Chicken Fajitas</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>123-456-7890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>1.5</quantity>
+      <unit>pounds</unit>
+    </ingredient>
+    <ingredient>
+      <name>Bell Peppers</name>
+      <quantity>2</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Onion</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tortillas</name>
+      <quantity>8</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Preheat grill to medium-high heat.</description>
+      <timer>
+        <duration>PT5M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Season chicken with salt, pepper, and fajita seasoning.</description>
+      <timer>
+        <duration>PT2M</duration>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Grill chicken and vegetables for 10-12 minutes or until cooked through.</description>
+      <timer>
+        <duration>PT12M</duration>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat>12</fat>
+    <protein>35</protein>
+  </nutrition>
+  <tags>
+    <tag>
+      <label>Chicken</label>
+    </tag>
+    <tag>
+      <label>Fajitas</label>
+    </tag>
+    <tag>
+      <label>Mexican</label>
+    </tag>
+  </tags>
+  <metadata>
+    <createdDate>2022-01-01</createdDate>
+  </metadata>
+</recipe>

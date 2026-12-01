@@ -1,0 +1,35 @@
+museum:
+  name: The Grand Art Repository
+  location:
+    address: 123 Art Street
+    city: Metropolis
+    country: Artland
+  established_year: 1920
+  director:
+    name: Dr. Evelyn Reed
+    tenure_years: 15
+  galleries[1]:
+    - title: Renaissance Masters
+      theme: Italian Renaissance paintings and sculptures
+      artworks[3]:
+        - title: Mona Lisa's Smile
+          artist: Leonardo da Vinci
+          year_created: 1503
+          medium: Oil on poplar panel
+          dimensions:
+            height_cm: 77
+            width_cm: 53
+        - title: The Birth of Venus
+          artist: Sandro Botticelli
+          year_created: 1486
+          medium: Tempera on canvas
+          dimensions:
+            height_cm: 172.5
+            width_cm: 278.9
+        - title: David
+          artist: Michelangelo
+          year_created: 1501
+          medium: Marble
+          dimensions:
+            height_cm: 517
+            width_cm: 200

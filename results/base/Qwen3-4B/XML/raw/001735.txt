@@ -1,0 +1,37 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <author>
+    <name>Jane Smith</name>
+    <contact>contact@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Tomato sauce</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil spaghetti in salted water until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <description>Cook tomato sauce with onions and garlic until thickened.</description>
+      <duration>PT15M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>450</calories>
+    <protein>15</protein>
+    <fat>10</fat>
+    <carbohydrates>70</carbohydrates>
+  </nutrition>
+</recipe>

@@ -1,0 +1,25 @@
+artifact:
+  period: "Bronze Age"
+  origin:
+    civilization: "Mycenaean"
+    region: "Crete"
+  discovery:
+    date: "2023-01-10T00:00:00Z"
+    location:
+      latitude: 34.0522
+      longitude: -118.2437
+  dimensions:
+    height_cm: 100
+    width_cm: 50
+    depth_cm: 20
+  materials: ["bronze", "clay"]
+  inscriptions[2]:
+    - language: "Linear B"
+      text: "𐄂𐄃𐄄"
+      translation: "Offering to the gods"
+      condition: "intact"
+    - language: "Cretan Hieroglyphs"
+      text: "𐄃𐄄𐄅"
+      translation: "Royal decree"
+      condition: "eroded"
+  name: "Cretan Bull"

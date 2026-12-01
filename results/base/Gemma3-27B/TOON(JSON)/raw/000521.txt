@@ -1,0 +1,24 @@
+museum:
+  name: The Grand Alexandria Museum
+  location:
+    city: Alexandria
+    country: Egypt
+  established_year: 1898
+  director:
+    name: Dr. Evelyn Reed
+    tenure_years: 7
+  departments[2]:
+    - name: Egyptian Antiquities
+      head: Dr. Omar Hassan
+      collections[3]{title,year_acquired,artist,medium,on_display}:
+        "The Rosetta Stone",1802,"Unknown","Granodiorite",true
+        "Tutankhamun's Mask",1922,"Unknown","Gold",true
+        "Statue of Sekhmet",1888,"Unknown","Granite",false
+    - name: European Paintings
+      head: Ms. Isabelle Dubois
+      collections[2]{title,year_acquired,artist,medium,on_display}:
+        "Impression, soleil levant",1985,"Claude Monet","Oil on canvas",true
+        "The Starry Night",1941,"Vincent van Gogh","Oil on canvas",true
+  opening_hours:
+    weekdays: "10:00 AM - 5:00 PM"
+    weekends: "11:00 AM - 6:00 PM"

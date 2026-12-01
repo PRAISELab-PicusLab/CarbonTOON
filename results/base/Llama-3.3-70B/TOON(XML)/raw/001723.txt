@@ -1,0 +1,38 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    profileUrl: https://example.com/emma
+  ingredients[3]:
+    - name: Pasta
+      quantity: 250
+      unit: grams
+    - name: Tomato Sauce
+      quantity: 500
+      unit: milliliters
+    - name: Grated Cheese
+      quantity: 100
+      unit: grams
+  steps[4]:
+    - order: 1
+      instruction: Boil water and cook pasta according to package instructions
+      durationMinutes: 10
+    - order: 2
+      instruction: Heat the tomato sauce in a pan over medium heat
+      durationMinutes: 5
+    - order: 3
+      instruction: Combine cooked pasta and tomato sauce
+      durationMinutes: 2
+    - order: 4
+      instruction: Top with grated cheese and serve
+      durationMinutes: 1
+  nutrition:
+    calories: 420
+    fat: 20
+    protein: 25
+    carbohydrates: 35
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    servings: 4
+    created: 2022-01-01T12:00:00Z

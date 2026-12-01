@@ -1,0 +1,29 @@
+creature:
+  species: "Luminara draconis"
+  habitat:
+    region: "Mistveil Highlands"
+    climate: "temperate"
+  appearance:
+    color: "iridescent teal"
+    size: "1.8 meters"
+  abilities:
+    primary: "bioluminescent camouflage"
+    secondary: "sonic pulse communication"
+  diet:
+    type: "omnivore"
+    frequency: "twice daily"
+  behavior:
+    social_structure: "small family groups"
+    active_hours: "crepuscular"
+  offspring:
+    count: 3
+    list:
+      - name: "Aeris"
+        age: 1
+        traits:
+          - "glowing wing tips"
+          - "enhanced hearing"
+          - "playful temperament"
+  discovery:
+    year: 2024
+    discoverer: "Dr. Selene Arkwright"

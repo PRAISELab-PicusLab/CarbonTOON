@@ -1,0 +1,23 @@
+creature:
+  name: Zyx-427
+  species: Xenomorph Prime
+  origin:
+    planet: Nibiru-9
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Plasma Beam
+      strength: 85
+      cooldown_seconds: 15
+    - type: Teleportation
+      strength: 70
+      cooldown_seconds: 30
+  appearance:
+    color: Iridescent Violet
+    size_meters: 3.2
+    features[2]:
+      - Bioluminescent Spines
+      - Regenerative Tissue
+  companions[1]:
+    - name: Kree
+      species: Symbiotic Entity
+      role: Protector

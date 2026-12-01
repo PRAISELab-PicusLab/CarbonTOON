@@ -1,0 +1,58 @@
+{
+  "novel": {
+    "title": "The Obsidian Mirror",
+    "author": {
+      "name": "Evelyn Blackwood",
+      "birth_year": 1978
+    },
+    "publication": {
+      "year": 2023,
+      "publisher": "Grimstone Publishing"
+    },
+    "genres": [
+      "Fantasy",
+      "Mystery",
+      "Dark Academia"
+    ],
+    "characters": [
+      {
+        "name": "Lysandra Thorne",
+        "role": "Protagonist",
+        "traits": [
+          "Intelligent",
+          "Rebellious",
+          "Determined"
+        ]
+      },
+      {
+        "name": "Silas Grey",
+        "role": "Antagonist",
+        "traits": [
+          "Cunning",
+          "Ruthless",
+          "Mysterious"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "title": "The Shadowed Library",
+        "word_count": 1542,
+        "events": [
+          "Lysandra discovers a hidden chamber within the library.",
+          "She finds an ancient mirror radiating an unsettling energy.",
+          "Silas Grey appears, warning her to leave the artifact alone."
+        ]
+      },
+      {
+        "title": "Echoes of the Past",
+        "word_count": 1887,
+        "events": [
+          "Lysandra begins to experience vivid flashbacks related to the mirror.",
+          "She uncovers a conspiracy involving a secret society.",
+          "Silas attempts to manipulate her into using the mirror's power."
+        ]
+      }
+    ]
+  }
+}

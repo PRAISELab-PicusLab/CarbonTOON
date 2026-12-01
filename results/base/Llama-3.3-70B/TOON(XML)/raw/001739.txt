@@ -1,0 +1,26 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    profileUrl: https://example.com/emma
+  ingredients[2]{name,quantity,unit,optional}:
+    Tomatoes,2,cups,false
+    Basil,1,bunch,true
+  steps[3]:
+    - order: 1
+      instruction: Boil water and cook pasta
+      timer:
+        seconds: 300
+      notes: Use salted water for taste
+    - order: 2
+      instruction: Chop tomatoes and basil
+    - order: 3
+      instruction: Mix sauce and serve
+  metadata:
+    cuisine: Italian
+    prepTimeMinutes: 30
+    tags[2]:
+      - vegetarian
+      - quick
+  nutrition:
+    calories: 420

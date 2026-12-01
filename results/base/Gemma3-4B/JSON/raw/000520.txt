@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Serpent's Eye Amulet",
+    "civilization": "Aztec",
+    "origin": {
+      "era": "Post-Classic Period",
+      "location": "Teotihuacan Valley"
+    },
+    "description": "A jade amulet depicting a coiled serpent with obsidian eyes, believed to have been worn by a high-ranking priest.",
+    "date": "2023-11-15",
+    "latitude": 19.3964,
+    "longitude": -98.9845,
+    "team": [
+      {
+        "member_name": "Dr. Evelyn Reed",
+        "role": "Archaeologist"
+      },
+      {
+        "member_name": "Ben Carter",
+        "role": "Geologist"
+      }
+    ],
+    "materials": [
+      {
+        "type": "Jade",
+        "percentage": 85
+      },
+      {
+        "type": "Obsidian",
+        "percentage": 15
+      }
+    ],
+    "dimensions": {
+      "height_cm": 7.2,
+      "width_cm": 3.8,
+      "depth_cm": 1.5
+    }
+  }
+}

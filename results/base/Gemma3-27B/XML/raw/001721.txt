@@ -1,0 +1,81 @@
+<recipe>
+  <metadata>
+    <title>Spicy Shrimp Scampi with Linguine</title>
+    <cuisine>Italian-American</cuisine>
+    <difficulty>medium</difficulty>
+    <prep_time_minutes>20</prep_time_minutes>
+    <tags>
+      <tag>shrimp</tag>
+      <tag>scampi</tag>
+      <tag>pasta</tag>
+      <tag>spicy</tag>
+      <tag>linguine</tag>
+    </tags>
+  </metadata>
+  <author>
+    <name>Giada De Laurentiis</name>
+    <contact>
+      <email>giada@example.com</email>
+      <phone>+15551234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Linguine</name>
+      <quantity>1</quantity>
+      <unit>pound</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>6</quantity>
+      <unit>cloves</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Pepper Flakes</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+      <optional>true</optional>
+    </ingredient>
+    <ingredient>
+      <name>Dry White Wine</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Cook linguine according to package directions.</description>
+      <duration_minutes>8</duration_minutes>
+      <tools>pot, strainer</tools>
+    </step>
+    <step>
+      <description>Melt butter with olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook until fragrant, about 1 minute.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>skillet</tools>
+    </step>
+    <step>
+      <description>Add shrimp and cook until pink and opaque, about 3-5 minutes.</description>
+      <duration_minutes>4</duration_minutes>
+      <tools>skillet</tools>
+    </step>
+    <step>
+      <description>Pour in white wine and bring to a simmer. Cook until slightly reduced, about 2 minutes.</description>
+      <duration_minutes>2</duration_minutes>
+      <tools>skillet</tools>
+    </step>
+    <step>
+      <description>Toss with cooked linguine, lemon juice, and parsley.</description>
+      <duration_minutes>1</duration_minutes>
+      <tools>skillet, tongs</tools>
+    </step>
+  </steps>
+</recipe>

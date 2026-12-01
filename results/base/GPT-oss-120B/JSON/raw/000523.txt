@@ -1,0 +1,33 @@
+{
+  "creature": {
+    "name": "Zyphorax",
+    "type": "Xenobiotic Arthropod",
+    "origin": {
+      "planet": "Nebulon-5",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "name": "Plasma Burst",
+        "power_level": 87
+      },
+      {
+        "name": "Quantum Camouflage",
+        "power_level": 73
+      }
+    ],
+    "habitat": {
+      "environment": "Crystal Forest",
+      "temperature_range": "-20C to 45C",
+      "resources": [
+        "Luminescent Crystals",
+        "Methane Vents"
+      ]
+    },
+    "appearance": {
+      "color": "Iridescent teal",
+      "size": "1.8 meters",
+      "distinctive_feature": "Bioluminescent antennae that pulse with rhythm"
+    }
+  }
+}

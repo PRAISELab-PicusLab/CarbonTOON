@@ -1,0 +1,96 @@
+<recipe>
+  <title>Classic Spaghetti Carbonara</title>
+  <author>
+    <name>Chef Maria Rossi</name>
+    <profileUrl>https://www.chefmaria.com/profile</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Guanciale</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Bring a large pot of salted water to a boil and cook the spaghetti until al dente. Reserve some pasta water before draining.</description>
+      <timer>
+        <durationMinutes>10</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>In a large skillet, cook the guanciale over medium heat until crispy. Remove from heat and set aside, leaving the fat in the pan.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>In a bowl, whisk together the eggs, grated Pecorino Romano, and black pepper.</description>
+      <timer>
+        <durationMinutes>2</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Add the drained spaghetti to the skillet with the guanciale fat and toss to coat. Remove from heat.</description>
+      <timer>
+        <durationMinutes>3</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Quickly add the egg mixture to the spaghetti, stirring constantly to create a creamy sauce. Add a little pasta water if needed.</description>
+      <timer>
+        <durationMinutes>2</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>6</stepNumber>
+      <description>Serve immediately, garnished with additional Pecorino Romano and black pepper.</description>
+      <timer>
+        <durationMinutes>1</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>650</calories>
+    <fat>30</fat>
+    <carbohydrates>70</carbohydrates>
+    <protein>25</protein>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>Pasta</tag>
+    <tag>Dinner</tag>
+    <tag>Quick</tag>
+  </tags>
+</recipe>

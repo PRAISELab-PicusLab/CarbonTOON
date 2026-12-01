@@ -1,0 +1,29 @@
+artifact:
+  name: "Cassian Vase"
+  origin:
+    civilization: "Mycenian"
+    era: "Cretan Palaces"
+  discovery:
+    date: "2023-04-15T09:12:00Z"
+    location:
+      latitude: 37.9722
+      longitude: 23.7325
+  materials:
+    0:
+      type: "Ceramic"
+      percentage: 72.4
+    1:
+      type: "Cinnabar"
+      percentage: 27.6
+  inscriptions:
+    0:
+      language: "Linear A"
+      translation: "Dedicated to the House of the Double-Edged Sword"
+    1:
+      language: "Mycenaean Greek"
+      translation: "Erechtheion of the Hecatechreia"
+  condition:
+    status: "Intact with minor surface cracks"
+    restoration:
+      last_date: "2024-01-12T14:30:00Z"
+      notes: "Reinforced with synthetic resins at the base"

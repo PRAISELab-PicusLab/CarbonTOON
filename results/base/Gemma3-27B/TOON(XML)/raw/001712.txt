@@ -1,0 +1,18 @@
+creature:
+  name: Xylarion-7
+  species: Crystalline Sentient
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  stats:
+    height: 285
+    weight: 150
+    age: 120
+  abilities:
+    ability[2]{name,power_level,type}:
+      "Phase Shifting",85,"intangibility"
+      "Energy Manipulation",70,"kinetic"
+  companions:
+    companion[1]{name,species,role}:
+      "Zorgon", "Bioluminescent Fungoid","Guardian"
+      "Lyra", "Nebula Sprite","Navigator"

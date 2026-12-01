@@ -1,0 +1,20 @@
+creatureProfile:
+  name: "Aetherion Skywyrm"
+  species: "Celestial Dragon"
+  age: 1200
+  habitat:
+    region: "Floating Isles of Zephyria"
+    climate: temperate
+    features[1]{type,description}:
+      "Sky Caves","Ancient caverns formed in the clouds"
+  abilities[2]{name,level,cooldownSeconds}:
+    "Storm Breath",9,300
+    "Celestial Glide",7,120
+  appearance:
+    color: silver
+    size: massive
+    distinctiveMarks[1]{location,markType}:
+      forehead,"horn"
+  diet:
+    primaryFood: "moonlit fish"
+    secondaryFoods[3]: "moonfruit","starlight berries","ether nectar"

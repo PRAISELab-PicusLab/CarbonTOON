@@ -1,0 +1,23 @@
+artifact:
+  name: "Hittite Sword"
+  origin:
+    civilization: Hittite
+    epoch: Early Bronze Age
+  materials[2]:
+    - type: Bronze
+      provenance: Anatolian mountain sources
+    - type: Obsidian
+      provenance: Eastern Anatolia
+  dimensions:
+    height_cm: 35.2
+    width_cm: 10.8
+    depth_cm: 7.5
+  features[2]:
+    - description: Elongated blade with pronounced edge
+      estimated_age_years: 2750
+    - description: Decorative pommel with Hittite motifs
+      estimated_age_years: 2600
+  inscriptions:
+    language: Hittite
+    text: "Duniašu šuša nusam šušam šuša"
+    translation: "Duniašu's honor is great and mighty"

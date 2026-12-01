@@ -1,0 +1,151 @@
+<recipe>
+  <title>Sunset Citrus Quinoa Salad</title>
+  <author>
+    <name>Elena Marquez</name>
+    <contact>
+      <email>elena.marquez@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Quinoa</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh orange segments</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red bell pepper, diced</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh mint leaves, chopped</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lemon juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>0.25</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Rinse quinoa under cold water, then combine with 400 ml water in a saucepan.</description>
+      <duration>
+        <minutes>15</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Saucepan</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Fine-mesh strainer</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Bring to a boil, reduce heat, cover, and simmer until water is absorbed.</description>
+      <duration>
+        <minutes>12</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Stirring spoon</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Lid</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Transfer cooked quinoa to a large bowl and let cool.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Large mixing bowl</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Whisk olive oil, lemon juice, salt, and black pepper to make the dressing.</description>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Whisk</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Small bowl</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Fold in orange segments, red bell pepper, and mint; drizzle dressing and toss gently.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Spatula</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Serve chilled or at room temperature.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Serving plates</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>
+      <grams>14</grams>
+    </fat>
+    <protein>
+      <grams>12</grams>
+    </protein>
+  </nutrition>
+  <metadata>
+    <cuisine>Fusion</cuisine>
+    <difficulty>easy</difficulty>
+    <published date="2023-10-01"/>
+  </metadata>
+</recipe>

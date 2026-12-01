@@ -1,0 +1,30 @@
+ecosystem:
+  name: "Luminara Tundra"
+  location:
+    planet: "Virellion-7"
+    region: "Aurorae Expanse"
+  climate:
+    average_temperature_c: -12.5
+    seasonal_patterns: ["Polar Bloom (2 months)", "Cryovolcanic Eruption (1 month)", "Aurora Cycle (4 months)"]
+  flora:
+    - species: "Cryosilea"
+      population_estimate: 1200000
+      dominant_color: "luminescent blue"
+    - species: "Nebuliflora"
+      population_estimate: 850000
+      dominant_color: "violet"
+  fauna:
+    - species: "Virellion Lurk"
+      population_estimate: 21000
+      diet_type: "carnivore"
+      notable_behavior: "bioluminescent communication"
+    - species: "Auroravore"
+      population_estimate: 15000
+      diet_type: "omnivore"
+      notable_behavior: "symbiotic light-harvesting"
+  human_impact:
+    pollution_level: 3.7
+    conservation_status: "critically endangered"
+    projects:
+      - project_name: "Aurora Resilience Initiative"
+        start_year: 2023

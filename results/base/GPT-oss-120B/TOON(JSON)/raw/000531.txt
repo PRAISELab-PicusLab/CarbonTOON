@@ -1,0 +1,25 @@
+creature:
+  name: Luminara Sylph
+  habitat:
+    region: Celestial Highlands
+    climate: Mild misty
+    terrain: Floating plateaus
+  appearance:
+    color: iridescent teal and silver
+    size: 2.5m wingspan
+    distinctive_features[3]: luminescent feathers,bioluminescent tail,transparent wings
+  abilities:
+    primary: light manipulation
+    secondary: sonic resonance
+    limitations: cannot emit light in total darkness
+  behavior:
+    patterns: dawn chorus flights
+    social_structure: matriarchal flocks led by elder females
+  diet:
+    type: nectarivore
+    favorite_foods[2]: glowflower nectar,crystal dew
+  lore:
+    origin_story: Born from the first sunrise, the Luminara Sylphs were guardians of dawn.
+    legends[1]:
+      - title: The Dawn's First Song
+        summary: A tale of how a Sylph's melody chased away the night, gifting the world perpetual twilight.

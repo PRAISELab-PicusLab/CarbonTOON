@@ -1,0 +1,27 @@
+species:
+  name: "Glacial Glider"
+  habitat:
+    type: "ocean"
+    climate: "polar"
+    continents[1]: Antarctica
+  lifespan:
+    average_years: 12
+    max_recorded: 18
+  diet:
+    primary: "fish"
+    secondary[2]: krill,small crustaceans
+  appearance:
+    size:
+      length_cm: 250
+      weight_kg: 120
+    coloration:
+      primary_colors[2]: silver,blue
+  behavior:
+    migration_patterns: null
+    social_structure: "solitary"
+  discovery:
+    discovery_date: "2023-07-15"
+    discoverers[1]:
+      - name: "Dr. Elena Voss"
+        affiliation: "Polar Research Institute"
+        contribution: "identified and documented the species during a deep-sea expedition"

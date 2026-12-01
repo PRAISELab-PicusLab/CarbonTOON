@@ -1,0 +1,35 @@
+<recipe>
+  <title>Spicy Venetian Stuffed Shells</title>
+  <author>
+    <name>Isabella Conti</name>
+    <contact>
+      <email>isabella.conti@venetial.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shells</name>
+      <quantity>12</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Spiced Ground Beef</name>
+      <quantity>1.5</quantity>
+      <unit>kilograms</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat oven to 375°F (190°C). In a large bowl, mix spiced ground beef with 1/2 cup of breadcrumbs and 1/4 cup of crushed red pepper flakes.</description>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Fill each shell with the meat mixture, tucking the edges to seal. Place shells in a greased 12x12 inch baking dish. Bake for 25-30 minutes or until the shells are golden and the meat is fully cooked.</description>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <prepTime>PT30M</prepTime>
+  </metadata>
+</recipe>

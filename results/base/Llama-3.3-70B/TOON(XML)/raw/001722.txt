@@ -1,0 +1,15 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+  ingredients[2]{name,quantity,unit}:
+    Tomato Sauce,500,grams
+    Penne Pasta,300,grams
+  instructions[2]{order,description}:
+    1,Cook the penne pasta according to package instructions
+    2,Combine cooked pasta and tomato sauce in a large bowl
+  metadata:
+    cuisine: Italian
+    prepTime: PT30M

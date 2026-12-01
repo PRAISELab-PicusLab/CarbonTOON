@@ -1,0 +1,44 @@
+game:
+  title: "Chronicles of Aeon"
+  release_year: 2023
+  genre: "RPG"
+  platforms:
+    - name: "PC"
+      release_date: "2023-03-15"
+      supported_languages:
+        - "English"
+        - "Japanese"
+        - "Spanish"
+        - "German"
+    - name: "PlayStation 5"
+      release_date: "2023-04-01"
+      supported_languages:
+        - "English"
+        - "Japanese"
+  developer:
+    name: "Nebula Studios"
+    founded: 2010
+    location:
+      city: "San Francisco"
+      country: "USA"
+  reviews:
+    - reviewer: "GameSpot"
+      score: 8.5
+      date: "2023-03-20"
+      comment: "A deep and immersive RPG with stunning visuals."
+    - reviewer: "IGN"
+      score: 9
+      date: "2023-03-22"
+      comment: "Innovative gameplay mechanics set a new standard."
+  expansions:
+    - title: "Shadows of the Past"
+      release_year: 2024
+      features:
+        - "New storyline set in ancient ruins"
+        - "Additional playable character"
+        - "Expanded crafting system"
+    - title: "Echoes of Dawn"
+      release_year: 2025
+      features:
+        - "Multiplayer co-op mode"
+        - "Dynamic weather effects"

@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Ceremonial Obsidian Knife",
+    "origin": {
+      "civilization": "Teotihuacan",
+      "epoch": "Late Classic"
+    },
+    "materials": [
+      {
+        "type": "Obsidian",
+        "provenance": "Nazca Desert"
+      },
+      {
+        "type": "Jade",
+        "provenance": "Xishuangbanna"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 25,
+      "width_cm": 8,
+      "depth_cm": 2
+    },
+    "features": [
+      {
+        "description": "Sharp, finely crafted blade with a polished edge.",
+        "estimated_age_years": 1200
+      },
+      {
+        "description": "Intricate carvings of feathered serpents along the handle.",
+        "estimated_age_years": 1200
+      }
+    ],
+    "inscriptions": {
+      "language": "Nahuatl",
+      "text": "Tlaquepaque Tonalli",
+      "translation": "Lord of the Night"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+artifact:
+  name: "Statue of Ramses II"
+  origin:
+    culture: "Ancient Egyptian"
+    period: "New Kingdom"
+  materials:
+    primary: Stone
+    secondary[3]: Gold,"Lapis Lazuli",Copper
+  dimensions:
+    height_cm: 210
+    width_cm: 45
+    depth_cm: 30
+  current_location:
+    museum: "British Museum"
+    room: "Egyptian Antiquities"
+    display_case: "Case 12"
+  inscriptions[1]:
+    - language: "Egyptian Hieroglyphs"
+      text: "𓂋𓏏𓊪𓏏"
+      translation: "Ramses the Great"
+  provenance:
+    history[1]:
+      - owner: "John Smith"
+        date_acquired: 1920-05-15
+        method_of_acquisition: purchase

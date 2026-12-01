@@ -1,0 +1,112 @@
+<recipe>
+  <title>Spicy Mango Salsa Chicken</title>
+  <author>
+    <name>Alice Johnson</name>
+    <contact>
+      <email>alice.johnson@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken Breast</name>
+      <quantity>600</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/2</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Jalapeño</name>
+      <quantity>1</quantity>
+      <unit/>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1/2</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>1/4</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat oven to 375°F (190°C).</instruction>
+      <minutes>20</minutes>
+      <tools>Oven</tools>
+    </step>
+    <step>
+      <instruction>Cut chicken breasts into 1-inch cubes.</instruction>
+      <minutes>5</minutes>
+      <tools>Knife</tools>
+    </step>
+    <step>
+      <instruction>In a bowl, combine chicken, lime juice, olive oil, salt, and pepper.</instruction>
+      <minutes>5</minutes>
+      <tools>Bowl, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Spread chicken in a baking dish.</instruction>
+      <minutes>2</minutes>
+      <tools>Baking Dish</tools>
+    </step>
+    <step>
+      <instruction>Bake for 20 minutes, or until chicken is cooked through.</instruction>
+      <minutes>20</minutes>
+      <tools>Oven</tools>
+    </step>
+    <step>
+      <instruction>While chicken is baking, dice mango, red onion, and jalapeño.</instruction>
+      <minutes>10</minutes>
+      <tools>Knife</tools>
+    </step>
+    <step>
+      <instruction>In a separate bowl, combine mango, red onion, jalapeño, and cilantro.</instruction>
+      <minutes>5</minutes>
+      <tools>Bowl, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Serve chicken over salsa.</instruction>
+      <minutes>1</minutes>
+      <tools/>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15</fat>
+    <protein>30</protein>
+    <carbohydrates>25</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>Chicken</tag>
+    <tag>Mango</tag>
+    <tag>Salsa</tag>
+    <tag>Spicy</tag>
+    <tag>Summer</tag>
+  </tags>
+</recipe>

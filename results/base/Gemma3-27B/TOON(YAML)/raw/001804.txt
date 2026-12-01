@@ -1,0 +1,18 @@
+garden:
+  name: Royal Botanic Gardens, Kew
+  location:
+    city: London
+    country: United Kingdom
+  size_sq_meters: 550000
+  established_year: 1848
+  sections[1]:
+    - section_name: Temperate House
+      plants[2]:
+        - species: Camellia japonica
+          age_years: 50
+          height_cm: 300
+          is_perennial: true
+          flowering_months[3]: Feb,Mar,Apr
+          care:
+            last_watered: 2024-01-26T10:00:00Z
+            fertilizer_type: Balanced liquid fertilizer

@@ -1,0 +1,29 @@
+brewery:
+  name: "Golden Barrel Brewing Co."
+  location:
+    city: "Asheville"
+    country: "USA"
+  founded_year: 2010
+  owner: "Eleanor Vance"
+  beers[3]:
+    - name: "Mountain Sunset IPA"
+      style: "IPA"
+      abv: 6.8
+      awards[1]{title,year,organization}:
+        "Best IPA", 2022, "North Carolina Brewers Guild"
+    - name: "Dark Hollow Stout"
+      style: "Stout"
+      abv: 5.2
+      awards[1]{title,year,organization}:
+        "Bronze Medal", 2021, "Great American Beer Festival"
+    - name: "Blue Ridge Lager"
+      style: "Lager"
+      abv: 4.5
+      awards[1]{title,year,organization}:
+        "People's Choice", 2023, "Asheville Beer Week"
+  tours:
+    available: true
+    schedule:
+      days[2]: "Saturday", "Sunday"
+      times[2]: "11:00", "14:00"
+    languages_supported[2]: "English", "Spanish"

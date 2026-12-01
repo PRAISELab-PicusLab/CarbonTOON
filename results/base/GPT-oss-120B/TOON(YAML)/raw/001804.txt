@@ -1,0 +1,18 @@
+garden:
+  name: "Greenleaf Botanical Garden"
+  size_sq_meters: 25000
+  established_year: 1985
+  location:
+    city: "Springfield"
+    country: "Utopia"
+  sections[1]:
+    - section_name: "Tropical House"
+      plants[1]:
+        - species: "Heliconia rostrata"
+          age_years: 5
+          height_cm: 150
+          is_perennial: true
+          flowering_months[3]: March,April,May
+          care:
+            last_watered: "2025-12-01T09:30:00Z"
+            fertilizer_type: "Organic compost"

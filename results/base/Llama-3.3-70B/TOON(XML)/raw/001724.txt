@@ -1,0 +1,31 @@
+recipe:
+  name: Creamy Tomato Pasta
+  author: Giovanni Bianchi
+  cuisine: Italian
+  prepTime: PT30M
+  cookTime: PT45M
+  servings: 4
+  ingredients[2]:
+    - name: spaghetti
+      quantity: 500
+      unit: grams
+      optional: false
+    - name: tomato sauce
+      quantity: 2
+      unit: cups
+      optional: false
+  instructions[3]:
+    - order: 1
+      description: Bring a large pot of salted water to a boil.
+      duration: PT10M
+    - order: 2
+      description: Cook the spaghetti according to package instructions.
+      duration: PT15M
+    - order: 3
+      description: Combine cooked spaghetti and tomato sauce.
+      duration: PT5M
+  nutrition:
+    calories: 550
+    fat: 20
+    protein: 30
+    carbohydrates: 60

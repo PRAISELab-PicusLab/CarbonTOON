@@ -1,0 +1,27 @@
+festival:
+  name: "Sonic Bloom Festival"
+  city: "Porto"
+  location:
+    venue: "Praça da Liberdade"
+    dates:
+      start: "2024-07-26"
+      end: "2024-07-28"
+  lineup:
+    - artist: "Cosmic Kids"
+      set_time: "22:00"
+      stage: "Nebula Stage"
+      special_guests: ["Lunar Echoes"]
+    - artist: "Synthwave Sunset"
+      set_time: "00:30"
+      stage: "Retro Stage"
+      special_guests: ["Pixel Pulse"]
+  types:
+    - category: "General Admission"
+      price: 55.00
+      availability: 1000
+    - category: "VIP"
+      price: 120.00
+      availability: 250
+  sponsors:
+    main: "NovaTech Industries"
+    secondary: ["SoundWave Audio", "Pixel Dreams"]

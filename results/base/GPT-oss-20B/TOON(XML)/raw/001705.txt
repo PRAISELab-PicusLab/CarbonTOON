@@ -1,0 +1,22 @@
+recipe:
+  title: Classic Pancakes
+  author:
+    name: Jane Doe
+    contact: jane.doe@example.com
+  ingredients[3]{name,quantity,unit}:
+    Flour,200,grams
+    Milk,300,ml
+    Egg,2,units
+  steps[3]{description,duration,tools}:
+    Mix dry ingredients,5,"mixing bowl, whisk"
+    Add wet ingredients,3,spoon
+    Cook on skillet,10,"skillet, spatula"
+  nutrition:
+    calories: 500
+    fat: 10
+    protein: 15
+    carbohydrates: 80
+  metadata:
+    cuisine: American
+    difficulty: Easy
+    lastUpdated: "2025-01-01T12:00:00Z"

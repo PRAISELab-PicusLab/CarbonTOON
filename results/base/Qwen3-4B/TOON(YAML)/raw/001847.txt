@@ -1,0 +1,37 @@
+enchantedForest:
+  name: "The Glimmering Thicket"
+  location:
+    region: "The Enchanted Realms"
+    coordinates:
+      latitude: 43.6042
+      longitude: -79.3833
+  magicLevel: 7
+  creatures:
+    - species: "Giant Will-o'-the-wisp"
+      population: 123
+      abilities:
+        - "Creates illusory mirages"
+        - "Lore-keepers of the forest"
+      leader:
+        name: "Mistral the Wisp"
+        age: 213
+    - species: "Sylphid Nymph"
+      population: 456
+      abilities:
+        - "Chains of time"
+        - "Mimicry of sound"
+      leader:
+        name: "Lirael the Singing"
+        age: 107
+  landmarks:
+    - title: "The Eldertree of Whispers"
+      history: "Born from the first star that fell in the Enchanted Realms, it holds the memories of all who have walked the Thicket."
+      mysticalProperties:
+        - "Voice of the forest"
+        - "Mimics the thoughts of those who speak to it"
+        - "Grows in size when a new memory is made"
+  seasonalEvents:
+    - eventName: "Festival of Fireflies"
+      date: "2024-06-21"
+    - eventName: "Mist of Moondust"
+      date: "2024-03-14"

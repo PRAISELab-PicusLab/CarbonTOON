@@ -1,0 +1,47 @@
+museum:
+  name: "National Art Museum"
+  location:
+    city: "Metropolis"
+    country: "Freedonia"
+  founded_year: 1925
+  director:
+    name: "Dr. Elena Voss"
+    tenure_years: 8
+  exhibits:
+    - title: "Sunset Over the Harbor"
+      artist: "Liam Chen"
+      year: 2010
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 85.5
+        width_cm: 120.0
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Private Collection of Maria Alvarez"
+          - "Gallery 21"
+        acquisition_date: "2012-05-14"
+    - title: "Abstract Forms"
+      artist: "Aisha Patel"
+      year: 2018
+      medium: "Mixed media"
+      dimensions:
+        height_cm: 60
+        width_cm: 60
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Contemporary Art Fund"
+        acquisition_date: "2020-09-01"
+    - title: "The Whispering Forest"
+      artist: "Jürgen Müller"
+      year: 1995
+      medium: "Watercolor on paper"
+      dimensions:
+        height_cm: 45.2
+        width_cm: 70.3
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Estate of Helmut Schmidt"
+        acquisition_date: "1998-03-22"

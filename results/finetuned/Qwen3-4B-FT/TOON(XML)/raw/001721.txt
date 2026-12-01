@@ -1,0 +1,31 @@
+recipe:
+  title: "Italian Risotto"
+  metadata:
+    cuisine: "Italian"
+    difficulty: medium
+    prep_time_minutes: 30
+    tags[3]: risotto,dishes,italian
+  author:
+    name: "Mario Rossi"
+    contact:
+      email: "mario.rossi@example.com"
+      phone: "+39-123-456-7890"
+  ingredients[2]:
+    - name: "Risotto Rice"
+      quantity: 200
+      unit: grams
+      optional: true
+    - name: "Chicken Broth"
+      quantity: 1
+      unit: liter
+      optional: false
+  steps[3]:
+    - description: 'Sauté onions in olive oil until translucent'.
+      duration_minutes: 5
+      tools: "sauté pan,olive oil"
+    - description: 'Gradually add rice and stir continuously'.
+      duration_minutes: 15
+      tools: "sauté pan"
+    - description: "Add chicken broth and simmer until rice is tender".
+      duration_minutes: 10
+      tools: "sauté pan,wooden spoon"

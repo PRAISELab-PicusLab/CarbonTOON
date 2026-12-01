@@ -1,0 +1,18 @@
+recipe:
+  name: Grilled Chicken Fajitas
+  author: John Doe
+  cuisine: Mexican
+  prepTime: PT30M
+  cookTime: PT20M
+  servings: 4
+  ingredients[2]{name,quantity,unit}:
+    Chicken Breast,500,grams
+    Bell Peppers,2,cups
+  instructions[3]{order,description,duration}:
+    1,Cut the chicken into strips,PT5M
+    2,Heat a skillet with oil,PT3M
+    3,Cook the chicken and peppers,PT10M
+  nutrition:
+    calories: 420
+    protein: 35
+    fat: 20

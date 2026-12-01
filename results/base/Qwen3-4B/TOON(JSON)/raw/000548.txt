@@ -1,0 +1,24 @@
+artifact:
+  name: "Minoan Ritual Vase"
+  origin:
+    culture: "Minoan Civilization"
+    period: "Crisis of the 15th century BCE"
+    discovery_date: "2023-04-15"
+  materials:
+    primary: "terracotta"
+    secondary: "lapis lazuli"
+  dimensions:
+    height_cm: 120
+    width_cm: 30
+    depth_cm: 20
+  features:
+    - description: "elaborate incense burners"
+      estimated_age_years: 3500
+      condition: "intact"
+    - description: "sophisticated drainage system"
+      estimated_age_years: 3400
+      condition: "partially fragmented"
+  exhibition_history:
+    - location: "Museum of Fine Arts, Boston"
+      start_date: "2023-04-15"
+      end_date: "2023-05-01"

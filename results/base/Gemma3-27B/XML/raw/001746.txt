@@ -1,0 +1,68 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Chef Mario</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Guanciale</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Egg Yolks</name>
+      <quantity>4</quantity>
+      <unit>count</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Cook spaghetti in boiling salted water until al dente.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>Dice the guanciale and fry in a pan until crispy.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>Whisk egg yolks, pecorino romano cheese, and black pepper together.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain spaghetti, reserving some pasta water. Add spaghetti to the pan with guanciale. Remove from heat.</description>
+      <duration>PT1M</duration>
+    </step>
+    <step>
+      <order>5</order>
+      <description>Pour egg mixture over spaghetti and toss quickly, adding pasta water if needed to create a creamy sauce.</description>
+      <duration>PT3M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>600</calories>
+    <protein>25</protein>
+    <fat>30</fat>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+</recipe>

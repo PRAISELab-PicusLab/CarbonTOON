@@ -1,0 +1,17 @@
+game:
+  title: "Eclipse Odyssey"
+  release_year: 2025
+  developer:
+    name: "CyberNest Studios"
+    founded: 2012
+  platforms[1]{name,release_date,features[]}{feature_name,is_multiplayer_supported}:
+    PC,"2025-10-28",[crossplay,true,VRmode,false]
+  genres[2]: RPG,Aventure
+  ratings:
+    ESRB: M
+    PEGI: 18
+  awards[1]{award_name,year}:
+    "Best Sci-Fi Experience",2026
+  characters[2]{name,role}:
+    "Captain Elias Vayne","protagonist"
+    "General Dr. Kaelis","antagonist"

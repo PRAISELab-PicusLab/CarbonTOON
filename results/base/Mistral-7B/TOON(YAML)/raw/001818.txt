@@ -1,0 +1,47 @@
+recipe:
+  title: "Spicy Garlic Shrimp Stir-Fry"
+  author:
+    name: "Sarah Johnson"
+    profile_url: "https://cookingblog.com/sarahj"
+  ingredients[3]:
+    - name: "Shrimp"
+      quantity: 500
+      unit: "grams"
+      optional: false
+    - name: "Garlic"
+      quantity: 4
+      unit: "cloves"
+      optional: false
+    - name: "Red Chili Flakes"
+      quantity: 1
+      unit: "teaspoon"
+      optional: true
+  steps[3]:
+    - instruction: "Heat oil in a pan and sauté the garlic until fragrant."
+      duration_minutes: 2
+      tools:
+        - "Pan"
+        - "Spoon"
+    - instruction: "Add the shrimp and cook until they turn pink."
+      duration_minutes: 5
+      tools:
+        - "Pan"
+        - "Tongs"
+    - instruction: "Sprinkle red chili flakes and toss well."
+      duration_minutes: 1
+      tools:
+        - "Spoon"
+  metadata:
+    cuisine: "Asian"
+    difficulty: "medium"
+    servings: 2
+    tags:
+      - "quick"
+      - "spicy"
+      - "seafood"
+  nutritional_info:
+    calories: 320
+    macros:
+      protein: 30
+      fat: 12
+      carbohydrates: 8

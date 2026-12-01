@@ -1,0 +1,23 @@
+exhibit:
+  title: The Renaissance Collection
+  curator:
+    name: Dr. Emily Carter
+    contact:
+      email: emily.carter@museum.org
+      phone: +1-555-123-4567
+  artifacts[1]:
+    - id: A12345
+      name: The Night Watch
+      artist: Rembrandt van Rijn
+      year: 1642
+      medium: Oil on canvas
+      provenance:
+        previous_owners:
+          - Rijksmuseum
+          - Private Collector
+        acquisition_date: 2020-05-15
+      on_display: true
+      dimensions:
+        height_cm: 363
+        width_cm: 437
+        depth_cm: 0

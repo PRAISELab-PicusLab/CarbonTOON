@@ -1,0 +1,41 @@
+{
+  "name": "Ancient Vase",
+  "origin": {
+    "civilization": "Egyptian",
+    "era": "New Kingdom"
+  },
+  "discovery": {
+    "date": "2022-01-01T00:00:00Z",
+    "location": {
+      "latitude": 29.9792,
+      "longitude": 31.1343
+    }
+  },
+  "materials": [
+    {
+      "type": "Copper",
+      "percentage": 70
+    },
+    {
+      "type": "Tin",
+      "percentage": 30
+    }
+  ],
+  "inscriptions": [
+    {
+      "language": "Hieroglyphic",
+      "translation": "Offering to the gods"
+    },
+    {
+      "language": "Demotic",
+      "translation": "Property of the pharaoh"
+    }
+  ],
+  "condition": {
+    "status": "Fragile",
+    "restoration": {
+      "last_date": "2022-06-01T00:00:00Z",
+      "notes": "Reattached handle, cleaned surface"
+    }
+  }
+}

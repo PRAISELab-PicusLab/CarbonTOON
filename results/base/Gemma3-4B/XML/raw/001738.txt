@@ -1,0 +1,37 @@
+<planet>
+  <name>Xylos</name>
+  <type>Terrestrial</type>
+  <atmosphere>
+    <composition>Nitrogen,Oxygen,Argon</composition>
+    <pressure>101.3</pressure>
+    <habitable>true</habitable>
+  </atmosphere>
+  <satellites>
+    <satellite>
+      <name>Luna Prime</name>
+      <diameter>1000</diameter>
+      <period>30</period>
+      <orbit>
+        <distance>50000</distance>
+        <eccentricity>0.05</eccentricity>
+      </orbit>
+    </satellite>
+  </satellites>
+  <lifeforms>
+    <lifeform>
+      <species>Silvanus</species>
+      <population>1000000</population>
+      <intelligence>sentient</intelligence>
+    </lifeform>
+  </lifeforms>
+  <resources>
+    <resource>
+      <type>Water</type>
+      <quantity>1000000000</quantity>
+    </resource>
+    <resource>
+      <type>Minerals</type>
+      <quantity>500000000</quantity>
+    </resource>
+  </resources>
+</planet>

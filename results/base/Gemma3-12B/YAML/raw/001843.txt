@@ -1,0 +1,33 @@
+festival:
+  name: "Echo Bloom Music Festival"
+  location:
+    city: "Oakhaven"
+    venue: "Willow Creek Amphitheater"
+  dates:
+    start: "2024-07-26"
+    end: "2024-07-28"
+  lineup:
+    - artist: "Aurora Skies"
+      set_time: "19:00"
+      stage: "Main Stage"
+      special_guests: []
+    - artist: "Crimson Echoes"
+      set_time: "21:30"
+      stage: "Lunar Stage"
+      special_guests:
+        - "Lunar Phase"
+        - "Starlight Drifters"
+  tickets:
+    types:
+      - category: "General Admission"
+        price: 75.00
+        availability: 1500
+      - category: "VIP"
+        price: 250.00
+        availability: 500
+  sponsors:
+    main: "Harmony Beverages"
+    secondary:
+      - "Sonic Sounds Inc."
+      - "Radiant Lighting"
+      - "Bloom Catering"

@@ -1,0 +1,19 @@
+artifact:
+  name: The Sunken Crown
+  origin: Etruscan
+  discovery:
+    date: "2023-07-15T10:30:00Z"
+    location: "Italy, Lake Bracciano"
+  dimensions:
+    height_cm: 45
+    width_cm: 30
+  materials: bronze, stone, glass
+  inscriptions[2|]{language|text}:
+    Latin|Incipit regis solis
+    Greek|Ἀρχὴ βασιλέως ἡλίου
+  current_location:
+    museum: National Etruscan Museum
+    city: Rome
+  restorations[2|]{year|description}:
+    2010|Reinforced bronze plating and cleaned stone surface
+    2021|Replaced glass panels and restored inscriptions

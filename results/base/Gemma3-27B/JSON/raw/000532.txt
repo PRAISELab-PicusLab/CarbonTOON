@@ -1,0 +1,51 @@
+{
+  "museum.name": "The Grand Historical Museum",
+  "museum.location.city": "London",
+  "museum.location.country": "United Kingdom",
+  "museum.founded_year": 1888,
+  "museum.director.name": "Dr. Eleanor Vance",
+  "museum.director.tenure_years": 7,
+  "museum.collections": [
+    {
+      "title": "Ancient Egypt",
+      "era": "3100 BC - 30 BC",
+      "items": [
+        {
+          "name": "Sarcophagus of Amenhotep",
+          "type": "Funerary Object",
+          "origin_country": "Egypt",
+          "year_acquired": 1922,
+          "on_display": true
+        }
+      ]
+    },
+    {
+      "title": "Renaissance Art",
+      "era": "14th - 16th Century",
+      "items": [
+        {
+          "name": "Portrait of Isabella d'Este",
+          "type": "Painting",
+          "origin_country": "Italy",
+          "year_acquired": 1955,
+          "on_display": false
+        }
+      ]
+    },
+    {
+      "title": "Pre-Columbian Artifacts",
+      "era": "2500 BC - 1500 AD",
+      "items": [
+        {
+          "name": "Mayan Jade Mask",
+          "type": "Sculpture",
+          "origin_country": "Guatemala",
+          "year_acquired": 1987,
+          "on_display": true
+        }
+      ]
+    }
+  ],
+  "museum.visitor_stats.annual_visitors": 1250000,
+  "museum.visitor_stats.most_popular_collection": "Ancient Egypt"
+}

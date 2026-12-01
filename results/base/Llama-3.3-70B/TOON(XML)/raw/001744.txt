@@ -1,0 +1,32 @@
+planet:
+  name: Xylophia-IV
+  orbitalPeriod: 427.32
+  discovery:
+    year: 2087
+    method: Transit
+    telescope: Kepler Space Telescope
+  atmosphere:
+    composition: helium,hydrogen,methane
+    pressure: 101.3
+    temperature: 288.15
+  moons:
+    moon[2]:
+      - name: Xylo-1
+        diameter: 1234
+        orbitalPeriod: 3.54
+        discoveredBy: Dr. Maria Rodriguez
+        discoveryDate: 2090-02-15T14:30:00Z
+      - name: Xylo-2
+        diameter: 567
+        orbitalPeriod: 1.23
+        discoveredBy: Dr. John Lee
+        discoveryDate: 2091-08-20T10:45:00Z
+  surface:
+    features:
+      feature[3]:
+        - type: crater
+          coordinates: 43.7232,-12.3456
+        - type: mountain
+          coordinates: 12.1234,65.4321
+        - type: canyon
+          coordinates: 87.6543,-32.1098

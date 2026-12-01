@@ -1,0 +1,25 @@
+artifact:
+  name: "Terracotta Warrior"
+  origin:
+    culture: "Qin Dynasty"
+    era: "Ancient China (221-206 BCE)"
+    discovery_date: "1974-03-29"
+  dimensions:
+    height_cm: 180
+    width_cm: 60
+  materials:
+    - "Terracotta"
+    - "Pigment"
+  condition:
+    status: "intact"
+    restoration_history:
+      - date: "1980-05-15"
+        description: "Consolidation of surface pigments"
+  exhibitions:
+    - location: "British Museum"
+      start_date: "2018-01-15"
+      end_date: "2018-06-30"
+      visitor_count: 125000
+  references:
+    - citation: "Lindesay, John. 1984. Warrior: The Terracotta Army of Emperor Qin Shi Huang."
+    - citation: "Portella, M. 2007. The Terracotta Army of Emperor Qin Shi Huang."

@@ -1,0 +1,19 @@
+name: "Spring Exhibition"
+curator: "Dr. Emily Hart"
+opening_date: 2026-03-15
+rooms[1]:
+  - title: "Impressionist Gallery"
+    artworks[1]:
+      - artist: "Claude Monet"
+        title: "Water Lilies"
+        year: 1916
+        medium: "Oil on canvas"
+        dimensions:
+          height_cm: 200
+          width_cm: 300
+          depth_cm: null
+        provenance: "Acquired from private collection"
+        on_loan: true
+        loan_details:
+          lender: "National Gallery"
+          return_date: 2026-12-31

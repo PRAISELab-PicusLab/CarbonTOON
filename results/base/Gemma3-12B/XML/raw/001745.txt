@@ -1,0 +1,146 @@
+<recipe>
+  <metadata>
+    <title>Classic Chocolate Chip Cookies</title>
+    <author>
+      <name>Jane Doe</name>
+      <profileUrl>https://www.example.com/jane.doe</profileUrl>
+    </author>
+    <prepTimeMinutes>15</prepTimeMinutes>
+    <cookTimeMinutes>12</cookTimeMinutes>
+    <totalTimeMinutes>27</totalTimeMinutes>
+    <servings>24</servings>
+  </metadata>
+  <ingredients>
+    <ingredient>
+      <name>All-Purpose Flour</name>
+      <quantity>2.25</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Baking Soda</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Unsalted Butter</name>
+      <quantity>1</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Granulated Sugar</name>
+      <quantity>0.75</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Brown Sugar</name>
+      <quantity>0.75</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Large Eggs</name>
+      <quantity>2</quantity>
+      <unit></unit>
+    </ingredient>
+    <ingredient>
+      <name>Vanilla Extract</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate Chips</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Preheat oven to 375°F (190°C).</description>
+      <timer>
+        <durationMinutes>0</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>In a small bowl, whisk together flour, baking soda, and salt.</description>
+      <timer>
+        <durationMinutes>1</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>In a large bowl, cream together the butter, granulated sugar, and brown sugar until smooth.</description>
+      <timer>
+        <durationMinutes>3</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Beat in the eggs one at a time, then stir in the vanilla.</description>
+      <timer>
+        <durationMinutes>2</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Gradually add the dry ingredients to the wet ingredients, mixing until just combined.</description>
+      <timer>
+        <durationMinutes>1</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>6</stepNumber>
+      <description>Stir in the chocolate chips.</description>
+      <timer>
+        <durationMinutes>0</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>7</stepNumber>
+      <description>Drop by rounded tablespoons onto ungreased baking sheets.</description>
+      <timer>
+        <durationMinutes>1</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>8</stepNumber>
+      <description>Bake for 9-11 minutes, or until golden brown.</description>
+      <timer>
+        <durationMinutes>10</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>9</stepNumber>
+      <description>Let cool on baking sheets for a few minutes before transferring to a wire rack to cool completely.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>200</calories>
+    <fat>10</fat>
+    <carbohydrates>25</carbohydrates>
+    <protein>3</protein>
+  </nutrition>
+  <tags>
+    <tag>dessert</tag>
+    <tag>cookies</tag>
+    <tag>chocolate</tag>
+    <tag>baking</tag>
+  </tags>
+</recipe>

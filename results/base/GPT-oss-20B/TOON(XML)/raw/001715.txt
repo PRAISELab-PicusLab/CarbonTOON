@@ -1,0 +1,22 @@
+creature:
+  name: Zorath the Wanderer
+  species: Xel'Naga
+  origin:
+    planet: Krynn
+    galaxy: Andromeda
+  abilities[3]{type,description,level}:
+    Telepathy,Read minds of other beings,8
+    Shape-shift,Change physical form,7
+    Energy Absorption,Absorb ambient energy,9
+  physical_traits:
+    height: 210
+    weight: 95
+    eye_color: violet
+    limbs:
+      count: 4
+      type: tentacle
+  history:
+    birth_date: "2150-04-12T00:00:00Z"
+    events[2]{title,year,impact}:
+      First Contact,2175,Established alliance with humans
+      Galactic Migration,2190,Moved to new star system

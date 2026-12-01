@@ -1,0 +1,59 @@
+<recipe>
+  <title>Spicy Tuna Caesar Salad</title>
+  <author>
+    <name>John Doe</name>
+    <contact>
+      <email>john.doe@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Smoked Tuna</name>
+      <quantity>2</quantity>
+      <unit>lbs</unit>
+    </ingredient>
+    <ingredient>
+      <name>Avocado</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red onion</name>
+      <quantity>1</quantity>
+      <unit>piece</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Chop the avocado and red onion into small pieces.</instruction>
+      <duration>PT10M</duration>
+      <tip>Use a sharp knife for clean cuts.</tip>
+    </step>
+    <step>
+      <instruction>Mix the tuna, avocado, and red onion in a large bowl.</instruction>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <instruction>Top with croutons and a drizzle of lemon vinaigrette.</instruction>
+      <duration>PT2M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>200</calories>
+    <fat>10</fat>
+    <protein>15</protein>
+    <carbohydrates>10</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>American</cuisine>
+    <difficulty>medium</difficulty>
+    <tags>
+      <tag>
+        <label>Salad</label>
+      </tag>
+      <tag>
+        <label>Quick</label>
+      </tag>
+    </tags>
+  </metadata>
+</recipe>

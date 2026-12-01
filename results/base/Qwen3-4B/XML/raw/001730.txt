@@ -1,0 +1,59 @@
+<recipe>
+  <title>Spicy Venetian Stuffed Shells</title>
+  <author>
+    <name>Marina Bellini</name>
+    <role>chef</role>
+  </author>
+  <metadata>
+    <cuisine>Venetian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <item>Italian</item>
+      <item>stuffed</item>
+      <item>spicy</item>
+    </tags>
+  </metadata>
+  <ingredients>
+    <item>
+      <name>shells</name>
+      <quantity>8</quantity>
+      <unit>oz</unit>
+    </item>
+    <item>
+      <name>spaghetti</name>
+      <quantity>12</quantity>
+      <unit>oz</unit>
+    </item>
+    <item>
+      <name>spinach</name>
+      <quantity>2</quantity>
+      <unit>lbs</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <item>
+      <instruction>Boil shells according to package instructions</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>boiling pot, tongs</tools>
+    </item>
+    <item>
+      <instruction>Chop spinach and sauté with garlic</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, knife</tools>
+    </item>
+    <item>
+      <instruction>Fill shells with spinach mixture and bake at 375°F for 25 minutes</instruction>
+      <duration_minutes>25</duration_minutes>
+      <tools>oven, mixing bowl</tools>
+    </item>
+  </steps>
+  <nutrition>
+    <calories>320</calories>
+    <macros>
+      <protein>12</protein>
+      <carbohydrates>30</carbohydrates>
+      <fat>10</fat>
+    </macros>
+  </nutrition>
+</recipe>

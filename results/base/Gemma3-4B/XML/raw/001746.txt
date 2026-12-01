@@ -1,0 +1,62 @@
+<recipe>
+  <name>Spaghetti Carbonara</name>
+  <author>Marco Rossi</author>
+  <cuisine>Italian</cuisine>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT20M</cookTime>
+  <servings>4</servings>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>300</quantity>
+      <unit>g</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>g</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>4</quantity>
+      <unit>large</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>g</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Bring a large pot of salted water to a boil. Add the spaghetti and cook according to package directions.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>While the pasta is cooking, dice the pancetta and cook in a skillet over medium heat until crispy.</description>
+      <duration>PT5M</duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>In a bowl, whisk together the eggs, Parmesan cheese, and black pepper.</description>
+      <duration>PT2M</duration>
+    </step>
+    <step>
+      <order>4</order>
+      <description>Drain the spaghetti, reserving about 1/2 cup of pasta water. Add the spaghetti to the skillet with the pancetta. Remove from heat. Quickly pour the egg mixture over the spaghetti and toss to coat. Add a little pasta water if needed to create a creamy sauce.</description>
+      <duration>PT3M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>500</calories>
+    <protein>30</protein>
+    <fat>30</fat>
+  </nutrition>
+</recipe>

@@ -1,0 +1,30 @@
+artifact:
+  name: "The Serpent's Eye Amulet"
+  origin: "Xoltan Civilization, Yucatan Peninsula"
+  discovery:
+    year: 1938
+    discoverer: "Dr. Alistair Finch & Expedition Team"
+  materials:
+    - "Jadeite"
+    - "Obsidian"
+    - "Gold"
+    - "Malachite"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.2
+    depth_cm: 3.1
+  features:
+    - type: "Central Motif"
+      description: "A meticulously carved serpent's head with inlaid obsidian eyes. Shows signs of wear consistent with ritual use."
+      condition: "Good, minor surface abrasion"
+    - type: "Suspension Loop"
+      description: "A delicate gold loop at the apex, likely used for suspension.  Slightly bent, suggesting it was worn."
+      condition: "Fair, slight deformation"
+  provenance:
+    previous_owners:
+      - "Dr. Alistair Finch Estate"
+      - "Lord Harrington Smythe"
+    auction_history:
+      - date: "2023-11-15"
+        price_usd: 78500.00
+        auction_house: "Sotheby's, London"

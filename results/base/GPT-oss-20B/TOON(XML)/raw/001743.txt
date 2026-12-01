@@ -1,0 +1,23 @@
+creature:
+  name: Eldritch Phoenix
+  species: Mythic Avian
+  habitat:
+    region: Celestial Highlands
+    climate: Temperate
+  traits[3]{traitName,severity,description}:
+    FireRegeneration,High,Regenerates from fire damage
+    Flight,Medium,Can fly at high altitudes
+    Immortality,Low,Does not age
+  abilities[2]{abilityName,cooldownSeconds,effect}:
+    PhoenixFlame,120,Unleashes a burst of flame that incinerates enemies
+    Rebirth,300,Revives the creature upon death
+  appearance:
+    color:
+      primary: Crimson
+      secondary: Gold
+    size:
+      heightCm: 250
+      weightKg: 1200
+  discovery:
+    dateDiscovered: "2025-01-01T00:00:00Z"
+    discoveredBy: Dr. Aurelia Finch

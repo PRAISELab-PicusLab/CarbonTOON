@@ -1,0 +1,66 @@
+exhibit:
+  title: "Echoes of the Past: A Retrospective"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@artinstitute.edu"
+      phone: "+1-555-123-4567"
+  schedule:
+    opening_date: "2024-03-15T10:00:00Z"
+    closing_date: "2024-07-31T18:00:00Z"
+  artworks[5]:
+    - id: "ART001"
+      artist: "Leonardo da Vinci"
+      title: "Mona Lisa"
+      year: 1503
+      medium: "Oil on poplar panel"
+      dimensions:
+        height_cm: 77
+        width_cm: 53
+      provenance:
+        - owner: "French Republic"
+          acquisition_date: "1797-11-02"
+    - id: "ART002"
+      artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      provenance:
+        - owner: "Museum of Modern Art"
+          acquisition_date: "1941-03-01"
+    - id: "ART003"
+      artist: "Pablo Picasso"
+      title: "Guernica"
+      year: 1937
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 349
+        width_cm: 776
+      provenance:
+        - owner: "Museo Reina Sofía"
+          acquisition_date: "1981-07-04"
+    - id: "ART004"
+      artist: "Claude Monet"
+      title: "Impression, soleil levant"
+      year: 1872
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 48
+        width_cm: 63
+      provenance:
+        - owner: "Musée Marmottan Monet"
+          acquisition_date: "1896-01-01"
+    - id: "ART005"
+      artist: "Rembrandt van Rijn"
+      title: "The Night Watch"
+      year: 1642
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 363
+        width_cm: 437
+      provenance:
+        - owner: "Rijksmuseum"
+          acquisition_date: "1808-01-01"

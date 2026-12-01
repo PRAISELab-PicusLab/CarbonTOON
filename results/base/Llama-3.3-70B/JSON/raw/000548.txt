@@ -1,0 +1,43 @@
+{
+  "artifact": {
+    "name": "The Golden Chalice",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "period": "New Kingdom",
+      "discovery_date": "1902-05-15"
+    },
+    "materials": {
+      "primary": "Gold",
+      "secondary": "Lapis Lazuli"
+    },
+    "dimensions": {
+      "height_cm": 25.5,
+      "width_cm": 15.2,
+      "depth_cm": 8.1
+    },
+    "features": [
+      {
+        "description": "Intricate hieroglyphic engravings",
+        "estimated_age_years": 3200,
+        "condition": "intact"
+      },
+      {
+        "description": "Decorative gemstone inlays",
+        "estimated_age_years": 3200,
+        "condition": "partially damaged"
+      }
+    ],
+    "exhibition_history": [
+      {
+        "location": "The British Museum",
+        "start_date": "2010-03-01",
+        "end_date": "2010-09-30"
+      },
+      {
+        "location": "The Metropolitan Museum of Art",
+        "start_date": "2015-01-15",
+        "end_date": "2015-06-15"
+      }
+    ]
+  }
+}

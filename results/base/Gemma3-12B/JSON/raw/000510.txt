@@ -1,0 +1,49 @@
+{
+  "museum": {
+    "name": "The Grand Lumina Museum of Art",
+    "location": {
+      "city": "Aethelburg",
+      "country": "Eldoria"
+    },
+    "established_year": 1888,
+    "director": {
+      "full_name": "Eleanor Vance",
+      "start_date": "2020-03-15"
+    },
+    "galleries": [
+      {
+        "title": "Hall of Epochs",
+        "theme": "Ancient Civilizations",
+        "artworks": [
+          {
+            "title": "The Sunstone Tablet",
+            "artist": "Kaelen Vorin",
+            "year_created": 1245,
+            "medium": "Carved Stone",
+            "dimensions": "75x50 cm"
+          },
+          {
+            "title": "Fragment of the Sky Mirror",
+            "artist": "Lyra Selene",
+            "year_created": 987,
+            "medium": "Mosaic Glass",
+            "dimensions": "60x40 cm"
+          }
+        ]
+      },
+      {
+        "title": "Modern Visions",
+        "theme": "20th and 21st Century Art",
+        "artworks": [
+          {
+            "title": "Chromatic Cascade",
+            "artist": "Rhys Thorne",
+            "year_created": 2010,
+            "medium": "Oil on Canvas",
+            "dimensions": "150x100 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

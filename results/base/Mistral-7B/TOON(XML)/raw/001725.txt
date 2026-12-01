@@ -1,0 +1,70 @@
+<s> galaxy:
+  name: Andromeda
+  discoveryYear: 1929
+  type: spiral
+  stars[3]:
+    - name: Solaris
+      spectralClass: G
+      ageMillionYears: 4500
+      massSolar: 1.0
+      planets[2]:
+        - name: Terra
+          hasLife: true
+          orbitalPeriod: 1.0
+          massEarths: 1.0
+          atmosphere:
+            composition: nitrogen,oxygen,argon
+            pressureAtm: 1.0
+          moons[1]:
+            - name: Luna
+              diameterKm: 3474
+              discoveryDate: 1610-01-01
+        - name: Mars
+          hasLife: false
+          orbitalPeriod: 1.88
+          massEarths: 0.11
+          atmosphere:
+            composition: carbon dioxide,argon,nitrogen
+            pressureAtm: 0.006
+          moons[2]:
+            - name: Phobos
+              diameterKm: 22
+              discoveryDate: 1877-08-18
+            - name: Deimos
+              diameterKm: 12
+              discoveryDate: 1877-08-18
+    - name: Vega
+      spectralClass: A
+      ageMillionYears: 455
+      massSolar: 2.1
+      planets[1]:
+        - name: Altair
+          hasLife: false
+          orbitalPeriod: 0.9
+          massEarths: 1.7
+          atmosphere:
+            composition: hydrogen,helium
+            pressureAtm: 0.001
+          moons[0]:
+    - name: Antares
+      spectralClass: M
+      ageMillionYears: 12
+      massSolar: 15.0
+      planets[1]:
+        - name: Betelgeuse
+          hasLife: false
+          orbitalPeriod: 10.0
+          massEarths: 15.0
+          atmosphere:
+            composition: hydrogen,helium,carbon
+            pressureAtm: 0.0001
+          moons[3]:
+            - name: Rigel
+              diameterKm: 5000
+              discoveryDate: 2020-01-01
+            - name: Sirius
+              diameterKm: 3000
+              discoveryDate: 2020-01-01
+            - name: Canopus
+              diameterKm: 2000
+              discoveryDate: 2020-01-01

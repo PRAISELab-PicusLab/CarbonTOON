@@ -1,0 +1,52 @@
+{
+  "creatureProfile": {
+    "name": "Lumiflora Sylvani",
+    "species": "Flora-Fauna Hybrid",
+    "age": 237,
+    "habitat": {
+      "region": "Whispering Glades, Eldoria",
+      "climate": "Temperate Rainforest",
+      "features": [
+        {
+          "type": "ancientTree",
+          "description": "A colossal, bioluminescent tree serving as the creature's primary dwelling."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Photosynthetic Burst",
+        "level": 8,
+        "cooldownSeconds": 60
+      },
+      {
+        "name": "Root Entanglement",
+        "level": 6,
+        "cooldownSeconds": 120
+      },
+      {
+        "name": "Spore Cloud",
+        "level": 4,
+        "cooldownSeconds": 30
+      }
+    ],
+    "appearance": {
+      "color": "Emerald Green with Gold Accents",
+      "size": "Approximately 8 feet tall",
+      "distinctiveMarks": [
+        {
+          "location": "Forehead",
+          "markType": "Glowstone Crest"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "Sunlight",
+      "secondaryFoods": [
+        "Forest Berries",
+        "Mineral-Rich Soil",
+        "Dewdrops"
+      ]
+    }
+  }
+}

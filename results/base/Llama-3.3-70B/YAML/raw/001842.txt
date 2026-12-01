@@ -1,0 +1,36 @@
+museum:
+  name: Imaginary Art Museum
+  location:
+    city: New Haven
+    country: USA
+  founding_year: 1950
+  director:
+    full_name: Emily J. Miller
+    tenure_years: 10
+  exhibits:
+    - title: The Starry Night
+      artist: Vincent van Gogh
+      year_created: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 91.3
+      on_display: true
+      provenance:
+        previous_owners:
+          - Paul Gauguin
+          - Paul Cassirer
+        acquisition_date: 1952-02-12
+    - title: The Scream
+      artist: Edvard Munch
+      year_created: 1893
+      medium: Tempera and casein on cardboard
+      dimensions:
+        height_cm: 91
+        width_cm: 73.5
+      on_display: false
+      provenance:
+        previous_owners:
+          - Jens Thiis
+          - Oslo National Gallery
+        acquisition_date: 1910-05-17

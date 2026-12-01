@@ -1,0 +1,21 @@
+planet:
+  name: Xylos
+  orbitalPeriod: 420
+  atmosphere:
+    composition: Nitrogen,Oxygen,Argon
+    pressure: 85.5
+    temperature: 298.15
+  surface:
+    features[1]{type,coordinates}:
+      crater, "10.5°N 25.2°E"
+      mountain, "5.3°S 12.9°W"
+  discovery:
+    year: 2242
+    method: Transit Photometry
+    telescope: Kepler-186f Observatory
+  moons[1]:
+    - name: Selene
+      diameter: 1500
+      orbitalPeriod: 14.5
+      discoveredBy: Dr. Aris Thorne
+      discoveryDate: "2247-08-15"

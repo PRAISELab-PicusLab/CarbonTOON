@@ -1,0 +1,23 @@
+artifact:
+  name: "Serpent's Eye Amulet"
+  culture: "Aztec"
+  period: "Post-Classic"
+  primary: "Jade"
+  secondary: "Obsidian, Gold"
+  dimensions:
+    height_cm: 12.5
+    width_cm: 8.0
+    depth_cm: 5.2
+  condition:
+    status: "Restored"
+    notes: "Minor cracks repaired with modern adhesive."
+  exhibitions:
+    - title: "Ancient Americas"
+      date_range:
+        start: "2018-03-15"
+        end: "2019-09-22"
+      museum: "National Museum of Anthropology"
+      city: "Mexico City"
+  origin:
+    culture: "Aztec"
+    period: "Post-Classic"

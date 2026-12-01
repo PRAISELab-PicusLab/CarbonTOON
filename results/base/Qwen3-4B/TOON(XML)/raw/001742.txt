@@ -1,0 +1,23 @@
+planets[2]:
+  name: Kether-7
+  type: Terrestrial
+  orbitalPeriod: 223.4
+  atmosphere:
+    composition: Nitrogen 78.1%, Oxygen 20.9%, Argon 0.93%, CO2 0.04%
+    pressure: 1.02
+    temperature: 288.15
+  moons[1]:
+    0:
+      name: Lysandra
+      diameter: 1234.5
+      hasWater: true
+      discovery:
+        year: 2132
+        method: Photonic Spectroscopy
+  lifeforms[1]:
+    0:
+      species: Aelari
+      population: 123456789
+      intelligenceLevel: Sentient
+      firstObserved:
+        date: "2025-01-10T00:00:00.000Z"

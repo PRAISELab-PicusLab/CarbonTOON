@@ -1,0 +1,29 @@
+{
+  "museum": {
+    "name": "Imaginary Art Museum",
+    "location": {
+      "city": "Fictionville",
+      "country": "Utopia"
+    },
+    "established_year": 1923,
+    "director": {
+      "full_name": "Alexandra L. Finch",
+      "start_date": "2015-06-01"
+    },
+    "galleries": [
+      {
+        "title": "Modernist Horizons",
+        "theme": "Modernist Art",
+        "artworks": [
+          {
+            "title": "Ethereal Dreams",
+            "artist": "M. K. Sutherland",
+            "year_created": 1987,
+            "medium": "Oil on canvas",
+            "dimensions": "120x80 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

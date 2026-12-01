@@ -1,0 +1,51 @@
+exhibit:
+  title: "Chromatic Echoes"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact_email: "evelyn.reed@artgallery.com"
+  schedule:
+    opening_date: "2024-03-15"
+    closing_date: "2024-05-26"
+  artworks:
+    - artist: "Jean-Luc Dubois"
+      title: "Ephemeral Reflections"
+      year_created: 1978
+      medium: "Oil on Canvas"
+      height_cm: 120
+      width_cm: 180
+      provenance:
+        previous_owners:
+          - "Private Collection, Paris"
+          - "Galerie Moderne, Berlin"
+        acquisition_date: "1985-07-22"
+      awards:
+        - name: "Prix de Rome"
+          year: 1980
+        - name: "Salon des Refusés"
+          year: 1982
+    - artist: "Anya Sharma"
+      title: "Urban Bloom"
+      year_created: 2015
+      medium: "Mixed Media Sculpture"
+      height_cm: 90
+      width_cm: 60
+      provenance:
+        previous_owners:
+          - "City Art Foundation, London"
+        acquisition_date: "2016-04-10"
+      awards:
+        - name: "Emerging Artist Award"
+          year: 2017
+    - artist: "Kenji Tanaka"
+      title: "Silent Cascade"
+      year_created: 2002
+      medium: "Watercolor and Ink"
+      height_cm: 75
+      width_cm: 105
+      provenance:
+        previous_owners:
+          - "National Museum of Art, Tokyo"
+        acquisition_date: "2003-11-05"
+      awards:
+        - name: "Japan Art Society Prize"
+          year: 2005

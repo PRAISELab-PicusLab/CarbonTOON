@@ -1,0 +1,29 @@
+artifact:
+  name: "Sunken Obsidian Scepter"
+  origin: "Moche civilization, northern Peru"
+  discovery:
+    year: 2023
+    discoverer: "Dr. Elena Ramirez and the Coastal Excavation Team"
+  materials:
+    - "Obsidian"
+    - "Gold leaf"
+    - "Copper alloy"
+  dimensions:
+    height_cm: 45.2
+    width_cm: 12.5
+    depth_cm: 8.0
+  features:
+    - type: "Ceremonial tip"
+      description: "A finely carved obsidian tip shaped like a stylized serpent, symbolizing water deities."
+      condition: "Excellent, with minimal surface erosion"
+    - type: "Handle inlay"
+      description: "Gold leaf inlay forming intricate geometric patterns along the handle."
+  provenance:
+    previous_owners:
+      - "National Museum of Anthropology, Mexico City"
+      - "Private collector: Luis Ortega"
+      - "Louvre Museum, Department of Antiquities"
+    auction_history:
+      - date: "2025-06-15"
+        price_usd: 1250000
+        auction_house: "Sotheby's New York"

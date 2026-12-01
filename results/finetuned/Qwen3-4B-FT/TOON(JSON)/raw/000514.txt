@@ -1,0 +1,41 @@
+ecosystem:
+  name: Veridian Expanse
+  location:
+    planet: Terra-8
+    region: Luminous Tundra
+  climate:
+    average_temperature_celsius: 18.5
+    rainfall_mm_per_year: 2500
+  flora[3]:
+    - species: Veridian Bloom
+      population_estimate: 50000
+      conservation_status: least concern
+    - species: Shadow Mire Moss
+      population_estimate: 1200000
+      conservation_status: vulnerable
+    - species: Crystal Sedge
+      population_estimate: 850000
+      conservation_status: endangered
+  fauna[3]:
+    - species: Sky Warden
+      average_weight_kg: 15.5
+      diet_type: herbivore
+      conservation_status: endangered
+    - species: Dusk Stalker
+      average_weight_kg: 3.2
+      diet_type: carnivore
+      conservation_status: critically endangered
+    - species: Gossamer Lurcher
+      average_weight_kg: 0.8
+      diet_type: omnivore
+      conservation_status: least concern
+  researchers[3]:
+    - name: Dr. Elara Maren
+      specialization: exoplanet biology
+      years_active: 25
+    - name: Dr. Kael Vos
+      specialization: alien ecosystems
+      years_active: 18
+    - name: Dr. Zara Lin
+      specialization: environmental impact
+      years_active: 30

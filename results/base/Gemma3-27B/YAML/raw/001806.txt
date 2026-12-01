@@ -1,0 +1,44 @@
+brewery:
+  name: "Starlight Brewing Co."
+  location:
+    city: "Asheville"
+    country: "USA"
+  founded_year: 2018
+  owner: "Eleanor Vance"
+  beers:
+    - name: "Cosmic Dust IPA"
+      style: "IPA"
+      abv: 6.8
+      ingredients:
+        hops:
+          - "Citra"
+          - "Mosaic"
+          - "Simcoe"
+        malts:
+          - "Pale Malt"
+          - "Crystal Malt"
+        yeast: "Wyeast 1056"
+      awards:
+        - title: "Golden Tap Award"
+          year: 2022
+        - title: "Best IPA - Local Brewfest"
+          year: 2023
+    - name: "Nebula Stout"
+      style: "Stout"
+      abv: 7.5
+      ingredients:
+        hops:
+          - "East Kent Goldings"
+        malts:
+          - "Roasted Barley"
+          - "Chocolate Malt"
+        yeast: "Wyeast 1968"
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 60
+      - day: "Sunday"
+        start_time: "15:00"
+        duration_minutes: 60

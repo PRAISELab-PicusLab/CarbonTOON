@@ -1,0 +1,33 @@
+mythicalCreature:
+  name: Aethelgard
+  origin:
+    region: The Stormlands of Northumbria
+    era: The Early Medieval Period (circa 800-1066 CE)
+  appearance:
+    color: Deep Indigo with Silver Markings
+    size: Medium (approximately 1.5 meters tall)
+  abilities[4]:
+    - title: Aetherial Shielding
+      description: Emits a shimmering field of compressed aether, deflecting projectiles and magical attacks.
+      powerLevel: 7
+    - title: Echoing Voice
+      description: Can replicate any voice heard or recorded, often used to lure unsuspecting travelers.
+      powerLevel: 5
+    - title: Shadow Travel
+      description: Briefly phase through shadows, enabling short-range teleportation within a limited radius.
+      powerLevel: 4
+    - title: Aetherial Resonance
+      description: Detects and amplifies ambient magical energy, allowing her to 'read' the emotional state of those nearby.
+      powerLevel: 3
+  habitats[1]:
+    - location: The Standing Stones of Lindisfarne
+      environment: Coastal Moorland
+      threatLevel: High (Due to proximity to powerful ley lines)
+  encounters[1]{date: "2024-07-15"}:
+    - witness: Alistair MacLeod
+    - outcome: Successfully negotiated a trade agreement for rare herbs.
+  relatedLegends[2]:
+    - title: The Song of the Stones
+      source: Oral Tradition
+    - title: The Weaver's Warning
+      source: 'The Book of Lindisfarne, Fragment 7'

@@ -1,0 +1,28 @@
+brewery:
+  name: Cork & Barrel Craft Ales
+  location:
+    city: Venice
+    country: Italy
+  founded_year: 1985
+  owner: Michele Bellini
+  beers:
+    - name: Hearth & Hearth
+      style: IPA
+      abv: 6.2
+      awards:
+        - title: "Best of Show"
+          year: 2021
+          organization: "World Beer Awards"
+    - name: Mariner's Mingle
+      style: Stout
+      abv: 7.1
+      awards:
+        - title: "Outstanding in Category"
+          year: 2020
+          organization: "International Craft Beer Festival"
+  tours:
+    available: true
+    schedule:
+      days: ["Monday", "Wednesday", "Friday"]
+      times: ["14:00", "16:00", "18:00"]
+    languages_supported: ["English", "Italian", "English-Italian"]

@@ -1,0 +1,41 @@
+<s> museum:
+  name: "Neo-Classical Art Institute"
+  location:
+    city: "Athens"
+    country: "Greece"
+  established_year: 1985
+  director:
+    full_name: "Dr. Eleni Papadopoulos"
+    start_date: "2018-03-15"
+  galleries[2]:
+    - title: "Ancient Greek Sculpture"
+      theme: "Classical and Hellenistic sculpture"
+      artworks[3]:
+        - title: "The Discus Thrower"
+          artist: "Myron"
+          year_created: 450
+          medium: "Bronze"
+          dimensions: "180x120x100 cm"
+        - title: "Venus de Milo"
+          artist: "Alexandros of Antioch"
+          year_created: 100
+          medium: "Marble"
+          dimensions: "203x69x56 cm"
+        - title: "Dying Gaul"
+          artist: "Epigonus"
+          year_created: 230
+          medium: "Marble"
+          dimensions: "205x165x110 cm"
+    - title: "Modern Greek Art"
+      theme: "20th and 21st century Greek art"
+      artworks[2]:
+        - title: "The Blue Dancers"
+          artist: "Nikiforos Lytras"
+          year_created: 1925
+          medium: "Oil on canvas"
+          dimensions: "150x120 cm"
+        - title: "The Scream of the Sea"
+          artist: "Yannis Tsarouchis"
+          year_created: 1958
+          medium: "Tempera and gold leaf on wood"
+          dimensions: "180x120 cm"

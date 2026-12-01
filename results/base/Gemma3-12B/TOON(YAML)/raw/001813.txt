@@ -1,0 +1,45 @@
+to
+ecosystem:
+  name: Whispering Canyons
+  location:
+    latitude: 34.5
+    longitude: -118.2
+  climate:
+    type: arid
+    average_temperature_celsius: 28.5
+  flora[2]:
+    - species: Saguaro Cactus
+      population_estimate: 50000
+      notable_features:
+        - "Massive size, up to 20 meters tall"
+        - "Ribbed stem for water storage"
+        - "Produces bright pink flowers"
+    - species: Desert Willow
+      population_estimate: 120000
+      notable_features:
+        - "Fast-growing, drought-tolerant"
+        - "Showy purple flowers"
+        - "Provides shade and habitat"
+  fauna[3]:
+    - species: Desert Bighorn Sheep
+      diet: herbivore
+      population_estimate: 1500
+      conservation_status: least concern
+    - species: Gila Monster
+      diet: carnivore
+      population_estimate: 200
+      conservation_status: near threatened
+    - species: Cactus Wren
+      diet: omnivore
+      population_estimate: 5000
+      conservation_status: least concern
+  events[3]:
+    - event_name: Flash Flood of 1998
+      date: "1998-07-15"
+      impact_summary: "Significant erosion and habitat disruption along canyon floor."
+    - event_name: Introduction of Invasive Grasses (2005)
+      date: "2005-03-10"
+      impact_summary: "Increased fire risk and competition with native plants."
+    - event_name: Discovery of Rare Desert Tortoise Population (2012)
+      date: "2012-11-22"
+      impact_summary: "Led to increased conservation efforts and habitat protection."

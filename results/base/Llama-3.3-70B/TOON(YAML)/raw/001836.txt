@@ -1,0 +1,24 @@
+artifact:
+  name: Artifact XZ-123
+  origin: Egyptian
+  discovery:
+    year: 1922
+    discoverer: Dr. Maria Rodriguez
+  materials[3]: gold,wood,stone
+  dimensions:
+    height_cm: 25.5
+    width_cm: 10.2
+    depth_cm: 5.0
+  features[2]:
+    - type: Hieroglyphic
+      description: Depiction of a pharaoh
+      condition: Well-preserved
+    - type: Symbolic
+      description: Representation of ancient gods
+      condition: Partially damaged
+  provenance:
+    previous_owners[2]: The British Museum,The Louvre
+    auction_history[1]:
+      - date: 2010-02-15T14:30:00Z
+        price_usd: 1000000.0
+        auction_house: Christie's

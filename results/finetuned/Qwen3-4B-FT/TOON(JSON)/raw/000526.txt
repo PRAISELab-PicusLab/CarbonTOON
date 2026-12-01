@@ -1,0 +1,21 @@
+museum:
+  name: The Grand Luminary Art Society
+  location:
+    city: Paris
+    country: France
+  established_year: 1887
+  director:
+    name: "Dr. Élise Moreau"
+    tenure_years: 7
+  exhibits[1]:
+    title: "The Celestial Serenade"
+    artist: Henri Léonard
+    year_created: 1904
+    medium: oil on canvas
+    dimensions:
+      height_cm: 150
+      width_cm: 200
+    on_display: true
+    provenance:
+      previous_owners[2]: Georges Durand, Madame Auguste Lefevre
+      acquisition_date: "1998-09-15T14:30:00Z"

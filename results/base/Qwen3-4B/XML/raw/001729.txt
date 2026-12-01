@@ -1,0 +1,35 @@
+<root>
+  <creature>
+    <name>Zyphorion</name>
+    <species>Xylothorax</species>
+    <origin>
+      <planet>Vortan-7</planet>
+      <galaxy>Orion's Arm</galaxy>
+    </origin>
+    <physiology>
+      <height>230</height>
+      <weight>150</weight>
+      <limbs>4</limbs>
+    </physiology>
+    <abilities>
+      <ability>
+        <name>Lunar Resonance</name>
+        <powerLevel>85</powerLevel>
+        <type>elemental</type>
+        <cooldownSeconds>120</cooldownSeconds>
+      </ability>
+    </abilities>
+    <equipment>
+      <item>
+        <name>Aurorabright Scepter</name>
+        <rarity>legendary</rarity>
+        <acquiredFrom>Nebula Expanse</acquiredFrom>
+        <enchantments>
+          <enchantment>
+            <effect>Empowers the user to phase through matter.</effect>
+          </enchantment>
+        </enchantments>
+      </item>
+    </equipment>
+  </creature>
+</root>

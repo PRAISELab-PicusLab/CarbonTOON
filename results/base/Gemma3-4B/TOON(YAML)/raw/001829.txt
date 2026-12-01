@@ -1,0 +1,36 @@
+exhibit {
+  name: "Ancient Civilizations: Echoes of the Past"
+  curator: "Dr. Evelyn Reed"
+  opening_date: "2024-03-15T09:00:00Z"
+  rooms[1]{
+    title: "Mesopotamia"
+    artworks[1]{
+      artist: "Hammurabi"
+      title: "Code of Hammurabi"
+      year: 1754
+      medium: "Alabaster"
+      dimensions{
+        height_cm: 120
+        width_cm: 80
+        depth_cm: 5
+      }
+      provenance: "Royal Palace of Babylon"
+      on_loan: false
+    }
+    artworks[2]{
+      artist: "Gilgamesh"
+      title: "Epic of Gilgamesh"
+      year: 2100
+      medium: "Clay Tablet"
+      dimensions{
+        height_cm: 30
+        width_cm: 20
+        depth_cm: 1
+      }
+      provenance: "Library of Ashurbanipal"
+      on_loan: true
+      lender: "British Museum"
+      return_date: "2025-06-30T18:00:00Z"
+    }
+  }
+}

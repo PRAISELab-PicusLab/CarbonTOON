@@ -1,0 +1,25 @@
+{
+"artifact.name": "The Golden Sceptre of the Ancients",
+"artifact.origin.culture": "Ancient Egyptian",
+"artifact.origin.period": "Late Bronze Age",
+"artifact.materials.primary": "Gold",
+"artifact.materials.secondary": "Lapis Lazuli, Ebony",
+"artifact.dimensions.height_cm": 50,
+"artifact.dimensions.width_cm": 10,
+"artifact.dimensions.depth_cm": 5,
+"artifact.location.current_museum": "The British Museum",
+"artifact.location.room": "Gallery 4",
+"artifact.provenance.history": [
+  {
+    "event": "discovered",
+    "date": "1922-03-15",
+    "location": "Tomb of the Pharaohs, Egypt"
+  }
+],
+"artifact.images": [
+  {
+    "url": "https://example.com/goldensceptre.jpg",
+    "description": "Frontal view of the Golden Sceptre, showcasing its intricate goldwork and lapis lazuli inlays"
+  }
+]
+}

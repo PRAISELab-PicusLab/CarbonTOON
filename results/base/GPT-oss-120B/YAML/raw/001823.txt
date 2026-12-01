@@ -1,0 +1,23 @@
+artifact:
+  name: "Golden Sun Disk"
+  origin:
+    culture: "Minoan"
+    period: "Late Bronze Age"
+  materials:
+    primary: "Gold"
+    secondary: "Electrum"
+  dimensions:
+    height_cm: 5
+    width_cm: 12
+    depth_cm: 0.5
+  condition:
+    status: "Excellent"
+    notes: "No visible corrosion"
+  exhibitions:
+    - title: "Treasures of the Aegean"
+      date_range:
+        start: "2023-05-01"
+        end: "2023-11-30"
+      location:
+        museum: "National Archaeological Museum"
+        city: "Athens"

@@ -1,0 +1,22 @@
+book:
+  title: The Fictional Book
+  author:
+    name: John Doe
+    nationality: American
+  publication:
+    year: 2022
+    publisher: Example Publishing
+  chapters[1]:
+    - title: Introduction to the Story
+      pageCount: 20
+      summary: This chapter introduces the main characters and setting.
+      sections[1]:
+        - heading: Main Characters
+          paragraphCount: 5
+          keyConcepts[3]: character development, plot, storyline
+  appendices[1]:
+    - topic: Glossary of Terms
+      pageStart: 250
+  metadata:
+    isbn: 978-3-16-148410-0
+    genres[2]: fiction, adventure

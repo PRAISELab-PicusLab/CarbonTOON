@@ -1,0 +1,15 @@
+<s> ecosystem:
+  name: Verdant Vale
+  location:
+    region: Pacific Northwest
+    country: United States
+  climate:
+    type: temperate
+    average_temperature_celsius: 12.5
+  flora[1]{species,population_estimate,conservation_status}:
+    Western Red Cedar,500000,Least Concern
+  fauna[1]{species,population_estimate,diet,notable_behaviors}:
+    Northern Spotted Owl,1500,omnivore,Nocturnal,Territorial
+  research_projects[2]{title,lead_scientist,start_year}:
+    Climate Resilience of Old-Growth Forests,Dr. Emily Carter,2020
+    Biodiversity Monitoring in Fragmented Landscapes,Dr. James Reynolds,2018

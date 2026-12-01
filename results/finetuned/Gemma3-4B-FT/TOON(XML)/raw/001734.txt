@@ -1,0 +1,25 @@
+creature:
+  name: Xylos-Alpha-7
+  species: Lumina Xylos
+  origin:
+    planet: Xylos Prime
+    galaxy: Andromeda-Theta
+  appearance:
+    height: 250
+    color: iridescent violet
+    appendages[2]:
+      - type: bioluminescent tentacle
+        count: 4
+      - type: feathered wing
+        count: 2
+  traits[3]{type,description,rarity}:
+    agility,Exceptional leaping ability,rare
+    camouflage,Ability to blend perfectly with its surroundings,common
+    symbiotic bonding,Can share mental connection with other Lumina Xylos,common
+  abilities[3]{name,level,cooldown}:
+    Photon Burst,7,30
+    Echo Location,5,15
+    Nebula Shift,9,60
+  discovery:
+    date: "2024-10-27T14:30:00Z"
+    discovered_by: Dr. Evelyn Reed

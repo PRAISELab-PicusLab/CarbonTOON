@@ -1,0 +1,19 @@
+artifact:
+  name: Golden Sarcophagus of Tutankhamun
+  origin:
+    civilization: Ancient Egypt
+    epoch: New Kingdom
+  materials[2]{type,provenance}:
+    Gold,Egyptian mines
+    Lapis Lazuli,Syria
+  dimensions:
+    height_cm: 120
+    width_cm: 80
+    depth_cm: 30
+  features[2]{description,estimated_age_years}:
+    Intricate hieroglyphic carvings,3300
+    Inlaid with precious stones,3300
+  inscriptions:
+    language: Egyptian Hieroglyphs
+    text: 𓀀𓀁𓀂
+    translation: Royal burial chamber

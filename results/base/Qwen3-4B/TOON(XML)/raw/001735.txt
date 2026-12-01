@@ -1,0 +1,21 @@
+recipe:
+  title: "Pasta Carbonara"
+  author:
+    name: "John Doe"
+    contact: "john.doe@example.com"
+  ingredients[2]{name,quantity,unit,optional}:
+    name: "Pancetta"
+    quantity: 1
+    unit: "cups"
+    optional: true
+    name: "Eggs"
+  instructions[2]{description, duration}:
+    description: "Sauté pancetta until crisp"
+    duration: "PT10M"
+    description: "Mix with egg, salt, and pepper"
+    duration: "PT5M"
+  nutrition:
+    calories: 300
+    protein: 15
+    fat: 10
+    carbs: 5

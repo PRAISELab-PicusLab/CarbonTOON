@@ -1,0 +1,41 @@
+{
+  "puzzle": {
+    "title": "Mystery of the Missing Key",
+    "description": "Find the key hidden among the clues.",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 30
+    },
+    "author": {
+      "name": "Jane Doe",
+      "contact": {
+        "email": "jane.doe@example.com",
+        "website": "https://janedoe.com"
+      }
+    },
+    "hints": [
+      {
+        "text": "Look where the light falls.",
+        "relevance_score": 0.8
+      },
+      {
+        "text": "The key is not where you expect.",
+        "relevance_score": 0.6
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Identify the source of light in the room.",
+        "expected_answer": "The window on the east wall."
+      },
+      {
+        "instruction": "Search the area where the light hits the floor.",
+        "expected_answer": "A small box under the rug."
+      }
+    ],
+    "metadata": {
+      "tags": ["logic", "puzzle", "riddle"],
+      "date_created": "2023-08-15"
+    }
+  }
+}

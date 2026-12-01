@@ -1,0 +1,35 @@
+museum:
+  name: The Grand Art Gallery
+  established_year: 1925
+  location:
+    address: 123 Main Street
+    city: Artville
+    country: USA
+  director:
+    name: Eleanor Vance
+    tenure_years: 10
+  galleries[1]:
+    - title: Renaissance Masters
+      theme: European Renaissance Art
+      artworks[3]:
+        - title: Mona Lisa's Smile
+          artist: Leonardo da Vinci
+          year_created: 1503
+          medium: Oil on wood
+          dimensions:
+            height_cm: 77
+            width_cm: 53
+        - title: The School of Athens
+          artist: Raphael
+          year_created: 1509
+          medium: Fresco
+          dimensions:
+            height_cm: 800
+            width_cm: 1800
+        - title: David
+          artist: Michelangelo
+          year_created: 1504
+          medium: Marble
+          dimensions:
+            height_cm: 517
+            width_cm: 193

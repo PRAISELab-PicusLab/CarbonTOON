@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "civilization": "Ptolemaic Egypt",
+      "era": "Hellenistic Period (196 BC)"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "provenance": "Quarry near Rashid (Rosetta), Egypt"
+      },
+      {
+        "type": "Limestone",
+        "provenance": "Secondary backing stone, Egypt"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 114.4,
+      "width_cm": 72.3,
+      "depth_cm": 28.4
+    },
+    "inscriptions": [
+      {
+        "language": "Ancient Egyptian hieroglyphs",
+        "translation": "The decree of King Ptolemy V",
+        "position": "Front face"
+      },
+      {
+        "language": "Demotic script",
+        "translation": "The decree of King Ptolemy V",
+        "position": "Side panel"
+      },
+      {
+        "language": "Ancient Greek",
+        "translation": "The decree of King Ptolemy V",
+        "position": "Upper edge"
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Room 4, Case 12"
+    },
+    "discovery": {
+      "date": "1799-07-15",
+      "discoverer": "Pierre‑François Bouchard"
+    }
+  }
+}

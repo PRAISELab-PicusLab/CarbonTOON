@@ -1,0 +1,41 @@
+{
+  "artifact": {
+    "name": "Golden Sun Disk",
+    "origin": {
+      "period": "Bronze Age",
+      "region": "Anatolia"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "provenance": "Local mine"
+      },
+      {
+        "type": "Lapis Lazuli",
+        "provenance": "Afghanistan"
+      }
+    ],
+    "dimensions": {
+      "height_cm": 12.5,
+      "width_cm": 12.5,
+      "depth_cm": 2.0
+    },
+    "features": [
+      {
+        "description": "Intricate sunburst pattern",
+        "condition": "Excellent"
+      },
+      {
+        "description": "Engraved hieroglyphic inscription",
+        "condition": "Fair"
+      }
+    ],
+    "discovery": {
+      "location": {
+        "latitude": 38.423734,
+        "longitude": 27.142826
+      },
+      "date_found": "2022-07-15"
+    }
+  }
+}

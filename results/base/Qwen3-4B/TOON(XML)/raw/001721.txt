@@ -1,0 +1,18 @@
+recipe:
+  metadata[1]{cuisine, difficulty, prep_time_minutes, tags}:
+    Italian, medium, 45, ["gourmet", "vegetarian", "italian"]
+  author:
+    name: "Lena Marquez"
+    contact:
+      email: "lena.m@cooking.com"
+      phone: "+1-555-123-4567"
+  title: "Mediterranean Stuffed Zucchinis"
+  ingredients[1]:
+    - name: "Zucchini"
+      quantity: 2
+      unit: "grams"
+      optional: true
+  steps[1]:
+    - description: "Preheat oven to 180°C. Wash and halve zucchinis."
+      duration_minutes: 10
+      tools: ["oven", "cutting board"]

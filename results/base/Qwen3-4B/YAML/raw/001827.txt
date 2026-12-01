@@ -1,0 +1,34 @@
+expedition:
+  team:
+    name: "Aurora exploration team"
+    members:
+      - full_name: "Dr. Elara M. Voss"
+        role: "pilot"
+        skills:
+          - "extreme environment navigation"
+          - "autonomous system operation"
+          - "interplanetary communication"
+        equipment:
+          - item: "oxygen replenishment module"
+            quantity: 2
+  destination:
+    planet: "Ganymede-2"
+    coordinates:
+      latitude: -1.8355
+      longitude: 11.1234
+  objectives:
+    primary: "Sample collection and analysis of subglacial hydrothermal vent systems"
+    secondary:
+      - "Search for extremophiles in deep subsurface environments"
+      - "Map the magnetic field of the lower atmosphere"
+  timeline:
+    departure_date: "2026-01-09T00:00:00Z"
+    estimated_arrival: "2026-01-18T00:00:00Z"
+  resources:
+    supplies:
+      food_kg: 5000.0
+      water_liters: 10000.0
+    vehicles:
+      - "Lander-7A"
+      - "Rover-3B"
+      - "Rescue pod-1"

@@ -1,0 +1,25 @@
+recipe:
+  title: "Classic Chocolate Chip Cookies"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: "jane.doe@example.com"
+      phone: "+1 (555) 123-4567"
+  ingredients[3]{name,quantity,unit}:
+    "Flour",2.5,"cups"
+    "Sugar",1,"cup"
+    "Chocolate Chips",200,"grams"
+  instructions[4]{stepNumber,description,duration}:
+    1,"Preheat oven to 350°F (175°C).","PT5M"
+    2,"Mix dry ingredients in a bowl.","PT10M"
+    3,"Add wet ingredients and mix until combined.","PT5M"
+    4,"Bake for 10-12 minutes.","PT12M"
+  nutrition:
+    calories: 180
+    fat: 9
+    protein: 2
+  tags[2]:
+    - "dessert"
+    - "baking"
+  metadata:
+    createdDate: "2023-10-15"

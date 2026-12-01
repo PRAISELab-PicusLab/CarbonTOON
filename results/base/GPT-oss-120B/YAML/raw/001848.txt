@@ -1,0 +1,22 @@
+museum:
+  name: "Luminara Art Museum"
+  location:
+    city: "Eldoria"
+    country: "Arcadia"
+  founded_year: 1925
+  director:
+    name: "Dr. Selene Arkwright"
+    tenure_years: 8
+  exhibitions:
+    - title: "Echoes of Light"
+      year: 2023
+      artworks:
+        - title: "Radiant Dawn"
+          artist: "Aurelia Voss"
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 120.5
+            width_cm: 85.0
+          on_loan: true
+  visitor_statistics:
+    annual_visitors: 350000

@@ -1,0 +1,20 @@
+<s> museum:
+  name: "The Celestial Archives"
+  location:
+    city: "Astraea"
+    country: "Nova Terra"
+  founded_year: 2145
+  director:
+    name: "Dr. Elara Voss"
+    tenure_years: 8
+  collections[3]{title,era}:
+    "Stellar Cartography","Ancient"
+    "Celestial Artifacts","Medieval"
+    "Quantum Relics","Modern"
+  collections[3].items[1]{name,type,origin_country,year_acquired,on_display}:
+    "The Nebula Codex","Celestial Map","Andromeda","2152",true
+    "The Comet's Tear","Meteorite","Epsilon Eridani","2160",false
+    "The Void Crystal","Quantum Artifact","Proxima Centauri","2175",true
+  visitor_stats:
+    annual_visitors: 1200000
+    most_popular_collection: "Celestial Artifacts"

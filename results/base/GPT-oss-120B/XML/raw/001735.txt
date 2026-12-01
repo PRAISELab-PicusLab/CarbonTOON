@@ -1,0 +1,61 @@
+<recipe>
+  <title>Classic Tomato Basil Pasta</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>jane.doe@example.com</contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Tomatoes</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Basil Leaves</name>
+      <quantity>1/2</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>2</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Parmesan Cheese</name>
+      <quantity>0.5</quantity>
+      <unit>cup</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil water in a large pot, add a pinch of salt, and cook the spaghetti until al dente.</description>
+      <duration>PT10M</duration>
+    </step>
+    <step>
+      <description>While the pasta cooks, sauté garlic in olive oil, add chopped tomatoes, and simmer.</description>
+      <duration>PT8M</duration>
+    </step>
+    <step>
+      <description>Drain the pasta, toss it with the tomato sauce, fresh basil, and optional Parmesan.</description>
+      <duration>PT5M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>620</calories>
+    <protein>18</protein>
+    <fat>12</fat>
+    <carbohydrates>95</carbohydrates>
+  </nutrition>
+</recipe>

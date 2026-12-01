@@ -1,0 +1,37 @@
+{
+  "name": "Xyloth",
+  "species": "Chtholitid",
+  "origin": {
+    "planet": "Vulcath",
+    "galaxy": "Orion"
+  },
+  "abilities": [
+    {
+      "type": "Luminous Resonance",
+      "description": "Emits a bioluminescent field that disorients predators",
+      "power_level": 72
+    },
+    {
+      "type": "Tectonic Shuddering",
+      "description": "Induces seismic tremors in solid substrates",
+      "power_level": 45
+    }
+  ],
+  "appearance": {
+    "height_cm": 2.3,
+    "skin_color": "iridescent",
+    "eye_count": 6
+  },
+  "history": {
+    "known_encounters": [
+      {
+        "location": "Cassiopeia Array",
+        "date": "2025-03-14T08:15:00Z"
+      },
+      {
+        "location": "Erebus Crater",
+        "date": "2025-09-22T14:47:33Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+creature:
+  name: Xylar-734B
+  species: Kryllian Sentient
+  origin:
+    planet: Kryll Prime
+    galaxy: Andromeda
+  appearance:
+    height_cm: 210
+    skin_color: iridescent blue-green
+    eye_count: 3
+  abilities[3]:
+    - ability_name: Neural Pulse Emission
+      power_level: 75
+      cooldown_seconds: 120
+    - ability_name: Temporal Distortion
+      power_level: 45
+      cooldown_seconds: 300
+    - ability_name: Adaptive Camouflage
+      power_level: 60
+      cooldown_seconds: 90
+  inventory[1]{item_name,quantity,rarity}:
+    Phase Shifter Device,1,uncommon
+  allies[2]{name,relationship}:
+    Zorgon,mentor
+    Kira,friend

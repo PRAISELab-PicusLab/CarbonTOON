@@ -1,0 +1,29 @@
+ecosystem:
+  name: "Fjordic Tundra Ecosystem"
+  location:
+    latitude: 66.023456789
+    longitude: -147.123456789
+  climate:
+    type: "Polar Tundra"
+    average_temperature_celsius: -15.2
+  flora[1]:
+    - species: "Arctoglossa alpina"
+      population_estimate: 123456
+      is_endangered: true
+  fauna[1]:
+    - species: "Ondontoceros marteainus"
+      population_estimate: 456789
+      is_nocturnal: true
+  researchers[3]:
+    - name: "Dr. L. A. Nordström"
+      field_of_study: "Glaciology"
+      years_active: 25
+    - name: "Dr. S. M. I. T. B. C."
+      field_of_study: "Biodiversity"
+      years_active: 18
+    - name: "Dr. P. M. S. T. C."
+      field_of_study: "Ecosystem Dynamics"
+      years_active: 12
+  historical_events[1]:
+    - year: 1987
+      description: "First large-scale glacial melt event recorded in the Fjordic Tundra"

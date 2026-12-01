@@ -1,0 +1,17 @@
+{
+  "artifact.name": "Ceramic Vase from the Indus Valley",
+  "artifact.origin.culture": "Indus Valley Civilization",
+  "artifact.origin.period": "Late Bronze Age",
+  "artifact.materials.primary": "clay",
+  "artifact.materials.secondary": "slip",
+  "artifact.dimensions.height_cm": 30.5,
+  "artifact.dimensions.width_cm": 20.2,
+  "artifact.dimensions.depth_cm": 10.0,
+  "artifact.location.current_museum": "Museum of Ancient Art",
+  "artifact.location.room": "Gallery 3A",
+  "artifact.provenance.history[0].event": "discovered in 2023",
+  "artifact.provenance.history[0].date": "2023-04-15",
+  "artifact.provenance.history[0].location": "Kutch, India",
+  "artifact.images[0].url": "https://example.com/images/vase123.jpg",
+  "artifact.images[0].description": "close-up of the vase's intricate design and Indus script inscriptions"
+}

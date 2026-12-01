@@ -1,0 +1,28 @@
+recipe:
+    title: "Spicy Italian Bolognese"
+    author:
+      name: "Lina Moretti"
+      contact:
+        email: "linamoretti@example.com"
+    ingredients:
+      - name: "Ground beef"
+        quantity: 500
+        unit: "grams"
+      - name: "Mushrooms"
+        quantity: 200
+        unit: "grams"
+    steps:
+      - description: "Sauté onion and garlic in a large pot over medium heat until fragrant."
+        duration_minutes: 5
+      - description: "Add ground beef and cook until browned, then stir in mushrooms and tomatoes."
+        duration_minutes: 10
+    metadata:
+      cuisine: "Italian"
+      difficulty: "medium"
+      tags:
+        - "soul food"
+        - "fast cook"
+        - "meat"
+    nutrition:
+      calories: 450
+      protein_grams: 30

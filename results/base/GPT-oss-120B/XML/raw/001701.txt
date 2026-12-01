@@ -1,0 +1,31 @@
+<planet>
+  <name>Xenoria</name>
+  <type>gas giant</type>
+  <discovery year="2147">
+    <method>space probe</method>
+    <observer>Helios Survey Team</observer>
+  </discovery>
+  <moons>
+    <moon>
+      <name>Astra</name>
+      <diameter>3400</diameter>
+      <orbit_period>12.5</orbit_period>
+    </moon>
+    <moon>
+      <name>Boreas</name>
+      <diameter>2100</diameter>
+      <orbit_period>27.3</orbit_period>
+    </moon>
+  </moons>
+  <atmosphere>
+    <composition>hydrogen, helium, methane</composition>
+    <pressure>101325</pressure>
+    <temperature>-150</temperature>
+  </atmosphere>
+  <rings>
+    <ring>
+      <width>50000</width>
+      <composition>ice particles, silicate dust</composition>
+    </ring>
+  </rings>
+</planet>

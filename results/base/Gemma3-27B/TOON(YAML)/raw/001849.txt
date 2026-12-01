@@ -1,0 +1,27 @@
+game:
+  title: "Eldoria Chronicles"
+  release_year: 2023
+  genre: "RPG"
+  platforms[1]:
+    name: "PC"
+    release_date: "2023-10-27"
+    supported_languages[3]: "English" ,"Spanish" ,"French"
+  developer:
+    name: "Nova Studios"
+    founded: 2015
+    location:
+      city: "Montreal"
+      country: "Canada"
+  reviews[2]:
+    - reviewer: "IGN"
+      score: 8.5
+      date: "2023-11-05"
+      comment: "A captivating RPG with a rich world and engaging characters."
+    - reviewer: "GameSpot"
+      score: 9.0
+      date: "2023-11-12"
+      comment: "Eldoria Chronicles sets a new standard for immersive RPG experiences."
+  expansions[1]:
+    title: "The Forgotten Realms"
+    release_year: 2024
+    features[2]: "New Dungeon" ,"New Class" ,"Expanded Storyline"

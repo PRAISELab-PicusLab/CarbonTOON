@@ -1,0 +1,23 @@
+artifact:
+  name: Artifact Name
+  origin:
+    culture: Historical Culture
+    era: Time Period
+    discovery_date: 2022-01-01
+  dimensions:
+    height_cm: 50
+    width_cm: 30
+  materials[3]: wood,stone,metal
+  condition:
+    status: intact
+    restoration_history[1]:
+      - date: 2020-06-01
+        description: Restoration details
+  exhibitions[1]:
+    - location: Museum Name
+      start_date: 2022-03-01
+      end_date: 2022-09-01
+      visitor_count: 10000
+  references[2]:
+    - citation: Reference 1
+    - citation: Reference 2

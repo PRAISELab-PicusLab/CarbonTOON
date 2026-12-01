@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone Replica",
+    "discovery_date": "1799-07-15",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "location": "Rashid (Rosetta), Egypt"
+    },
+    "materials": [
+      {
+        "type": "Granodiorite",
+        "purity": 98
+      },
+      {
+        "type": "Diorite",
+        "purity": 95
+      }
+    ],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "features": [
+      {
+        "description": "Hieroglyphic text - upper portion",
+        "estimated_age_years": 2200
+      },
+      {
+        "description": "Demotic script - middle portion",
+        "estimated_age_years": 2200
+      },
+      {
+        "description": "Ancient Greek text - lower portion",
+        "estimated_age_years": 2200
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Room 4, Case 1"
+    },
+    "historical_significance": {
+      "summary": "Key to deciphering Egyptian hieroglyphs, providing invaluable insight into ancient Egyptian culture and history.",
+      "references": [
+        "Adkins, Lesley, and Roy Adkins. The Keys of Egypt: The Race to Read the Hieroglyphs. HarperCollins, 2000."
+      ]
+    }
+  }
+}

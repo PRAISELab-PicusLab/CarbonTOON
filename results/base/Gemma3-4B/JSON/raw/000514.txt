@@ -1,0 +1,40 @@
+{
+  "ecosystem": {
+    "name": "Xylos Prime Biome",
+    "location": {
+      "planet": "Aethel",
+      "region": "Veridian Delta"
+    },
+    "climate": {
+      "average_temperature_celsius": 25.5,
+      "rainfall_mm_per_year": 1500
+    },
+    "flora": [
+      {
+        "species": "Luminaria Sylvestris",
+        "population_estimate": 1200000,
+        "conservation_status": "least concern"
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Silvanus Rex",
+        "average_weight_kg": 350.2,
+        "diet_type": "carnivore",
+        "conservation_status": "endangered"
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Aris Thorne",
+        "specialization": "Xenobotany",
+        "years_active": 15
+      },
+      {
+        "name": "Professor Lyra Vance",
+        "specialization": "Zoological Ecology",
+        "years_active": 22
+      }
+    ]
+  }
+}

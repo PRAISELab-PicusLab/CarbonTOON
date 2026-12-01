@@ -1,0 +1,16 @@
+planet:
+  name: Xylara
+  orbitalPeriod: 487.2
+  discovery:
+    year: 2150
+    method: transit
+    telescope: Deep Space Array
+  atmosphere:
+    composition: hydrogen,helium,methane
+    pressure: 101.3
+    temperature: 250
+  moons[1]{name,diameter,orbitalPeriod,discoveredBy,discoveryDate}:
+    LunaX,3474,27,Dr. A. Nova,2151-03-12
+  surface:
+    features[1]{type,coordinates}:
+      crater,"45N,120E"

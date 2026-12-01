@@ -1,0 +1,29 @@
+creature:
+  name: Xylar-7
+  species: Kryllian
+  origin:
+    planet: Zylthos
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Energy Blast
+      strength: 85
+      cooldown_seconds: 15
+    - type: Teleportation
+      strength: 60
+      cooldown_seconds: 30
+  appearance:
+    color: Indigo
+    size_meters: 2.5
+    features[2]:
+      - Bioluminescent Markings
+      - Four Eyes
+  companions[3]:
+    - name: Grok
+      species: Grolak
+      role: Guardian
+    - name: Lyra
+      species: Sylvani
+      role: Healer
+    - name: Zorgon
+      species: Reptilian
+      role: Scout

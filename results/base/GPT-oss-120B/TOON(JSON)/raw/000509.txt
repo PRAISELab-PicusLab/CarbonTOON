@@ -1,0 +1,26 @@
+game:
+  title: "Chronicles of Aeon"
+  release_year: 2023
+  developer:
+    name: "Nebula Studios"
+    founded: 2010
+  platforms[1]:
+    - name: PC
+      release_date: 2023-03-15
+      features[2]:
+        - feature_name: crossplay
+          is_multiplayer_supported: true
+        - feature_name: raytracing
+          is_multiplayer_supported: false
+  genres[2]: RPG,Adventure
+  ratings:
+    ESRB: M
+    PEGI: 18
+  awards[2]:
+    - award_name: "Game of the Year"
+      year: 2023
+    - award_name: "Best Narrative"
+      year: 2023
+  characters[1]:
+    - name: "Aria Valen"
+      role: protagonist

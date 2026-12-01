@@ -1,0 +1,56 @@
+{
+  "exhibit": {
+    "title": "Ephemeral Echoes",
+    "curator": {
+      "name": "Dr. Eleanor Vance",
+      "contact": {
+        "email": "eleanor.vance@artinstitute.edu",
+        "phone": "+1-555-123-4567"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Renata Silva",
+        "title": "Crimson Bloom",
+        "year_created": 2022,
+        "medium": "Oil on Canvas",
+        "dimensions": {
+          "height_cm": 150.5,
+          "width_cm": 120.0,
+          "depth_cm": 5.0
+        },
+        "provenance": [
+          {
+            "owner": "The Sterling Collection",
+            "acquisition_date": "2023-03-15"
+          },
+          {
+            "owner": "Private Estate",
+            "acquisition_date": "2018-11-01"
+          }
+        ]
+      },
+      {
+        "artist": "Kenji Tanaka",
+        "title": "Silent Ascent",
+        "year_created": 2020,
+        "medium": "Bronze Sculpture",
+        "dimensions": {
+          "height_cm": 80.0,
+          "width_cm": 40.0,
+          "depth_cm": 25.0
+        },
+        "provenance": [
+          {
+            "owner": "Galerie Lumiere",
+            "acquisition_date": "2021-07-20"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2024-01-27",
+      "closing_date": "2024-05-15"
+    }
+  }
+}

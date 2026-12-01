@@ -1,0 +1,32 @@
+creature:
+  name: Zz'glorg
+  species: Xenofauna Luminis
+  origin:
+    planet: Xylos
+    galaxy: Andromeda
+  traits[3]:
+    - type: Bioluminescence
+      description: Emits a soft, pulsating glow.
+      rarity: common
+    - type: Adaptive Camouflage
+      description: Can blend seamlessly with its surroundings.
+      rarity: rare
+    - type: Sonic Resonance
+      description: Communicates and navigates using sound waves.
+      rarity: uncommon
+  abilities[2]:
+    - name: Energy Blast
+      level: 5
+      cooldown: 10.5
+    - name: Teleportation
+      level: 3
+      cooldown: 5.0
+  appearance:
+    height: 150.0
+    color: Indigo
+    appendages:
+      count: 6
+      type: Tentacle
+  discovery:
+    date: "2342-07-15T10:30:00.000Z"
+    discovered_by: Dr. Aris Thorne

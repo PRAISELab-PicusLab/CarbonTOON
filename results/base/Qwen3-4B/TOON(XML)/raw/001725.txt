@@ -1,0 +1,40 @@
+galaxy:
+  name: "Andromeda Prime"
+  discoveryYear: 2145
+  type: "Spiral"
+  stars[3]:
+    name: "Pulsar 12"
+    spectralClass: "O3"
+    ageMillionYears: 12.4
+    massSolar: 14.7
+    planets[2]:
+      name: "Vellis-3"
+      hasLife: true
+      orbitalPeriod: 0.72
+      massEarths: 1.2
+      atmosphere:
+        composition: "N2, O2, Ar, He"
+        pressureAtm: 1.35
+        moons[1]:
+          name: "Lune-01"
+          diameterKm: 1600
+          discoveryDate: "2130-04-15"
+    name: "Nebula-7"
+    spectralClass: "K1"
+    ageMillionYears: 15.1
+    massSolar: 1.1
+    planets[1]:
+      name: "Tyr-2"
+      hasLife: false
+      orbitalPeriod: 2.3
+      massEarths: 0.85
+      atmosphere:
+        composition: "O2, N2, Ne, H2"
+        pressureAtm: 0.42
+        moons[2]:
+          name: "Fen-01"
+          diameterKm: 1200
+          discoveryDate: "2125-09-22"
+          name: "Fen-02"
+          diameterKm: 950
+          discoveryDate: "2123-01-11"

@@ -1,0 +1,22 @@
+creature:
+  name: Aetherwing
+  species: Draconic Sylph
+  habitat:
+    type: forest
+    region: Elderglen
+    climate: tropical
+  abilities:
+    - name: Wind Glide
+      description: Allows the creature to glide on air currents for extended periods.
+      cooldown_seconds: 120
+    - name: Storm Call
+      description: Summons localized thunderstorms to obscure vision and damage foes.
+      cooldown_seconds: 300
+  stats:
+    size_meters: 3.5
+    weight_kg: 120
+    lifespan_years: 80
+    diet: carnivore
+  discovery:
+    discovered_by: Dr. Liora Vance
+    discovery_date: 2024-07-15

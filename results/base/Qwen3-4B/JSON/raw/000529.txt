@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Virellis-7",
+    "species": "Luminae Symbiote",
+    "origin": {
+      "planet": "Virellis-7",
+      "galaxy": "Orion's Wing"
+    },
+    "abilities": [
+      {
+        "type": "Luminescent Shield",
+        "strength": 85,
+        "cooldown_seconds": 120
+      },
+      {
+        "type": "Tidal Grasp",
+        "strength": 70,
+        "cooldown_seconds": 180
+      }
+    ],
+    "appearance": {
+      "color": "violet-mist",
+      "size_meters": 3.2,
+      "features": [
+        "bioluminescent patterns",
+        "trilobite-like exoskeleton"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Specter Warden",
+        "species": "Aetherial Symbiote",
+        "role": "protector"
+      },
+      {
+        "name": "Chroma Drifter",
+        "species": "Luminae",
+        "role": "explorer"
+      }
+    ]
+  }
+}

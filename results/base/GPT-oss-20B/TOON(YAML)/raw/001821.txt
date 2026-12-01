@@ -1,0 +1,19 @@
+expedition:
+  mission_name: Oceanic Depths 2025
+  launch_date: 2025-06-15T08:00:00Z
+  duration_days: 90
+  crew[2]:
+    - name: Dr. Elena Marquez
+      role: Lead Oceanographer
+      age: 42
+      skills[3]: diving, navigation, data analysis
+    - name: Lt. Marcus Lee
+      role: Submarine Pilot
+      age: 35
+      skills[2]: piloting, maintenance
+  cargo:
+    manifest_id: CM-2025-OD-001
+    items[1]:
+      - item_name: Hydrothermal Vent Probe
+        quantity: 2
+        weight_kg: 150.5

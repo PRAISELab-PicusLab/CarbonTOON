@@ -1,0 +1,22 @@
+creature:
+  name: Luminara
+  species: Bioluminescent Symbiote
+  habitat:
+    type: Forest
+    region: Glacius Tundra
+    climate: Subarctic
+  abilities[2]:
+    - name: Glowing Tendrils
+      description: The creature's body emits a bioluminescent glow that can be used to communicate or disorient predators
+      cooldown_seconds: 120
+    - name: Shimmering Sway
+      description: The creature's body undulates in a rhythmic pattern to create a visual illusion of size and movement
+      cooldown_seconds: 300
+  stats:
+    size_meters: 2.4
+    weight_kg: 175
+    lifespan_years: 120
+    diet: Oligotroph
+  discovery:
+    discovered_by: Dr. Elara Voss
+    discovery_date: 2026-01-10

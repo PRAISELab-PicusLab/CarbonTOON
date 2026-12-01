@@ -1,0 +1,67 @@
+<recipe>
+  <title>Creamy Tomato Pasta</title>
+  <author>
+    <name>Emily Johnson</name>
+    <contact>
+      <email>emily.johnson@example.com</email>
+      <phone>+1 123-456-7890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Penne Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Tomato Sauce</name>
+      <quantity>500</quantity>
+      <unit>milliliters</unit>
+    </item>
+    <item>
+      <name>Grated Parmesan</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Fresh Basil</name>
+      <quantity>20</quantity>
+      <unit>grams</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Cook the penne pasta according to the package instructions until al dente.</instruction>
+      <duration>
+        <minutes>12</minutes>
+      </duration>
+      <tools>Large Pot, Colander</tools>
+    </step>
+    <step>
+      <instruction>Heat the tomato sauce in a saucepan over medium heat.</instruction>
+      <duration>
+        <minutes>8</minutes>
+      </duration>
+      <tools>Saucepan, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Combine the cooked pasta, heated tomato sauce, and grated parmesan in a large bowl. Top with fresh basil.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>Large Bowl, Spoon, Cutting Board</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>20</fat>
+    <protein>25</protein>
+    <carbohydrates>40</carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>Italian</tag>
+    <tag>Pasta</tag>
+    <tag>Tomato</tag>
+    <tag>Vegetarian</tag>
+  </tags>
+</recipe>

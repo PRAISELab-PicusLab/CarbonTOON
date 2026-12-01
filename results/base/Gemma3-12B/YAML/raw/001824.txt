@@ -1,0 +1,25 @@
+artifact:
+  name: "The Sunstone Diadem"
+  origin:
+    civilization: "Solarian Empire"
+    estimated_age: 3200
+  materials:
+    - type: "Gold"
+      provenance: "Aurum Peaks, Xylos"
+    - type: "Obsidian"
+      provenance: "Volcanic Caldera, Mortis"
+  dimensions:
+    height_cm: 15.2
+    width_cm: 22.8
+    depth_cm: 7.6
+  inscriptions:
+    - language: "Ancient Solarian"
+      text: "Lux Aeterna Solis"
+    - language: "Mortish Runes"
+      text: "Umbra Vitae"
+  current_location:
+    museum: "The Grand Athenaeum of Eldoria"
+    display_case: "Hall of Lost Civilizations, Case 7"
+  discovery:
+    date: "2023-10-27"
+    location: "Ruins of Old Solara, Xylos"

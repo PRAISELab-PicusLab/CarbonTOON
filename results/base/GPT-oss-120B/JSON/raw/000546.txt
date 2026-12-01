@@ -1,0 +1,45 @@
+{
+  "ecosystem": {
+    "name": "Luminara Rainforest",
+    "location": {
+      "latitude": -3.4567,
+      "longitude": 142.7890
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 27.3
+    },
+    "flora": [
+      {
+        "species": "Heliconia aurantiaca",
+        "population_estimate": 12500,
+        "is_endangered": false
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Panthera nocturna",
+        "population_estimate": 320,
+        "is_nocturnal": true
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Aisha K. Mendes",
+        "field_of_study": "Botany",
+        "years_active": 12
+      },
+      {
+        "name": "Prof. Luis Ortega",
+        "field_of_study": "Zoology",
+        "years_active": 8
+      }
+    ],
+    "historical_events": [
+      {
+        "year": 1998,
+        "description": "Designation of the area as a protected reserve."
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+recipe:
+  title: Creamy Tomato Pasta
+  author:
+    name: Emma Taylor
+    contact:
+      email: emma.taylor@example.com
+  ingredients[2]{name,quantity,unit}:
+    Tomato Sauce,400,grams
+    Fettuccine,250,grams
+  steps[2]{description,duration_minutes}:
+    Cook the fettuccine according to package instructions.,8
+    Combine the cooked fettuccine and tomato sauce, and top with parmesan cheese.,4
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    tags[3]: pasta, tomato, creamy
+  nutrition:
+    calories: 520
+    protein_grams: 35

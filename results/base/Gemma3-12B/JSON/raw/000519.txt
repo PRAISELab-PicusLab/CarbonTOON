@@ -1,0 +1,40 @@
+{
+  "creature": {
+    "name": "Xylar-7",
+    "species": "Crystalline Sentient",
+    "origin": {
+      "planet": "Ky'than Prime",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Energy Manipulation",
+        "description": "Can absorb and redirect various forms of energy.",
+        "power_level": 85
+      },
+      {
+        "type": "Telepathic Communication",
+        "description": "Capable of communicating directly with other minds.",
+        "power_level": 62
+      }
+    ],
+    "appearance": {
+      "height_cm": 210,
+      "skin_color": "Iridescent Blue",
+      "eye_count": 3
+    },
+    "history": {
+      "first_sighting": "2042-03-15T10:00:00Z",
+      "known_encounters": [
+        {
+          "location": "Lunar Research Station Alpha",
+          "date": "2042-03-15T10:00:00Z"
+        },
+        {
+          "location": "Mars Colony 7",
+          "date": "2045-11-22T05:30:00Z"
+        }
+      ]
+    }
+  }
+}

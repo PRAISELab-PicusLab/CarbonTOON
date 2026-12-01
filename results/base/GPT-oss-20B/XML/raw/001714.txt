@@ -1,0 +1,30 @@
+<planet>
+  <name>Zephyria</name>
+  <type>gas giant</type>
+  <discovery>
+    <year>2147</year>
+    <method>space telescope imaging</method>
+  </discovery>
+  <atmosphere>
+    <composition>Hydrogen, Helium, Methane</composition>
+    <pressure>0.5</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Calypso</name>
+      <diameter>1200</diameter>
+      <discovery_date>2153-07-12</discovery_date>
+      <features>
+        <feature>
+          <type>crater</type>
+          <description>A large impact crater named 'Aurelia' covering 200 km across.</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>50000</radius>
+    </ring>
+  </rings>
+</planet>

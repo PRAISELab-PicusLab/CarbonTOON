@@ -1,0 +1,25 @@
+creature:
+  name: Xylar
+  species: Kryllian Shadowstalker
+  age: 150
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Shadow Manipulation
+      power_level: 85
+    - type: Bio-luminescence
+      power_level: 60
+  appearance:
+    color: Obsidian Black
+    size: large
+    limbs:
+      count: 8
+      types[3]: clawed, tentacled, armored, prehensile
+  companions[2]:
+    - name: Zephyr
+      species: Aeravine Sprite
+      role: Guide and scout
+    - name: Grok
+      species: Stoneback Beetle
+      role: Protector and transport

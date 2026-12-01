@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Sarcophagus of the High Priestess",
+    "discovery_date": "2025-07-14",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "era": "New Kingdom (1550–1070 BCE)"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 99.5
+      },
+      {
+        "type": "Lapis Lazuli",
+        "purity": 85.0
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 45,
+      "depth_cm": 30
+    },
+    "inscriptions": [
+      {
+        "language": "Egyptian Hieroglyphs",
+        "translation": "May the heart of the High Priestess be pure."
+      },
+      {
+        "language": "Greek",
+        "translation": "The goddess of the Nile."
+      }
+    ],
+    "current_location": {
+      "museum": "The Metropolitan Museum of Art",
+      "display_case": "Room 12, Case 7"
+    }
+  }
+}

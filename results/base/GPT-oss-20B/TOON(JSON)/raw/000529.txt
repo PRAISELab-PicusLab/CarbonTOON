@@ -1,0 +1,16 @@
+creature:
+  name: Xel'Naga
+  species: Luminar
+  origin:
+    planet: Zephyria
+    galaxy: Andromeda
+  abilities[2]{type,strength,cooldown_seconds}:
+    Telepathy,85,30
+    Energy Shield,70,45
+  appearance:
+    color: iridescent teal
+    size_meters: 3.2
+    features[2]: bioluminescent wings,elongated tendrils
+  companions[2]{name,species,role}:
+    Kira,Stellar,Guardian
+    Rook,Quantum,Scout

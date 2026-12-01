@@ -1,0 +1,44 @@
+museum:
+  name: Louvre Museum
+  established_year: 1793
+  director: Jean-Luc Martinez
+  location:
+    city: Paris
+    country: France
+  opening_hours:
+    weekdays: 9:00 AM - 6:00 PM
+    weekends: 9:00 AM - 9:45 PM
+  exhibits[3]:
+    - title: Mona Lisa
+      artist: Leonardo da Vinci
+      year_created: 1503
+      medium: Oil on poplar panel
+      dimensions:
+        height_cm: 77
+        width_cm: 53
+      on_display: true
+      provenance[1]:
+        - owner: King Francis I of France
+          acquisition_date: 1516-01-01
+    - title: The Winged Victory of Samothrace
+      artist: Unknown
+      year_created: 190
+      medium: Marble
+      dimensions:
+        height_cm: 328
+        width_cm: 195
+      on_display: true
+      provenance[1]:
+        - owner: French Government
+          acquisition_date: 1863-01-01
+    - title: Venus de Milo
+      artist: Alexandros of Antioch
+      year_created: 100
+      medium: Marble
+      dimensions:
+        height_cm: 203
+        width_cm: 63
+      on_display: true
+      provenance[1]:
+        - owner: French Government
+          acquisition_date: 1821-01-01

@@ -1,0 +1,29 @@
+creatureProfile:
+  name: Aetherian Serpent
+  species: Draconic Serpent
+  age: 120
+  habitat:
+    region: Elderglen Forest
+    climate: temperate
+    features[1]:
+      - type: cave
+        description: luminescent crystals cavern
+  abilities[3]:
+    - name: Fire Breath
+      level: 8
+      cooldownSeconds: 30
+    - name: Invisibility
+      level: 6
+      cooldownSeconds: 45
+    - name: Regeneration
+      level: 7
+      cooldownSeconds: 60
+  appearance:
+    color: emerald green
+    size: large
+    distinctiveMarks[1]:
+      - location: back
+        markType: stripe
+  diet:
+    primaryFood: fowl
+    secondaryFoods[3]: small mammals,berries,fish

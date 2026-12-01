@@ -1,0 +1,27 @@
+recipe[1]{title,author,ingredients,instructions,nutrition}:
+  title: "Spicy Mango Salsa Chicken"
+  author:
+    name: "Isabella Rossi"
+    contact:
+      email: "isabella.rossi@example.com"
+      phone: "+15551234567"
+  ingredients[2]{name,quantity,unit}:
+    1:
+      name: "Chicken Breast"
+      quantity: 1.2
+      unit: "lbs"
+    2:
+      name: "Mango"
+      quantity: 1
+      unit: "large"
+  instructions[2]{description,duration}:
+    1:
+      description: "Marinate chicken in salsa for 30 minutes."
+      duration: "PT30M"
+    2:
+      description: "Bake at 375°F for 25 minutes."
+      duration: "PT25M"
+  nutrition:
+    calories: 450
+    fat: 15
+    protein: 40

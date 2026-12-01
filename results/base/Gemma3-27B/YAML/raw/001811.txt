@@ -1,0 +1,44 @@
+expedition:
+  name: "Project Nova: Proxima Centauri b"
+  launch_date: "2077-03-15"
+  destination:
+    planet: "Proxima Centauri b"
+    moons:
+      - "Proxima b I"
+      - "Proxima b II"
+  crew:
+    - name: "Dr. Aris Thorne"
+      role: "Commander"
+      age: 42
+      skills:
+        - "Astrophysics"
+        - "Piloting"
+        - "Leadership"
+    - name: "Jia Lin"
+      role: "Engineer"
+      age: 31
+      skills:
+        - "Mechanical Engineering"
+        - "Robotics"
+        - "Systems Integration"
+  cargo:
+    supplies:
+      food_kg: 500
+      water_liters: 1000
+      medical_supplies:
+        - "Antibiotics"
+        - "Pain Relievers"
+        - "Surgical Kit"
+    equipment:
+      - type: "Rover"
+        quantity: 2
+      - type: "Scientific Instruments"
+        quantity: 15
+      - type: "Communication Array"
+        quantity: 1
+  mission_objectives:
+    primary: "Search for evidence of past or present life."
+    secondary:
+      - "Analyze the planet's atmosphere."
+      - "Map the surface geology."
+      - "Assess the potential for future colonization."

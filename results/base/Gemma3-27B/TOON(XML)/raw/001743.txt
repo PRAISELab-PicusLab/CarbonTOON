@@ -1,0 +1,23 @@
+creature:
+  name: Lumiflora
+  species: "Radiant Botanical"
+  habitat:
+    region: Amazon Rainforest
+    climate: Tropical, humid
+  traits[3]{traitName,severity,description}:
+    "Bioluminescence","High","Emits a vibrant, pulsating glow."
+    "Symbiotic Vines","Medium","Possesses vines that share nutrients with surrounding flora."
+    "Regenerative Bark","Low","Can rapidly heal from physical damage."
+  abilities[2]{abilityName,cooldownSeconds,effect}:
+    "Solar Flare","60","Releases a concentrated burst of light, stunning nearby creatures."
+    "Root Entanglement","30","Summons roots to immobilize targets."
+  appearance:
+    color:
+      primary: Emerald Green
+      secondary: Golden Yellow
+    size:
+      heightCm: 150
+      weightKg: 80
+  discovery:
+    dateDiscovered: "2024-03-15T08:00:00Z"
+    discoveredBy: "Dr. Aris Thorne & The Botanical Society"

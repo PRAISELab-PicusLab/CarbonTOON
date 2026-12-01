@@ -1,0 +1,50 @@
+<exoplanet>
+  <planet>
+    <name>Kepler-186f</name>
+    <type>terrestrial</type>
+    <discovery date="2014-04-17">
+      <method>transit</method>
+      <telescope>Kepler Space Telescope</telescope>
+    </discovery>
+    <orbit>
+      <period>130</period>
+      <eccentricity>0.05</eccentricity>
+      <semi_major_axis>0.36</semi_major_axis>
+    </orbit>
+    <atmosphere>
+      <composition>nitrogen, oxygen, carbon dioxide</composition>
+      <pressure>1.0</pressure>
+    </atmosphere>
+    <moons>
+      <moon>
+        <name>Kepler-186f-1</name>
+        <diameter>500</diameter>
+        <discovery year="2015">
+          <method>radial velocity</method>
+        </discovery>
+        <composition>rocky</composition>
+      </moon>
+      <moon>
+        <name>Kepler-186f-2</name>
+        <diameter>300</diameter>
+        <discovery year="2016">
+          <method>direct imaging</method>
+        </discovery>
+        <composition>icy</composition>
+      </moon>
+    </moons>
+    <rings present="true">
+      <count>3</count>
+      <details>
+        <ring>
+          <material>ice</material>
+          <width>10000</width>
+        </ring>
+        <ring>
+          <material>dust</material>
+          <width>5000</width>
+        </ring>
+      </details>
+    </rings>
+  </planet>
+</exoplanet>

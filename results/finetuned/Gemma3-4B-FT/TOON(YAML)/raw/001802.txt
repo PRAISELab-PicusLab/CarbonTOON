@@ -1,0 +1,22 @@
+creature:
+  name: Lumina Sylvani
+  species: Sylvanius Lucens
+  habitat:
+    region: Whispering Woods, Eldoria
+    climate: Temperate, frequent rainfall, high humidity
+    features[5]: Bioluminescence, Enhanced agility, Camouflage, Venomous claws, Echo-location
+  appearance:
+    size: medium
+    color: iridescent emerald green
+    distinctive_marks[3]: Scale patterns resembling constellations, Feathery antennae, Sapphire-blue eyes
+  abilities[2]:
+    - type: Bioluminescence Manipulation
+      description: Able to control and project bioluminescent patterns for communication, defence, and camouflage.
+      power_level: 8
+    - type: Echo-Location Enhanced
+      description: Using advanced echo-location, it can navigate and 'see' through dense foliage and shadows with extreme precision.
+      power_level: 6
+  history:
+    discovery_date: "2023-11-15"
+    discoverer: The Eldorian Exploration Society
+    legend: "Luminas Sylvani are said to guard ancient pathways and whisper secrets to those who are worthy."

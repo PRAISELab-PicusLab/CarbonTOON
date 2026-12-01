@@ -1,0 +1,33 @@
+mysteryBox {
+  name: "The Obsidian Enigma"
+  origin: "Ancient Serpent Cult of Xylos"
+  discovery {
+    date: "2024-10-27T14:32:00.000Z"
+    location: "Ruins of Old Veridia, Shadowfen"
+  }
+  contents {
+    itemName: "Serpent's Eye Amulet"
+    itemType: "Artifact"
+    properties {
+      weight: 0.25
+      isMagical: true
+      material: "Obsidian and Silver"
+    }
+  }
+  history {
+    event: "Ritual Sacrifice - Used in summoning rituals."
+    year: 1342
+  }
+  history {
+    event: "Lost for centuries after the cult's downfall."
+    year: 1688
+  }
+  seal {
+    isIntact: true
+    sealedBy: "High Priestess Lyra"
+    dateSealed: "1688-03-15T09:00:00.000Z"
+  }
+  estimatedValue {
+    currency: "Gold Crowns"
+  }
+}

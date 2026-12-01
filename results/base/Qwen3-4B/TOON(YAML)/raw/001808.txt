@@ -1,0 +1,24 @@
+creature:
+  name: Lumivore
+  species: Lumivore, light-symbiotic being
+  age: 150
+  habitat:
+    region: bioluminescent swamps
+    climate: temperate, moist
+  abilities:
+    - type: Luminal Symbiosis
+      description: Absorbs and projects light to communicate and hunt
+      power_level: 8
+    - type: Echolocative Lure
+      description: Uses sound to attract prey with bioluminescent patterns
+      power_level: 6
+  appearance:
+    color: iridescent blue with white speckles
+    size:
+      height_cm: 250
+      weight_kg: 120
+  behavior:
+    - Luminal Symbiosis
+    - Echolocative Lure
+    - Symbiotic Lure
+    - Luminal Projection

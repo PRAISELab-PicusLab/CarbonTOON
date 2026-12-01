@@ -1,0 +1,29 @@
+<recipe>
+  <title>Spaghetti Bolognese</title>
+  <description>Classic Italian dish with sauce and pasta</description>
+  <cuisine>Italian</cuisine>
+  <servings>4</servings>
+  <prepTime>PT15M</prepTime>
+  <cookTime>PT30M</cookTime>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200.0</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat oven to 350°F</instruction>
+      <duration>PT10M</duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>200</calories>
+    <protein>10</protein>
+    <fat>5</fat>
+    <carbohydrates>20</carbohydrates>
+  </nutrition>
+</recipe>

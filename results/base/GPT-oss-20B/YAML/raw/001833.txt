@@ -1,0 +1,31 @@
+planet:
+  name: "Zyphera"
+  type: "gas giant"
+  discovery:
+    year: 2147
+    method: "space telescope"
+  atmosphere:
+    composition:
+      - Hydrogen
+      - Helium
+      - Methane
+    pressure: 1500
+    temperature: 120
+  moons:
+    - name: "Lunara"
+      diameter_km: 4800
+      orbital_period_days: 3.5
+      surface_features:
+        - feature_type: "crater"
+          description: "A massive impact crater with a central peak."
+          coordinates: "12.4°N, 98.7°E"
+        - feature_type: "mountain"
+          description: "Tall volcanic mountain range."
+          coordinates: "45.2°S, 210.1°W"
+    - name: "Eclipse"
+      diameter_km: 3200
+      orbital_period_days: 5.2
+      surface_features:
+        - feature_type: "valley"
+          description: "Long, narrow valley carved by ancient ice."
+          coordinates: "3.1°S, 75.0°W"

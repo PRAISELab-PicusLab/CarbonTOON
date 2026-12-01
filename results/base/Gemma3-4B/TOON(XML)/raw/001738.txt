@@ -1,0 +1,27 @@
+planet {
+  name: "Xylos"
+  type: "Terrestrial"
+  atmosphere {
+    composition: "Nitrogen,Oxygen,Argon"
+    pressure: 101.3
+    habitable: true
+  }
+  satellites[1] {
+    name: "Luna Prime"
+    diameter: 17374
+    period: 27.32
+    orbit {
+      distance: 7390000
+      eccentricity: 0.000001
+    }
+  }
+  lifeforms[1] {
+    species: "Silvan"
+    population: 12000000
+    intelligence: "Sentient"
+  }
+  resources[1] {
+    type: "Water"
+    quantity: 2.5e12
+  }
+}

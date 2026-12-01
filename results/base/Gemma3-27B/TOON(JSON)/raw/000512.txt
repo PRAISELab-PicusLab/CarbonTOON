@@ -1,0 +1,24 @@
+puzzle:
+  title: The Mysterious Island
+  description: A classic logic puzzle involving island inhabitants and their truth-telling habits.
+  metadata:
+    tags[3]: logic,island,deduction
+    date_created: "2024-10-27T10:00:00.000Z"
+  difficulty:
+    level: medium
+    estimated_time_minutes: 30
+  author:
+    name: John Smith
+    contact:
+      email: john.smith@example.com
+      website: https://www.example.com/johnsmith
+  hints[2]:
+    - text: Consider the implications of each inhabitant's statement.
+      relevance_score: 0.7
+    - text: Focus on identifying contradictions between statements.
+      relevance_score: 0.9
+  steps[2]:
+    - instruction: Determine if the first inhabitant is telling the truth or lying.
+      expected_answer: The first inhabitant is lying.
+    - instruction: Based on the first inhabitant's lie, deduce the truth about the second inhabitant.
+      expected_answer: The second inhabitant is telling the truth.

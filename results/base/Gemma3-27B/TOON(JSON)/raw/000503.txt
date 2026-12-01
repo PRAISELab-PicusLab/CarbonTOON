@@ -1,0 +1,31 @@
+recipe:
+  title: "Spiced Lavender Honey Glazed Duck Breast with Fig & Pistachio Couscous"
+  author: "Chef Anya Sharma"
+  cuisine: "Fusion"
+  servings: 2
+  prep_time_minutes: 30
+  cook_time_minutes: 45
+  ingredients[3]:
+    - name: "Duck Breast"
+      quantity: 2
+      unit: "pieces"
+    - name: "Dried Figs"
+      quantity: 0.5
+      unit: "cup"
+    - name: "Pistachios"
+      quantity: 0.25
+      unit: "cup"
+  steps[4]:
+    - description: "Score the duck breast skin in a crosshatch pattern. Season generously with salt, pepper, and a pinch of cinnamon."
+      duration_minutes: 10
+    - description: "Render the duck fat over medium heat, skin-side down, until crispy and golden brown. Flip and cook to medium-rare."
+      duration_minutes: 20
+    - description: "While duck rests, prepare couscous according to package directions. Stir in chopped figs and pistachios."
+      duration_minutes: 10
+    - description: "Whisk together lavender honey glaze (2 tbsp honey, 1 tsp dried lavender, 1 tbsp orange juice). Brush onto duck and broil for 2 minutes."
+      duration_minutes: 5
+  nutrition:
+    calories: 650
+    fat_grams: 35
+    protein_grams: 40
+    carbohydrates_grams: 50

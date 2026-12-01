@@ -1,0 +1,32 @@
+garden:
+  name: "Royal Botanical Gardens"
+  location:
+    city: "Kew"
+    country: "United Kingdom"
+  size_sq_meters: 121
+  established_year: 1759
+  sections:
+    - section_name: "Tropical Glasshouse"
+      plants:
+        - species: "Victoria amazonica"
+          age_years: 5
+          height_cm: 150
+          is_perennial: true
+          flowering_months:
+            - "June"
+            - "July"
+          care:
+            last_watered: "2023-10-15"
+            fertilizer_type: "Slow-release aquatic fertilizer"
+    - section_name: "Alpine Garden"
+      plants:
+        - species: "Dendrobium nobile"
+          age_years: 3
+          height_cm: 45
+          is_perennial: true
+          flowering_months:
+            - "March"
+            - "April"
+          care:
+            last_watered: "2023-10-10"
+            fertilizer_type: "Balanced orchid fertilizer"

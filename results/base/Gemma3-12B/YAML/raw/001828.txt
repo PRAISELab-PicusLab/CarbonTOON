@@ -1,0 +1,32 @@
+artifact:
+  metadata:
+    name: "Xantus Tablet Fragment 7B"
+    discovery_date: "2023-10-27"
+    origin_civilization: "Xantian Empire"
+    current_location: "National Archaeological Museum, Veridia"
+  specifications:
+    dimensions:
+      length_cm: 15.2
+      width_cm: 8.7
+      height_cm: 3.1
+    materials:
+      - "Baked Clay"
+      - "Mineral Pigments"
+    age_years: 3200
+  analysis:
+    hypotheses:
+      - summary: "Ritualistic offering to the Sky God, based on iconography."
+        confidence_score: 0.85
+      - summary: "Fragment of a royal decree detailing trade agreements."
+        confidence_score: 0.62
+    researchers:
+      - name: "Dr. Aris Thorne"
+        institution: "Veridian University"
+        contribution: "Lead epigrapher, deciphered primary text."
+      - name: "Professor Lyra Nova"
+        institution: "Aethelred Institute of Archaeology"
+        contribution: "Material analysis and dating."
+  related_artifacts:
+    - "Xantus Tablet Fragment 7A"
+    - "Royal Sarcophagus of King Theron"
+    - "Temple of the Azure Sun Reliefs"

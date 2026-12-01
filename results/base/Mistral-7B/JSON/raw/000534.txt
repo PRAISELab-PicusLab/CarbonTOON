@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Rosetta Stone",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "estimated_period": "Ptolemaic Period"
+    },
+    "materials": ["Granodiorite"],
+    "dimensions": {
+      "height_cm": 112.3,
+      "width_cm": 75.7,
+      "depth_cm": 28.4
+    },
+    "provenance": {
+      "previous_owners": [
+        {
+          "name": "Ptolemy V",
+          "acquisition_year": 196
+        },
+        {
+          "name": "British Museum",
+          "acquisition_year": 1802
+        }
+      ]
+    },
+    "restoration_history": [
+      {
+        "date": "1802-03-07",
+        "description": "Initial cleaning and stabilization",
+        "restorer": "British Museum Conservation Team"
+      }
+    ],
+    "exhibition_records": [
+      {
+        "venue": "British Museum"
+      }
+    ]
+  }
+}

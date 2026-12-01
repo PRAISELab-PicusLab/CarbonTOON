@@ -1,0 +1,25 @@
+exhibit{
+  title: "Ancient Echoes: Pottery of the Aegean"
+  curator{
+    name: "Dr. Eleanor Vance"
+    email: "eleanor.vance@museum.edu"
+  }
+  artworks[1]{
+    artist: "Dionysios Krousthis"
+    title: "Fisherman's Delight"
+    year_created: 1923
+    medium: "Terracotta"
+    dimensions{
+      height_cm: 25
+      width_cm: 38
+      depth_cm: 8
+    }
+    provenance{
+      previous_owners: ["Private Collection, Athens", "National Archaeological Museum, Athens"]
+      acquisition_date: "1925-07-15"
+    }
+    on_display: true
+    tags: ["Aegean", "Pottery", "Ancient Greece", "Terracotta"]
+  }
+  opening_date: "2024-03-15"
+}

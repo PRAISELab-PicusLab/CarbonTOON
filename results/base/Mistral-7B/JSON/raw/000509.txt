@@ -1,0 +1,69 @@
+{
+  "game": {
+    "title": "Chrono Legends: Echoes of Time",
+    "release_year": 2023,
+    "developer": {
+      "name": "Nexus Studios",
+      "founded": 2010
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2023-11-15",
+        "features": [
+          {
+            "feature_name": "crossplay",
+            "is_multiplayer_supported": true
+          },
+          {
+            "feature_name": "cloud_saves",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation 5",
+        "release_date": "2023-12-20",
+        "features": [
+          {
+            "feature_name": "DualSense_haptic_feedback",
+            "is_multiplayer_supported": true
+          }
+        ]
+      }
+    ],
+    "genres": [
+      "RPG",
+      "Adventure",
+      "Fantasy"
+    ],
+    "ratings": {
+      "ESRB": "T",
+      "PEGI": "16"
+    },
+    "awards": [
+      {
+        "award_name": "Game of the Year",
+        "year": 2024
+      },
+      {
+        "award_name": "Best Story",
+        "year": 2024
+      }
+    ],
+    "characters": [
+      {
+        "name": "Kael",
+        "role": "protagonist"
+      },
+      {
+        "name": "Lyria",
+        "role": "companion"
+      },
+      {
+        "name": "Malrik",
+        "role": "antagonist"
+      }
+    ]
+  }
+}

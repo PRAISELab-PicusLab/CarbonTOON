@@ -1,0 +1,25 @@
+artifact:
+  name: Ancient Vase of the Gods
+  origin:
+    civilization: Ancient Greek
+    era: Bronze Age
+  description: A intricately decorated vase discovered in the ruins of an ancient temple, symbolizing the mythological stories of the time.
+  discovery:
+    date: 2022-07-25
+    location:
+      latitude: 37.9717
+      longitude: 23.7315
+    team[2]:
+      - member_name: Dr. Maria Rodriguez
+        role: Archaeologist
+      - member_name: Dr. John Taylor
+        role: Historian
+  materials[2]:
+    - type: clay
+      percentage: 80
+    - type: gold
+      percentage: 20
+  dimensions:
+    height_cm: 25
+    width_cm: 18
+    depth_cm: 10

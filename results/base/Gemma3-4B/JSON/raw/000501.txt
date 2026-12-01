@@ -1,0 +1,59 @@
+{
+  "museum": {
+    "name": "The Grand Art Haven",
+    "location": {
+      "address": "123 Main Street",
+      "city": "Artville",
+      "country": "USA"
+    },
+    "established_year": 1928,
+    "director": {
+      "name": "Evelyn Reed",
+      "tenure_years": 15
+    },
+    "galleries": [
+      {
+        "title": "Renaissance Masters",
+        "theme": "European Art from 1400-1600",
+        "artworks": [
+          {
+            "title": "The Starry Night",
+            "artist": "Vincent van Gogh",
+            "year_created": 1889,
+            "medium": "Oil on Canvas",
+            "dimensions": {
+              "height_cm": 73.7,
+              "width_cm": 92.1
+            }
+          },
+          {
+            "title": "Mona Lisa",
+            "artist": "Leonardo da Vinci",
+            "year_created": 1503,
+            "medium": "Oil on Poplar Panel",
+            "dimensions": {
+              "height_cm": 77,
+              "width_cm": 53
+            }
+          }
+        ]
+      },
+      {
+        "title": "Modern Expressions",
+        "theme": "20th and 21st Century Art",
+        "artworks": [
+          {
+            "title": "Persistence of Memory",
+            "artist": "Salvador Dalí",
+            "year_created": 1931,
+            "medium": "Oil on Canvas",
+            "dimensions": {
+              "height_cm": 24.1,
+              "width_cm": 33
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

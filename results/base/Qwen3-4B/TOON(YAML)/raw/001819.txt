@@ -1,0 +1,23 @@
+exhibit:
+  title: "Impressionist Revival: A Collection of Timeless masterpieces"
+  curator:
+    name: "Dr. Elise M. Varnum"
+    contact_email: "curator@impressionistrevival.com"
+  opening_date: "2026-01-10"
+  closing_date: "2026-01-15"
+  artworks[0]:
+    artist: "Pierre Lefebvre"
+    title: "Dawn at Véritas"
+    year_created: 1897
+    medium: "Oil on canvas"
+    dimensions:
+      height_cm: 72.4
+      width_cm: 96.1
+    provenance:
+      previous_owners:
+        - "Museum of Modern Art, New York (1985-2001)"
+        - "Private collection, France (1963-1985)"
+      acquisition_date: "2001-03-14"
+    on_loan: false
+    gallery_location:
+      room_number: "203"

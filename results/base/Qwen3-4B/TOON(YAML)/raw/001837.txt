@@ -1,0 +1,26 @@
+ecosystem:
+  name: Lumina Tundra
+  location:
+    region: Arctic Circle
+    country: Greenland
+  climate:
+    type: Temperate
+    average_temperature_celsius: 1.5
+  flora:
+    - species: Lumina Bloom
+      population_estimate: 1200
+      conservation_status: Vulnerable
+  fauna:
+    - species: Arctic Stag
+      population_estimate: 450
+      diet: herbivore
+      notable_behaviors:
+        - migrates during ice formation
+        - uses bioluminescent signals
+  research_projects:
+    - title: Biodiversity Survey
+      lead_scientist: Dr. Elara M. Voss
+      start_year: 2021
+    - title: Climate Resilience
+      lead_scientist: Dr. Kaelen R. Sorensen
+      start_year: 2020

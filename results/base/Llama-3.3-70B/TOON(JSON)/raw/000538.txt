@@ -1,0 +1,20 @@
+creature:
+  name: Emberwing
+  species: Aviarius Ignis
+  age: 5
+  traits:
+    color: Crimson
+    size: Medium
+    abilities[2]:
+      - name: Fire Breath
+        power_level: 8
+      - name: Smoke Shield
+        power_level: 6
+  habitat:
+    region: Volcanic Mountains
+    climate: Arid
+    features[2]:
+      - type: Lava River
+        description: A river of molten lava that flows through the heart of the volcanic mountains, providing a source of heat and light for the creature.
+      - type: Underground Cave
+        description: A network of caves and tunnels that crisscross beneath the mountains, offering the creature a cool and sheltered place to rest and hide.

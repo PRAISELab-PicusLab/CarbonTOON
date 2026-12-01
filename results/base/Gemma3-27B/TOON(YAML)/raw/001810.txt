@@ -1,0 +1,56 @@
+exhibit:
+  title: "Chromatic Echoes"
+  curator:
+    name: "Dr. Evelyn Reed"
+    contact:
+      email: "evelyn.reed@artinstitute.org"
+      phone: "+1-555-123-4567"
+  opening_date: "2024-03-15"
+  closing_date: "2024-06-20"
+  rooms[2]:
+    - name: "Hall of Abstraction"
+      theme: "Exploring Non-Representational Forms"
+      artworks[3]:
+        - artist: "Kazimir Malevich"
+          title: "Black Square"
+          year: 1915
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 105.0
+            width_cm: 105.0
+          provenance: "Initially owned by Malevich, then transferred to the Tretyakov Gallery."
+        - artist: "Piet Mondrian"
+          title: "Composition with Red, Blue and Yellow"
+          year: 1930
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 48.7
+            width_cm: 45.5
+          provenance: "Private collection, acquired in 1950."
+        - artist: "Wassily Kandinsky"
+          title: "Improvisation 28"
+          year: 1912
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 70.0
+            width_cm: 99.0
+          provenance: "Acquired from a German art dealer in 1938."
+    - name: "Sculptural Interplay"
+      theme: "Form and Space in Three Dimensions"
+      artworks[2]:
+        - artist: "Constantin Brancusi"
+          title: "Bird in Space"
+          year: 1923
+          medium: "Bronze"
+          dimensions:
+            height_cm: 54.0
+            width_cm: 20.0
+          provenance: "Estate of Brancusi, donated in 1957"
+        - artist: "Barbara Hepworth"
+          title: "Pierced Form"
+          year: 1958
+          medium: "Bronze"
+          dimensions:
+            height_cm: 183.0
+            width_cm: 30.0
+          provenance: "Collection of the Tate, London"

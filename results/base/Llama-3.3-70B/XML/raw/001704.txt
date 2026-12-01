@@ -1,0 +1,69 @@
+<recipe>
+  <title>Creamy Tomato Pasta Bake</title>
+  <author>
+    <name>Emily J. Miller</name>
+    <contact>
+      <email>emily.miller@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Penne Pasta</name>
+      <quantity>250.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Cherry Tomatoes</name>
+      <quantity>200.0</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Fresh Basil</name>
+      <quantity>20.0</quantity>
+      <unit>grams</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Preheat the oven to 180°C (350°F) and cook the penne pasta according to the package instructions until al dente.</description>
+      <duration_minutes>12</duration_minutes>
+      <tools>
+        <tool>
+          <name>Oven</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Large Pot</name>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>In a large skillet, heat some olive oil over medium heat and sauté the cherry tomatoes until they start to release their juices.</description>
+      <duration_minutes>8</duration_minutes>
+      <tools>
+        <tool>
+          <name>Large Skillet</name>
+          <required>true</required>
+        </tool>
+        <tool>
+          <name>Wooden Spoon</name>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>420</calories>
+    <fat_grams>22.5</fat_grams>
+    <protein_grams>18.2</protein_grams>
+  </nutrition>
+  <tags>
+    <tag>Pasta</tag>
+    <tag>Italian</tag>
+    <tag>Vegetarian</tag>
+  </tags>
+</recipe>

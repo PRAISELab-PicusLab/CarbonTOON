@@ -1,0 +1,29 @@
+creature:
+  species: "Lumiflora Sylvani"
+  habitat:
+    region: "The Emerald Canopy, Xylos"
+    climate: "Temperate rainforest with bioluminescent flora"
+  appearance:
+    color: "Iridescent emerald and sapphire"
+    size: "1.5 meters"
+  abilities:
+    primary: "Photosynthetic camouflage"
+    secondary: "Limited telepathic communication with plant life"
+  diet:
+    type: "Herbivore"
+    frequency: "Every 48 hours, coinciding with peak bioluminescence"
+  behavior:
+    social_structure: "Small family units of 3-5 individuals"
+    active_hours: "Nocturnal"
+  offspring:
+    count: 2
+    list:
+      - name: "Lyra"
+        age: 6
+        traits:
+          - "Larger bioluminescent patches"
+          - "Increased sensitivity to vibrations"
+          - "Slightly faster growth rate"
+  discovery:
+    year: 2023
+    discoverer: "Dr. Aris Thorne and the Xylos Expedition Team"

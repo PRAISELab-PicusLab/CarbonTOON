@@ -1,0 +1,22 @@
+exhibit:
+  title: The Ancient World
+  opening_date: 2025-01-01
+  closing_date: 2025-06-30
+  curator:
+    name: Dr. Jane Smith
+    contact:
+      email: curator@example.com
+      phone: +1-555-123-4567
+  artifacts[1]:
+    - name: Ancient Vase
+      origin: Greece
+      year: 500
+      materials[2]: ceramic,glaze
+      dimensions:
+        height_cm: 30.5
+        width_cm: 20
+        depth_cm: 20
+      on_loan: true
+      loan_info:
+        institution: National Archaeological Museum
+        return_date: 2025-12-31

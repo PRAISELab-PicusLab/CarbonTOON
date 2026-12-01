@@ -1,0 +1,23 @@
+name: Andromeda
+discoveryYear: 1920
+type: spiral
+stars[2]:
+  - name: Alpha
+    spectralClass: G
+    ageMillionYears: 4600
+    massSolar: 1.1
+    planets[1]:
+      - name: Alpha b
+        hasLife: false
+        orbitalPeriod: 1.5
+        massEarths: 0.8
+        atmosphere:
+          composition: "N2,O2"
+          pressureAtm: 1.0
+        moons[1]{name,diameterKm,discoveryDate}:
+          Luna,3474,2025-01-01
+  - name: Beta
+    spectralClass: K
+    ageMillionYears: 7000
+    massSolar: 0.8
+    planets[0]:

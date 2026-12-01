@@ -1,0 +1,27 @@
+creature {
+  name: "Xylar-7"
+  species: "Silicate Sentinel"
+  origin {
+    planet: "Kryll Prime"
+    galaxy: "Andromeda VII"
+  }
+  physiology {
+    height: 250
+    weight: 150
+    limbs: 6
+  }
+  abilities {
+    name: "Sonic Resonance"
+    powerLevel: 85
+    type: "physical"
+    cooldownSeconds: 5
+  }
+  equipment {
+    itemName: "Shardblade"
+    rarity: "rare"
+    acquiredFrom: "Kryll Prime Ruins"
+    enchantments {
+      effect: "Amplified Damage"
+    }
+  }
+}

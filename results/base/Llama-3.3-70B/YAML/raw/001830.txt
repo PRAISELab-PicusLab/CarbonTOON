@@ -1,0 +1,27 @@
+artifact:
+  name: Artifact of the Ancients
+  origin:
+    culture: Ancient Civilization
+    period: Bronze Age
+  materials:
+    primary: Copper
+    secondary:
+      - Gold
+      - Wood
+  dimensions:
+    height_cm: 50.5
+    width_cm: 20.2
+    depth_cm: 10.1
+  current_location:
+    museum: National Museum of History
+    room: Gallery 3
+    display_case: Case 12
+  inscriptions:
+    - language: Ancient Tongue
+      text: Textus antiquus
+      translation: Ancient text
+  provenance:
+    history:
+      - owner: John Doe
+        date_acquired: 2020-01-01
+        method_of_acquisition: Purchase

@@ -1,0 +1,41 @@
+<creature>
+  <name>Zyxor the Voidwalker</name>
+  <species>Nebulon</species>
+  <age>142</age>
+  <origin>
+    <planet>Xypharion</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Teleportation</type>
+      <level>8</level>
+      <description>Can instantly move between dimensions with high accuracy</description>
+    </ability>
+    <ability>
+      <type>Energy Absorption</type>
+      <level>6</level>
+      <description>Absorbs cosmic energy to replenish vitality</description>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Orbix</name>
+      <species>Stellar Sprite</species>
+      <bondStrength>0.95</bondStrength>
+    </companion>
+    <companion>
+      <name>Glyph</name>
+      <species>Quantum Entity</species>
+      <bondStrength>0.88</bondStrength>
+    </companion>
+  </companions>
+  <physiology>
+    <height>215</height>
+    <weight>180.5</weight>
+    <coloration>
+      <primary>Violet</primary>
+      <secondary>Silver</secondary>
+    </coloration>
+  </physiology>
+</creature>[/INST]

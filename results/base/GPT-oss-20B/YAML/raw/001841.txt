@@ -1,0 +1,23 @@
+artifact:
+  name: "Statue of the Sun God"
+  type: "statue"
+  discovery_date: "1923-05-14"
+  origin:
+    civilization: "Maya"
+    era: "Classic Period"
+    location:
+      latitude: 17.1234
+      longitude: -88.5678
+  materials:
+    - name: "Limestone"
+      percentage: 70
+    - name: "Gold leaf"
+      percentage: 30
+  dimensions:
+    height_cm: 250
+    width_cm: 80
+  features:
+    - description: "Intricate bas-relief depicting celestial motifs."
+      significance: "Shows advanced astronomical knowledge."
+    - description: "Polished surface with gold leaf accents."
+      significance: "Indicates high status and wealth of the patron."

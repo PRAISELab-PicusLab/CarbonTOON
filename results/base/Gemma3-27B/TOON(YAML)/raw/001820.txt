@@ -1,0 +1,47 @@
+ecosystem:
+  name: The Emerald Canopy
+  location:
+    region: Amazon Rainforest, Brazil
+    latitude: -3.4667
+    longitude: -62.2000
+  climate:
+    type: Tropical Rainforest
+    average_temperature_celsius: 26.5
+    rainfall_mm_per_year: 2300
+  species[3]:
+    - common_name: Scarlet Macaw
+      scientific_name: Ara macao
+      population_estimate: 5000
+      conservation_status: Least Concern
+      diet: Fruits, nuts, seeds
+      notable_adaptations[2]:
+        - Strong beak for cracking nuts
+        - Bright plumage for communication
+        - Zygodactyl feet for climbing
+      sightings[1]:
+        - date: 2024-03-15
+          location_description: Near the Rio Negro riverbank
+    - common_name: Jaguar
+      scientific_name: Panthera onca
+      population_estimate: 800
+      conservation_status: Vulnerable
+      diet: Large mammals, reptiles
+      notable_adaptations[2]:
+        - Powerful jaws for subduing prey
+        - Camouflage coat for ambush hunting
+        - Excellent swimmer
+      sightings[1]:
+        - date: 2024-04-22
+          location_description: Deep within the primary forest
+    - common_name: Poison Dart Frog
+      scientific_name: Dendrobates tinctorius
+      population_estimate: 15000
+      conservation_status: Least Concern
+      diet: Insects, arthropods
+      notable_adaptations[2]:
+        - Bright coloration as a warning signal
+        - Toxic skin secretions for defense
+        - Parental care of tadpoles
+      sightings[1]:
+        - date: 2024-05-10
+          location_description: On a bromeliad leaf in the understory

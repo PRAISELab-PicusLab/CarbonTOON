@@ -1,0 +1,33 @@
+{
+  "artifact": {
+    "name": "Veneziabean-127",
+    "type": "ornament",
+    "discovery": {
+      "date": "2026-01-09",
+      "location": {
+        "latitude": 41.8781,
+        "longitude": 12.5684
+      },
+      "team": [
+        {
+          "member_name": "Dr. Elena Marconi",
+          "role": "archaeologist",
+          "experience_years": 20
+        }
+      ]
+    },
+    "materials": ["ceramic", "gold", "ivory"],
+    "dimensions": {
+      "height_cm": 15.5,
+      "width_cm": 10.2,
+      "depth_cm": 5.8
+    },
+    "hypotheses": [
+      {
+        "theory": "The artifact served as a ritual object for water purification ceremonies",
+        "proposed_by": "Dr. Marconi and the Venetian Archaeological Society",
+        "evidence": "Associated with pre-Romanic water sources and symbolic carvings of aquatic deities"
+      }
+    ]
+  }
+}

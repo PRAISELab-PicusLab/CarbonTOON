@@ -1,0 +1,43 @@
+<book>
+  <title>The Shadow of the Wind</title>
+  <author>
+    <name>Carlos Ruiz Zafón</name>
+    <birthYear>1964</birthYear>
+  </author>
+  <publication>
+    <year>2001</year>
+    <publisher>Planeta</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Historical Fiction</name>
+      <popularity>85</popularity>
+    </genre>
+    <genre>
+      <name>Mystery</name>
+      <popularity>78</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>The Cemetery of Forgotten Books</title>
+      <pages>42</pages>
+    </chapter>
+    <chapter>
+      <title>The Shadow of the Wind</title>
+      <pages>35</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>Literary Reviewer</reviewer>
+      <rating>5</rating>
+      <date>2023-10-15</date>
+    </review>
+    <review>
+      <reviewer>Bookworm</reviewer>
+      <rating>4.5</rating>
+      <date>2023-11-20</date>
+    </review>
+  </reviews>
+</book>

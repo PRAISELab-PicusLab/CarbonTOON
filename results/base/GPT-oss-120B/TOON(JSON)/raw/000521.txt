@@ -1,0 +1,26 @@
+museum:
+  name: Grand Hall Museum
+  location:
+    city: Eldoria
+    country: Fantasia
+  established_year: 1890
+  director:
+    name: Dr. Lila Hart
+    tenure_years: 7
+  departments[1]:
+    - name: Ancient Artifacts
+      head: Prof. Orion Vale
+      collections[2]:
+        - title: Golden Scepter
+          year_acquired: 1912
+          artist: Unknown
+          medium: Gold
+          on_display: true
+        - title: Marble Statue of Athena
+          year_acquired: 1950
+          artist: Hellenic Workshop
+          medium: Marble
+          on_display: false
+  opening_hours:
+    weekdays: 9:00-17:00
+    weekends: 10:00-16:00

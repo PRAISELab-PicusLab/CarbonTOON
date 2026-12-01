@@ -1,0 +1,23 @@
+creature:
+  name: Zorath
+  species: Draconian
+  age: 120
+  habitat:
+    type: forest
+    location: Emerald Vale
+    temperature: 22.5
+  abilities[2]{name,level,cooldown}:
+    Fire Breath,8,30
+    Healing Aura,5,120
+  appearance:
+    height: 250
+    color: crimson
+    markings: scales and spikes
+  history:
+    origin: Born from the molten core of a dying star
+    majorEvents[2]{eventName,year}:
+      First Flight,1023
+      Battle of the North,1045
+  relationships[2]{relationType,individual}:
+    friend,Eldric the Wise
+    rival,Drake the Shadow

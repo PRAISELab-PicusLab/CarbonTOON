@@ -1,0 +1,45 @@
+{
+  "artifact": {
+    "name": "The Scepter of Anubis",
+    "discovery_date": "1998-05-12",
+    "origin": {
+      "civilization": "Ancient Egyptian",
+      "location": "Thebes, Egypt"
+    },
+    "materials": [
+      {
+        "type": "Gold",
+        "purity": 95.3
+      },
+      {
+        "type": "Lapis Lazuli",
+        "purity": 87.5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 35.2,
+      "width_cm": 8.7,
+      "depth_cm": 3.1
+    },
+    "features": [
+      {
+        "description": "Intricate hieroglyphics depicting the pharaoh's journey to the afterlife",
+        "estimated_age_years": 3200
+      },
+      {
+        "description": "Carved head of Anubis with detailed features",
+        "estimated_age_years": 3200
+      }
+    ],
+    "current_location": {
+      "museum": "British Museum",
+      "display_case": "Room 62, Case 14"
+    },
+    "historical_significance": {
+      "summary": "This scepter was used in burial ceremonies to guide the pharaoh's soul to the afterlife, representing the power of Anubis, the god of the dead.",
+      "references": [
+        "Smith, J. (2005). Ancient Egyptian Artifacts. Oxford University Press."
+      ]
+    }
+  }
+}

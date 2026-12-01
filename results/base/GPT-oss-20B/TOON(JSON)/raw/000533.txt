@@ -1,0 +1,19 @@
+planet:
+  name: Kepler-442b
+  type: terrestrial
+  discovery:
+    year: 2015
+    method: transit
+  atmosphere:
+    composition[3]: N2,CO2,Ar
+    pressure: 101.3
+  surface:
+    temperature_c: 22
+    gravity_ms2: 9.8
+  moons[1]:
+    - name: Luna
+      diameter_km: 3474
+      orbital_period_days: 27.3
+      features[1]:
+        - type: crater
+          description: Large impact crater on the far side

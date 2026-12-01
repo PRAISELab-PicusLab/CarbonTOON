@@ -1,0 +1,27 @@
+mysteryBox:
+  name: "The Obsidian Enigma"
+  origin: "Lost Archives of Eldoria"
+  discovery:
+    date: "2024-10-27"
+    location: "Ruins of Veridian Peak"
+  contents[1]:
+    itemName: "Amulet of Whispers"
+    itemType: "Ancient Artifact"
+    properties:
+      weight: 0.25
+      isMagical: true
+      material: "Obsidian and Silver"
+    history[2]:
+      - event: "Forged by the Shadowmancer, Zarthus"
+        year: -1200
+      - event: "Used in the Ritual of Binding"
+        year: -500
+      - event: "Lost during the Great Cataclysm"
+        year: 100
+  seal:
+    isIntact: false
+    sealedBy: "Archmage Valerius"
+    dateSealed: "1485-03-15"
+  estimatedValue:
+    currency: "Aurum"
+    amount: 15000

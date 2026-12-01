@@ -1,0 +1,40 @@
+{
+  "creature": {
+    "name": "Xylar",
+    "species": "Crystalline Sentient",
+    "origin": {
+      "planet": "Ky'than",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Energy Manipulation",
+        "description": "Can absorb and redirect various forms of energy.",
+        "power_level": 85
+      },
+      {
+        "type": "Telepathic Communication",
+        "description": "Capable of direct mind-to-mind communication across vast distances.",
+        "power_level": 92
+      }
+    ],
+    "appearance": {
+      "height_cm": 250,
+      "skin_color": "Iridescent Blue",
+      "eye_count": 3
+    },
+    "history": {
+      "first_sighting": "2342-07-15",
+      "known_encounters": [
+        {
+          "location": "Sector Gamma-9",
+          "date": "2342-07-15"
+        },
+        {
+          "location": "Research Outpost 42",
+          "date": "2345-03-20"
+        }
+      ]
+    }
+  }
+}

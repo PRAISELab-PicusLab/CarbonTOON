@@ -1,0 +1,48 @@
+recipe:
+  title: Spicy Mango Salsa Chicken
+  author:
+    name: Anya Sharma
+    contact:
+      email: a.sharma@example.com
+  ingredients[4]:
+    - name: Chicken Breast
+      quantity: 2
+      unit: lbs
+    - name: Mangoes
+      quantity: 2
+      unit: "whole"
+    - name: Red Onion
+      quantity: 0.5
+      unit: cup
+    - name: Cilantro
+      quantity: 0.25
+      unit: cup
+  steps[3]:
+    - description: Dice mangoes and red onion. Chop cilantro.
+      duration:
+        minutes: 15
+      tools[2]:
+        - toolName: Knife
+          required: true
+        - toolName: Cutting Board
+          required: true
+    - description: Combine diced mangoes, red onion, and chopped cilantro in a bowl.
+      duration:
+        minutes: 5
+      tools[1]:
+        - toolName: Bowl
+          required: true
+    - description: Sear chicken breasts in a pan until cooked through. Serve with salsa.
+      duration:
+        minutes: 20
+      tools[1]:
+        - toolName: Pan
+          required: true
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 25
+  metadata:
+    cuisine: Mexican
+    difficulty: easy
+    published: "2024-10-27T10:00:00Z"

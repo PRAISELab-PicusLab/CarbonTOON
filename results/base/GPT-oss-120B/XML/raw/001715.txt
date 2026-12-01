@@ -1,0 +1,54 @@
+<creature>
+  <name>Xel'ara Vorthex</name>
+  <species>Luminaris</species>
+  <origin>
+    <planet>Zyphor</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telepathy</type>
+      <description>Projects thoughts across interstellar distances.</description>
+      <level>9</level>
+    </ability>
+    <ability>
+      <type>Bioluminescence</type>
+      <description>Emits radiant light patterns for communication and camouflage.</description>
+      <level>7</level>
+    </ability>
+    <ability>
+      <type>Phase Shift</type>
+      <description>Temporarily phases out of normal space to avoid obstacles.</description>
+      <level>8</level>
+    </ability>
+  </abilities>
+  <physical_traits>
+    <height>210</height>
+    <weight>85</weight>
+    <eye_color>iridescent violet</eye_color>
+    <limbs>
+      <count>6</count>
+      <type>tentacle</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <birth_date>2985-03-22</birth_date>
+    <events>
+      <event>
+        <title>Hatching</title>
+        <year>2985</year>
+        <impact>Emergence from egg, marking the start of life.</impact>
+      </event>
+      <event>
+        <title>First Contact</title>
+        <year>3000</year>
+        <impact>Established communication with human explorers.</impact>
+      </event>
+      <event>
+        <title>Galactic Council Election</title>
+        <year>3015</year>
+        <impact>Elected as ambassador for the Luminaris species.</impact>
+      </event>
+    </events>
+  </history>
+</creature>

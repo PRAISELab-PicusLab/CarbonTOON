@@ -1,0 +1,64 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Sarah Johnson</name>
+    <role>home cook</role>
+  </author>
+  <ingredients>
+    <item>
+      <name>Chicken breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Green curry paste</name>
+      <quantity>3</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>milliliters</unit>
+    </item>
+    <item>
+      <name>Bamboo shoots</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Heat 1 tablespoon of oil in a pan and sauté the chicken until browned.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>pan, spatula</tools>
+    </step>
+    <step>
+      <instruction>Add the green curry paste and cook for 1 minute until fragrant.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>spoon</tools>
+    </step>
+    <step>
+      <instruction>Pour in the coconut milk and bring to a simmer.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>pot, ladle</tools>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <tags>
+      <tag>spicy</tag>
+      <tag>curry</tag>
+      <tag>dinner</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+    <macros>
+      <protein>35</protein>
+      <carbohydrates>20</carbohydrates>
+      <fat>25</fat>
+    </macros>
+  </nutrition>
+</recipe>

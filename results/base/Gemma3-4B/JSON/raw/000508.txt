@@ -1,0 +1,50 @@
+{
+  "species": {
+    "name": "Silvanus nocturnus",
+    "habitat": {
+      "type": "forest",
+      "climate": "temperate",
+      "continents": [
+        "North America",
+        "Europe",
+        "Asia"
+      ]
+    },
+    "lifespan": {
+      "average_years": 65,
+      "max_recorded": 88
+    },
+    "diet": {
+      "primary": "Insects",
+      "secondary": [
+        "Berries",
+        "Nuts"
+      ]
+    },
+    "appearance": {
+      "size": {
+        "length_cm": 25,
+        "weight_kg": 1.8
+      },
+      "coloration": [
+        "Dark Brown",
+        "Gray",
+        "Black"
+      ]
+    },
+    "behavior": {
+      "migration_patterns": "Null",
+      "social_structure": "Solitary"
+    },
+    "discovery": {
+      "date": "2023-10-27T10:30:00Z",
+      "discoverers": [
+        {
+          "name": "Dr. Evelyn Reed",
+          "affiliation": "University of Blackwood",
+          "contribution": "Lead researcher on nocturnal fauna"
+        }
+      ]
+    }
+  }
+}

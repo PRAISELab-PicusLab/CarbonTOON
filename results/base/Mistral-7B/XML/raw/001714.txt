@@ -1,0 +1,34 @@
+<planet>
+  <name>Xypharion</name>
+  <type>gas giant</type>
+  <discovery>
+    <year>2045</year>
+    <method>telescopic spectroscopy</method>
+  </discovery>
+  <atmosphere>
+    <composition>hydrogen, helium, methane, ammonia</composition>
+    <pressure>150.5</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Vexis</name>
+      <diameter>3420</diameter>
+      <discovery_date>2047-03-15</discovery_date>
+      <features>
+        <feature>
+          <type>crater</type>
+          <description>Impact crater with a diameter of 120 km</description>
+        </feature>
+        <feature>
+          <type>ridge</type>
+          <description>Long mountain ridge stretching across the equator</description>
+        </feature>
+      </features>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <radius>65000</radius>
+    </ring>
+  </rings>
+</planet>

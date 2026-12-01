@@ -1,0 +1,37 @@
+<recipe>
+  <title>Classic Spaghetti Bolognese</title>
+  <author>
+    <name>Jane Doe</name>
+    <id>12345</id>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Ground Beef</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+      <optional>false</optional>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Boil water in a large pot, add a pinch of salt, and cook spaghetti until al dente.</description>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <description>In a separate pan, brown the ground beef, then add tomato sauce and simmer for 15 minutes.</description>
+      <duration_minutes>15</duration_minutes>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>550</calories>
+    <protein_grams>28.5</protein_grams>
+    <fat_grams>22.0</fat_grams>
+    <carbs_grams>65.0</carbs_grams>
+  </nutrition>
+</recipe>

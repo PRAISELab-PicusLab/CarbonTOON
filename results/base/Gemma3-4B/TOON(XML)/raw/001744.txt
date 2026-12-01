@@ -1,0 +1,40 @@
+planet {
+  name: "Xylos"
+  orbitalPeriod: 420
+  year: 2242
+  method: "Radio Astronomy"
+  telescope: "Arecibo Observatory"
+  atmosphere {
+    composition: "Nitrogen, Helium, Argon"
+    pressure: 105
+    temperature: 290
+  }
+  moons {
+    moon {
+      name: "Luna Xylos"
+      diameter: 1000
+      orbitalPeriod: 60
+      discoveredBy: "Dr. Aris Thorne"
+      discoveryDate: "2077-03-15"
+    }
+    moon {
+      name: "Silvanus"
+      diameter: 500
+      orbitalPeriod: 120
+      discoveredBy: "Dr. Lyra Vance"
+      discoveryDate: "2080-11-02"
+    }
+  }
+  surface {
+    features {
+      name: "The Obsidian Scar"
+      coordinates: "34.5N, 12.2W"
+      type: "Canyon"
+    }
+    features {
+      name: "Mount Cinder"
+      coordinates: "28.1S, 8.9E"
+      type: "Mountain"
+    }
+  }
+}

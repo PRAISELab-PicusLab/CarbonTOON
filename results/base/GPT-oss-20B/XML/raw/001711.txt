@@ -1,0 +1,43 @@
+<creature>
+  <name>Drakara</name>
+  <species>Fire Drake</species>
+  <age>120</age>
+  <habitat>
+    <region>Volcanic Highlands</region>
+    <climate>Arid, scorching</climate>
+    <resources>Molten lava, rare minerals, ember crystals</resources>
+  </habitat>
+  <abilities>
+    <ability>
+      <type>Flight</type>
+      <level>8</level>
+      <description>Can soar above the clouds, generating heat waves.</description>
+    </ability>
+    <ability>
+      <type>Invisibility</type>
+      <level>5</level>
+      <description>Can cloak itself in smoke to evade detection.</description>
+    </ability>
+  </abilities>
+  <appearance>
+    <color>Crimson</color>
+    <size>Large, 30 feet long</size>
+    <distinctiveMarkings>Glowing ember veins along the spine</distinctiveMarkings>
+  </appearance>
+  <history>
+    <origin>Born from the heart of a dormant volcano</origin>
+    <legend>It is said that the Drakara guarded the ancient Ember Crown, a relic of fire spirits.</legend>
+  </history>
+  <relationships>
+    <relationship>
+      <relatedTo>Flame Warden</relatedTo>
+      <relationshipType>Ally</relationshipType>
+      <duration>Centuries</duration>
+    </relationship>
+    <relationship>
+      <relatedTo>Stone Golem</relatedTo>
+      <relationshipType>Rival</relationshipType>
+      <duration>200 years</duration>
+    </relationship>
+  </relationships>
+</creature>

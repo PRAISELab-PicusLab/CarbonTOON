@@ -1,0 +1,4 @@
+creature:
+  name: Xylos
+  species: Sylvanius arboris
+  age:

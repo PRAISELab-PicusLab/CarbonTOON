@@ -1,0 +1,50 @@
+<creature>
+  <name>Thalorix</name>
+  <species>Draconyx sylvanus</species>
+  <age>342</age>
+  <habitat>
+    <type>forest</type>
+    <location>Emerald Vale</location>
+    <temperature>22.5</temperature>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Leaf Whisper</name>
+      <level>8</level>
+      <cooldown>12.0</cooldown>
+    </ability>
+    <ability>
+      <name>Stone Scale</name>
+      <level>6</level>
+      <cooldown>30.5</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>215.3</height>
+    <color>emerald green</color>
+    <markings>golden spiraled patterns along the spine</markings>
+  </appearance>
+  <history>
+    <origin>Born from the heart of the ancient World Tree</origin>
+    <majorEvents>
+      <event>
+        <eventName>First Flight</eventName>
+        <year>1024</year>
+      </event>
+      <event>
+        <eventName>Alliance with the Elven Council</eventName>
+        <year>1158</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>friend</relationType>
+      <individual>Lyris the Silver Elf</individual>
+    </relationship>
+    <relationship>
+      <relationType>rival</relationType>
+      <individual>Gorath the Iron Basilisk</individual>
+    </relationship>
+  </relationships>
+</creature>

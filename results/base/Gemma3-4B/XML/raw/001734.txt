@@ -1,0 +1,54 @@
+<creature>
+  <name>Xylar-7</name>
+  <species>Chrono-Lurker</species>
+  <origin>
+    <planet>Kryllos</planet>
+    <galaxy>Andromeda VII</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>agility</type>
+      <description>Exceptional speed and reflexes, allowing for rapid movement and evasion.</description>
+      <rarity>rare</rarity>
+    </trait>
+    <trait>
+      <type>camouflage</type>
+      <description>Ability to blend seamlessly with its surroundings, rendering it nearly invisible.</description>
+      <rarity>common</rarity>
+    </trait>
+    <trait>
+      <type>temporal distortion</type>
+      <description>Minor manipulation of local time, creating brief pockets of slowed or accelerated time.</description>
+      <rarity>very rare</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Temporal Shift</name>
+      <level>8</level>
+      <cooldown>60</cooldown>
+    </ability>
+    <ability>
+      <name>Chrono-Pulse</name>
+      <level>5</level>
+      <cooldown>120</cooldown>
+    </ability>
+    <ability>
+      <name>Phase Walk</name>
+      <level>3</level>
+      <cooldown>30</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>250</height>
+    <color>iridescent blue</color>
+    <appendages>
+      <count>6</count>
+      <type>tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2347-03-15T14:32:00Z</date>
+    <discovered_by>Dr. Aris Thorne</discovered_by>
+  </discovery>
+</creature>

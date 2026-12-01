@@ -1,0 +1,97 @@
+<recipe>
+  <title>Classic Lemon Garlic Pasta</title>
+  <author>
+    <name>Maria Rossi</name>
+    <role>chef</role>
+  </author>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>easy</difficulty>
+    <servings>4</servings>
+    <tags>pasta</tags>
+    <tags>quick</tags>
+    <tags>vegetarian</tags>
+  </metadata>
+  <ingredients>
+    <item>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Olive Oil</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Garlic Cloves</name>
+      <quantity>4</quantity>
+      <unit>pieces</unit>
+    </item>
+    <item>
+      <name>Lemon Juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Parmesan Cheese</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Fresh Parsley</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Salt</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </item>
+    <item>
+      <name>Black Pepper</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </item>
+  </ingredients>
+  <steps>
+    <item>
+      <instruction>Boil a large pot of salted water and cook spaghetti until al dente.</instruction>
+      <duration_minutes>10</duration_minutes>
+      <tools>pot, stove, colander</tools>
+    </item>
+    <item>
+      <instruction>While pasta cooks, heat olive oil in a skillet over medium heat.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>skillet, stove</tools>
+    </item>
+    <item>
+      <instruction>Add minced garlic and sauté until fragrant, about 1 minute.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>skillet, spatula</tools>
+    </item>
+    <item>
+      <instruction>Stir in lemon juice, salt, and pepper, then remove from heat.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>skillet, spatula</tools>
+    </item>
+    <item>
+      <instruction>Drain pasta and toss with the lemon garlic sauce.</instruction>
+      <duration_minutes>2</duration_minutes>
+      <tools>colander, skillet, spatula</tools>
+    </item>
+    <item>
+      <instruction>Serve topped with grated Parmesan and chopped parsley.</instruction>
+      <duration_minutes>1</duration_minutes>
+      <tools>plate, spoon</tools>
+    </item>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <macros>
+      <protein>12</protein>
+      <carbohydrates>68</carbohydrates>
+      <fat>14</fat>
+    </macros>
+  </nutrition>
+</recipe>

@@ -1,0 +1,25 @@
+planet[1]{
+  name: "Xylos"
+  type: "Terrestrial"
+  orbitalPeriod: 420.5
+  atmosphere{
+    composition: "Nitrogen, Oxygen, Argon"
+    pressure: 1.2
+    temperature: 298.15
+  }
+  moons[1]{
+    name: "Luna Xylos"
+    diameter: 1000
+    hasWater: true
+    discovery{
+      year: 2342
+      method: "Telescopic"
+    }
+  }
+  lifeforms[1]{
+    species: "Silvanus"
+    population: 12000000
+    intelligenceLevel: "Sentient"
+    firstObserved: "2077-03-15T10:30:00.000Z"
+  }
+}

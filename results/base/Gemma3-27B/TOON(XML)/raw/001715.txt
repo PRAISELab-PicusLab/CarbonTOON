@@ -1,0 +1,32 @@
+creature:
+  name: Xylar'thos
+  species: Kryllian
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  abilities[3]:
+    - type: Telekinesis
+      description: Ability to move objects with the mind.
+      level: 8
+    - type: Energy Projection
+      description: Can emit blasts of concentrated energy.
+      level: 6
+    - type: Shapeshifting
+      description: Limited ability to alter physical form.
+      level: 4
+  physical_traits:
+    height: 210.5
+    weight: 85.2
+    eye_color: Violet
+    limbs:
+      count: 6
+      type: Tentacle
+  history:
+    birth_date: "2342-07-15T00:00:00Z"
+    events[2]:
+      - title: First Contact
+        year: 2360
+        impact: Established diplomatic relations with the Earth Federation.
+      - title: Kryllian Civil War
+        year: 2375
+        impact: Led to a period of political instability on Kryllos.

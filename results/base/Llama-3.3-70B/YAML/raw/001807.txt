@@ -1,0 +1,31 @@
+creature:
+  name: Xhk'kht
+  species: "Xenarthra extraterrestris"
+  origin:
+    planet: Zorvath
+    galaxy: Andromeda
+  abilities:
+    - type: Energy Projection
+      description: The ability to project concentrated blasts of energy from the hands.
+      power_level: 8
+    - type: Telepathy
+      description: The ability to read and communicate through thoughts.
+      power_level: 6
+  physical_traits:
+    height_cm: 250
+    coloration: Iridescent blue and green scales
+    limbs:
+      count: 6
+      types:
+        - arm
+        - tentacle
+        - clawed leg
+  history:
+    first_sighting:
+      date: "2022-07-15T14:30:00Z"
+      location: Planet Kepler-62f
+    known_encounters:
+      - date: "2023-03-20T10:45:00Z"
+        description: A peaceful encounter where the creature shared knowledge of its planet's ecosystem.
+      - date: "2024-01-01T00:00:00Z"
+        description: A defensive encounter where the creature used its energy projection ability to deter an approaching spacecraft.

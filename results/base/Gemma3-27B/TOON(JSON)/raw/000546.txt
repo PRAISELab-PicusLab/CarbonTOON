@@ -1,0 +1,38 @@
+ecosystem:
+  name: "The Emerald Canopy"
+  location:
+    latitude: 10.5
+    longitude: -75.2
+  climate:
+    type: "Tropical Rainforest"
+    average_temperature_celsius: 27.8
+  flora[2]:
+    - species: "Heliconia psittacorum"
+      population_estimate: 50000
+      is_endangered: false
+    - species: "Ceiba pentandra"
+      population_estimate: 2000
+      is_endangered: true
+  fauna[2]:
+    - species: "Panthera onca"
+      population_estimate: 150
+      is_nocturnal: false
+    - species: "Dendrobates tinctorius"
+      population_estimate: 10000
+      is_nocturnal: true
+  researchers[3]:
+    - name: "Dr. Anya Sharma"
+      field_of_study: "Botany"
+      years_active: 12
+    - name: "Dr. Ben Carter"
+      field_of_study: "Zoology"
+      years_active: 8
+    - name: "Dr. Chloe Lee"
+      field_of_study: "Ecology"
+      years_active: 15
+    - name: "Dr. David Rodriguez"
+      field_of_study: "Climatology"
+      years_active: 5
+  historical_events[1]:
+    - year: 1985
+      description: "Initial discovery of a rare orchid species."

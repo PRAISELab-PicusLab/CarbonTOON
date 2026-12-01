@@ -1,0 +1,20 @@
+creature:
+  name: Zorblax-9
+  species: Xenobiotic Arthropod
+  origin:
+    planet: Korvath-7
+    galaxy: Celestara Galaxy
+  abilities[3]{ability_name,power_level,cooldown_seconds}:
+    Laser Pulse,75,10
+    Telekinetic Grab,85,30
+    Aurora Shield,60,5
+  appearance:
+    height_cm: 250
+    skin_color: iridescent violet
+    eye_count: 8
+  inventory[1]{item_name,quantity,rarity}:
+    Quantum Lens,1,rare
+  allies[3]{name,relationship}:
+    Siranth,mentor
+    Zygrax,rival
+    Vrak,friend

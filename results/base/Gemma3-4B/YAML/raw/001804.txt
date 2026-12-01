@@ -1,0 +1,56 @@
+garden:
+  name: "Willow Creek Botanical Garden"
+  location:
+    city: "Oak Haven"
+    country: "USA"
+  size_sq_meters: 125000
+  established_year: 1988
+  sections:
+    - section_name: "Rose Garden"
+      plants:
+        - species: "Rosa hybrid"
+          age_years: 5
+          height_cm: 120
+          is_perennial: true
+          flowering_months: ["June", "July", "August"]
+          last_watered: "2023-10-26"
+          fertilizer_type: "Rose Food"
+        - species: "Rosa chinensis"
+          age_years: 12
+          height_cm: 150
+          is_perennial: true
+          flowering_months: ["May", "June"]
+          last_watered: "2023-10-20"
+          fertilizer_type: "Balanced Fertilizer"
+    - section_name: "Japanese Garden"
+      plants:
+        - species: "Acer palmatum"
+          age_years: 8
+          height_cm: 80
+          is_perennial: true
+          flowering_months: ["May"]
+          last_watered: "2023-10-28"
+          fertilizer_type: "Acidic Fertilizer"
+        - species: "Azalea indica"
+          age_years: 3
+          height_cm: 60
+          is_perennial: true
+          flowering_months: ["June", "July"]
+          last_watered: "2023-10-22"
+          fertilizer_type: "Azalea Mix"
+    - section_name: "Native Plant Meadow"
+      plants:
+        - species: "Rudbeckia hirta"
+          age_years: 2
+          height_cm: 30
+          is_perennial: true
+          flowering_months: ["July", "August"]
+          last_watered: "2023-10-27"
+          fertilizer_type: "None"
+        - species: "Echinacea purpurea"
+          age_years: 7
+          height_cm: 75
+          is_perennial: true
+          flowering_months: ["June", "July"]
+          last_watered: "2023-10-24"
+          fertilizer_type: "Balanced Fertilizer"

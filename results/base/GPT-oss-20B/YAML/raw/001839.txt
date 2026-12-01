@@ -1,0 +1,29 @@
+creature:
+  name: "Luminox"
+  species: "Aetherwing"
+  age: 42
+  habitat:
+    type: "forest"
+    location: "Elderglen Glade"
+    features:
+      - "bioluminescent foliage"
+      - "misty canopy"
+      - "echoing waterfalls"
+  abilities:
+    - name: "Photon Burst"
+      description: "Releases a concentrated burst of light to disorient predators."
+      power_level: 8
+    - name: "Echo Cloak"
+      description: "Creates a sound-based camouflage that masks movement."
+      power_level: 6
+  diet:
+    primary_food: "nectar"
+    secondary_foods:
+      - "insects"
+      - "small amphibians"
+    feeding_times:
+      - "06:30"
+      - "18:45"
+  social_behavior:
+    group_size: 7
+    hierarchy: "alpha-led"

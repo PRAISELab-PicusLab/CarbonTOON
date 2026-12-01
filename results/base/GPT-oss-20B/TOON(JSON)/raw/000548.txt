@@ -1,0 +1,24 @@
+artifact:
+  name: Terracotta Warrior
+  origin:
+    culture: Han Dynasty
+    period: Eastern Han
+    discovery_date: 1974-05-12
+  materials:
+    primary: Terracotta
+    secondary: null
+  dimensions:
+    height_cm: 170
+    width_cm: 30
+    depth_cm: 20
+  features[2]:
+    - description: Intricate facial features
+      estimated_age_years: 2000
+      condition: intact
+    - description: Partial damage to left arm
+      estimated_age_years: 2000
+      condition: fragmented
+  exhibition_history[1]:
+    - location: National Museum of China
+      start_date: 2010-01-01
+      end_date: 2010-12-31

@@ -1,0 +1,43 @@
+<book>
+  <title>Echoes of Tomorrow</title>
+  <author>
+    <name>Lena Marquez</name>
+    <birthYear>1978</birthYear>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Stellar Press</publisher>
+  </publication>
+  <genres>
+    <genre>
+      <name>Science Fiction</name>
+      <popularity>85</popularity>
+    </genre>
+    <genre>
+      <name>Philosophical Fiction</name>
+      <popularity>70</popularity>
+    </genre>
+  </genres>
+  <chapters>
+    <chapter>
+      <title>Arrival</title>
+      <pages>12</pages>
+    </chapter>
+    <chapter>
+      <title>Revelation</title>
+      <pages>15</pages>
+    </chapter>
+  </chapters>
+  <reviews>
+    <review>
+      <reviewer>John Doe</reviewer>
+      <rating>4.5</rating>
+      <date>2023-07-15</date>
+    </review>
+    <review>
+      <reviewer>Jane Smith</reviewer>
+      <rating>4.0</rating>
+      <date>2023-07-20</date>
+    </review>
+  </reviews>
+</book>

@@ -1,0 +1,36 @@
+<planet>
+  <name>Xylophia-IV</name>
+  <type>Ice Giant</type>
+  <orbitalPeriod>427.32</orbitalPeriod>
+  <discovery year="2087">
+    <method>Transit</method>
+    <discoverer>Dr. Maria Rodriguez</discoverer>
+  </discovery>
+  <atmosphere>
+    <composition>Methane, Ammonia, Water Vapor</composition>
+    <pressure>2.5</pressure>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Nexar</name>
+      <diameter>1234</diameter>
+      <hasSubsurfaceOcean>true</hasSubsurfaceOcean>
+    </moon>
+    <moon>
+      <name>Vylonia</name>
+      <diameter>567</diameter>
+      <hasSubsurfaceOcean>false</hasSubsurfaceOcean>
+    </moon>
+  </moons>
+  <rings>
+    <hasRings>true</hasRings>
+    <ring>
+      <width>1000</width>
+      <composition>Ice Particles, Rock Debris</composition>
+    </ring>
+    <ring>
+      <width>500</width>
+      <composition>Dust, Frozen Methane</composition>
+    </ring>
+  </rings>
+</planet>

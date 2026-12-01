@@ -1,0 +1,26 @@
+creature:
+  species: Luminaris Luxurians
+  habitat:
+    region: Tropical Archipelago
+    climate: Humid Tropical
+  appearance:
+    color: Iridescent Blue
+    size: 30 centimeters
+  abilities:
+    primary: Bioluminescence
+    secondary: Enhanced Low-Light Vision
+  diet:
+    type: Omnivore
+    frequency: Daily
+  behavior:
+    social_structure: Colony
+    active_hours: Nocturnal
+  offspring:
+    count: 3
+    list[1]:
+      - name: Lux
+        age: 6 months
+        traits[3]: Playful, Curious, Agile
+  discovery:
+    year: 2022
+    discoverer: Dr. Maria Rodriguez

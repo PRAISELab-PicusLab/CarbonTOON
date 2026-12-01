@@ -1,0 +1,15 @@
+galaxy:
+  name: Milky Way
+  discoveryYear: 1969
+  type: spiral
+  stars[3]{name,spatialPosition,spectralClass,ageMillionYears,massSolar}:
+    Sol[0][0.5,5]: G,4500,1.0
+    Betelgeuse[1,-0.5]: B,7.85,14.2
+    Rigel[2,3.2]: B,2.9,12.3
+  planets[3]{name,hasLife,orbitalPeriod,massEarths,atmosphere.composition,atmosphere.pressureAtm}:
+    Terra[true,1.0,1.0]: nitrogen,oxygen,1.0
+    Jupiter[false,11.86,318.0]: hydrogen,helium,1.0
+    Venus[false,0.62,0.1,1.0]: carbon dioxide,carbon monoxide,9.0
+  moons[2]{name,diameterKm,discoveryDate}:
+    Luna[3474.5,1969-07-20]
+    Europa[3121.6,1979-07-11]

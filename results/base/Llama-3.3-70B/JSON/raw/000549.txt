@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Golden Chariot",
+    "origin": {
+      "culture": "Ancient Egyptian",
+      "period": "New Kingdom"
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "quantity_grams": 500
+      },
+      {
+        "type": "wood",
+        "quantity_grams": 2000
+      }
+    ],
+    "dimensions": {
+      "height_cm": 100,
+      "width_cm": 50,
+      "depth_cm": 20
+    },
+    "features": [
+      {
+        "description": "Intricately designed wheels",
+        "estimated_age_years": 3000
+      },
+      {
+        "description": "Elaborate golden decorations",
+        "estimated_age_years": 3200
+      }
+    ],
+    "current_location": {
+      "museum": "The Egyptian Museum",
+      "room": "Gallery 2",
+      "display_case": "Case 14"
+    }
+  }
+}

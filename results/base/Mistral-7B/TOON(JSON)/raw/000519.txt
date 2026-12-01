@@ -1,0 +1,23 @@
+name: Zorvath
+species: Xylothian
+origin:
+  planet: Xyloth
+  galaxy: Andromeda
+abilities[2]:
+  - type: Telepathy
+    description: Can read and manipulate the thoughts of others within a 500-meter radius
+    power_level: 85
+  - type: Energy Absorption
+    description: Absorbs and converts ambient energy into personal power
+    power_level: 70
+appearance:
+  height_cm: 210
+  skin_color: Emerald Green
+  eye_count: 4
+history:
+  first_sighting: 2015-03-15
+  known_encounters[2]:
+    - location: Earth's Moon
+      date: 2015-03-15
+    - location: Mars Colony
+      date: 2020-07-22

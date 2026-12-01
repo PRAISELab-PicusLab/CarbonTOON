@@ -1,0 +1,23 @@
+creature:
+  name: "Zorvath the Voidwalker"
+  species: "Nebulon"
+  origin:
+    planet: "Xyphar-7"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Void Manipulation"
+      strength: 8
+    - type: "Teleportation"
+      strength: 5
+  companions:
+    - name: "Kryll"
+      species: "Starwhisper"
+      bond_level: 7
+    - name: "Vexis"
+      species: "Quantum Sprite"
+      bond_level: 9
+  artifacts:
+    - name: "Aether Core"
+      power_level: 10
+    - name: "Chronos Shard"
+      power_level: 7

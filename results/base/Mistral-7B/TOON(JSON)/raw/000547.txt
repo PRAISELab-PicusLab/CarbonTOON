@@ -1,0 +1,21 @@
+creature:
+  name: Lumispar
+  species: Noctilucis Vesperis
+  age: 12
+  habitat:
+    region: Whispering Dunes
+    climate: arid
+  abilities[2]:
+    - type: bioluminescence
+      power_level: 7
+    - type: echolocation
+      power_level: 5
+  appearance:
+    size: medium
+    color_pattern: iridescent scales with bioluminescent stripes
+  diet:
+    primary_foods[2]: small desert rodents, nocturnal insects
+    hunting_methods[2]: ambush, stealth
+  social_behavior:
+    group_size: 5
+    hierarchy_level: alpha

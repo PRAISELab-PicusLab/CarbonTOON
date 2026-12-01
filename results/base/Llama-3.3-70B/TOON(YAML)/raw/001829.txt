@@ -1,0 +1,20 @@
+exhibit:
+  name: Masterpieces of the Century
+  curator: Dr. Maria Rodriguez
+  opening_date: 2024-03-01
+  rooms[1]:
+    - title: Modern Art
+      artworks[1]:
+        - artist: John Smith
+          title: The Cityscape
+          year: 1950
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 120
+            width_cm: 90
+            depth_cm: null
+          provenance: Purchased from the artist in 1960
+          on_loan: true
+          loan_details:
+            lender: The Metropolitan Museum of Art
+            return_date: 2025-01-01

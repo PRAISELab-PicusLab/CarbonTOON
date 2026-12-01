@@ -1,0 +1,29 @@
+museum:
+  name: "The Aesthete's Hall"
+  location:
+    address: "123 Artisan's Square"
+    city: "Verona"
+    country: "Era-2026"
+  established_year: 1987
+  director:
+    name: "Ludovico Verrazano"
+    tenure_years: 14
+  galleries[1]:
+    title: "Renaissance Requiem"
+    theme: "Elegy to the Golden Age"
+    artworks[2]:
+      title: "Lament of the Sable Stag"
+      artist: "Eleni Tzoukala"
+      year_created: 1842
+      medium: "Gouache on vellum"
+      dimensions:
+        height_cm: 73.2
+        width_cm: 54.6
+    artworks[1]:
+      title: "Eclipse of the Doves"
+      artist: "Friedrich Wieden"
+      year_created: 1891
+      medium: "Tempera on panel"
+      dimensions:
+        height_cm: 61.5
+        width_cm: 42.8

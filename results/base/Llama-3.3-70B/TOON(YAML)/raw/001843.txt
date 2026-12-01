@@ -1,0 +1,25 @@
+festival:
+  name: Electric Storm
+  location:
+    city: Los Angeles
+    venue: LA Memorial Sports Arena
+  dates:
+    start: 2024-09-15
+    end: 2024-09-17
+  lineup[2]:
+    - artist: The Echo Wave
+      set_time: 20:00
+      stage: Main Stage
+      special_guests: []
+    - artist: Starlight Serenade
+      set_time: 22:30
+      stage: Wave Stage
+      special_guests: [Luna Night, Max Star]
+  tickets:
+    types[1]:
+      - category: General Admission
+        price: 99.99
+        availability: 5000
+  sponsors:
+    main: Storm Beverages
+    secondary: [SoundWave Audio, LA Weekly]

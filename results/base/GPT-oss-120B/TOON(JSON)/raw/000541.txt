@@ -1,0 +1,33 @@
+museum:
+  name: Example Museum
+  established_year: 1900
+  director: Jane Doe
+  location:
+    city: Example City
+    country: Exampleland
+  opening_hours:
+    weekdays: 09:00-17:00
+    weekends: 10:00-18:00
+  exhibits[2]:
+    - title: Starry Night
+      artist: Vincent van Gogh
+      year_created: 1889
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      on_display: true
+      provenance[1]:
+        - owner: Museum of Modern Art
+          acquisition_date: 1941-10-01
+    - title: Mona Lisa
+      artist: Leonardo da Vinci
+      year_created: 1503
+      medium: Oil on poplar panel
+      dimensions:
+        height_cm: 77
+        width_cm: 53
+      on_display: false
+      provenance[1]:
+        - owner: Louvre Museum
+          acquisition_date: 1797-01-01

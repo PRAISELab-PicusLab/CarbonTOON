@@ -1,0 +1,21 @@
+planet:
+  name: "Xyphar-7"
+  orbitalPeriod: 382.4
+  discovery:
+    year: 2145
+    method: "gravitational microlensing"
+    telescope: "James Webb Space Telescope"
+  atmosphere:
+    composition: "hydrogen, helium, methane, ammonia"
+    pressure: 12.3
+    temperature: 110
+  moons[1]:
+    - name: "Veyla"
+      diameter: 1200
+      orbitalPeriod: 4.2
+      discoveredBy: "Dr. Elara Voss"
+      discoveryDate: "2048-03-15"
+  surface:
+    features[1]:
+      - type: "crater"
+        coordinates: "45.2N, 180.5E"

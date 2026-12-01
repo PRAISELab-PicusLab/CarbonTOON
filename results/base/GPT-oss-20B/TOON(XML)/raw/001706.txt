@@ -1,0 +1,71 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Giovanni Rossi
+    contact:
+      email: giovanni.rossi@example.com
+  ingredients[6]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Pancetta,100,grams
+    Egg,2,eggs
+    Parmesan,50,grams
+    Salt,1,tsp
+    Black Pepper,0.5,tsp
+  steps[5]:
+    - description: Boil water, add spaghetti, cook 8 minutes.
+      duration:
+        minutes: 10
+      tools[5]:
+        - toolName: Pot
+          required: true
+        - toolName: Pan
+          required: true
+        - toolName: Bowl
+          required: false
+        - toolName: Whisk
+          required: true
+        - toolName: Spoon
+          required: false
+    - description: Fry pancetta until crisp.
+      duration:
+        minutes: 5
+      tools[2]:
+        - toolName: Pan
+          required: true
+        - toolName: Spoon
+          required: false
+    - description: Beat eggs and parmesan.
+      duration:
+        minutes: 2
+      tools[2]:
+        - toolName: Bowl
+          required: false
+        - toolName: Whisk
+          required: true
+    - description: Combine spaghetti with pancetta and egg mixture.
+      duration:
+        minutes: 3
+      tools[2]:
+        - toolName: Bowl
+          required: false
+        - toolName: Spoon
+          required: false
+    - description: Season with salt and pepper.
+      duration:
+        minutes: 1
+      tools[2]:
+        - toolName: Bowl
+          required: false
+        - toolName: Spoon
+          required: false
+  nutrition:
+    calories: 650
+    fat:
+      grams: 25
+    protein:
+      grams: 30
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    published:
+      date: 2023-08-15

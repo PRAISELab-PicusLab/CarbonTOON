@@ -1,0 +1,20 @@
+artifact:
+  name: Mesopotamian Cylinder Seal
+  origin:
+    civilization: Sumerian
+    epoch: Early Dynastic Period
+  materials[2]{type,provenance}:
+    - Mica,Local Mines
+    - Lapis Lazuli,Lazistan (modern-day Iran)
+  dimensions:
+    height_cm: 3.2
+    width_cm: 1.8
+    depth_cm: 0.6
+  features[3]{description,estimated_age_years}:
+    Depicts a hunting scene, likely of a royal hunt.","2900"
+    Features intricate carvings of animals and human figures.","2880"
+    Includes a stylized depiction of a seated figure holding a scepter.","2700"
+  inscriptions:
+    language: Sumerian
+    text: “Dinanna bēl-aniŠtiš-šeš...nam-lugal imušama...bi-šarrat-ga-ga...māraqi ša iš-teš-šar-ra...lu…”
+    translation: "Dinanna, son of Bēl-aniŠtiš-šeš...king of Ur...in the palace...of the marsh in the city of Mesharra..."

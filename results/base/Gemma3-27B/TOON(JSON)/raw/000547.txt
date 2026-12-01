@@ -1,0 +1,21 @@
+creature:
+  name: Skyfin
+  species: Aeroplanktonis volans
+  age: 15
+  habitat:
+    region: The Azure Expanse
+    climate: Temperate, high-altitude
+  abilities[2]:
+    - type: Bioluminescence
+      power_level: 7
+    - type: Atmospheric Adaptation
+      power_level: 9
+  appearance:
+    size: medium
+    color_pattern: Iridescent blue and silver
+  diet:
+    primary_foods[3]: Cloud plankton, aerial insects, sun-motes
+    hunting_methods[2]: Aerial pursuit, filter-feeding, sonic disruption
+  social_behavior:
+    group_size: 8
+    hierarchy_level: beta

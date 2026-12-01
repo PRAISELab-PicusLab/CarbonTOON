@@ -1,0 +1,22 @@
+creature:
+  name: Zyphor-Prime
+  species: Xenomorph
+  origin:
+    planet: Krylon
+    galaxy: Andromeda
+  traits[3]{type,description,rarity}:
+    agility,"High agility in low gravity environments",common
+    camouflage,"Can blend into surroundings",rare
+    regeneration,"Rapid tissue regeneration after injury",legendary
+  abilities[2]{name,level,cooldown}:
+    "Phase Shift",5,12.5
+    "Quantum Pulse",3,8.0
+  appearance:
+    height: 250.0
+    color: emerald
+    appendages:
+      count: 4
+      type: tentacle
+  discovery:
+    date: "2025-07-14T12:00:00Z"
+    discovered_by: "Dr. Elena Voss"

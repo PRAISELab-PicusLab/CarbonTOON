@@ -1,0 +1,19 @@
+recipe:
+  title: "Spaghetti Carbonara"
+  author:
+    name: Giuseppe Rossi
+    contact:
+      email: g.rossi@example.com
+  ingredients[2]{name,quantity,unit}:
+    Spaghetti,400,grams
+    Pancetta,100,grams
+  steps[2]{description,duration_minutes}:
+    Boil spaghetti according to package instructions.,8
+    Mix pancetta with eggs and Parmesan.,5
+  metadata:
+    cuisine: Italian
+    difficulty: easy
+    tags[2]: Italian,pasta
+  nutrition:
+    calories: 700
+    protein_grams: 25

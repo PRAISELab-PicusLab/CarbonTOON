@@ -1,0 +1,19 @@
+creature:
+  name: Ember
+  species: Dragon
+  age: 250
+  attributes:
+    height: 300
+    color: Red
+    abilities[3]: Fire Breath,Flight,Regeneration
+  habitat:
+    location: Mountains
+    climate: Temperate
+    resources[2]: Water,Minerals
+  companions[2]:
+    - name: Frost
+      species: Wolf
+      bond_level: 8
+    - name: Onyx
+      species: Panther
+      bond_level: 9

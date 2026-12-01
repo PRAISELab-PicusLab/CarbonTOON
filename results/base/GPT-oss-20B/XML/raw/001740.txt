@@ -1,0 +1,50 @@
+<creature>
+  <name>Zephyrus</name>
+  <species>Draconic Sylph</species>
+  <age>128</age>
+  <habitat>
+    <type>forest</type>
+    <location>Verdant Vale</location>
+    <temperature>22.5</temperature>
+  </habitat>
+  <abilities>
+    <ability>
+      <name>Wind Whisper</name>
+      <level>9</level>
+      <cooldown>12.5</cooldown>
+    </ability>
+    <ability>
+      <name>Storm Summon</name>
+      <level>7</level>
+      <cooldown>30</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>250</height>
+    <color>emerald</color>
+    <markings>silver veins along wings</markings>
+  </appearance>
+  <history>
+    <origin>Born from the first gust of the Great Gale</origin>
+    <majorEvents>
+      <event>
+        <eventName>First Flight</eventName>
+        <year>1890</year>
+      </event>
+      <event>
+        <eventName>Alliance with the Moonlit Council</eventName>
+        <year>1905</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>friend</relationType>
+      <individual>Liora the Moonlit Sage</individual>
+    </relationship>
+    <relationship>
+      <relationType>rival</relationType>
+      <individual>Drakos the Emberwing</individual>
+    </relationship>
+  </relationships>
+</creature>

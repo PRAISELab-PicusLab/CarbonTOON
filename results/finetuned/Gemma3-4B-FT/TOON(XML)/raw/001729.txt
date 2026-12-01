@@ -1,0 +1,21 @@
+creature:
+  name: Xylos-734
+  species: Kryllian Resonance Being
+  origin:
+    planet: Aethel Prime
+    galaxy: Cygnus X-1
+  physiology:
+    height: 225
+    weight: 180
+    limbs: 6
+  abilities[3]{name,powerLevel,type,cooldownSeconds}:
+    Resonance Blast,75,physical,5
+    Temporal Shift,40,psychic,10
+    Energy Redirect,30,elemental,2
+  equipment[2]{itemName,rarity,acquiredFrom,enchantments[2]{effect}}::
+    Phase Shifter,Rare,Aethel Prime Market,
+      Phase Lock
+      Phase Burst
+    Quantum Stabilizer,Legendary,Starfall Excavation Site,
+      Stabilization Field
+      Energy Dampening

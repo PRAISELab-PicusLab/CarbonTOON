@@ -1,0 +1,34 @@
+museum:
+  name: The Grand Antiquity Museum
+  location:
+    city: Athens
+    country: Greece
+  established_year: 1888
+  director:
+    name: Dr. Elara Vance
+    tenure_years: 12
+  galleries[1]:
+    - title: Ancient Greek Pottery
+      theme: Minoan and Mycenaean ceramics
+      artworks[3]:
+        - title: Bull-Leaping Fresco Fragment
+          artist: Unknown
+          year_created: 1500
+          medium: Fresco
+          dimensions:
+            height_cm: 45.0
+            width_cm: 60.0
+        - title: Warrior Vase
+          artist: Kleophon
+          year_created: 700
+          medium: Ceramic
+          dimensions:
+            height_cm: 50.0
+            width_cm: 30.0
+        - title: Amphora with Black Figures
+          artist: Ergotimos and Kleitias
+          year_created: 600
+          medium: Ceramic
+          dimensions:
+            height_cm: 65.0
+            width_cm: 40.0

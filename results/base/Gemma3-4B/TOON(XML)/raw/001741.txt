@@ -1,0 +1,38 @@
+planet {
+  name: "Kepler-186f"
+  mass: 5.6e24
+  orbit {
+    distance: 0.41
+    period: 130
+  }
+  atmosphere {
+    composition: "Nitrogen, Oxygen, Argon"
+    pressure: 101.3
+  }
+  moons {
+    moon[0] {
+      name: "Luna Nova"
+      radius: 1737
+      discovered_by: "Dr. Evelyn Reed"
+      discovery_date: "2024-07-15"
+    }
+    moon[1] {
+      name: "Silvanus"
+      radius: 720
+      discovered_by: "Professor Alistair Finch"
+      discovery_date: "2023-11-02"
+    }
+  }
+  rings {
+    ring[0] {
+      inner_radius: 20000
+      outer_radius: 30000
+      composition: "Ice, Dust"
+    }
+    ring[1] {
+      inner_radius: 40000
+      outer_radius: 50000
+      composition: "Rock, Metal"
+    }
+  }
+}

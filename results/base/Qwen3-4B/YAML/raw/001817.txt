@@ -1,0 +1,24 @@
+artifact:
+  name: "Cassian Vase"
+  origin:
+    civilization: "Mycenacean"
+    era: "14th century BCE"
+  composition:
+    - type: "clay"
+      percentage: 75
+    - type: "lapis lazuli"
+      percentage: 25
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 14.8
+  discovery:
+    location:
+      country: "Greece"
+      site: "Myceon"
+    date: "2011-03-15"
+  features:
+    - description: "elaborate black-figure painting"
+      is_unique: true
+    - description: "rarely used in funerary contexts"
+      is_unique: false

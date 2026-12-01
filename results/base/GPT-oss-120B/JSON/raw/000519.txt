@@ -1,0 +1,40 @@
+{
+  "creature": {
+    "name": "Xel'ara",
+    "species": "Luminaris",
+    "origin": {
+      "planet": "Nebulon IX",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Photon Manipulation",
+        "description": "Can bend and emit high‑energy photons for offensive and defensive purposes.",
+        "power_level": 87
+      },
+      {
+        "type": "Temporal Shift",
+        "description": "Briefly slows or accelerates time within a localized field.",
+        "power_level": 73
+      }
+    ],
+    "appearance": {
+      "height_cm": 215.5,
+      "skin_color": "iridescent teal",
+      "eye_count": 4
+    },
+    "history": {
+      "first_sighting": "2145-07-12T03:45:00Z",
+      "known_encounters": [
+        {
+          "location": "Orbiting Research Station Alpha",
+          "date": "2145-07-12T03:45:00Z"
+        },
+        {
+          "location": "Crystal Caves of Nebulon IX",
+          "date": "2146-03-08T14:20:00Z"
+        }
+      ]
+    }
+  }
+}

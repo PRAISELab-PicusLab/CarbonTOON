@@ -1,0 +1,16 @@
+creature:
+  name: Zephyrus
+  species: Draconian
+  age: 342
+  traits:
+    color: crimson
+    size: large
+    abilities[2]{name,power_level}:
+      Flame Breath,9
+      Shadow Step,7
+  habitat:
+    region: Ember Vale
+    climate: arid
+    features[2]{type,description}:
+      River,A molten river flows through the valley.
+      Cave,A vast cavern houses ancient relics.

@@ -1,0 +1,46 @@
+museum:
+  name: "The Azure Gallery"
+  location:
+    city: "New Veridia"
+    country: "Aethelgard"
+  founding_year: 1957
+  director:
+    full_name: "Dr. Aris Thorne"
+    tenure_years: 12
+  exhibits:
+    - title: "Celestial Bloom"
+      artist: "Lyra Novacaine"
+      year_created: 2042
+      medium: "Lumiflora and Glass"
+      dimensions:
+        height_cm: 180
+        width_cm: 120
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Estate of Silas Blackwood"
+          - "The Novacaine Collective"
+        acquisition_date: "2045-09-15"
+    - title: "Echoes of the Void"
+      artist: "Jax Meridian"
+      year_created: 1998
+      medium: "Digital Sculpture"
+      dimensions:
+        height_cm: 300
+        width_cm: 200
+      on_display: false
+      provenance:
+        previous_owners:
+          - "Private Collector - Anya Sharma"
+        acquisition_date: "2010-03-22"
+    - title: "Chromatic Drift"
+      artist: "Ren Aethel"
+      year_created: 2015
+      medium: "Oil on Canvas"
+      dimensions:
+        height_cm: 90
+        width_cm: 150
+      on_display: true
+      provenance:
+        previous_owners: []
+        acquisition_date: "2016-01-05"

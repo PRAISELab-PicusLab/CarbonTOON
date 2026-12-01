@@ -1,0 +1,46 @@
+<planet>
+  <name>Xylos</name>
+  <mass>1.8</mass>
+  <orbital_period>420.5</orbital_period>
+  <distance_from_star>1.2</distance_from_star>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon</composition>
+    <pressure>1.5</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>25</temperature>
+      </layer>
+      <layer>
+        <name>Stratosphere</name>
+        <altitude_range>12-50</altitude_range>
+        <temperature>-10</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna-X</name>
+      <diameter>350</diameter>
+      <discovered_by>Dr. Aris Thorne</discovered_by>
+      <discovery_date>2342-07-15</discovery_date>
+    </moon>
+    <moon>
+      <name>Nyx-Prime</name>
+      <diameter>210</diameter>
+      <discovered_by>Commander Eva Rostova</discovered_by>
+      <discovery_date>2345-11-03</discovery_date>
+    </moon>
+  </moons>
+  <rings>
+    <ring>
+      <composition>Ice and Dust</composition>
+      <radius>15000</radius>
+    </ring>
+    <ring>
+      <composition>Silicate Particles</composition>
+      <radius>22000</radius>
+    </ring>
+  </rings>
+</planet>

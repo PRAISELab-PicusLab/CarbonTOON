@@ -1,0 +1,18 @@
+expedition:
+  mission_name: Deep Sea Abyssal Survey 2026
+  launch_date: 2026-03-15
+  duration_days: 45
+  crew[2]:
+    - name: Dr. Marina Cortez
+      role: Marine Biologist
+      age: 38
+      skills[3]: diving,genomics,submersible piloting
+    - name: Lt. Kai Nakamura
+      role: Submersible Pilot
+      age: 32
+      skills[2]: navigation,mechanical repair
+  cargo:
+    manifest_id: CARGO-2026-03-15-001
+    items[2]{item_name,quantity,weight_kg}:
+      Hydrophone Array,5,250.5
+      Sample Containers,200,1200

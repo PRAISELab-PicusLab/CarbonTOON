@@ -1,0 +1,17 @@
+recipe:
+  title: Spicy Peanut Tofu with Mango Salsa
+  cuisine: Thai-Korean Fusion
+  difficulty: easy
+  prep_time_minutes: 30
+  cook_time_minutes: 15
+  ingredients[1]{name,quantity,unit}:
+    Tofu,125,grams
+    Peanut Butter,2,tablespoons
+    Mango,1,cup (chopped)
+    Ginger,0.05,grams
+  steps[1]{instruction,duration_minutes,tools}:
+    Press tofu to remove excess moisture.,10,Tofu Press
+  nutrition.calories: 330
+  nutrition.protein_grams: 18
+  nutrition.carbs_grams: 25
+  nutrition.fat_grams: 11

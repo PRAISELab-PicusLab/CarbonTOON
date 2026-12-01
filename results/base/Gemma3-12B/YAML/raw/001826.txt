@@ -1,0 +1,29 @@
+creature:
+  name: "Xylar-7 of the Kryll Dynasty"
+  species: "Kryllian"
+  origin:
+    planet: "Zylthos"
+    galaxy: "Andromeda-Sigma"
+  abilities:
+    - ability_name: "Phase Shift"
+      power_level: 75
+      cooldown_seconds: 15
+    - ability_name: "Energy Blast"
+      power_level: 92
+      cooldown_seconds: 30
+    - ability_name: "Telepathic Communication"
+      power_level: 60
+      cooldown_seconds: 5
+  appearance:
+    height_cm: 210
+    skin_color: "Iridescent Blue"
+    eye_count: 3
+  inventory:
+    - item_name: "Zylthos Crystal"
+      quantity: 5
+      rarity: "rare"
+  allies:
+    - name: "Zorgon the Wise"
+      relationship: "mentor"
+    - name: "Lyra of Xantus"
+      relationship: "friend"

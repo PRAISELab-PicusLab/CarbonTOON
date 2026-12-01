@@ -1,0 +1,31 @@
+<planet>
+  <name>Venus-7</name>
+  <mass>1.5</mass>
+  <atmosphere>
+    <composition>Nitrogen, Oxygen, Argon, Carbon Dioxide</composition>
+    <pressure>90</pressure>
+    <layers>
+      <layer>
+        <name>Troposphere</name>
+        <altitude_range>0-12</altitude_range>
+        <temperature>-40</temperature>
+      </layer>
+    </layers>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna-1</name>
+      <diameter>1000</diameter>
+      <discovered_by>Astronomer X</discovered_by>
+      <discovery_date>2023-04-05</discovery_date>
+    </moon>
+  </moons>
+  <orbital_period>225</orbital_period>
+  <distance_from_star>1.2</distance_from_star>
+  <rings>
+    <ring>
+      <composition>Ice and Rock</composition>
+      <radius>50000</radius>
+    </ring>
+  </rings>
+</planet>

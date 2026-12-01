@@ -1,0 +1,22 @@
+creature:
+  name: Xel'ra Q'th
+  species: Zorblaxian
+  origin:
+    planet: Zyrgon
+    galaxy: Andromeda
+  abilities[3]{type,description,level}:
+    telepathy,"Read thoughts of nearby beings",8
+    shapeshift,"Assume form of any creature, up to medium size",7
+    plasma_blast,"Emit focused plasma burst, up to 30m range",9
+  physical_traits:
+    height: 210
+    weight: 85.5
+    eye_color: violet
+    limbs:
+      count: 6
+      type: tentacle
+  history:
+    birth_date: "3021-07-15"
+    events[2]{title,year,impact}:
+      First Contact,3025,"Established communication with humans, leading to alliance"
+      Galactic War,3033,"Played pivotal role in defeating the Xenth fleet"

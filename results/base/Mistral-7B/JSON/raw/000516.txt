@@ -1,0 +1,39 @@
+{
+  "exhibit": {
+    "title": "Modern Masters: A Retrospective",
+    "curator": {
+      "name": "Dr. Emily Carter",
+      "contact": {
+        "email": "emily.carter@museum.org",
+        "phone": "+1-212-555-1234"
+      }
+    },
+    "artworks": [
+      {
+        "artist": "Vincent van Gogh",
+        "title": "Starry Night",
+        "year_created": 1889,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 73.7,
+          "width_cm": 92.1,
+          "depth_cm": 0.3
+        },
+        "provenance": [
+          {
+            "owner": "Paul Gauguin",
+            "acquisition_date": "1890-01-15"
+          },
+          {
+            "owner": "Museum of Modern Art",
+            "acquisition_date": "1941-06-25"
+          }
+        ]
+      }
+    ],
+    "schedule": {
+      "opening_date": "2023-10-15",
+      "closing_date": "2024-03-31"
+    }
+  }
+}

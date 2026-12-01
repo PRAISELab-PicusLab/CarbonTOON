@@ -1,0 +1,31 @@
+recipe:
+  name: "Spicy Chicken Stir-Fry with Pineapple"
+  author:
+    name: Alice Johnson
+    id: author_123
+  ingredients[3]:
+    - name: "Chicken Breast"
+      quantity: 2
+      unit: "lbs"
+      optional: false
+    - name: Pineapple
+      quantity: 1
+      unit: "cup"
+      optional: false
+      - description: "Cut into bite-sized pieces."
+    - name: Red Bell Pepper
+      quantity: 2
+      unit: "medium"
+      optional: false
+  instructions[3]:
+    - description: "Dice the chicken into bite-sized pieces. Marinate in soy sauce and ginger for 15 minutes."
+      duration_minutes: 15
+    - description: "Stir-fry the chicken in a wok or large skillet over medium-high heat until cooked through."
+      duration_minutes: 8
+    - description: "Add the pineapple, red bell pepper, and stir-fry for another 5 minutes, until the vegetables are tender-crisp."
+      duration_minutes: 5
+  nutrition:
+    calories: 350
+    fat_grams: 12
+    protein_grams: 30
+  tags[2]: Asian,Dinner

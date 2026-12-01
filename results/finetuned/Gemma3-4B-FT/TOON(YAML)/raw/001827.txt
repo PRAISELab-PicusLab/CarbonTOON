@@ -1,0 +1,26 @@
+expedition:
+  team:
+    name: ARES VII Expedition
+    members[2]:
+      - full_name: Evelyn Reed
+        role: Pilot
+        skills[4]: Navigation,Aerobatics,Flight Systems Repair,Communications
+      - full_name: Jian Li
+        role: Biologist
+        skills[5]: Xenobotany,Xenogeology,Microbiology,Data Analysis,Geomorphology
+  destination:
+    planet: Kepler-186f
+    coordinates:
+      latitude: -34.5
+      longitude: 112.8
+  objectives:
+    primary: Analyze potential for sustainable life-support on Kepler-186f
+    secondary[2]: Document indigenous flora and fauna,Map geothermal activity
+  timeline:
+    departure_date: "2024-10-27"
+    estimated_arrival: "2025-04-15"
+  resources:
+    supplies:
+      food_kg: 300
+      water_liters: 1500
+    vehicles[2]: Ion Drive,Surface Rover

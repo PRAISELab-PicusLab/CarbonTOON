@@ -1,0 +1,21 @@
+museum:
+  name: "The Art of Eternity"
+  location:
+    city: "Venice"
+    country: "Italy"
+  founded_year: 1892
+  curators[1]:
+    name: "Ludovico di Varese"
+    specialty: "Renaissance Art"
+    years_of_experience: 45
+  exhibits[1]:
+    title: "The Star of the North"
+    artist: "Eduard van Hove"
+    year_created: 1872
+    medium: "Acrylic on canvas"
+    dimensions:
+      height_cm: 120.5
+      width_cm: 180.3
+    on_display: true
+    provenance:
+      previous_owners: [ "The National Museum of Art, 1920-1950", "The Private Collection of Lord Ashford, 1950-1975" ]

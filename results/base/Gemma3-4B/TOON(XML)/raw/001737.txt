@@ -1,0 +1,35 @@
+recipe:
+  title: "Spicy Shrimp Tacos with Mango Salsa"
+  author:
+    name: "Maria Rodriguez"
+    email: "maria.rodriguez@example.com"
+    phone: "+1-555-123-4567"
+    contact:
+      address: "123 Main St, Anytown, USA"
+  ingredients[2]{name,quantity,unit}:
+    - Shrimp,1.5,lbs
+    - Corn Tortillas,12,count
+    - Red Onion,0.5,cup
+    - Cilantro,0.25,cup
+    - Mango,1,cup
+    - Lime,2,count
+    - Chili Powder,2,tbsp
+    - Cumin,1,tbsp
+    - Olive Oil,2,tbsp
+  instructions[2]{name,description,duration_minutes}:
+    - Marinate Shrimp:
+      name: "Marinate Shrimp"
+      description: "In a bowl, combine shrimp, chili powder, cumin, and olive oil. Marinate for 30 minutes."
+      duration_minutes: 30
+    - Prepare Salsa:
+      name: "Prepare Salsa"
+      description: "Dice mango, red onion, and cilantro. Squeeze lime juice over the mixture."
+      duration_minutes: 15
+    - Warm Tortillas:
+      name: "Warm Tortillas"
+      description: "Warm corn tortillas in a dry skillet or microwave."
+      duration_minutes: 2
+  nutrition:
+    calories: 350
+    fat_grams: 15
+    carbohydrates_grams: 30

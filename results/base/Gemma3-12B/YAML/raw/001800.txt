@@ -1,0 +1,22 @@
+creature:
+  name: "Lumiflora"
+  species: "Flora-Fauna Hybrid"
+  habitat:
+    type: "forest"
+    region: "Whispering Woods, Eldoria"
+    climate: "temperate"
+  abilities:
+    - name: "Photosynthetic Burst"
+      description: "Releases a concentrated beam of light energy, stunning nearby creatures."
+      cooldown_seconds: 60
+    - name: "Root Entanglement"
+      description: "Summons roots from the ground to ensnare and immobilize targets."
+      cooldown_seconds: 120
+  stats:
+    size_meters: 1.5
+    weight_kg: 35
+    lifespan_years: 150
+    diet: "sunlight and minerals"
+  discovery:
+    discovered_by: "Professor Elara Meadowlight"
+    discovery_date: "2023-10-27"

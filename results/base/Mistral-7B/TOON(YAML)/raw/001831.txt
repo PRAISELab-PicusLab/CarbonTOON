@@ -1,0 +1,44 @@
+exhibit:
+  title: "Masterpieces of the Renaissance"
+  curator:
+    name: "Dr. Emily Hartwell"
+    contact:
+      email: "emily.hartwell@museum.org"
+      phone: "+1 (555) 123-4567"
+  artworks[3]:
+    - id: "R101"
+      artist: "Leonardo da Vinci"
+      title: "Mona Lisa"
+      year: 1503
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 77
+        width_cm: 53
+      provenance[1]:
+        - owner: "King Francis I of France"
+          acquisition_date: "1516-12-05"
+    - id: "R102"
+      artist: "Michelangelo Buonarroti"
+      title: "The Creation of Adam"
+      year: 1512
+      medium: "Fresco"
+      dimensions:
+        height_cm: 280
+        width_cm: 570
+      provenance[1]:
+        - owner: "Vatican Museums"
+          acquisition_date: "1512-01-01"
+    - id: "R103"
+      artist: "Raphael"
+      title: "The School of Athens"
+      year: 1511
+      medium: "Fresco"
+      dimensions:
+        height_cm: 500
+        width_cm: 770
+      provenance[1]:
+        - owner: "Apostolic Palace"
+          acquisition_date: "1511-01-01"
+  schedule:
+    opening_date: "2023-10-15"
+    closing_date: "2024-03-15"

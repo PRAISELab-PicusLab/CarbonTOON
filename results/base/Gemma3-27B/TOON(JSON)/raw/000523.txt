@@ -1,0 +1,21 @@
+creature:
+  name: Xylos-7
+  type: Sentient Flora
+  origin:
+    planet: Aethel
+    galaxy: Andromeda
+  abilities[2]:
+    - name: Photosynthetic Burst
+      power_level: 8
+    - name: Neural Network Integration
+      power_level: 10
+  habitat:
+    environment: Dense Jungle
+    temperature_range: 20C to 40C
+    resources[2]:
+      - Lumina Crystals
+      - Bio-Nutrient Soil
+  appearance:
+    color: Bioluminescent Green
+    size: 3 meters
+    distinctive_feature: Mobile Root System

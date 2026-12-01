@@ -1,0 +1,32 @@
+recipe:
+  title: "Classic Margherita Pizza"
+  author:
+    name: "Giovanni Rossi"
+    profile_url: "https://culinaryworld.com/giovanni-rossi"
+  ingredients:
+    - name: "All-purpose flour"
+      quantity: 250
+      unit: "grams"
+      optional: false
+    - name: "Olive oil"
+      quantity: 2
+      unit: "tablespoons"
+      optional: false
+  steps:
+    - instruction: "Preheat the oven to 475°F (245°C) and place a pizza stone inside."
+      duration_minutes: 15
+      tools: ["oven", "pizza stone"]
+    - instruction: "Mix flour, yeast, salt, and water to form dough."
+      duration_minutes: 10
+      tools: ["mixing bowl", "spoon"]
+  metadata:
+    cuisine: "Italian"
+    difficulty: "medium"
+    servings: 4
+    tags: ["pizza", "vegetarian", "quick"]
+  nutritional_info:
+    calories: 280
+    macros:
+      protein: 10
+      fat: 8
+      carbohydrates: 45

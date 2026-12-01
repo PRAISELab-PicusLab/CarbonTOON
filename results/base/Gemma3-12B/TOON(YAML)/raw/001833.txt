@@ -1,0 +1,31 @@
+planet:
+  name: Xylos
+  type: Terrestrial
+  discovery:
+    year: 2342
+    method: Telescope
+  atmosphere:
+    composition[3]: Nitrogen, Oxygen, Argon, Trace Gases
+    pressure: 101.3
+    temperature: 290.15
+  moons[2]:
+    - name: Luna Prime
+      diameter_km: 3474.2
+      orbital_period_days: 27.32
+      surface_features[3]:
+        - feature_type: Crater
+          description: "Large impact crater, approximately 200 km in diameter."
+          coordinates: "15.2N, 45.7W"
+        - feature_type: Mountain Range
+          description: "A chain of volcanic mountains, reaching heights of 8 km."
+          coordinates: "30.1S, 60.3E"
+        - feature_type: Canyon
+          description: "Deep canyon system carved by ancient rivers."
+          coordinates: "10.5N, 22.9W"
+    - name: Astra
+      diameter_km: 1500.0
+      orbital_period_days: 12.5
+      surface_features[1]:
+        - feature_type: Ice Cap
+          description: "Extensive ice cap covering the northern pole."
+          coordinates: "80.0N, 0.0E"

@@ -1,0 +1,32 @@
+<planet>
+  <name>Thalassia</name>
+  <type>terrestrial</type>
+  <discovery>
+    <year>2023</year>
+    <method>telescope</method>
+    <observer>Interstellar Survey Team</observer>
+  </discovery>
+  <moons>
+    <moon>
+      <name>Orin</name>
+      <diameter>1200</diameter>
+      <orbit_period>2.3</orbit_period>
+    </moon>
+    <moon>
+      <name>Virel</name>
+      <diameter>850</diameter>
+      <orbit_period>1.8</orbit_period>
+    </moon>
+  </moons>
+  <atmosphere>
+    <composition>nitrogen, oxygen, argon</composition>
+    <pressure>6.2e4</pressure>
+    <temperature>15.7</temperature>
+  </atmosphere>
+  <rings>
+    <ring>
+      <width>11000</width>
+      <composition>ice, rock, and dust</composition>
+    </ring>
+  </rings>
+</planet>

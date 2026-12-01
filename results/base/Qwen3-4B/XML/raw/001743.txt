@@ -1,0 +1,46 @@
+<creature>
+  <name>Thalassarion</name>
+  <species>Myrthian Marine Entomorph</species>
+  <habitat>
+    <region>Abyssal Trenches of the Mariana Arc</region>
+    <climate>Permanently frigid with hydrothermal vent activity</climate>
+  </habitat>
+  <traits>
+    <entry>
+      <traitName>Bioluminescent communication</traitName>
+      <severity>9/10</severity>
+      <description>Emits complex light patterns to convey emotional and environmental data</description>
+    </entry>
+    <entry>
+      <traitName>Thalassic resonance</traitName>
+      <severity>7/10</severity>
+      <description>Can harmonize with oceanic sound waves to navigate deep trenches</description>
+    </entry>
+  </traits>
+  <abilities>
+    <entry>
+      <abilityName>Deep Trench Sway</abilityName>
+      <cooldownSeconds>120</cooldownSeconds>
+      <effect>Creates a shockwave that disrupts underwater mining operations</effect>
+    </entry>
+    <entry>
+      <abilityName>Shard of the Deep</abilityName>
+      <cooldownSeconds>300</cooldownSeconds>
+      <effect>Project a crystalline structure that refractions light into prismatic patterns</effect>
+    </entry>
+  </abilities>
+  <appearance>
+    <color>
+      <primary>Midnight blue</primary>
+      <secondary>Opalescent</secondary>
+    </color>
+    <size>
+      <heightCm>3.2</heightCm>
+      <weightKg>145</weightKg>
+    </size>
+  </appearance>
+  <discovery>
+    <dateDiscovered>2026-01-10</dateDiscovered>
+    <discoveredBy>Marine Mycological Research Initiative</discoveredBy>
+  </discovery>
+</creature>

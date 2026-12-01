@@ -1,0 +1,93 @@
+<recipe>
+  <title>Spicy Coconut Lime Shrimp</title>
+  <author>
+    <name>Avery Delgado</name>
+    <profileUrl>https://culinarycreations.example.com/averydelgado</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp, peeled and deveined</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime juice</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red curry paste</name>
+      <quantity>1.5</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic, minced</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh cilantro, chopped</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>0.5</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Heat olive oil in a large skillet over medium heat.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Add minced garlic and sauté until fragrant.</instruction>
+      <durationMinutes>1</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Stir in red curry paste and cook for another minute.</instruction>
+      <durationMinutes>1</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Pour in coconut milk, lime juice, and salt; bring to a gentle simmer.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Add shrimp to the sauce and cook until pink and opaque.</instruction>
+      <durationMinutes>4</durationMinutes>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Garnish with chopped cilantro and serve hot over jasmine rice.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>18</fat>
+    <protein>35</protein>
+    <carbohydrates>12</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2023-08-15T10:30:00Z</created>
+  </metadata>
+</recipe>

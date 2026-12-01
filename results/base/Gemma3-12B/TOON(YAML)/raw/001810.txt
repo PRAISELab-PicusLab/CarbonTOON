@@ -1,0 +1,50 @@
+exhibit:
+  title: "Chromatic Visions"
+  curator:
+    name: "Dr. Eleanor Vance"
+    contact:
+      email: "eleanor.vance@artinstitute.org"
+      phone: "+15551234567"
+  opening_date: "2024-03-15"
+  closing_date: "2024-06-30"
+  rooms[1]{name,theme,artworks}:
+    0:
+      name: "The Abstract Realm"
+      theme: "Exploration of form and color"
+      artworks[3]{artist,title,year,medium,dimensions}:
+        0:
+          artist: "Jackson Pollock"
+          title: "Convergence"
+          year: 1952
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 244
+            width_cm: 186
+          provenance: "Private Collection, New York"
+        1:
+          artist: "Wassily Kandinsky"
+          title: "Composition VII"
+          year: 1913
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 207
+            width_cm: 197
+          provenance: "Russian Museum, St. Petersburg"
+        2:
+          artist: "Piet Mondrian"
+          title: "Broadway Boogie Woogie"
+          year: 1942
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 126
+            width_cm: 146
+          provenance: "MoMA, New York"
+        3:
+          artist: "Mark Rothko"
+          title: "Orange, Red, Yellow"
+          year: 1961
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 244
+            width_cm: 206
+          provenance: "Phillips Collection, Washington D.C."

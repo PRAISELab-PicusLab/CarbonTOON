@@ -1,0 +1,19 @@
+artifact[1]:
+  name: "Sumerian Cylindrical Burnt Clay Tablet"
+  origin:
+    civilization: Sumer
+    era: 2700 BCE - 1800 BCE
+  composition:
+    materials[2]{type,percentage}:
+      clay,95
+      copper,5
+  dimensions[2]{height_cm,width_cm,depth_cm}:
+    45,30,15
+  discovery:
+    location:
+      country: Iraq
+      site: Mari
+    date: "1930-01-01"
+  features[2]{description,is_unique}:
+    "Carved cuneiform inscriptions recording a royal decree","true"
+    "Smoking and burn marks suggest use as a cooking vessel","false"

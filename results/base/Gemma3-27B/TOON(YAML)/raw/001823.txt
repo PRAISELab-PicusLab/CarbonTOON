@@ -1,0 +1,23 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic period
+  materials:
+    primary: Granodiorite
+    secondary: ""
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  condition:
+    status: Fragmentary
+    notes: "Significant damage and missing sections, but largely legible."
+  exhibitions:
+    - title: "Ancient Egypt"
+      date_range:
+        start: "1799-07-15"
+        end: "1802-09-01"
+      location:
+        museum: British Museum
+        city: London

@@ -1,0 +1,31 @@
+expedition:
+  mission_name: "Abyssal Horizon Initiative"
+  launch_date: "2024-03-15"
+  duration_days: 120
+  crew:
+    - name: "Dr. Aris Thorne"
+      role: "Lead Marine Biologist"
+      age: 42
+      skills:
+        - "Deep-Sea Ecology"
+        - "ROV Piloting"
+        - "Data Analysis"
+    - name: "Commander Eva Rostova"
+      role: "Expedition Leader"
+      age: 38
+      skills:
+        - "Submersible Operations"
+        - "Navigation"
+        - "Crisis Management"
+  cargo:
+    manifest_id: "AHI-2024-03-15-001"
+    items:
+      - item_name: "Autonomous Underwater Vehicle (AUV)"
+        quantity: 1
+        weight_kg: 1800.0
+      - item_name: "Deep-Sea Camera System"
+        quantity: 2
+        weight_kg: 250.0
+      - item_name: "Sediment Sampling Tools"
+        quantity: 10
+        weight_kg: 50.0

@@ -1,0 +1,21 @@
+artifact:
+  name: The Serpent's Eye Amulet
+  origin:
+    culture: Minoan
+    period: Late Bronze Age
+  materials:
+    primary: Lapis Lazuli
+    secondary: Gold
+  dimensions:
+    height_cm: 5.2
+    width_cm: 3.8
+    depth_cm: 0.7
+  location:
+    current_museum: Heraklion Archaeological Museum
+    room: Minoan Civilization Gallery
+  provenance:
+    history[1]{event,date,location}:
+      discovered,1952-07-18,Knossos
+  images[1]{url,description}:
+      https://example.com/amulet_front.jpg,Front view of the amulet
+      https://example.com/amulet_side.jpg,Side view showing gold filigree

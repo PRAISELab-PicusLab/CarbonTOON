@@ -1,0 +1,28 @@
+planet:
+  name: Xylos
+  mass: 1.2
+  orbital_period: 420
+  distance_from_star: 0.8
+  composition: "Silicon,Oxygen,Magnesium,Iron"
+  atmosphere:
+    layers[3]:
+      - name: Troposphere
+        altitude_range: "0-12"
+        temperature: 25
+      - name: Stratosphere
+        altitude_range: "12-50"
+        temperature: 12
+      - name: Exosphere
+        altitude_range: "50+"
+        temperature: 1
+  moons[2]:
+    - name: Luna
+      diameter: 1000
+      discovered_by: Elara Vance
+      discovery_date: "2024-02-15T10:30:00Z"
+    - name: Selene
+      diameter: 800
+      discovered_by: Jian Li
+      discovery_date: "2023-09-22T01:00:00Z"
+  rings[1]{composition,radius}:
+    Titanium Ice,2000

@@ -1,0 +1,26 @@
+creature:
+  name: Xylar
+  species: Kryllian
+  origin:
+    planet: Kryllos
+    galaxy: Andromeda
+  physiology:
+    height: 180
+    weight: 75.5
+    limbs: 4
+  abilities[2]:
+    - name: Bio-luminescence
+      powerLevel: 60
+      type: physical
+      cooldownSeconds: 5.0
+    - name: Telekinesis
+      powerLevel: 85
+      type: psychic
+      cooldownSeconds: 10.0
+  equipment[1]:
+    - item:
+        itemName: Kryllian Blade
+        rarity: rare
+        acquiredFrom: Ancient Ruins
+        enchantments[1]:
+          - effect: Enhanced Cutting Power

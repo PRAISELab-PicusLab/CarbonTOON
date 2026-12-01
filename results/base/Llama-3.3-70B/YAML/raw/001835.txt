@@ -1,0 +1,26 @@
+exhibit:
+  title: Modern Masters
+  curator:
+    name: Emily J. Miller
+    contact_email: emily.miller@artmuseum.org
+  artworks:
+    - artist: Leonardo da Vinci
+      title: La Gioconda
+      year_created: 1503
+      medium: Oil on poplar wood
+      dimensions:
+        height_cm: 77.0
+        width_cm: 53.0
+      provenance:
+        previous_owners:
+          - King Francis I of France
+          - Napoleon Bonaparte
+        acquisition_date: 1797-08-08
+      awards:
+        - name: The Louvre's Most Visited
+          year: 2010
+        - name: Most Iconic Painting
+          year: 2015
+  schedule:
+    opening_date: 2024-03-01
+    closing_date: 2024-09-30

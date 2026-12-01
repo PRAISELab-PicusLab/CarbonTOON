@@ -1,0 +1,29 @@
+creature:
+  name: Zephyr
+  species: Sylvani
+  age: 127
+  diet:
+    primary_food: Lumiflora Nectar
+    secondary_foods:
+      - Sunberries
+      - Moonpetal Seeds
+    feeding_times:
+      - 06:00
+      - 18:00
+  habitat:
+    type: Enchanted Forest
+    location: Whisperwind Glade
+    features:
+      - Ancient trees with glowing leaves
+      - Crystal-clear streams
+      - Abundant Lumiflora growth
+  abilities:
+    - name: Aerokinesis
+      description: The ability to manipulate air currents, allowing for flight and powerful gusts of wind.
+      power_level: 9
+    - name: Nature Empathy
+      description: Can communicate with and influence plant life.
+      power_level: 7
+  social_behavior:
+    group_size: 15
+    hierarchy: matriarchal

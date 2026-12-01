@@ -1,0 +1,35 @@
+ecosystem:
+  name: Amazon Rainforest
+  location:
+    region: South America
+    coordinates:
+      latitude: -2.5
+      longitude: -62.0
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.0
+    rainfall_mm_per_year: 2000.0
+  species[2]:
+    - common_name: Jaguar
+      scientific_name: Panthera onca
+      population_estimate: 15000
+      conservation_status: Near Threatened
+      diet:
+        primary_foods[3]: peccaries, capybaras, tapirs
+      habitat:
+        description: Dense rainforest with access to water sources
+        area_sq_km: 5000.0
+      notable_behaviors[2]: 
+        - Solitary animal with large territory
+        - Excellent swimmer and climber
+    - common_name: Poison Dart Frog
+      scientific_name: Dendrobates spp.
+      population_estimate: 100000
+      conservation_status: Least Concern
+      diet:
+        primary_foods[2]: ants, termites
+      habitat:
+        description: Rainforest floor near water sources
+        area_sq_km: 2000.0
+      notable_behaviors[1]: 
+        - Aposematic coloration to warn predators

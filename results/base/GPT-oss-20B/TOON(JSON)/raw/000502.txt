@@ -1,0 +1,20 @@
+artifact:
+  name: Ancient Vase
+  origin:
+    civilization: Minoan
+    estimated_age: 3000
+  materials:
+    primary: Terracotta
+    secondary: null
+    composition_percentage: 95
+  dimensions:
+    height_cm: 120.5
+    width_cm: 80
+    depth_cm: 30
+  features[2]:
+    - type: Engraving
+      description: Carved symbols on the surface
+      preservation_state: intact
+    - type: Damage
+      description: Cracked rim
+      preservation_state: worn

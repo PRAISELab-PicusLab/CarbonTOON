@@ -1,0 +1,54 @@
+{
+  "creatureProfile": {
+    "name": "Aetherion Drakos",
+    "species": "Draconic Phoenix",
+    "age": 120,
+    "habitat": {
+      "region": "Elderglen Highlands",
+      "climate": "temperate",
+      "features": [
+        {
+          "type": "cave",
+          "description": "A glimmering crystal cavern that reflects the creature's inner light."
+        },
+        {
+          "type": "river",
+          "description": "A silver river that flows through the cavern, nourishing the creature."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Fire Breath",
+        "level": 9,
+        "cooldownSeconds": 120
+      },
+      {
+        "name": "Flight",
+        "level": 8,
+        "cooldownSeconds": 60
+      }
+    ],
+    "appearance": {
+      "color": "emerald",
+      "size": "large",
+      "distinctiveMarks": [
+        {
+          "location": "left wing",
+          "markType": "stripe"
+        },
+        {
+          "location": "back",
+          "markType": "horn"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "sunlight",
+      "secondaryFoods": [
+        "crystal shards",
+        "moonlit dew"
+      ]
+    }
+  }
+}

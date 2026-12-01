@@ -1,0 +1,38 @@
+expedition:
+  mission_name: "Erebus-7: Starward Expedition"
+  leader:
+    name: "Commander Elara Voss"
+    rank: "Senior Chief Astronaut"
+    contact:
+      email: "leader@expedition.com"
+      phone: "+1234567890"
+  crew[2]:
+    0:
+      name: "Dr. Mira Kell"
+      role: "Lead Biologist"
+      skills:
+        - "extreme environment survival"
+        - "genetic sample analysis"
+        - "field medical triage"
+    1:
+      name: "Jax Tarr"
+      role: "Engineer-Commander"
+      skills:
+        - "deep-space systems maintenance"
+        - "oxygenation system design"
+        - "emergency protocol execution"
+  destination:
+    planet: "Klytros-9"
+    coordinates:
+      latitude: -34.203561
+      longitude: 118.432101
+  supply_list[3]:
+    0:
+      item: "oxygen canisters"
+      quantity: 1200
+    1:
+      item: "compressed water"
+      quantity: 500
+    2:
+      item: "rebar and metal tools"
+      quantity: 210

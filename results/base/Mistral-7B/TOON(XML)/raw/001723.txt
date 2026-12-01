@@ -1,0 +1,73 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <profileUrl>https://example.com/maria-rossi</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black Pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Cook spaghetti in boiling salted water until al dente.</instruction>
+      <durationMinutes>10</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>In a pan, fry the pancetta until crispy.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Whisk eggs, grated Pecorino, and black pepper in a bowl.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Drain the spaghetti, reserving some pasta water.</instruction>
+      <durationMinutes>1</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Combine spaghetti, pancetta, and egg mixture, adding pasta water as needed.</instruction>
+      <durationMinutes>3</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>650</calories>
+    <fat>30</fat>
+    <protein>35</protein>
+    <carbohydrates>60</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2023-10-15T00:00:00Z</created>
+  </metadata>
+</recipe>

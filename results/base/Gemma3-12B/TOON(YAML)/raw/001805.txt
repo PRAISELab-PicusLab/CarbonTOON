@@ -1,0 +1,34 @@
+brewery:
+  name: "Black Bear Brewing Co."
+  established_year: 2010
+  specialties[3]: IPA, Stout, Lager, Sour
+  location:
+    city: "Asheville"
+    country: "USA"
+  master_brewer:
+    name: "Evelyn Hayes"
+    experience_years: 15
+    awards[1]{title,year}:
+      Head Brewer of the Year,2022
+  beers[3]{name,style,abv,ingredients,release_dates}:
+    name: "Bear's Embrace Stout"
+    style: "Imperial Stout"
+    abv: 8.5
+    ingredients:
+      malts[4]: Pale Malt, Roasted Barley, Chocolate Malt, Crystal Malt
+      hops[2]: Cascade, Centennial
+    release_dates[1]: "2023-03-15"
+    - name: "Mountain Sunset IPA"
+      style: "West Coast IPA"
+      abv: 7.2
+      ingredients:
+        malts[2]: Pale Malt, Vienna Malt
+        hops[3]: Citra, Mosaic, Simcoe
+      release_dates[1]: "2022-11-01"
+    - name: "Riverbend Lager"
+      style: "Pilsner"
+      abv: 4.8
+      ingredients:
+        malts[1]: Pilsner Malt
+        hops[1]: Saaz
+      release_dates[1]: "2024-01-20"

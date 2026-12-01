@@ -1,0 +1,24 @@
+mysteryBox:
+  name: "The Celestial Relic Box"
+  origin: "Lost Artisans Guild, Prague"
+  discovery:
+    date: "2025-01-15T10:30:00Z"
+    location: "Alderbrook Forest, Oregon"
+  contents[1]:
+    - itemName: "Chrono Lens"
+      itemType: "Optical Device"
+      properties:
+        weight: 0.85
+        isMagical: true
+        material: "Crystalized Aether"
+      history[2]:
+        - event: "Revealed its true purpose during a celestial alignment."
+          year: 2018
+        - event: "Used to predict a major earthquake in Tokyo."
+          year: 2023
+  seal:
+    isIntact: false
+    sealedBy: "The Oracle of Solstice"
+    dateSealed: "2022-12-25T12:00:00Z"
+  estimatedValue:
+    currency: USD

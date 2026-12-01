@@ -1,0 +1,23 @@
+museum:
+  name: "Vernice Art Foundation"
+  location:
+    city: "Venice"
+    country: "Italy"
+  founding_year: 1985
+  director:
+    full_name: "Ludovico Conti"
+    tenure_years: 12
+  exhibits:
+    - title: "Eclipse of the Sun"
+      artist: "Alessia Vittoria"
+      year_created: 2023
+      medium: "acrylic and gold leaf"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 85.3
+      on_display: true
+      provenance:
+        previous_owners:
+          - "Museo del Tempo"
+          - "Private Collection, 2010-2020"
+        acquisition_date: "2023-04-15"

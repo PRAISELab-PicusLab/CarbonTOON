@@ -1,0 +1,48 @@
+{
+  "creature": {
+    "species": "Aurelia Draconis",
+    "habitat": {
+      "region": "Sahara Desert",
+      "climate": "arid",
+      "features": [
+        "rocky plateaus",
+        "mirage-filled dunes"
+      ]
+    },
+    "appearance": {
+      "size": 3.5,
+      "color": {
+        "primary": "emerald green",
+        "secondary": null
+      }
+    },
+    "abilities": [
+      {
+        "name": "Thermal Camouflage",
+        "power_level": 8,
+        "cooldown_seconds": 120
+      },
+      {
+        "name": "Heat Pulse",
+        "power_level": 6,
+        "cooldown_seconds": 90
+      }
+    ],
+    "behavior": {
+      "diet": {
+        "type": "carnivore",
+        "favorite_foods": [
+          "small reptiles"
+        ]
+      },
+      "social": {
+        "is_social": false,
+        "group_size": null
+      }
+    },
+    "discovery": {
+      "discovery_date": "2025-07-14",
+      "discoverer": "Dr. Elena Marquez"
+    }
+  }
+}

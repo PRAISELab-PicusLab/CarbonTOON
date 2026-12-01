@@ -1,0 +1,27 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    era: Ptolemaic Period
+    discovery_date: "1799-07-15"
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+  materials:
+    - Granodiorite
+  condition:
+    status: Fragmented
+    restoration_history[2]:
+      - - date: "1802-01-01"
+        description: Initial cleaning and documentation
+      - - date: "1998-01-01"
+        description: Conservation treatment to stabilize surface
+  exhibitions[1]:
+    - - location: British Museum, London
+      start_date: "1802-03-01"
+      end_date: "2023-12-31"
+      visitor_count: 1000000
+  references[3]:
+    - - citation: "Parkinson, R. (1999). The Rosetta Stone."
+    - - citation: "Andrews, C. (2003). Ancient Egyptian Art and Architecture."
+    - - citation: "Adkins, L., & Wells, R. (2004). The Keys of Egypt."

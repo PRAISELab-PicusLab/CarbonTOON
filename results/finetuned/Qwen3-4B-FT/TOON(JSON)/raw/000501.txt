@@ -1,0 +1,35 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    address: "123 Main Street"
+    city: Paris
+    country: France
+  established_year: 1895
+  director:
+    name: "Marcel Dubois"
+    tenure_years: 25
+  galleries[1]:
+    title: Modern Masterpieces
+    theme: "20th and 21st Century Art"
+    artworks[3]:
+      - title: "The Persistence of Memory"
+        artist: Salvador Dalí
+        year_created: 1931
+        medium: Oil on canvas
+        dimensions:
+          height_cm: 76.2
+          width_cm: 64.7
+      - title: "Starry Night"
+        artist: Vincent van Gogh
+        year_created: 1889
+        medium: Oil on canvas
+        dimensions:
+          height_cm: 73.7
+          width_cm: 92.1
+      - title: "Monotony"
+        artist: Yves Klein
+        year_created: 1960
+        medium: Paint on canvas
+        dimensions:
+          height_cm: 121.9
+          width_cm: 91.4

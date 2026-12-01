@@ -1,0 +1,72 @@
+<recipe>
+  <title>Classic Margherita Pizza</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <contact>
+      <email>giovanni.rossi@example.com</email>
+      <phone>+39 02 1234567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Tomato sauce</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mozzarella</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Fresh basil</name>
+      <quantity>10</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Olive oil</name>
+      <quantity>5</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pizza dough</name>
+      <quantity>300</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Preheat the oven to 250°C.</instruction>
+      <duration_minutes>10</duration_minutes>
+    </step>
+    <step>
+      <instruction>Spread tomato sauce evenly over the dough.</instruction>
+      <duration_minutes>5</duration_minutes>
+    </step>
+    <step>
+      <instruction>Top with mozzarella and fresh basil leaves.</instruction>
+      <duration_minutes>3</duration_minutes>
+    </step>
+    <step>
+      <instruction>Drizzle a small amount of olive oil over the pizza.</instruction>
+      <duration_minutes>1</duration_minutes>
+    </step>
+    <step>
+      <instruction>Bake in the preheated oven for 12 minutes.</instruction>
+      <duration_minutes>12</duration_minutes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>4</servings>
+    <tags>Vegetarian</tags>
+    <tags>Quick</tags>
+  </metadata>
+  <nutrition>
+    <calories>350</calories>
+    <fat_grams>12.5</fat_grams>
+    <protein_grams>15.2</protein_grams>
+    <carbs_grams>45.3</carbs_grams>
+  </nutrition>
+</recipe>

@@ -1,0 +1,30 @@
+exhibition:
+  title: "Modern Visions: 2026"
+  curator:
+    name: "Dr. Elena Voss"
+    contact:
+      email: "curator@veniceart.org"
+      phone: "+33123456789"
+  opening_date: "2026-01-11"
+  closing_date: "2026-01-17"
+  rooms[1]:
+    0:
+      name: "Abstract Horizons"
+      theme: "Contemporary abstract expressionism"
+      artworks[2]:
+        - artist: "Kazuo Wada"
+          title: "Eclipse of the Sun"
+          year: 2023
+          medium: "Acrylic on canvas"
+          dimensions:
+            height_cm: 120
+            width_cm: 160
+          provenance: "Acquired from 2018 International Art Fair"
+        - artist: "Lina Tavakoli"
+          title: "Fissures in Time"
+          year: 2022
+          medium: "Mixed media"
+          dimensions:
+            height_cm: 90
+            width_cm: 120
+          provenance: "Bought from private collection, 2015"

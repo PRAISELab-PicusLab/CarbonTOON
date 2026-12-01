@@ -1,0 +1,88 @@
+<recipe>
+  <title>Spicy Thai Green Curry</title>
+  <author>
+    <name>Priya Sharma</name>
+    <contact>priya.sharma@example.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Green Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </item>
+    <item>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </item>
+    <item>
+      <name>Bamboo Shoots</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Thai Basil</name>
+      <quantity>1</quantity>
+      <unit>bunch</unit>
+    </item>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Cut the chicken into bite-sized pieces.</description>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Heat oil in a pan and sauté the green curry paste for 2 minutes.</description>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Add the chicken and cook until browned.</description>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Pour in the coconut milk and bring to a simmer.</description>
+      <timer>
+        <seconds>0</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>5</stepNumber>
+      <description>Add the bamboo shoots and cook for 5 minutes.</description>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>6</stepNumber>
+      <description>Stir in the Thai basil and serve hot.</description>
+      <timer>
+        <seconds>30</seconds>
+      </timer>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+  </metadata>
+  <nutrition>
+    <calories>450</calories>
+    <fat>25</fat>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+</recipe>

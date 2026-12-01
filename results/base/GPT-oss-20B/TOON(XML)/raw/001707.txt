@@ -1,0 +1,15 @@
+creature:
+  name: Eldric the Stormwing
+  species: Dragon
+  age: 120
+  habitat:
+    region: Northern Mountains
+    climate: Cold
+  abilities[2]{name,powerLevel,element}:
+    Fire Breath,80,fire
+    Shadow Step,60,air
+  appearance:
+    height: 3.5
+    color: silver
+    features[1]{type,description}:
+      Horn,Long curved horn made of obsidian

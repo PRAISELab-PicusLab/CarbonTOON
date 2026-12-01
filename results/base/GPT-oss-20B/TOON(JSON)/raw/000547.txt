@@ -1,0 +1,19 @@
+creature:
+  name: "Lumina Drifter"
+  species: "Aetherian Glider"
+  age: 42
+  habitat:
+    region: "Ethereal Plains"
+    climate: "temperate mist"
+  abilities[2]{type,power_level}:
+    "Ethereal Pulse",8
+    "Shadow Cloak",6
+  appearance:
+    size: medium
+    color_pattern: "silver-blue iridescence"
+  diet:
+    primary_foods[3]: insect,nectar,spores
+    hunting_methods[2]: ambush,pursuit
+  social_behavior:
+    group_size: 5
+    hierarchy_level: alpha

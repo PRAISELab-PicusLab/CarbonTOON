@@ -1,0 +1,60 @@
+{
+  "creatureProfile": {
+    "name": "Aetherwing Gryphon",
+    "species": "Gryphus aethereus",
+    "age": 215,
+    "habitat": {
+      "region": "Skyreach Peaks",
+      "climate": "Alpine, Temperate",
+      "features": [
+        {
+          "type": "Mountain Peak",
+          "description": "Jagged, snow-capped peaks providing nesting grounds and vantage points."
+        },
+        {
+          "type": "Thermal Vents",
+          "description": "Geothermal vents providing warmth in the high altitudes."
+        }
+      ]
+    },
+    "abilities": [
+      {
+        "name": "Aetherial Blast",
+        "level": 8,
+        "cooldownSeconds": 30
+      },
+      {
+        "name": "Sonic Screech",
+        "level": 6,
+        "cooldownSeconds": 15
+      },
+      {
+        "name": "Enhanced Flight",
+        "level": 10,
+        "cooldownSeconds": 0
+      }
+    ],
+    "appearance": {
+      "color": "Iridescent Gold and Azure",
+      "size": "Large (wingspan 20ft)",
+      "distinctiveMarks": [
+        {
+          "location": "Forehead",
+          "markType": "Crest of crystallized aether"
+        },
+        {
+          "location": "Wings",
+          "markType": "Feather patterns resembling constellations"
+        }
+      ]
+    },
+    "diet": {
+      "primaryFood": "Sky Serpents",
+      "secondaryFoods": [
+        "Mountain Goats",
+        "Giant Eagles",
+        "Aether Crystals"
+      ]
+    }
+  }
+}

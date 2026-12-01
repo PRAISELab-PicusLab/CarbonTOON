@@ -1,0 +1,62 @@
+<recipe>
+  <title> Creamy Tomato Pasta </title>
+  <author>
+    <name>Giulia Bianchi</name>
+    <role>Chef</role>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Penne Pasta</name>
+      <quantity>250.0</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cherry Tomatoes</name>
+      <quantity>200.0</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Heavy Cream</name>
+      <quantity>100.0</quantity>
+      <unit>milliliters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Grated Parmesan</name>
+      <quantity>50.0</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <instruction>Bring a large pot of salted water to a boil and cook the penne pasta according to package instructions until al dente.</instruction>
+      <duration_minutes>12</duration_minutes>
+      <tools>Large Pot, Colander</tools>
+    </step>
+    <step>
+      <instruction>In a large skillet, heat the heavy cream over medium heat until it starts to simmer.</instruction>
+      <duration_minutes>5</duration_minutes>
+      <tools>Skillet, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Add the cherry tomatoes to the skillet and let them cook for a few minutes until they start to release their juices.</instruction>
+      <duration_minutes>8</duration_minutes>
+      <tools>Skillet, Spoon</tools>
+    </step>
+    <step>
+      <instruction>Combine the cooked pasta, tomato mixture, and grated parmesan in a large serving bowl. Season with salt and pepper to taste.</instruction>
+      <duration_minutes>3</duration_minutes>
+      <tools>Serving Bowl, Spoon</tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <protein_grams>25</protein_grams>
+    <fat_grams>20</fat_grams>
+    <carbohydrates_grams>35</carbohydrates_grams>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>Easy</difficulty>
+    <published_date>2022-07-20</published_date>
+  </metadata>
+</recipe>

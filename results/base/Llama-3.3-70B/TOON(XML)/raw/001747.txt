@@ -1,0 +1,31 @@
+planet:
+  name: Kepler-452b
+  type: super-earth
+  discovery:
+    date: 2015-07-23
+    method: transit
+    telescope: Kepler Space Telescope
+  orbit:
+    period: 385.0
+    eccentricity: 0.02
+    semi_major_axis: 1.04
+  atmosphere:
+    composition: nitrogen, oxygen, carbon dioxide
+    pressure: 10.5
+  moons[2]:
+    - name: Moon1
+      diameter: 1000
+      discovery:
+        year: 2020
+      composition: silicate
+    - name: Moon2
+      diameter: 500
+      discovery:
+        year: 2022
+      composition: ice
+  rings:
+    present: true
+    count: 3
+    details[1]:
+      - material: ice
+        width: 2000

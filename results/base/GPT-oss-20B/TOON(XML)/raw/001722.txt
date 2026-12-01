@@ -1,0 +1,15 @@
+recipe:
+  title: Tomato Soup
+  author:
+    name: Chef Mario
+    contact:
+      email: chef.mario@example.com
+  ingredients[2]{name,quantity,unit}:
+    Tomato,2,grams
+    Salt,1,grams
+  instructions[2]{order,description}:
+    1,Chop the tomatoes finely.
+    2,Add salt and mix well.
+  metadata:
+    cuisine: Italian
+    prepTime: PT30M

@@ -1,0 +1,43 @@
+<intergalacticCreature>
+  <creature>
+    <name>Zyx-427</name>
+    <species>Vortixian</species>
+    <age>142</age>
+    <origin>
+      <planet>Xyphar-9</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <abilities>
+      <ability>
+        <type>Telepathy</type>
+        <level>8</level>
+        <description>Can read minds within a 50-meter radius</description>
+      </ability>
+      <ability>
+        <type>Energy Absorption</type>
+        <level>6</level>
+        <description>Absorbs cosmic energy to heal wounds</description>
+      </ability>
+    </abilities>
+    <companions>
+      <companion>
+        <name>Blip</name>
+        <species>Glowling</species>
+        <bondStrength>0.95</bondStrength>
+      </companion>
+      <companion>
+        <name>Rustle</name>
+        <species>Shadowmoth</species>
+        <bondStrength>0.78</bondStrength>
+      </companion>
+    </companions>
+    <physiology>
+      <height>215</height>
+      <weight>89.5</weight>
+      <coloration>
+        <primary>Crimson</primary>
+        <secondary>Indigo</secondary>
+      </coloration>
+    </physiology>
+  </creature>
+</intergalacticCreature>

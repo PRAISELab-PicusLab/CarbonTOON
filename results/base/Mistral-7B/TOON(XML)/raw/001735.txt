@@ -1,0 +1,26 @@
+recipe:
+  title: "Chocolate Chip Cookies"
+  author:
+    name: "Jane Doe"
+    contact: "jane.doe@example.com"
+  ingredients:
+    ingredient[2]:
+      - name: "Flour"
+        quantity: 2.5
+        unit: "cups"
+        optional: false
+      - name: "Chocolate Chips"
+        quantity: 1
+        unit: "cup"
+        optional: false
+  instructions:
+    step[2]:
+      - description: "Preheat the oven to 350°F (175°C)."
+        duration: "PT5M"
+      - description: "Combine the dry ingredients and mix well."
+        duration: "PT10M"
+  nutrition:
+    calories: 350
+    protein: 5
+    fat: 18
+    carbohydrates: 45

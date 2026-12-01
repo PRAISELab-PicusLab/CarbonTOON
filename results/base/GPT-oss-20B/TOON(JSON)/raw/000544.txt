@@ -1,0 +1,24 @@
+planet:
+  name: Kepler-442b
+  discovery:
+    year: 2015
+    method: transit
+  orbital_parameters:
+    semi_major_axis: 0.25
+    eccentricity: 0.05
+    inclination: 89.5
+  atmosphere:
+    composition:
+      primary_gas: Hydrogen
+      trace_gases[3]: Water vapor,Helium,Methane
+    pressure: 1.2
+  moons[1]:
+    - name: Luna
+      diameter_km: 3474
+      orbit:
+        period_days: 27.3
+        distance_km: 384400
+  rings[1]:
+    - name: A Ring
+      radius_inner_km: 70000
+      radius_outer_km: 140000

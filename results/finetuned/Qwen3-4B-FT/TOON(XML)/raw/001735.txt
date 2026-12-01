@@ -1,0 +1,22 @@
+recipe:
+  title: Spaghetti Bolognese
+  author:
+    name: Chef Marco Rossi
+    contact: marco.rossi@example.com
+  ingredients[2]:
+    "- name: 'Tomatoes (canned)'
+      quantity: 4 cups
+      unit: cups
+      optional: false
+    "- name: 'Spaghetti (whole wheat)'
+      quantity: 800 grams
+      unit: grams
+      optional: false"
+  instructions[2]{description,duration}:
+    - "Heat olive oil in a pan over medium heat. Add diced onions and cook until softened."
+    - "Add shredded cooked spaghetti and stir to coat. Simmer according to package instructions."
+  nutrition:
+    calories: 850
+    protein: 30
+    fat: 25
+    carbohydrates: 100

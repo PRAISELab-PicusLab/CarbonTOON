@@ -1,0 +1,61 @@
+{
+  "game": {
+    "title": "Eclipse Requiem",
+    "release_year": 2025,
+    "developer": {
+      "name": "Nexon Studios",
+      "founded": 1998
+    },
+    "platforms": [
+      {
+        "name": "PC",
+        "release_date": "2025-03-15",
+        "features": [
+          {
+            "feature_name": "crossplay",
+            "is_multiplayer_supported": true
+          },
+          {
+            "feature_name": "4K resolution",
+            "is_multiplayer_supported": false
+          }
+        ]
+      },
+      {
+        "name": "PlayStation 5",
+        "release_date": "2025-04-20",
+        "features": [
+          {
+            "feature_name": "haptic feedback",
+            "is_multiplayer_supported": true
+          }
+        ]
+      }
+    ],
+    "genres": ["Action", "RPG", "Survival"],
+    "ratings": {
+      "ESRB": "M",
+      "PEGI": "18"
+    },
+    "awards": [
+      {
+        "award_name": "Best Game Design",
+        "year": 2024
+      },
+      {
+        "award_name": "Innovative Technology",
+        "year": 2025
+      }
+    ],
+    "characters": [
+      {
+        "name": "Kael Virel",
+        "role": "protagonist"
+      },
+      {
+        "name": "Lysandra",
+        "role": "antagonist"
+      }
+    ]
+  }
+}

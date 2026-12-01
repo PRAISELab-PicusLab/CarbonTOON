@@ -1,0 +1,30 @@
+creature:
+  name: Dragonix
+  species: Mythical Dragon
+  age: 500
+  habitat:
+    type: Mountainous Forest
+    location: Northern Peaks
+    features[3]: 
+      - Rocky Terrain
+      - Abundant Water Sources
+      - Diverse Flora
+  abilities[2]:
+    - name: Fire Breath
+      description: Emits a powerful stream of fire that can melt steel
+      power_level: 9
+    - name: Enhanced Strength
+      description: Possesses physical strength beyond that of any known creature
+      power_level: 8
+  diet:
+    primary_food: Large Ungulates
+    secondary_foods[2]: 
+      - Fish
+      - Berries
+    feeding_times[3]: 
+      - 06:00
+      - 12:00
+      - 18:00
+  social_behavior:
+    group_size: 5
+    hierarchy: Alpha-Led

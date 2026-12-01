@@ -1,0 +1,49 @@
+{
+  "artifact": {
+    "name": "Terracotta Army Soldier",
+    "culture": "Qin Dynasty",
+    "origin": {
+      "period": "Warring States Period",
+      "discovery_date": "1974-03-29",
+      "location": "Xi'an, Shaanxi, China"
+    },
+    "materials": {
+      "primary": "Terracotta",
+      "secondary": "Wood, Bronze"
+    },
+    "dimensions": {
+      "height_cm": 180,
+      "width_cm": 60,
+      "depth_cm": 40
+    },
+    "features": [
+      {
+        "description": "Detailed facial features and armor.",
+        "estimated_age_years": 2210,
+        "condition": "Mostly intact"
+      },
+      {
+        "description": "Each soldier is unique, reflecting individual identities.",
+        "estimated_age_years": 2210,
+        "condition": "Minor wear and tear"
+      },
+      {
+        "description": "Part of a vast army guarding the tomb of Qin Shi Huang.",
+        "estimated_age_years": 2210,
+        "condition": "Intact"
+      }
+    ],
+    "exhibition_history": [
+      {
+        "location": "The British Museum, London",
+        "start_date": "1978-07-01",
+        "end_date": "2019-01-01"
+      },
+      {
+        "location": "National Museum of China, Beijing",
+        "start_date": "2011-09-01",
+        "end_date": "2012-03-31"
+      }
+    ]
+  }
+}

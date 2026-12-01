@@ -1,0 +1,26 @@
+creature:
+  species: Aurelia draconis
+  habitat:
+    region: Sahara Desert
+    climate: arid
+  appearance:
+    color: emerald green
+    size: 2.5 meters
+  abilities:
+    primary: flight
+    secondary: camouflage
+  diet:
+    type: carnivore
+    frequency: daily
+  behavior:
+    social_structure: solitary
+    active_hours: nocturnal
+  offspring:
+    count: 3
+    list[1]:
+      - name: Aurelia Jr.
+        age: 0
+        traits[3]: "bright eyes","small wings",curious
+  discovery:
+    year: 2023
+    discoverer: Dr. Elena Voss

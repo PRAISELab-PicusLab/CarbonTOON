@@ -1,0 +1,28 @@
+recipe:
+  title: Chocolate Cake
+  author:
+    name: John Doe
+    contact:
+      email: john.doe@example.com
+      phone: +1-202-555-0143
+  ingredients[2]{name,quantity,unit}:
+    Flour,200,grams
+    Sugar,150,grams
+  instructions[2]:
+    - order: 1
+      description: Preheat the oven to 350°F.
+      duration:
+        minutes: 10
+    - order: 2
+      description: Bake for 30 minutes.
+      duration:
+        minutes: 30
+  nutrition:
+    calories: 500
+    fat:
+      grams: 20
+      type: saturated
+    carbohydrates:
+      grams: 60
+    protein:
+      grams: 8

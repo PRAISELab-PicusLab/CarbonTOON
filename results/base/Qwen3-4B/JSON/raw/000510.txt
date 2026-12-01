@@ -1,0 +1,36 @@
+{
+  "museum": {
+    "name": "Erastran Art Foundation",
+    "location": {
+      "city": "Venice",
+      "country": "Italy"
+    },
+    "established_year": 1987,
+    "director": {
+      "full_name": "Dr. Livia M. Verran",
+      "start_date": "2020-01-01"
+    },
+    "galleries": [
+      {
+        "title": "Contemporary Visions",
+        "theme": "Modernist and postmodernist works from 1960 to present",
+        "artworks": [
+          {
+            "title": "Echoes of the Mar",
+            "artist": "Alessio M. Bressan",
+            "year_created": 2021,
+            "medium": "acrylic on canvas",
+            "dimensions": "120x80 cm"
+          },
+          {
+            "title": "Fleeting Silhouettes",
+            "artist": "Lina T. Cipriani",
+            "year_created": 2019,
+            "medium": "mixed media",
+            "dimensions": "90x60 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

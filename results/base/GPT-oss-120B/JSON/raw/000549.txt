@@ -1,0 +1,39 @@
+{
+  "artifact": {
+    "name": "Golden Mask of Agamemnon",
+    "origin": {
+      "culture": "Mycenaean",
+      "period": "Late Bronze Age"
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "quantity_grams": 1120
+      },
+      {
+        "type": "glass paste",
+        "quantity_grams": 45
+      }
+    ],
+    "dimensions": {
+      "height_cm": 23.5,
+      "width_cm": 18.2,
+      "depth_cm": 12.0
+    },
+    "features": [
+      {
+        "description": "Intricate repoussé work depicting a stylized beard and hair",
+        "estimated_age_years": 3400
+      },
+      {
+        "description": "Inlaid with semi‑precious stones forming a decorative pattern around the eyes",
+        "estimated_age_years": 3400
+      }
+    ],
+    "current_location": {
+      "museum": "National Archaeological Museum, Athens",
+      "room": "Gallery 4 – Bronze Age Treasures",
+      "display_case": "Case B12"
+    }
+  }
+}

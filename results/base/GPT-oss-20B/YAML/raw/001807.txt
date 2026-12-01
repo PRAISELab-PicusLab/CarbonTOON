@@ -1,0 +1,32 @@
+root:
+  creature:
+    name: "Zyphor"
+    species: "Luminoid"
+    origin:
+      planet: "Elysion"
+      galaxy: "Andromeda"
+    abilities:
+      - type: "Photonic Manipulation"
+        description: "Can bend and amplify light to create blinding flashes or invisible cloaks."
+        power_level: 8
+      - type: "Temporal Echo"
+        description: "Leaves a time‑delayed afterimage that can distract predators."
+        power_level: 5
+    physical_traits:
+      height_cm: 210
+      coloration: "emerald green with iridescent silver veins"
+      limbs:
+        count: 6
+        types:
+          - arm
+          - tentacle
+          - wing
+    history:
+      first_sighting:
+        date: "2023-07-14"
+        location: "Sahara Desert, Algeria"
+      known_encounters:
+        - date: "2024-01-22"
+          description: "Observed hovering over the Grand Canyon, emitting a low-frequency hum."
+        - date: "2025-03-08"
+          description: "Captured on satellite footage near the Mariana Trench, displaying bioluminescent patterns."

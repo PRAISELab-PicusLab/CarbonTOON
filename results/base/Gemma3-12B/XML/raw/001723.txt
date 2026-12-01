@@ -1,0 +1,83 @@
+<recipe>
+  <title>Spiced Pumpkin and Coconut Curry</title>
+  <author>
+    <name>Anya Sharma</name>
+    <profileUrl>https://www.anyaskitchen.com</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Pumpkin</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Onion</name>
+      <quantity>1</quantity>
+      <unit>medium</unit>
+    </ingredient>
+    <ingredient>
+      <name>Ginger</name>
+      <quantity>2</quantity>
+      <unit>teaspoons</unit>
+    </ingredient>
+    <ingredient>
+      <name>Garlic</name>
+      <quantity>3</quantity>
+      <unit>cloves</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>1</quantity>
+      <unit>tablespoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Sauté onion, ginger, and garlic until softened.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Add red curry paste and cook for 1 minute.</instruction>
+      <durationMinutes>1</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Stir in pumpkin and coconut milk. Bring to a simmer.</instruction>
+      <durationMinutes>3</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Simmer for 15-20 minutes, or until pumpkin is tender.</instruction>
+      <durationMinutes>20</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Stir in lime juice. Serve hot with rice.</instruction>
+      <durationMinutes>2</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>350</calories>
+    <fat>20</fat>
+    <protein>5</protein>
+    <carbohydrates>30</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <difficulty>Easy</difficulty>
+    <servings>2</servings>
+    <created>2024-10-27</created>
+  </metadata>
+</recipe>

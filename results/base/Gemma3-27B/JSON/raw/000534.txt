@@ -1,0 +1,37 @@
+{
+  "artifact.name": "Rosetta Stone",
+  "artifact.origin.culture": "Ancient Egyptian",
+  "artifact.origin.estimated_period": "Ptolemaic Period (196 BC)",
+  "artifact.materials": [
+    "Granodiorite",
+    "Stone"
+  ],
+  "artifact.dimensions.height_cm": 112.3,
+  "artifact.dimensions.width_cm": 75.7,
+  "artifact.dimensions.depth_cm": 28.4,
+  "artifact.provenance.previous_owners": [
+    {
+      "name": "Muhammad Ali Pasha",
+      "acquisition_year": 1802
+    },
+    {
+      "name": "British Museum",
+      "acquisition_year": 1802
+    }
+  ],
+  "artifact.restoration_history": [
+    {
+      "date": "1999-05-15",
+      "description": "Cleaning and consolidation of surface cracks.",
+      "restorer": "British Museum Conservation Department"
+    }
+  ],
+  "artifact.exhibition_records": [
+    {
+      "venue": "British Museum, London"
+    },
+    {
+      "venue": "Louvre Museum, Paris"
+    }
+  ]
+}

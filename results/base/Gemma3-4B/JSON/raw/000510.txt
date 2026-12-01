@@ -1,0 +1,56 @@
+{
+  "museum": {
+    "name": "The Grand Art Haven",
+    "location": {
+      "city": "Veridia",
+      "country": "Aethelgard"
+    },
+    "established_year": 1928,
+    "director": {
+      "full_name": "Evelyn Reed",
+      "start_date": "2015-03-10"
+    },
+    "galleries": [
+      {
+        "title": "Renaissance Masters",
+        "theme": "European art from the 14th to 16th centuries",
+        "artworks": [
+          {
+            "title": "The Annunciation",
+            "artist": "Leonardo da Vinci",
+            "year_created": 1472,
+            "medium": "Oil on panel",
+            "dimensions": "73.7 cm × 53.8 cm"
+          },
+          {
+            "title": "Venus of Urbino",
+            "artist": "Titian",
+            "year_created": 1538,
+            "medium": "Oil on canvas",
+            "dimensions": "157.5 cm × 198.4 cm"
+          }
+        ]
+      },
+      {
+        "title": "Modern Expressions",
+        "theme": "20th and 21st-century art movements",
+        "artworks": [
+          {
+            "title": "Persistence of Memory",
+            "artist": "Salvador Dalí",
+            "year_created": 1931,
+            "medium": "Oil on canvas",
+            "dimensions": "24.1 cm × 33 cm"
+          },
+          {
+            "title": "Campbell's Soup Cans",
+            "artist": "Andy Warhol",
+            "year_created": 1962,
+            "medium": "Silkscreen",
+            "dimensions": "25.4 cm × 38.1 cm"
+          }
+        ]
+      }
+    ]
+  }
+}

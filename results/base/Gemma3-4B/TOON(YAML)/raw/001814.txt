@@ -1,0 +1,29 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  discovery_date: "2023-11-15T10:30:00Z"
+  civilization: "Azmaran"
+  era: "Late Bronze Age"
+  dimensions {
+    height_cm: 7.2
+    width_cm: 5.1
+    depth_cm: 2.8
+  }
+  materials {
+    type: "Obsidian"
+    provenance: "Volcanic Peaks of Xylos"
+    type: "Gold"
+    provenance: "Riverbeds of Eldoria"
+  }
+  features[1] {
+    description: "Intricate serpent motif carved into the amulet's surface."
+    condition: "Excellent - minimal surface wear."
+  }
+  features[2] {
+    description: "Embedded with a single, iridescent blue gemstone."
+    condition: "Slightly chipped, likely due to age."
+  }
+  current_location {
+    museum: "National Museum of Antiquities"
+    display_case: "Exhibit 3B, Case 12"
+  }
+}

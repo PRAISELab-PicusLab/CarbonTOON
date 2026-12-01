@@ -1,0 +1,21 @@
+artifact:
+  name: Golden Mask of Tutankhamun
+  origin:
+    civilization: Ancient Egyptian
+    era: New Kingdom (c. 1332-1323 BC)
+  materials[2]{type,provenance}:
+    Gold,Mining sites in the Eastern Desert of Egypt
+    Lapis Lazuli,Afghanistan
+  dimensions:
+    height_cm: 54
+    width_cm: 39.2
+    depth_cm: 27.8
+  inscriptions[2]{language,translation,position}:
+    Ancient Egyptian Hieroglyphs,The Golden Burial Mask of Tutankhamun,Front of the Mask
+    Ancient Egyptian Hieroglyphs,May Belong to the Divine Association of the King,Front of the Mask
+  current_location:
+    museum: The Egyptian Museum, Cairo
+    display_case: Case No. 55
+  discovery:
+    date: "1925-11-04"
+    discoverer: Howard Carter & Lord Carnarvon

@@ -1,0 +1,21 @@
+creature:
+  name: Luminaris
+  species: Equus luminaris
+  age: 5
+  habitat:
+    region: Northern Tundra
+    climate: Arctic
+  abilities[2]:
+    - type: Bioluminescence
+      power_level: 8
+    - type: Enhanced Speed
+      power_level: 9
+  appearance:
+    size: medium
+    color_pattern: Iridescent blue and green stripes
+  diet:
+    primary_foods[3]: aquatic plants, fish, berries
+    hunting_methods[2]: ambush, pack hunting
+  social_behavior:
+    group_size: 12
+    hierarchy_level: alpha

@@ -1,0 +1,40 @@
+enchantedForest:
+  name: "Silvanthria Whisperwood"
+  location:
+    region: "Elderglen Highlands"
+    coordinates:
+      latitude: 45.1234
+      longitude: -122.5678
+  magicLevel: 8
+  creatures:
+    - species: "Luminescent Dryads"
+      population: 342
+      abilities:
+        - "Photosynthetic Healing"
+        - "Aura of Tranquility"
+        - "Leafshaping"
+      leader:
+        name: "Aeloria Moonbloom"
+        age: 127
+    - species: "Crystal Sprites"
+      population: 58
+      abilities:
+        - "Refraction Beam"
+        - "Stone Meld"
+      leader:
+        name: "Glimmer Quartzheart"
+        age: 64
+  landmarks:
+    - title: "The Everglow Tree"
+      history: "Ancient sentinel planted by the first forest guardians, its bark glows with perpetual light."
+      mysticalProperties:
+        - "Emits a protective shield radius of 50 meters"
+        - "Roots can transport travelers to hidden glades"
+        - "Leaves whisper prophecies at dusk"
+    - title: "Moonlit Mirror Lake"
+      description: "A lake whose surface reflects not only the sky but also glimpses of possible futures."
+  seasonalEvents:
+    - eventName: "Starlight Bloom Festival"
+      date: "2026-06-21"
+    - eventName: "Harvest of Whispering Winds"
+      date: "2026-09-15"

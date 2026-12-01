@@ -1,0 +1,34 @@
+<intergalactic_creature>
+  <creature>
+    <name>Zorvax the Stellar Wanderer</name>
+    <species>Cosmic Serpent</species>
+    <origin>
+      <planet>Xypharion</planet>
+      <galaxy>Andromeda</galaxy>
+    </origin>
+    <stats>
+      <height>320</height>
+      <weight>850</weight>
+      <age>1200</age>
+    </stats>
+    <abilities>
+      <ability>
+        <name>Galactic Teleportation</name>
+        <power_level>95</power_level>
+        <type>spatial</type>
+      </ability>
+      <ability>
+        <name>Stellar Manipulation</name>
+        <power_level>88</power_level>
+        <type>cosmic</type>
+      </ability>
+    </abilities>
+    <companions>
+      <companion>
+        <name>Nyxara the Void Dancer</name>
+        <species>Dark Matter Entity</species>
+        <role>Protector</role>
+      </companion>
+    </companions>
+  </creature>
+</intergalactic_creature>

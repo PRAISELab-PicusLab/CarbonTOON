@@ -1,0 +1,23 @@
+creature:
+  name: "Zylarion the Nebula Warden"
+  species: "Aetherian"
+  origin:
+    planet: "Xenoth"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Quantum Manipulation"
+      strength: 95
+    - type: "Stellar Regeneration"
+      strength: 80
+  companions:
+    - name: "Krell"
+      species: "Luminar"
+      bond_level: 9
+    - name: "Mira"
+      species: "Voidcat"
+      bond_level: 7
+  artifacts:
+    - name: "Celestial Scepter"
+      power_level: 120
+    - name: "Chrono Shard"
+      power_level: 85

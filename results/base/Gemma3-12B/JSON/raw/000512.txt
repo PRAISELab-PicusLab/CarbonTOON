@@ -1,0 +1,45 @@
+{
+  "puzzle": {
+    "title": "The Curious Case of the Missing Artifact",
+    "description": "A priceless artifact has vanished from the museum. Can you deduce the thief based on the clues?",
+    "difficulty": {
+      "level": "medium",
+      "estimated_time_minutes": 35
+    },
+    "author": {
+      "name": "Dr. Eleanor Vance",
+      "contact": {
+        "email": "eleanor.vance@enigmasolutions.com",
+        "website": "https://enigmasolutions.com"
+      }
+    },
+    "metadata": {
+      "tags": [
+        "deduction",
+        "mystery",
+        "logic"
+      ],
+      "date_created": "2024-10-27T10:00:00Z"
+    },
+    "hints": [
+      {
+        "text": "Consider the alibis of each suspect. Are there any inconsistencies?",
+        "relevance_score": 0.7
+      },
+      {
+        "text": "The security footage might hold a crucial clue. Pay close attention to the timestamps.",
+        "relevance_score": 0.9
+      }
+    ],
+    "steps": [
+      {
+        "instruction": "Analyze the suspect's alibis and identify any contradictions.",
+        "expected_answer": "Suspect A claims to have been at the library, but the library records show they were not present."
+      },
+      {
+        "instruction": "Examine the security footage for any suspicious activity around the time of the theft.",
+        "expected_answer": "The footage shows Suspect B entering the artifact room shortly before the alarm was triggered."
+      }
+    ]
+  }
+}

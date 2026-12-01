@@ -1,0 +1,79 @@
+<recipe>
+  <title>Spicy Sweet Potato and Black Bean Tacos</title>
+  <author>
+    <name>Maya Rodriguez</name>
+    <contact>
+      <email>mayarodriguez@cooking.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Organic sweet potatoes</name>
+      <quantity>2</quantity>
+      <unit>kg</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black beans</name>
+      <quantity>1.5</quantity>
+      <unit>kg</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chopped red onion</name>
+      <quantity>1</quantity>
+      <unit>head</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chopped tomatoes</name>
+      <quantity>1</quantity>
+      <unit>kg</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chili powder</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat oven to 200°C. Wash and cut sweet potatoes into 1cm dice. Toss with 1 teaspoon olive oil and 1/2 teaspoon chili powder. Roast for 25 minutes until golden.</instruction>
+      <duration>
+        <minutes>25</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>In a large pot, sauté red onion and tomatoes with 2 tablespoons olive oil until softened. Add 1/2 cup black beans (drained and rinsed) and 1/4 cup chopped fresh cilantro. Simmer for 10 minutes.</instruction>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Assemble tacos with roasted sweet potatoes, black bean mixture, and 1/2 cup fresh lime wedges. Serve immediately.</instruction>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>220</calories>
+    <fat>
+      <grams>2.5</grams>
+    </fat>
+    <protein>
+      <grams>10</grams>
+    </protein>
+    <carbohydrates>
+      <grams>25</grams>
+    </carbohydrates>
+  </nutrition>
+  <tags>
+    <tag>plant-based</tag>
+    <tag>latino</tag>
+    <tag>fast</tag>
+  </tags>
+  <metadata>
+    <created_at>2026-01-10T12:00:00Z</created_at>
+  </metadata>
+</recipe>

@@ -1,0 +1,35 @@
+brewery:
+  name: "Starlight Brews"
+  location:
+    city: "Asheville"
+    country: "USA"
+  founded_year: 2018
+  owner: "Eleanor Vance"
+  beers[3]:
+    - name: "Cosmic IPA"
+      style: "IPA"
+      abv: 6.8
+      awards[1]:
+        - title: "Best IPA - Asheville Beer Week"
+          year: 2022
+          organization: "Asheville Brewers Guild"
+    - name: "Nebula Stout"
+      style: "Stout"
+      abv: 8.5
+      awards[1]:
+        - title: "Gold Medal - North Carolina State Homebrew Competition"
+          year: 2023
+          organization: "NC Brewers Association"
+    - name: "Galaxy Pale Ale"
+      style: "Pale Ale"
+      abv: 5.2
+      awards[1]:
+        - title: "Silver Award - Smoky Mountain Brew-Off"
+          year: 2021
+          organization: "Smoky Mountain Homebrewers"
+  tours:
+    available: true
+    schedule:
+      days[2]: "Friday", "Saturday"
+      times[2]: "13:00", "15:00"
+    languages_supported[2]: "English", "Spanish"

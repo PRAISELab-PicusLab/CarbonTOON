@@ -1,0 +1,46 @@
+<planet>
+  <name>Xylos</name>
+  <orbitalPeriod>420.5</orbitalPeriod>
+  <discovery>
+    <year>2342</year>
+    <method>Spectroscopic Analysis</method>
+    <telescope>Kepler-186f Observatory</telescope>
+  </discovery>
+  <atmosphere>
+    <composition>Nitrogen, Helium, Argon</composition>
+    <pressure>105.2</pressure>
+    <temperature>298.15</temperature>
+  </atmosphere>
+  <moons>
+    <moon>
+      <name>Luna Xylos</name>
+      <diameter>1050</diameter>
+      <orbitalPeriod>150</orbitalPeriod>
+      <discoveredBy>Dr. Aris Thorne</discoveredBy>
+      <discoveryDate>2077-03-15</discoveryDate>
+    </moon>
+    <moon>
+      <name>Selene Xylos</name>
+      <diameter>780</diameter>
+      <orbitalPeriod>210</orbitalPeriod>
+      <discoveredBy>Professor Lyra Vance</discoveredBy>
+      <discoveryDate>2080-11-02</discoveryDate>
+    </moon>
+  </moons>
+  <surface>
+    <features>
+      <feature>
+        <type>Impact Crater</type>
+        <coordinates>34.5N, 12.2W</coordinates>
+      </feature>
+      <feature>
+        <type>Volcanic Mountain Range</type>
+        <coordinates>67.8S, 25.9E</coordinates>
+      </feature>
+      <feature>
+        <type>Deep Canyon System</type>
+        <coordinates>41.1N, 8.7E</coordinates>
+      </feature>
+    </features>
+  </surface>
+</planet>

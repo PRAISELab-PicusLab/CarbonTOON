@@ -1,0 +1,22 @@
+<s> creature:
+  name: "Xyrillian Voidweaver"
+  species: "Nebulaform"
+  origin:
+    planet: "Zorath-7"
+    galaxy: "Andromeda"
+  traits[3]{type,description,rarity}:
+    agility,Capable of rapid movement in zero-gravity environments,common
+    camouflage,Can blend into cosmic background radiation,rare
+    telepathy,Limited mental communication with other Nebulaforms,uncommon
+  abilities[2]{name,level,cooldown}:
+    Void Surge,5,30
+    Stellar Cloak,3,60
+  appearance:
+    height: 180
+    color: "iridescent violet"
+    appendages:
+      count: 6
+      type: "tentacle"
+  discovery:
+    date: "2025-03-15T12:45:00Z"
+    discovered_by: "Dr. Elara Voss" [/INST]

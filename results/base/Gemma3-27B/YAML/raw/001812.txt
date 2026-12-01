@@ -1,0 +1,40 @@
+brewery:
+  name: "Starlight Brewing Co."
+  location:
+    street: "123 Galaxy Way"
+    city: "Cosmopolis"
+    state: "OR"
+    zip_code: "97402"
+    country: "USA"
+  founded_year: 2018
+  owner: "Astra Nova"
+  beers:
+    - name: "Nebula Pale Ale"
+      style: "American Pale Ale"
+      abv: 5.8
+      awards:
+        - title: "Best Pale Ale"
+          year: 2022
+          organization: "Oregon Brewers Association"
+    - name: "Cosmic Stout"
+      style: "Russian Imperial Stout"
+      abv: 9.5
+      awards:
+        - title: "Gold Medal - Stout Category"
+          year: 2023
+          organization: "North American Beer Awards"
+    - name: "Supernova IPA"
+      style: "India Pale Ale"
+      abv: 7.2
+      awards:
+        - title: "Silver Award - IPA"
+          year: 2021
+          organization: "World Beer Cup"
+  tours:
+    available: true
+    price: 25.00
+    duration: "90 minutes"
+    schedule:
+      days: ["Saturday", "Sunday"]
+      times: ["11:00", "14:00", "16:00"]
+    languages_supported: ["English", "Spanish"]

@@ -1,0 +1,49 @@
+<creature>
+  <name>Xylar-7</name>
+  <species>Nebula Serpentis</species>
+  <origin>
+    <planet>Aethelgard</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <traits>
+    <trait>
+      <type>Camouflage</type>
+      <description>Can blend seamlessly with nebulae.</description>
+      <rarity>Rare</rarity>
+    </trait>
+    <trait>
+      <type>Agility</type>
+      <description>Exceptional speed and maneuverability in zero gravity.</description>
+      <rarity>Common</rarity>
+    </trait>
+    <trait>
+      <type>Regeneration</type>
+      <description>Rapid cellular regeneration.</description>
+      <rarity>Uncommon</rarity>
+    </trait>
+  </traits>
+  <abilities>
+    <ability>
+      <name>Nebula Shift</name>
+      <level>8</level>
+      <cooldown>15.5</cooldown>
+    </ability>
+    <ability>
+      <name>Gravitic Pulse</name>
+      <level>5</level>
+      <cooldown>8.2</cooldown>
+    </ability>
+  </abilities>
+  <appearance>
+    <height>250</height>
+    <color>Iridescent Blue</color>
+    <appendages>
+      <count>6</count>
+      <type>Tentacle</type>
+    </appendages>
+  </appearance>
+  <discovery>
+    <date>2077-10-27T14:32:00Z</date>
+    <discovered_by>Dr. Aris Thorne</discovered_by>
+  </discovery>
+</creature>

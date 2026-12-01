@@ -1,0 +1,48 @@
+museum:
+  name: "National Gallery of Modern Art"
+  location:
+    city: "New York"
+    country: "United States"
+  founded_year: 1925
+  director:
+    name: "Dr. Eleanor Whitmore"
+    tenure_years: 8
+  exhibits:
+    - title: "Starry Night Over the Rhone"
+      artist: "Vincent van Gogh"
+      year: 1888
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 65.5
+        width_cm: 81.3
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Paul Gauguin"
+          - "Émile Bernard"
+        acquisition_date: "1985-03-15"
+    - title: "The Persistence of Memory"
+      artist: "Salvador Dalí"
+      year: 1931
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 24.1
+        width_cm: 33.0
+      on_loan: true
+      provenance:
+        previous_owners:
+          - "Julien Levy"
+        acquisition_date: "1998-11-22"
+    - title: "Number 1 (Lavender Mist)"
+      artist: "Jackson Pollock"
+      year: 1950
+      medium: "Oil, enamel, and aluminum paint on canvas"
+      dimensions:
+        height_cm: 171.5
+        width_cm: 264.2
+      on_loan: false
+      provenance:
+        previous_owners:
+          - "Benny Goodman"
+          - "Peggy Guggenheim"
+        acquisition_date: "1973-07-04"

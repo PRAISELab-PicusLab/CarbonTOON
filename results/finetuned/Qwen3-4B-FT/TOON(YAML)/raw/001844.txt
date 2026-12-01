@@ -1,0 +1,25 @@
+creature:
+  name: Zynx-7
+  species: Zynxian Quantum Symbiont
+  age: 287
+  origin:
+    planet: Vortis-Prime
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Luminous Projection
+      power_level: 85
+    - type: Temporal Manipulation
+      power_level: 72
+  appearance:
+    color: cerulean
+    size: medium
+    limbs:
+      count: 4
+      types[4]: bioluminescent tentacles,glandular appendages,spine-like protrusions,quartzic extensions
+  companions[2]:
+    - name: Thex
+      species: Celestial Serpent
+      role: symbiotic conduit
+    - name: Nexx
+      species: Quantum Drifter
+      role: energy stabilizer

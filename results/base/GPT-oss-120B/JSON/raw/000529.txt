@@ -1,0 +1,42 @@
+{
+  "creature": {
+    "name": "Xylarth",
+    "species": "Luminaris",
+    "origin": {
+      "planet": "Zyphor",
+      "galaxy": "Andromeda"
+    },
+    "abilities": [
+      {
+        "type": "Photon Manipulation",
+        "strength": 85,
+        "cooldown_seconds": 30
+      },
+      {
+        "type": "Gravitational Pulse",
+        "strength": 70,
+        "cooldown_seconds": 45
+      }
+    ],
+    "appearance": {
+      "color": "Iridescent teal",
+      "size_meters": 3.7,
+      "features": [
+        "Bioluminescent frills",
+        "Six retractable tendrils"
+      ]
+    },
+    "companions": [
+      {
+        "name": "Quor",
+        "species": "Silica Beetle",
+        "role": "Scout"
+      },
+      {
+        "name": "Mira",
+        "species": "Echo Wisp",
+        "role": "Communicator"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+<s> planet:
+  name: "Zorath"
+  type: "gas giant"
+  discovery:
+    year: 2245
+    method: "space probe"
+    observer: "Dr. Elara Voss"
+  moons:
+    moon[2]:
+      - name: "Xyris"
+        diameter: 1200
+        orbit_period: 3.5
+      - name: "Veyla"
+        diameter: 800
+        orbit_period: 2.1
+  atmosphere:
+    composition: "hydrogen, helium, methane"
+    pressure: 1.2e6
+    temperature: -180
+  rings:
+    ring[3]:
+      - width: 5000
+        composition: "ice particles"
+      - width: 3000
+        composition: "rock and dust"
+      - width: 1500
+        composition: "organic compounds"

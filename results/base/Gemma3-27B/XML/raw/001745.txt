@@ -1,0 +1,213 @@
+<recipes>
+  <recipe>
+    <title>Spicy Shrimp Scampi with Linguine</title>
+    <prepTimeMinutes>15</prepTimeMinutes>
+    <cookTimeMinutes>20</cookTimeMinutes>
+    <servings>4</servings>
+    <author>
+      <name>Sofia Rossi</name>
+      <profileUrl>https://example.com/sofia_rossi</profileUrl>
+    </author>
+    <ingredients>
+      <ingredient>
+        <name>Shrimp</name>
+        <quantity>1</quantity>
+        <unit>pound</unit>
+      </ingredient>
+      <ingredient>
+        <name>Linguine</name>
+        <quantity>1</quantity>
+        <unit>pound</unit>
+      </ingredient>
+      <ingredient>
+        <name>Garlic</name>
+        <quantity>6</quantity>
+        <unit>cloves</unit>
+      </ingredient>
+      <ingredient>
+        <name>Butter</name>
+        <quantity>1/2</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Dry White Wine</name>
+        <quantity>1/4</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Red Pepper Flakes</name>
+        <quantity>1</quantity>
+        <unit>tsp</unit>
+      </ingredient>
+      <ingredient>
+        <name>Lemon Juice</name>
+        <quantity>2</quantity>
+        <unit>tbsp</unit>
+      </ingredient>
+      <ingredient>
+        <name>Fresh Parsley</name>
+        <quantity>1/4</quantity>
+        <unit>cup</unit>
+      </ingredient>
+    </ingredients>
+    <instructions>
+      <instruction>
+        <stepNumber>1</stepNumber>
+        <description>Cook linguine according to package directions.</description>
+        <timer>
+          <durationMinutes>8</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>2</stepNumber>
+        <description>Melt butter in a large skillet over medium heat. Add garlic and red pepper flakes; cook for 1 minute.</description>
+        <timer>
+          <durationMinutes>1</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>3</stepNumber>
+        <description>Add shrimp and cook for 3-5 minutes, until pink and opaque. Pour in white wine and lemon juice; simmer for 2 minutes.</description>
+        <timer>
+          <durationMinutes>4</durationMinutes>
+          <optional>true</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>4</stepNumber>
+        <description>Drain linguine and add it to the skillet with the shrimp sauce. Toss to coat. Garnish with parsley.</description>
+        <timer>
+          <durationMinutes>1</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+    </instructions>
+    <nutrition>
+      <calories>450</calories>
+      <fat>25</fat>
+      <carbohydrates>40</carbohydrates>
+      <protein>30</protein>
+    </nutrition>
+    <tags>
+      <tag>Shrimp</tag>
+      <tag>Pasta</tag>
+      <tag>Scampi</tag>
+      <tag>Spicy</tag>
+      <tag>Italian</tag>
+    </tags>
+  </recipe>
+  <recipe>
+    <title>Classic Chocolate Chip Cookies</title>
+    <prepTimeMinutes>20</prepTimeMinutes>
+    <cookTimeMinutes>10</cookTimeMinutes>
+    <servings>24</servings>
+    <author>
+      <name>James Peterson</name>
+      <profileUrl>https://example.com/james_peterson</profileUrl>
+    </author>
+    <ingredients>
+      <ingredient>
+        <name>All-Purpose Flour</name>
+        <quantity>2 1/4</quantity>
+        <unit>cups</unit>
+      </ingredient>
+      <ingredient>
+        <name>Baking Soda</name>
+        <quantity>1</quantity>
+        <unit>tsp</unit>
+      </ingredient>
+      <ingredient>
+        <name>Salt</name>
+        <quantity>1</quantity>
+        <unit>tsp</unit>
+      </ingredient>
+      <ingredient>
+        <name>Butter</name>
+        <quantity>1</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Granulated Sugar</name>
+        <quantity>3/4</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Brown Sugar</name>
+        <quantity>3/4</quantity>
+        <unit>cup</unit>
+      </ingredient>
+      <ingredient>
+        <name>Eggs</name>
+        <quantity>2</quantity>
+        <unit/>
+      </ingredient>
+      <ingredient>
+        <name>Vanilla Extract</name>
+        <quantity>1</quantity>
+        <unit>tsp</unit>
+      </ingredient>
+      <ingredient>
+        <name>Chocolate Chips</name>
+        <quantity>2</quantity>
+        <unit>cups</unit>
+      </ingredient>
+    </ingredients>
+    <instructions>
+      <instruction>
+        <stepNumber>1</stepNumber>
+        <description>Preheat oven to 375°F (190°C). In a small bowl, whisk together flour, baking soda, and salt.</description>
+        <timer>
+          <durationMinutes>5</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>2</stepNumber>
+        <description>In a large bowl, cream together butter, granulated sugar, and brown sugar until smooth.</description>
+        <timer>
+          <durationMinutes>3</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>3</stepNumber>
+        <description>Beat in eggs one at a time, then stir in vanilla.</description>
+        <timer>
+          <durationMinutes>2</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>4</stepNumber>
+        <description>Gradually add the dry ingredients to the wet ingredients, mixing until just combined. Stir in chocolate chips.</description>
+        <timer>
+          <durationMinutes>3</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+      <instruction>
+        <stepNumber>5</stepNumber>
+        <description>Drop by rounded tablespoons onto ungreased baking sheets. Bake for 9-11 minutes, or until golden brown.</description>
+        <timer>
+          <durationMinutes>10</durationMinutes>
+          <optional>false</optional>
+        </timer>
+      </instruction>
+    </instructions>
+    <nutrition>
+      <calories>150</calories>
+      <fat>8</fat>
+      <carbohydrates>18</carbohydrates>
+      <protein>2</protein>
+    </nutrition>
+    <tags>
+      <tag>Cookies</tag>
+      <tag>Chocolate Chip</tag>
+      <tag>Dessert</tag>
+      <tag>Baking</tag>
+      <tag>Sweet</tag>
+    </tags>
+  </recipe>
+</recipes>

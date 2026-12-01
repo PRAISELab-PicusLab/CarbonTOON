@@ -1,0 +1,19 @@
+recipe:
+  title: Grilled Chicken Fajitas
+  description: A classic Tex-Mex dish with marinated chicken and sautéed onions and bell peppers.
+  cuisine: Mexican
+  servings: 4
+  prepTime: PT30M
+  cookTime: PT20M
+  ingredients[2]{name,quantity,unit,optional}:
+    Chicken Breast,1.5,pounds,false
+    Bell Pepper,2,medium,true
+  steps[3]{order,instruction,duration}:
+    1,Marinate the chicken in lime juice and spices,PT10M
+    2,Grill the chicken and slice it,PT10M
+    3,Sauté the onions and bell peppers,PT5M
+  nutrition:
+    calories: 420
+    protein: 37
+    fat: 24
+    carbohydrates: 20

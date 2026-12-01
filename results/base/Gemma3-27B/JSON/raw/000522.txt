@@ -1,0 +1,54 @@
+{
+  "expedition": {
+    "mission_name": "Project Nova",
+    "leader": {
+      "name": "Dr. Aris Thorne",
+      "rank": "Captain",
+      "contact": {
+        "email": "aris.thorne@starcommand.org",
+        "phone": "+15551234567"
+      }
+    },
+    "crew": [
+      {
+        "name": "Lena Hanson",
+        "role": "Astrophysicist",
+        "skills": [
+          "Spectroscopy",
+          "Data Analysis",
+          "Exoplanet Detection"
+        ]
+      },
+      {
+        "name": "Kenji Sato",
+        "role": "Chief Engineer",
+        "skills": [
+          "Plasma Physics",
+          "Robotics",
+          "Life Support Systems"
+        ]
+      }
+    ],
+    "destination": {
+      "planet": "Kepler-186f",
+      "coordinates": {
+        "latitude": 43.2,
+        "longitude": -78.9
+      }
+    },
+    "supply_list": [
+      {
+        "item": "Oxygen Tanks",
+        "quantity": 50
+      },
+      {
+        "item": "Nutrient Paste",
+        "quantity": 200
+      },
+      {
+        "item": "Repair Drones",
+        "quantity": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+recipe.title: "Saffron Risotto with Citrus"
+recipe.author.name: Chef Alice Nguyen
+recipe.author.contact.email: alice.nguyen@example.com
+recipe.author.contact.phone: +14155550123
+recipe.ingredients[4].name: Arborio Rice
+recipe.ingredients[0].quantity: 1.5
+recipe.ingredients[0].unit: kg
+recipe.ingredients[1].name: Saffron Threads
+recipe.ingredients[1].quantity: 0.05
+recipe.ingredients[1].unit: g
+recipe.ingredients[2].name: Citrus zest
+recipe.ingredients[2].quantity: 1
+recipe.ingredients[2].unit: lemon
+recipe.ingredients[3].name: Parmesan Grated
+recipe.ingredients[3].quantity: 1/4
+recipe.ingredients[3].unit: cup
+recipe.steps[3].instruction: Sauté onions in olive oil, add Arborio rice, cook slowly.
+recipe.steps[0].duration.minutes: 10
+recipe.steps[0].tools: pan,olive oil
+recipe.steps[1].instruction: Add stock gradually, simmer until rice is tender.
+recipe.steps[1].duration.minutes: 20
+recipe.steps[1].tools: pot,stock
+recipe.steps[2].instruction: Stir in saffron, citrus zest, and Parmesan.
+recipe.steps[2].duration.minutes: 5
+recipe.nutrition.calories: 500
+recipe.nutrition.fat: 20
+recipe.nutrition.protein: 10
+recipe.nutrition.carbohydrates: 70
+recipe.tags: Italian,risotto,vegetarian,starter

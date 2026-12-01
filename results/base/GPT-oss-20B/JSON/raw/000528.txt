@@ -1,0 +1,17 @@
+{
+  "artifact.name": "Golden Mask of Tutankhamun",
+  "artifact.origin.culture": "Ancient Egypt",
+  "artifact.origin.period": "18th Dynasty, Late Bronze Age",
+  "artifact.materials.primary": "Gold",
+  "artifact.materials.secondary": "Sapphire, lapis lazuli",
+  "artifact.dimensions.height_cm": 30,
+  "artifact.dimensions.width_cm": 20,
+  "artifact.dimensions.depth_cm": 5,
+  "artifact.location.current_museum": "The British Museum",
+  "artifact.location.room": "Egyptian Antiquities Gallery 3",
+  "artifact.provenance.history[0].event": "discovered",
+  "artifact.provenance.history[0].date": "1922-11-02",
+  "artifact.provenance.history[0].location": "Valley of the Kings, Egypt",
+  "artifact.images[0].url": "https://example.com/images/golden_mask.jpg",
+  "artifact.images[0].description": "Close-up of the golden mask with detailed inlay."
+}

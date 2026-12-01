@@ -1,0 +1,50 @@
+<creature>
+  <name>Thalassor</name>
+  <species>Deepmaw Symbiote</species>
+  <age>123</age>
+  <habitat>
+    <type>bioluminescent oceanic</type>
+    <location>Charybthian Trench</location>
+    <temperature>3.2</temperature>
+  </habitat>
+  <appearance>
+    <height>145.7</height>
+    <color>violet</color>
+    <markings>iridescent mottling</markings>
+  </appearance>
+  <history>
+    <origin>spore-based lifeform born from a failed alchemical experiment</origin>
+    <majorEvents>
+      <event>
+        <eventName>First Symbiotic Bonding</eventName>
+        <year>102</year>
+      </event>
+      <event>
+        <eventName>Charybthian Trench Infiltration</eventName>
+        <year>123</year>
+      </event>
+    </majorEvents>
+  </history>
+  <relationships>
+    <relationship>
+      <relationType>host</relationType>
+      <individual>Dr. Lysandra Virel</individual>
+    </relationship>
+    <relationship>
+      <relationType>companion</relationType>
+      <individual>Hydromanta</individual>
+    </relationship>
+  </relationships>
+  <abilities>
+    <ability>
+      <name>Deepmaw Symbiosis</name>
+      <level>9</level>
+      <cooldown>120.5</cooldown>
+    </ability>
+    <ability>
+      <name>Bioluminescent Camouflage</name>
+      <level>7</level>
+      <cooldown>45.3</cooldown>
+    </ability>
+  </abilities>
+</creature>

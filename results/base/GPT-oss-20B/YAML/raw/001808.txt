@@ -1,0 +1,23 @@
+creature:
+  name: "Lumina"
+  species: "Aetherwing"
+  age: 42
+  habitat:
+    region: "Elderglen Forest"
+    climate: "Temperate, misty"
+  abilities:
+    - type: "Flight"
+      description: "Can glide silently over vast distances."
+      power_level: 8
+    - type: "Illumination"
+      description: "Emits bioluminescent glow to communicate."
+      power_level: 7
+  appearance:
+    color: "silver-blue"
+    size:
+      height_cm: 180
+      weight_kg: 75
+  behavior:
+    - patterns: "Nocturnal foraging"
+    - patterns: "Territorial marking"
+    - patterns: "Social bonding through song"

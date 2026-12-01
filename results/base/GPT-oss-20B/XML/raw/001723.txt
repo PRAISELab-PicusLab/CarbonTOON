@@ -1,0 +1,88 @@
+<recipe>
+  <title>Classic Margherita Pizza</title>
+  <author>
+    <name>Giovanni Rossi</name>
+    <profileUrl>https://example.com/giovanni-rossi</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>200</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Water</name>
+      <quantity>120</quantity>
+      <unit>ml</unit>
+    </ingredient>
+    <ingredient>
+      <name>Yeast</name>
+      <quantity>5</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>5</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Tomato Sauce</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Mozzarella</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Basil</name>
+      <quantity>5</quantity>
+      <unit>grams</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Preheat the oven to 250°C.</instruction>
+      <durationMinutes>10</durationMinutes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Mix flour, water, yeast, and salt in a bowl.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Knead the dough until smooth.</instruction>
+      <durationMinutes>10</durationMinutes>
+    </step>
+    <step>
+      <order>4</order>
+      <instruction>Let the dough rise for 30 minutes.</instruction>
+      <durationMinutes>30</durationMinutes>
+    </step>
+    <step>
+      <order>5</order>
+      <instruction>Shape the dough, spread tomato sauce, add mozzarella, and sprinkle basil.</instruction>
+      <durationMinutes>5</durationMinutes>
+    </step>
+    <step>
+      <order>6</order>
+      <instruction>Bake the pizza for 12 minutes.</instruction>
+      <durationMinutes>12</durationMinutes>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>800</calories>
+    <fat>30</fat>
+    <protein>25</protein>
+    <carbohydrates>110</carbohydrates>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+    <created>2023-08-15</created>
+  </metadata>
+</recipe>

@@ -1,0 +1,22 @@
+exhibit:
+  title: "Ancient Civilizations: A Global Journey"
+  opening_date: "2026-01-10T00:00:00.000Z"
+  closing_date: "2026-01-10T00:00:00.000Z"
+  curator:
+    name: "Dr. Elara M. Voss"
+    contact:
+      email: "curator@veniceartmuseum.org"
+      phone: "+1-202-555-0198"
+  artifacts[1]:
+    - name: "Cleopatra's Diadem"
+      origin: "Egypt"
+      year: 225
+      materials: ["gold", "jade", "lapis lazuli"]
+      dimensions:
+        height_cm: 34.2
+        width_cm: 22.5
+        depth_cm: 11.8
+      on_loan: true
+      loan_info:
+        institution: "The British Museum"
+        return_date: "2026-01-10T00:00:00.000Z"

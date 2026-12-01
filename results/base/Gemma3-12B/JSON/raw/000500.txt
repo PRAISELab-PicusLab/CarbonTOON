@@ -1,0 +1,56 @@
+{
+  "title": "The Obsidian Labyrinth",
+  "author": {
+    "name": "Evelyn Blackwood",
+    "birth_year": 1978
+  },
+  "publication": {
+    "year": 2023,
+    "publisher": "Grimstone Publishing"
+  },
+  "genres": [
+    "Fantasy",
+    "Mystery",
+    "Adventure"
+  ],
+  "characters": [
+    {
+      "name": "Alistair Finch",
+      "role": "protagonist",
+      "traits": [
+        "brave",
+        "resourceful",
+        "determined"
+      ]
+    },
+    {
+      "name": "Seraphina Moreau",
+      "role": "antagonist",
+      "traits": [
+        "cunning",
+        "ambitious",
+        "ruthless"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "title": "The Whispering Gate",
+      "word_count": 3500,
+      "events": [
+        "Alistair discovers an ancient map.",
+        "He encounters a cryptic warning.",
+        "Alistair enters the Obsidian Labyrinth."
+      ]
+    },
+    {
+      "title": "Shadows of the Past",
+      "word_count": 4200,
+      "events": [
+        "Alistair confronts a spectral guardian.",
+        "He uncovers a hidden chamber.",
+        "Seraphina's presence is revealed."
+      ]
+    }
+  ]
+}

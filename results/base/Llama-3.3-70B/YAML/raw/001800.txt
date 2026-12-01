@@ -1,0 +1,22 @@
+creature:
+  name: "Luminaris"
+  species: "Magicalis lupus"
+  habitat:
+    type: "forest"
+    region: "Mythical Mountains"
+    climate: "temperate"
+  abilities:
+    - name: "Illumination"
+      description: "Emits a bright glow to light up surroundings"
+      cooldown_seconds: 60
+    - name: "Shadow Jump"
+      description: "Teleports a short distance through shadows"
+      cooldown_seconds: 120
+  stats:
+    size_meters: 2.5
+    weight_kg: 50.0
+    lifespan_years: 20
+    diet: "omnivore"
+  discovery:
+    discovered_by: "Mythical Creatures Institute"
+    discovery_date: "2020-02-15"

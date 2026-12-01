@@ -1,0 +1,16 @@
+planet:
+  name: Xandar
+  type: gas giant
+  discovery:
+    year: 2025
+    method: telescope
+    observer: "Dr. Smith"
+  moons[2]{name,diameter,orbit_period}:
+    Luna,1737,27.3
+    Selene,1560,14.5
+  atmosphere:
+    composition: "hydrogen,helium,methane"
+    pressure: 101325
+    temperature: -150
+  rings[1]{width,composition}:
+    5000,ice

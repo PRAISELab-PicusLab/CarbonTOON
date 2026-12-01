@@ -1,0 +1,22 @@
+recipe[1]{title,author,ingredients,steps,nutrition,tags}:
+  title: "Grandma's Apple Pie"
+  author:
+    name: "Alice Baker"
+    contact:
+      email: "alice.baker@email.com"
+      phone: "+15551234567"
+  ingredients[4]{name,quantity,unit}:
+    Apples[2]: 6,1,count
+    Flour[1]: 2.5,cups
+    Sugar[1]: 0.75,cups
+    Butter[1]: 0.5,cups
+  steps[3]{instruction,minutes,tools}:
+    Peel and slice the apples. [15] knife,bowl
+    Mix flour, sugar, and butter. [5] bowl,fork
+    Bake at 375F for 45 minutes. [45] oven
+  nutrition:
+    calories: 350
+    fat: 15
+    protein: 5
+    carbohydrates: 50
+  tags[2]: dessert,apple

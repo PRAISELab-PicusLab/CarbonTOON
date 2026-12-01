@@ -1,0 +1,20 @@
+exhibit:
+  name: "Impressionist Masterpieces"
+  curator: "Dr. Emily Carter"
+  opening_date: "2026-01-09"
+  rooms:
+    - title: "Eiffel Tower & Modern Visions"
+      artworks:
+        - artist: "Pierre-Auguste Renoir"
+          title: "Luncheon of the Boating Party"
+          year: 1881
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 100
+            width_cm: 150
+            depth_cm: 20
+            provenance: "Acquired from a private collection in 2001"
+            on_loan: true
+            loan_details:
+              lender: "The Met"
+              return_date: "2026-01-15"

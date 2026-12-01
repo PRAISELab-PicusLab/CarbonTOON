@@ -1,0 +1,24 @@
+expedition:
+  mission_name: "Project Nova Horizon"
+  leader:
+    name: "Dr. Aris Thorne"
+    rank: "Captain"
+    contact:
+      email: "aris.thorne@starcommand.org"
+      phone: "+1-555-123-4567"
+  crew[2]:
+    - name: "Lena Hanson"
+      role: "Astrophysicist"
+      skills[3]: "Data Analysis", "Spectroscopy", "Exoplanet Detection"
+    - name: "Kenji Sato"
+      role: "Chief Engineer"
+      skills[4]: "Robotics", "Life Support Systems", "Propulsion", "Emergency Repair"
+  destination:
+    planet: "Kepler-186f"
+    coordinates:
+      latitude: 42.5
+      longitude: -73.2
+  supply_list[3]{item,quantity}:
+    "Oxygen Tanks",10,
+    "Nutrient Paste",50,
+    "Repair Tools",2

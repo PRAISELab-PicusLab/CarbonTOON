@@ -1,0 +1,52 @@
+{
+  "novel.title": "The Chronicles of Eldoria",
+  "novel.author.name": "Emily J. Miller",
+  "novel.author.birth_year": 1985,
+  "novel.publication.year": 2010,
+  "novel.publication.publisher": "Golden Leaf Press",
+  "novel.genres": [
+    "Fantasy",
+    "Adventure",
+    "Romance"
+  ],
+  "novel.characters": [
+    {
+      "name": "Eira Shadowglow",
+      "role": "Protagonist",
+      "traits": [
+        "Brave",
+        "Determined",
+        "Independent"
+      ]
+    },
+    {
+      "name": "Arin the Bold",
+      "role": "Antagonist",
+      "traits": [
+        "Cunning",
+        "Ambitious",
+        "Ruthless"
+      ]
+    }
+  ],
+  "novel.chapters": [
+    {
+      "title": "The Lost City",
+      "word_count": 2500,
+      "events": [
+        "Introduction to Eira",
+        "Discovery of the ancient map",
+        "Departure from the village"
+      ]
+    },
+    {
+      "title": "Beyond the Mountains",
+      "word_count": 3000,
+      "events": [
+        "Encounter with the dragon",
+        "Meeting Arin",
+        "The journey to the lost city begins"
+      ]
+    }
+  ]
+}

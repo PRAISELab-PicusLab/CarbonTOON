@@ -1,0 +1,37 @@
+<creature>
+  <name>Xylar-7</name>
+  <species>Kryllian</species>
+  <origin>
+    <planet>Ky'than</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <stats>
+    <height>250</height>
+    <weight>180</weight>
+    <age>150</age>
+  </stats>
+  <abilities>
+    <ability>
+      <name>Quantum Shift</name>
+      <power_level>92</power_level>
+      <type>teleportation</type>
+    </ability>
+    <ability>
+      <name>Energy Pulse</name>
+      <power_level>78</power_level>
+      <type>energy_projection</type>
+    </ability>
+  </abilities>
+  <companions>
+    <companion>
+      <name>Rix</name>
+      <species>Grolak</species>
+      <role>Guardian</role>
+    </companion>
+    <companion>
+      <name>Zylara</name>
+      <species>Sylvani</species>
+      <role>Advisor</role>
+    </companion>
+  </companions>
+</creature>

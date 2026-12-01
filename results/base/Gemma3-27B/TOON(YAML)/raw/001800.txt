@@ -1,0 +1,22 @@
+creature:
+  name: Lumiflora
+  species: Bioluminescent Flora-Fauna
+  habitat:
+    type: cave
+    region: Son Doong, Vietnam
+    climate: humid, subterranean
+  abilities[2]:
+    - name: Bioluminescent Pulse
+      description: Emits a bright pulse of light, stunning nearby creatures.
+      cooldown_seconds: 10
+    - name: Root Entanglement
+      description: Rapidly grows roots to ensnare and immobilize prey.
+      cooldown_seconds: 5
+  stats:
+    size_meters: 1.5
+    weight_kg: 80
+    lifespan_years: 200
+    diet: absorbs minerals, occasional insect capture
+  discovery:
+    discovered_by: Dr. Aris Thorne
+    discovery_date: 2023-11-15

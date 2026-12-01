@@ -1,0 +1,43 @@
+brewery:
+  name: "Hearthstone Brewing Co."
+  established_year: 2010
+  specialties:
+    - "Barrel-aged stouts"
+    - "Seasonal farmhouse ales"
+  location:
+    city: "Portland"
+    country: "USA"
+  master_brewer:
+    name: "Elena Martinez"
+    experience_years: 12
+    awards:
+      - title: "Best Master Brewer 2022"
+        year: 2022
+  beers:
+    - name: "Midnight Ember"
+      style: "Barrel-Aged Imperial Stout"
+      abv: 9.5
+      ingredients:
+        malts:
+          - "Pale Malt"
+          - "Chocolate Malt"
+          - "Roasted Barley"
+        hops:
+          - "Fuggle"
+          - "East Kent Goldings"
+      release_dates:
+        - "2021-05-15"
+        - "2022-07-01"
+    - name: "Harvest Moon Saison"
+      style: "Farmhouse Ale"
+      abv: 5.8
+      ingredients:
+        malts:
+          - "Pale Malt"
+          - "Wheat Malt"
+        hops:
+          - "Saaz"
+          - "Hallertau"
+      release_dates:
+        - "2020-09-10"
+        - "2021-03-20"

@@ -1,0 +1,25 @@
+creature:
+  name: Zorvath the Voidwalker
+  species: Xylothian Shadowweaver
+  age: 127
+  origin:
+    planet: Nihilon
+    galaxy: Andromeda
+  abilities[2]:
+    - type: Void Manipulation
+      power_level: 85
+    - type: Telepathic Resonance
+      power_level: 72
+  appearance:
+    color: obsidian
+    size: large
+    limbs:
+      count: 8
+      types[3]: tendrils, claws, wings
+  companions[2]:
+    - name: Vexis
+      species: Lumisprite
+      role: energy conduit
+    - name: Thal'rik
+      species: Voidborn
+      role: protector

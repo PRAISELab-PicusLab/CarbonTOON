@@ -1,0 +1,58 @@
+recipe:
+  title: Grilled Chicken Fajitas
+  author:
+    name: John Doe
+    profileUrl: https://example.com/johndoe
+  ingredients[4]:
+    - name: Chicken Breast
+      quantity: 500
+      unit: grams
+    - name: Bell Peppers
+      quantity: 2
+      unit: pieces
+    - name: Onion
+      quantity: 1
+      unit: piece
+    - name: Fajita Seasoning
+      quantity: 2
+      unit: tablespoons
+    - name: Tortillas
+      quantity: 8
+      unit: pieces
+  instructions[5]:
+    - stepNumber: 1
+      description: Prepare the marinade for the chicken.
+      timer:
+        durationMinutes: 10
+        optional: false
+    - stepNumber: 2
+      description: Slice the bell peppers and onion.
+      timer:
+        durationMinutes: 5
+        optional: true
+    - stepNumber: 3
+      description: Grill the chicken and vegetables.
+      timer:
+        durationMinutes: 15
+        optional: false
+    - stepNumber: 4
+      description: Warm the tortillas.
+      timer:
+        durationMinutes: 2
+        optional: true
+    - stepNumber: 5
+      description: Assemble the fajitas.
+      timer:
+        durationMinutes: 5
+        optional: false
+  nutrition:
+    calories: 420
+    fat: 12
+    carbohydrates: 35
+    protein: 35
+  tags[5]:
+    - Mexican
+    - Chicken
+    - Fajitas
+    - Grilled
+    - Spicy

@@ -1,0 +1,27 @@
+<s> festival:
+  name: "Stellar Groove Festival"
+  location:
+    city: "Portland"
+    venue: "Waterfront Park"
+  dates:
+    start: "2024-08-15"
+    end: "2024-08-17"
+  lineup[2]:
+    - artist: "The Cosmic Waves"
+      set_time: "19:30"
+      stage: "Main Stage"
+      special_guests[0]:
+    - artist: "Neon Echo"
+      set_time: "21:00"
+      stage: "Electronic Stage"
+      special_guests[0]:
+  tickets:
+    types[1]:
+      - category: "General Admission"
+        price: 99.99
+        availability: 2500
+  sponsors:
+    main: "Sonic Beverages"
+    secondary[2]:
+      - "Portland Music Collective"
+      - "Green Stage Solutions" [/s]

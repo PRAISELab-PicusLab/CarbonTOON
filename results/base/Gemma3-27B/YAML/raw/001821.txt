@@ -1,0 +1,36 @@
+expedition:
+  mission_name: "Abyssal Horizon Initiative"
+  launch_date: "2024-03-15T00:00:00Z"
+  duration_days: 180
+  crew:
+    - name: "Dr. Aris Thorne"
+      role: "Chief Scientist"
+      age: 45
+      skills:
+        - "Marine Biology"
+        - "Deep-Sea Ecology"
+        - "Data Analysis"
+    - name: "Jia Lin Reyes"
+      role: "Submersible Pilot"
+      age: 32
+      skills:
+        - "Submersible Operation"
+        - "Navigation"
+        - "Mechanical Engineering"
+  cargo:
+    manifest_id: "AHI-CM-2024-001"
+    items:
+      - item_name: "ROV 'Argus'"
+        quantity: 1
+        weight_kg: 1500
+      - item_name: "Sediment Corer"
+        quantity: 5
+        weight_kg: 250
+      - item_name: "Bio-luminescence Traps"
+        quantity: 12
+        weight_kg: 50
+    total_weight_kg: 2000
+  research_vessel:
+    vessel_name: "Oceanus Explorer"
+    call_sign: "WXYZ"
+    ice_class: "PC6"

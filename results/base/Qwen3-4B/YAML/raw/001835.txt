@@ -1,0 +1,24 @@
+exhibit:
+  title: "Midcentury Modern: A Retrospective"
+  curator:
+    name: "Dr. Elise M. Vittori"
+    contact_email: "curator@vittoriart.org"
+  artworks:
+    - artist: "Hans C. Bock"
+      title: "Echoes of the Suburbs"
+      year_created: 1968
+      medium: "Acrylic on canvas"
+      dimensions:
+        height_cm: 120.5
+        width_cm: 160.3
+      provenance:
+        previous_owners:
+          - "J. P. Morgan, 1972-1985"
+          - "The Los Angeles County Museum of Art, 1985-2001"
+        acquisition_date: "2001-03-15"
+      awards:
+        - name: "Pulitzer Center on Climate Change"
+          year: 2001
+  schedule:
+    opening_date: "2026-01-10"
+    closing_date: "2026-01-15"

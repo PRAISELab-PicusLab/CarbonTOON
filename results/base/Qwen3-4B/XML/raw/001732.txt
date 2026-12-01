@@ -1,0 +1,37 @@
+<recipe>
+  <title>Spicy Chicken Curry</title>
+  <author>
+    <name>John Doe</name>
+    <contact>
+      <email>john.doe@example.com</email>
+      <phone>+1234567890</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Chicken</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Curry Powder</name>
+      <quantity>1</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <description>Marinate chicken in soy sauce and garlic for 30 minutes.</description>
+      <duration>P1H30M</duration>
+    </step>
+    <step>
+      <description>Cook chicken in a large pot with water until tender.</description>
+      <duration>P1H15M</duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>300</calories>
+    <fat>10</fat>
+    <protein>25</protein>
+  </nutrition>
+</recipe>

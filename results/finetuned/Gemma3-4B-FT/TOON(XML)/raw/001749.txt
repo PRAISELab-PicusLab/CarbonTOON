@@ -1,0 +1,22 @@
+planet:
+  name: Xylos Prime
+  type: Ice Giant
+  orbitalPeriod: 125.5
+  discovery:
+    year: 2347
+    method: Transit
+    discoverer: ASTRA Observation Team
+  atmosphere:
+    composition: Ammonia,Methane,Hydrogen,Helium
+    pressure: 2.1
+  moons[2]:
+    - name: Luna Xylosa
+      diameter: 1500
+      hasSubsurfaceOcean: true
+    - name: Kaelen Minor
+      diameter: 800
+      hasSubsurfaceOcean: false
+  rings:
+    hasRings: true
+    ring[1]{width,composition}:
+      1200,Water Ice and Fine Dust

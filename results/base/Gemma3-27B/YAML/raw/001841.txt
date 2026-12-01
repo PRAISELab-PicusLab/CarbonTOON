@@ -1,0 +1,28 @@
+artifact_record:
+  artifact:
+    name: "Rosetta Stone"
+    type: "Stele"
+    discovery_date: "1799-07-15"
+    origin:
+      civilization: "Ancient Egyptian"
+      era: "Ptolemaic Period"
+      location:
+        latitude: 31.6997
+        longitude: 30.8833
+    materials:
+      - name: "Granodiorite"
+        percentage: 95
+      - name: "Diorite"
+        percentage: 5
+    dimensions:
+      height_cm: 112.3
+      width_cm: 75.7
+    features:
+      - description: "Contains three versions of a decree written in Ancient Egyptian hieroglyphs, Demotic script, and Ancient Greek."
+        significance: "Key to deciphering Egyptian hieroglyphs."
+      - description: "Fragmentary condition with missing portions."
+        significance: "Damage provides insights into ancient stone-working techniques and potential deliberate defacement."
+  record_metadata:
+    catalog_id: "RS-1799-01"
+    date_created: "2024-01-26"
+    curator: "Dr. Evelyn Reed"

@@ -1,0 +1,23 @@
+artifact:
+  name: Sun Disk of Nubia
+  origin:
+    culture: Ancient Egypt
+    period: Old Kingdom
+  materials:
+    primary: copper
+    secondary: "tin,organic binders"
+  dimensions:
+    height_cm: 10
+    width_cm: 8
+    depth_cm: 5
+  condition:
+    status: Excellent
+    notes: None
+  exhibitions[1]:
+    title: "Cultural Heritage Showcase"
+    date_range:
+      start: "2023-01-01"
+      end: null
+    location:
+      museum: British Museum
+      city: London

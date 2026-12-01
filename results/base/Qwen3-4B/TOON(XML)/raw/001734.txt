@@ -1,0 +1,29 @@
+creature:
+  name: "Xyloth-7N"
+  species: "Zyphorid"
+  origin:
+    planet: "Vortis-3b"
+    galaxy: "Orionic"
+  traits[3]:
+    type: "agility"
+    description: "Luminous, undulating body with 12 bioluminescent nodes"
+    rarity: "rare"
+    type: "camouflage"
+    description: "Chromatic skin that mimics nearby starfield patterns"
+    rarity: "uncommon"
+  abilities[2]:
+    name: "Quantum Siphon"
+    level: 9
+    cooldown: 142.5
+    name: "Nebular Lullaby"
+    level: 7
+    cooldown: 30.2
+  appearance:
+    height: 215.3
+    color: "violet-iridescence"
+    appendages:
+      count: 4
+      type: "bioluminescent tentacle"
+  discovery:
+    date: "2026-01-10T07:32:19Z"
+    discovered_by: "S.S. Veldrin-7"

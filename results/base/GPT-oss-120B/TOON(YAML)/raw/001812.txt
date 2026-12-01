@@ -1,0 +1,25 @@
+brewery:
+  name: "Hoppy Trails Brewery"
+  location:
+    city: Portland
+    country: USA
+  founded_year: 2012
+  owner: "Jane Doe"
+  beers[2]:
+    - name: "Sunset IPA"
+      style: IPA
+      abv: 6.3
+      awards[1]:
+        - title: "Gold Medal"
+          year: 2021
+          organization: "World Beer Awards"
+    - name: "Midnight Stout"
+      style: Stout
+      abv: 8.1
+      awards[0]:
+  tours:
+    available: true
+    schedule:
+      days[2]: Monday,Wednesday
+      times[2]: "14:00","16:00"
+    languages_supported[2]: English,Spanish

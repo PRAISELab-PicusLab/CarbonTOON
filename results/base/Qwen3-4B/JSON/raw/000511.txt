@@ -1,0 +1,24 @@
+{
+"exhibit.title": "Impressionist Masterpieces",
+"exhibit.curator.name": "Dr. Emily Thompson",
+"exhibit.curator.email": "emily.thompson@museum.org",
+"exhibit.artworks[0].artist": "Pierre Auguste Renoir",
+"exhibit.artworks[0].title": "The Luncheon of the Faun",
+"exhibit.artworks[0].year_created": 1880,
+"exhibit.artworks[0].medium": "oil on canvas",
+"exhibit.artworks[0].dimensions.height_cm": 76.2,
+"exhibit.artworks[0].dimensions.width_cm": 91.4,
+"exhibit.artworks[0].dimensions.depth_cm": 0,
+"exhibit.artworks[0].provenance.previous_owners": [
+"Private collection, 1920-1950",
+"MoMA, 1950-1985"
+],
+"exhibit.artworks[0].provenance.acquisition_date": "1985-03-15",
+"exhibit.artworks[0].on_display": true,
+"exhibit.artworks[0].tags": [
+"impressionism",
+"light and color",
+"portrait"
+],
+"exhibit.opening_date": "2026-01-15"
+}

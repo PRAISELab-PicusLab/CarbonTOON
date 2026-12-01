@@ -1,0 +1,69 @@
+book[1]{
+  title: "The Obsidian Mirror"
+  author:
+    name: "Evelyn Blackwood"
+    nationality: "British"
+  publication:
+    year: 2023
+    publisher: "Shadow Creek Press"
+  chapters[3]{
+    title: "The Whispering Woods"
+    pageCount: 150
+    summary: "A young woman discovers a hidden path leading into an ancient forest..."
+    sections[1]{
+      heading: "The First Encounter"
+      paragraphCount: 5
+      keyConcepts[3]:
+        - "Ancient Magic"
+        - "Hidden Pathways"
+        - "Lost Civilization"
+    }
+    sections[2]{
+      heading: "Shadows Stir"
+      paragraphCount: 8
+      keyConcepts[3]:
+        - "Dark Creatures"
+        - "Prophecy"
+        - "Sacrifice"
+    }
+  }
+  chapters[2]{
+    title: "The City of Echoes"
+    pageCount: 200
+    summary: "The protagonist ventures into a sprawling metropolis haunted by forgotten memories."
+    sections[1]{
+      heading: "Arrival in Veridia"
+      paragraphCount: 6
+      keyConcepts[3]:
+        - "Urban Decay"
+        - "Memory Fragments"
+        - "Secret Societies"
+    }
+  }
+  chapters[1]{
+    title: "The Forgotten Shrine"
+    pageCount: 120
+    summary: "The story begins with a mysterious discovery at an abandoned shrine."
+    sections[1]{
+      heading: "A Glimmer of Hope"
+      paragraphCount: 4
+      keyConcepts[3]:
+        - "Ancient Rituals"
+        - "Guardian Spirits"
+        - "The Obsidian Mirror"
+    }
+  }
+  appendices[1]{
+    topic: "Glossary of Terms"
+    pageStart: 300
+  }
+  appendices[2]{
+    topic: "Historical Context"
+    pageStart: 350
+  }
+  metadata:
+    isbn: "978-1-234-56789-0"
+    genres[2]:
+      - "Fantasy"
+      - "Mystery"
+}

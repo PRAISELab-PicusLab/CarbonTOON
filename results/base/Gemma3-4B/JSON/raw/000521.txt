@@ -1,0 +1,47 @@
+{
+  "museum": {
+    "name": "The Grand Historical Museum",
+    "location": {
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    "established_year": 1888,
+    "director": {
+      "name": "Eleanor Vance",
+      "tenure_years": 15
+    },
+    "departments": [
+      {
+        "name": "Ancient Civilizations",
+        "head": "Dr. Alistair Finch",
+        "collections": [
+          {
+            "title": "Egyptian Treasures",
+            "year_acquired": 1922,
+            "artist": "Unknown",
+            "medium": "Stone, Gold",
+            "on_display": true
+          },
+          {
+            "title": "Roman Artifacts",
+            "year_acquired": 1895,
+            "artist": "Various",
+            "medium": "Ceramic, Bronze",
+            "on_display": false
+          },
+          {
+            "title": "Greek Pottery",
+            "year_acquired": 2001,
+            "artist": "Kleobis",
+            "medium": "Clay",
+            "on_display": true
+          }
+        ]
+      }
+    ],
+    "opening_hours": {
+      "weekdays": "10:00 - 17:00",
+      "weekends": "11:00 - 18:00"
+    }
+  }
+}

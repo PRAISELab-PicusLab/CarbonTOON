@@ -1,0 +1,16 @@
+creature:
+  name: Xhk'kht
+  species: K'tk'tk
+  origin:
+    planet: Zha'thik
+    galaxy: Andromeda
+  physiology:
+    height: 250
+    weight: 150
+    limbs: 8
+  abilities[1]{name,powerLevel,type,cooldownSeconds}:
+    Telekinetic Blast,80,psychic,30
+  equipment[1]{itemName,rarity,acquiredFrom,enchantments}:
+    Staff of the Ancients,legendary,The Great Temple:
+      enchantments[1]{effect}:
+        Increased Magical Damage

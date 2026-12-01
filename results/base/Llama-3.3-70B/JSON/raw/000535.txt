@@ -1,0 +1,36 @@
+{
+  "artifact": {
+    "name": "Artifact-123",
+    "type": "tool",
+    "discovery": {
+      "date": "2022-07-25",
+      "location": {
+        "latitude": 37.7749,
+        "longitude": -122.4194
+      },
+      "team": [
+        {
+          "member_name": "John Doe",
+          "role": "archaeologist",
+          "experience_years": 10
+        }
+      ]
+    },
+    "materials": [
+      "stone",
+      "wood"
+    ],
+    "dimensions": {
+      "height_cm": 20.5,
+      "width_cm": 10.2,
+      "depth_cm": 5.1
+    },
+    "hypotheses": [
+      {
+        "theory": "The artifact was used for hunting purposes",
+        "proposed_by": "Jane Smith",
+        "evidence": "The shape and material of the artifact are similar to known hunting tools from the same era"
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+creatureProfile:
+  name: "Grypholf of the Shimmering Abyss"
+  species: "Mythical Beast - Luminous Wyrm"
+  age: 300
+  habitat:
+    region: "Eldoria's Forgotten Valley"
+    climate: temperate
+    features[2]{type,description}:
+      luminous tree: "A towering tree that pulses with bioluminescent patterns"
+      subterranean cavern: "A vast underground labyrinth filled with geothermal springs"
+  abilities[3]{name,level,cooldownSeconds}:
+    flight: 9
+    shadow manipulation: 7
+    energy release: 5
+  appearance:
+    color: "Sapphire Tint with iridescent streaks"
+    size: "Colossal - Spans 15 feet in wingspan"
+    distinctiveMarks[1]{location,markType}:
+      chest scar: "A deep, crescent-shaped scar etched in ancient runes"
+      horn spirals: "Twisting, silver-toned horns that emit a low, resonant hum"
+  diet:
+    primaryFood: giant insects
+    secondaryFoods[2]: moss, mineral-rich water

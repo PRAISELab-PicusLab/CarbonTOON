@@ -1,0 +1,14 @@
+planet:
+  name: Kepler-442b
+  mass: 25000000000000000000000000
+  orbit:
+    distance: 0.75
+    period: 300
+  atmosphere:
+    composition: "Nitrogen,Oxygen,Argon"
+    pressure: 101.3
+  moons[2]{name,radius,discovered_by,discovery_date}:
+    Luna,1737.1,Galileo Galilei,1610-01-07
+    Phobos,11.3,Asaph Hall,1877-08-18
+  rings[1]{inner_radius,outer_radius,composition}:
+    70000,140000,"Ice,Silicate dust"

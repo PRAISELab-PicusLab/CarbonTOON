@@ -1,0 +1,25 @@
+creature:
+  species: Aetherwing
+  habitat:
+    region: Northern Expanse
+    climate: temperate
+    features: "glowing cliffs, misty valleys"
+  anatomy:
+    limbs:
+      count: 4
+      type: wings
+    senses[2]:
+      - name: vision
+        range: 1000
+      - name: hearing
+        range: 200
+  behavior:
+    diet: omnivore
+    activity_cycle: crepuscular
+    social_structure: groups
+  abilities[1]:
+    - name: Ethereal Flight
+      description: Can glide silently across vast distances.
+      rarity: rare
+  discovery:
+    discovery_date: 2023-07-15

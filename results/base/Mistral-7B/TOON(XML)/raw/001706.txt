@@ -1,0 +1,116 @@
+<recipe>
+  <title>Spaghetti Carbonara</title>
+  <author>
+    <name>Maria Rossi</name>
+    <contact>
+      <email>maria.rossi@example.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Spaghetti</name>
+      <quantity>400</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Eggs</name>
+      <quantity>3</quantity>
+      <unit>units</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pancetta</name>
+      <quantity>150</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pecorino Romano</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </ingredient>
+    <ingredient>
+      <name>Black pepper</name>
+      <quantity>1</quantity>
+      <unit>teaspoon</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Cook the spaghetti in boiling salted water until al dente.</description>
+      <duration>
+        <minutes>10</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Pot</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Colander</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>In a pan, cook the pancetta until crispy.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Pan</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Spatula</toolName>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Whisk eggs, grated Pecorino, and black pepper in a bowl.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Bowl</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Whisk</toolName>
+          <required>true</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Drain the spaghetti, reserving some pasta water, and mix with the egg mixture and pancetta.</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+      <tools>
+        <tool>
+          <toolName>Colander</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Tongs</toolName>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>750</calories>
+    <fat>
+      <grams>35</grams>
+    </fat>
+    <protein>
+      <grams>30</grams>
+    </protein>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <published date="2023-10-15"/>
+  </metadata>
+</recipe>

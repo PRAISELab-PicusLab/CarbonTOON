@@ -1,0 +1,14 @@
+planet:
+  name: Kepler-442b
+  mass: 1.5
+  atmosphere:
+    composition: "N2,O2,Ar"
+    pressure: 1.2
+    layers[1]{name,altitude_range,temperature}:
+      Troposphere,0-12,15
+  moons[1]{name,diameter,discovered_by,discovery_date}:
+    Luna,3474,Galileo,1610-01-01
+  orbital_period: 360
+  distance_from_star: 0.5
+  rings[1]{composition,radius}:
+    "Silicate dust",50000

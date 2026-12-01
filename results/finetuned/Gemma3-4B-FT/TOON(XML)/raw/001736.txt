@@ -1,0 +1,45 @@
+recipe:
+  title: Creamy Mushroom and Spinach Pasta
+  author:
+    name: Alice Smith
+    id: "AS123"
+  ingredients:
+    - name: Pasta
+      quantity: 200
+      unit: grams
+    - name: Mushrooms
+      quantity: 300
+      unit: grams
+      optional: false
+    - name: Spinach
+      quantity: 150
+      unit: grams
+      optional: false
+    - name: Heavy Cream
+      quantity: 200
+      unit: ml
+      optional: false
+    - name: Garlic
+      quantity: 3
+      unit: cloves
+      optional: false
+    - name: Parmesan Cheese
+      quantity: 50
+      unit: grams
+      optional: false
+  instructions:
+    - description: "Sauté garlic in olive oil until fragrant."
+      duration_minutes: 2
+    - description: "Add mushrooms and sauté until browned."
+      duration_minutes: 8
+    - description: "Stir in spinach and cook until slightly wilted."
+      duration_minutes: 3
+    - description: "Pour in cream and bring to a simmer."
+      duration_minutes: 1
+    - description: "Season with salt and pepper and serve over cooked pasta."
+      duration_minutes: 0
+  nutrition:
+    calories: 450
+    protein_grams: 25.0
+    fat_grams: 30.0
+    carbs_grams: 50

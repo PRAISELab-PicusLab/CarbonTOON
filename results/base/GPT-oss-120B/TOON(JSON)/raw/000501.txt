@@ -1,0 +1,28 @@
+museum:
+  name: Imaginary Art Museum
+  established_year: 1995
+  location:
+    address: 123 Museum Lane
+    city: Fictionville
+    country: Imaginaria
+  director:
+    name: Alexandra Curator
+    tenure_years: 8
+  galleries[1]:
+    - title: Renaissance Wonders
+      theme: Renaissance Art
+      artworks[2]:
+        - title: The Dawn
+          artist: Leonardo da Vinci
+          year_created: 1508
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 120.5
+            width_cm: 85.3
+        - title: Silent Night
+          artist: Michelangelo
+          year_created: 1512
+          medium: Marble sculpture
+          dimensions:
+            height_cm: 200
+            width_cm: 80

@@ -1,0 +1,25 @@
+expedition:
+  name: Celestial Vanguard Expedition
+  launch_date: "2025-03-15"
+  destination:
+    planet: Kepler-452b
+    moons[2]: Kepler-452b-A,Kepler-452b-B
+  crew[2]:
+    - role: Commander
+      name: Captain Elias Voss
+      age: 42
+      skills[3]: Astrogation,Leadership,Medical Emergency Response
+    - name: Dr. Lian Zhao
+      skills[2]: Biomedical Research, Robotics Programming
+  cargo:
+    supplies:
+      food_kg: 5000
+      water_liters: 15000
+    equipment[2]:
+      - type: Scientific Instruments
+        quantity: 3
+      - type: Atmospheric Analyzers
+        quantity: 5
+  mission_objectives:
+    primary: Investigate potential habitable environments on Kepler-452b
+    secondary[3]: Study moon mineral composition,Test terraforming technology,Establish communication signals

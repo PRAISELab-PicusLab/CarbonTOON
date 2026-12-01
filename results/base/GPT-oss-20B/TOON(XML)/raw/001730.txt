@@ -1,0 +1,25 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Mario Rossi
+    role: chef
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    servings: 4
+    tags[3]: Pasta, Quick, Classic
+  ingredients[4]{name,quantity,unit}:
+    Spaghetti,200,grams
+    Pancetta,100,grams
+    Egg yolks,4,units
+    Parmesan cheese,50,grams
+  steps[3]{instruction,duration_minutes,tools}:
+    Boil water and cook spaghetti until al dente,10,"Stove, pot"
+    Fry pancetta until crisp,5,"Stove, pan"
+    Mix eggs, cheese, and cooked spaghetti,3,"Whisk, bowl"
+  nutrition:
+    calories: 650
+    macros:
+      protein: 25
+      carbohydrates: 80
+      fat: 20

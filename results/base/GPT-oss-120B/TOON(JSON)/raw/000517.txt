@@ -1,0 +1,20 @@
+creature:
+  name: Skyfire Drake
+  species: Draconis aurora
+  stats:
+    height_cm: 2500
+    weight_kg: 1800
+    lifespan_years: 120
+  habitat:
+    type: mountain
+    location: Himalayas
+    climate: cold
+  abilities[2]{name,description,power_level}:
+    Flame Breath,"Emits a torrent of fire up to 30 meters, scorching everything in its path.",9
+    Glide Wings,"Uses expansive wings to glide silently over long distances, conserving energy.",7
+  diet:
+    primary_foods[3]: sheep,goats,yak
+    is_carnivorous: true
+  social_behavior:
+    group_size: 1
+    hierarchy: solitary

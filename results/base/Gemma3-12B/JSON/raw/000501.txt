@@ -1,0 +1,47 @@
+{
+  "museum": {
+    "name": "The Grand Artifice Museum",
+    "established_year": 1888,
+    "location": {
+      "address": "12 Rue des Artistes",
+      "city": "Paris",
+      "country": "France"
+    },
+    "director": {
+      "name": "Eleanor Vance",
+      "tenure_years": 15
+    },
+    "galleries": [
+      {
+        "name": "Hall of Renaissance Masters",
+        "theme": "Italian Renaissance Art",
+        "artworks": [
+          {
+            "title": "The Annunciation",
+            "artist": "Leonardo da Vinci",
+            "year_created": 1472,
+            "medium": "Oil on Panel",
+            "dimensions": {
+              "height_cm": 98,
+              "width_cm": 217
+            }
+          },
+          {
+            "title": "Venus of Urbino",
+            "artist": "Titian",
+            "year_created": 1538,
+            "medium": "Oil on Canvas",
+            "dimensions": {
+              "height_cm": 165,
+              "width_cm": 203
+            }
+          }
+        ]
+      },
+      {
+        "name": "Modern Expressions",
+        "theme": "20th and 21st Century Art"
+      }
+    ]
+  }
+}

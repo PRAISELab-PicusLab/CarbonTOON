@@ -1,0 +1,38 @@
+game:
+  title: Epic Quest
+  release_year: 2020
+  genre: RPG
+  platforms[2]:
+    - name: PC
+      release_date: 2020-05-15
+      supported_languages:
+        - English
+        - Spanish
+        - French
+    - name: Switch
+      release_date: 2021-03-10
+      supported_languages:
+        - English
+        - Japanese
+  developer:
+    name: Dragon Studios
+    founded: 2005
+    location:
+      city: "San Francisco"
+      country: "USA"
+  reviews[3|]{reviewer|score|date|comment}:
+    GameSpot|9.5|2020-06-01|An immersive adventure with stunning visuals.
+    IGN|8.0|2020-06-05|Solid gameplay but some pacing issues.
+    Polygon|9.0|2020-06-10|A masterpiece that redefines the genre.
+  expansions[2]:
+    - title: The Lost Kingdom
+      release_year: 2021
+      features:
+        - New continent
+        - Multiplayer mode
+        - New character class
+    - title: Shadow Realm
+      release_year: 2022
+      features:
+        - Dark storyline
+        - New boss battles

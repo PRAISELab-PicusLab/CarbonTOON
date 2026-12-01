@@ -1,0 +1,28 @@
+artifact:
+  name: The Scepter of Anubis
+  origin: Ancient Egyptian
+  discovery:
+    date: 1923-11-15
+    location: Valley of the Kings, Egypt
+  dimensions:
+    height_cm: 65
+    width_cm: 12
+  materials:
+    - Gold
+    - Lapis lazuli
+    - Obsidian
+  inscriptions:
+    - language: Hieroglyphs
+      text: "By the will of Anubis, the guardian of the dead, this scepter grants its wielder the power to commune with the spirits of the departed."
+    - language: Demotic
+      text: "Only the pure of heart may wield this sacred instrument. May it guide you through the trials of the afterlife."
+  current_location:
+    museum: Egyptian Museum of Cairo
+    city: Cairo
+  restorations:
+    - year: 1930
+      description: Cleaning and stabilization of the gold plating
+    - year: 1985
+      description: Repair of a cracked obsidian inlay
+    - year: 2010
+      description: Conservation of lapis lazuli stones and reattachment of a loose hieroglyph

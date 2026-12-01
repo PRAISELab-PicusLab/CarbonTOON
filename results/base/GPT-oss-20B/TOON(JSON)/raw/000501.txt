@@ -1,0 +1,28 @@
+museum:
+  name: The Grand Art Museum
+  established_year: 1923
+  director:
+    name: Dr. Eleanor Finch
+    tenure_years: 5
+  location:
+    address: 123 Museum Lane
+    city: Artville
+    country: Imaginaryland
+  galleries[1]:
+    - title: Renaissance Wonders
+      theme: Renaissance Art
+      artworks[2]:
+        - title: The Last Supper
+          artist: Leonardo da Vinci
+          year_created: 1498
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 460
+            width_cm: 880
+        - title: The Birth of Venus
+          artist: Sandro Botticelli
+          year_created: 1486
+          medium: Tempera on canvas
+          dimensions:
+            height_cm: 172
+            width_cm: 278

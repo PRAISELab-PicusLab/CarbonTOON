@@ -1,0 +1,63 @@
+<recipe>
+  <title>Chocolate Chip Cookies</title>
+  <author>
+    <name>Jane Doe</name>
+    <contact>
+      <email>jane.doe@example.com</email>
+      <phone>+1-555-123-4567</phone>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Flour</name>
+      <quantity>2.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Sugar</name>
+      <quantity>1.5</quantity>
+      <unit>cups</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chocolate Chips</name>
+      <quantity>2</quantity>
+      <unit>cups</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <step>
+      <order>1</order>
+      <description>Preheat oven to 350°F (175°C).</description>
+      <duration>
+        <minutes>5</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>2</order>
+      <description>In a large bowl, mix together flour, baking soda, and salt.</description>
+      <duration>
+        <minutes>2</minutes>
+      </duration>
+    </step>
+    <step>
+      <order>3</order>
+      <description>In another bowl, cream together butter and sugar until smooth.</description>
+      <duration>
+        <minutes>3</minutes>
+      </duration>
+    </step>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>
+      <grams>18</grams>
+      <type>saturated</type>
+    </fat>
+    <carbohydrates>
+      <grams>45</grams>
+    </carbohydrates>
+    <protein>
+      <grams>4</grams>
+    </protein>
+  </nutrition>
+</recipe>

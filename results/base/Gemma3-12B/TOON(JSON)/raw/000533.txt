@@ -1,0 +1,21 @@
+planet:
+  name: "Kepler-186f"
+  type: "terrestrial"
+  discovery:
+    year: 2014
+    method: "transit"
+  atmosphere:
+    composition[3]: nitrogen,oxygen,argon,carbon dioxide
+    pressure: 101325
+  moons[2]:
+    - name: "Luna-1"
+      diameter_km: 3474.2
+      orbital_period_days: 27.32
+      features[2]:
+        - type: "crater"
+          description: "Large impact crater with a diameter of 200 km."
+        - type: "volcano"
+          description: "Shield volcano with evidence of past eruptions."
+  surface:
+    temperature_c: -85
+    gravity_ms2: 9.81

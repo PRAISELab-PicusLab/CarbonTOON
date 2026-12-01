@@ -1,0 +1,41 @@
+museum {
+  name: "The Grand Art Museum"
+  location {
+    city: "New York"
+    country: "USA"
+  }
+  established_year: 1888
+  director {
+    full_name: "Eleanor Vance"
+    start_date: "2018-05-15"
+  }
+  galleries[1] {
+    title: "Renaissance Masters"
+    theme: "Italian and Northern European art from the 14th to 16th centuries"
+    artworks[1] {
+      title: "Mona Lisa"
+      artist: "Leonardo da Vinci"
+      year_created: 1503
+      medium: "Oil on poplar panel"
+      dimensions: "77 cm × 53 cm"
+    }
+    artworks[2] {
+      title: "The School of Athens"
+      artist: "Raphael"
+      year_created: 1509
+      medium: "Fresco"
+      dimensions: "20.66 m × 4.88 m"
+    }
+  }
+  galleries[2] {
+    title: "Modern Art"
+    theme: "20th and 21st-century art movements"
+    artworks[1] {
+      title: "The Starry Night"
+      artist: "Vincent van Gogh"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions: "73.7 cm × 92.1 cm"
+    }
+  }
+}

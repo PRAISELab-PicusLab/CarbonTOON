@@ -1,0 +1,35 @@
+artifact:
+  name: "Ceremonial Obsidian Knife - Xylos-7"
+  metadata:
+    artifact:
+      discovery_date: "2024-03-15T14:30:00Z"
+      origin_civilization: "Xylossian Empire"
+      current_location: "National Museum of Antiquities, Sector Gamma"
+    research:
+      lead_researcher: "Dr. Evelyn Reed"
+  specifications:
+    dimensions:
+      length_cm: 28.5
+      width_cm: 6.2
+      height_cm: 2.1
+    materials:
+      - "Obsidian"
+      - "Gold"
+      - "Serpentine"
+    age_years: 1875
+  analysis:
+    hypotheses:
+      - summary: "Ritualistic instrument used in Xylossian fertility ceremonies."
+        confidence_score: 0.85
+      - summary: "Possible component of a larger ceremonial regalia set."
+        confidence_score: 0.62
+    researchers:
+      - name: "Dr. Evelyn Reed"
+        institution: "University of Astraea"
+        contribution: "Initial analysis and hypothesis formulation."
+      - name: "Professor Silas Blackwood"
+        institution: "Imperial Archaeological Society"
+        contribution: "Material analysis and dating."
+  related_artifacts:
+    - "Xylos-12 - Obsidian Dagger"
+    - "Xylos-21 - Gold Torque"

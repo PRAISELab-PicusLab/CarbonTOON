@@ -1,0 +1,21 @@
+exhibit:
+  title: Visions of Tomorrow
+  curator:
+    name: Lena Hart
+    contact_email: curator@example.com
+  opening_date: 2025-06-01
+  closing_date: 2025-12-31
+  artworks[1]:
+    - artist: John Doe
+      title: Echoes of Light
+      year_created: 2020
+      medium: Oil on canvas
+      dimensions:
+        height_cm: 120.5
+        width_cm: 80
+      provenance:
+        previous_owners[2]: John Doe,Jane Smith
+        acquisition_date: 2024-12-15
+      on_loan: false
+      gallery_location:
+        room_number: A12

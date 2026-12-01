@@ -1,0 +1,28 @@
+creature {
+  name: "Zylar the Obsidian"
+  species: "Voidwalker"
+  origin {
+    planet: "Xylos Prime"
+    galaxy: "Andromeda VII"
+  }
+  abilities {
+    type: "Temporal Distortion"
+    strength: 8
+    type: "Energy Projection"
+    strength: 6
+  }
+  companions {
+    name: "Kira, the Lumina"
+    species: "Stardust Sprite"
+    bond_level: 9
+    name: "Roric, the Stone Guardian"
+    species: "Granite Golem"
+    bond_level: 7
+  }
+  artifacts {
+    name: "The Shard of Null"
+    power_level: 10
+    name: "Amulet of Echoes"
+    power_level: 7
+  }
+}

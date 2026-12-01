@@ -1,0 +1,15 @@
+creature:
+  name: Zorblax the Wanderer
+  species: Xenomorph
+  origin:
+    planet: Krynn
+    galaxy: Andromeda
+  stats:
+    height: 250
+    weight: 120.5
+    age: 350
+  abilities[2]{name,power_level,type}:
+    Quantum Telepathy,95,telepathy
+    Gravity Manipulation,80,strength
+  companions[1]{name,species,role}:
+    Luna Starling,Stellar Hound,Guardian

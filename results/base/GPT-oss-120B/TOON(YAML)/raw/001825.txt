@@ -1,0 +1,26 @@
+creature:
+  species: "Luminara noctis"
+  habitat:
+    region: "Northern Highlands"
+    climate: temperate
+  appearance:
+    color: "iridescent blue"
+    size: 2.5
+  abilities:
+    primary: "bioluminescent display"
+    secondary: "sonic vibration"
+  diet:
+    type: omnivore
+    frequency: daily
+  behavior:
+    social_structure: pack
+    active_hours: nocturnal
+  offspring:
+    count: 2
+    list[1]:
+      - name: Luna
+        age: 1
+        traits[3]: glowing,winged,telepathic
+  discovery:
+    year: 2025
+    discoverer: "Dr. Elena Voss"

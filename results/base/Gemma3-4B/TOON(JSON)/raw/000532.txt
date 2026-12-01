@@ -1,0 +1,56 @@
+museum {
+  name: "The Grand Historical Museum"
+  location {
+    city: "London"
+    country: "United Kingdom"
+  }
+  founded_year: 1888
+  director {
+    name: "Eleanor Vance"
+    tenure_years: 12
+  }
+  collections[3]{
+    title: "Ancient Civilizations"
+    era: "Bronze Age - Roman Empire"
+    items[1]{
+      name: "The Rosetta Stone Replica"
+      type: "Artifact"
+      origin_country: "Egypt"
+      year_acquired: 1922
+      on_display: true
+    }
+    items[1]{
+      name: "Roman Mosaic Fragment"
+      type: "Art"
+      origin_country: "Italy"
+      year_acquired: 1895
+      on_display: true
+    }
+  }
+  collections[1]{
+    title: "Renaissance Art"
+    era: "14th - 16th Centuries"
+    items[1]{
+      name: "Leonardo da Vinci Sketch"
+      type: "Drawing"
+      origin_country: "Italy"
+      year_acquired: 1780
+      on_display: true
+    }
+  }
+  collections[2]{
+    title: "Modern Sculpture"
+    era: "20th - 21st Centuries"
+    items[1]{
+      name: "Alexander Calder Mobile"
+      type: "Sculpture"
+      origin_country: "United States"
+      year_acquired: 1955
+      on_display: true
+    }
+  }
+  visitor_stats {
+    annual_visitors: 1200000
+    most_popular_collection: "Ancient Civilizations"
+  }
+}

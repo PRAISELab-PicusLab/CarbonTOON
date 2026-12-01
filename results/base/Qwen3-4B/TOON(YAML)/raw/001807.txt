@@ -1,0 +1,30 @@
+creature:
+  name: Zorlak-7
+  species: Chitinous Exo-Plastid
+  origin:
+    planet: Virellion-9
+    galaxy: Trisular
+  abilities:
+    - type: Bioluminescent Symbiosis
+      description: Transforms into a cloud of bioluminescent spores to evade detection
+      power_level: 8
+    - type: Gravitic Tendrils
+      description: Creates localized gravity fields to trap and disorient prey
+      power_level: 6
+  physical_traits:
+    height_cm: 2.3
+    coloration: "iridescent green with black veins"
+    limbs:
+      count: 4
+      types: [ "tendril", "tendril", "chitinous arm", "suction foot" ]
+  history:
+    first_sighting:
+      date: "2025-01-01"
+      location: "Borealis Expanse, 12.3 light-years from Sol"
+    known_encounters:
+      - date: "2025-01-15"
+        description: "Cameo appearance during solar flare event, left no physical trace"
+      - date: "2025-03-22"
+        description: "Symbiotic contact with a derelict starship, data transfer occurred"
+      - date: "2025-11-04"
+        description: "Mist-like entity observed in the Oort Cloud, unconfirmed"

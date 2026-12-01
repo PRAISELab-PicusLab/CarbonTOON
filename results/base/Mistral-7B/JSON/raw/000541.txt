@@ -1,0 +1,51 @@
+{
+  "museum": {
+    "name": "The Metropolitan Museum of Art",
+    "location": {
+      "city": "New York",
+      "country": "United States"
+    },
+    "established_year": 1870,
+    "director": "Thomas P. Campbell",
+    "opening_hours": {
+      "weekdays": "10:00 AM - 5:30 PM",
+      "weekends": "10:00 AM - 9:00 PM"
+    },
+    "exhibits": [
+      {
+        "title": "Starry Night",
+        "artist": "Vincent van Gogh",
+        "year_created": 1889,
+        "medium": "Oil on canvas",
+        "dimensions": {
+          "height_cm": 73.7,
+          "width_cm": 92.1
+        },
+        "on_display": true,
+        "provenance": [
+          {
+            "owner": "Paul Gauguin",
+            "acquisition_date": "1890-01-15"
+          }
+        ]
+      },
+      {
+        "title": "The Thinker",
+        "artist": "Auguste Rodin",
+        "year_created": 1904,
+        "medium": "Bronze",
+        "dimensions": {
+          "height_cm": 180,
+          "width_cm": 99
+        },
+        "on_display": true,
+        "provenance": [
+          {
+            "owner": "The State of France",
+            "acquisition_date": "1906-05-20"
+          }
+        ]
+      }
+    ]
+  }
+}

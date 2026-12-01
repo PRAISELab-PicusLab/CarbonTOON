@@ -1,0 +1,28 @@
+recipe:
+  title: Creamy Tomato and Basil Pasta
+  author:
+    name: Jane Doe
+    profileUrl: "https://example.com/jane-doe"
+  steps[4]:
+    - order: 1
+      instruction: "Sauté garlic in olive oil in a large saucepan."
+      durationMinutes: 2
+    - order: 2
+      instruction: "Add diced tomatoes, basil, and vegetable broth."
+      durationMinutes: 10
+    - order: 3
+      instruction: "Bring mixture to a simmer, then reduce heat and cook for 15 minutes."
+      durationMinutes: 15
+    - order: 4
+      instruction: "Cook pasta according to package directions."
+      durationMinutes: 8
+  nutritionalContent:
+    calories: 350
+    fat: 15
+    protein: 20
+    carbohydrates: 50
+  metadata:
+    cuisine: Italian
+    difficulty: Medium
+    servings: 4
+    created: "2024-01-26T10:30:00Z"

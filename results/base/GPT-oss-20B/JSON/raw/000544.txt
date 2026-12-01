@@ -1,0 +1,42 @@
+{
+  "planet": {
+    "name": "Kepler-442b",
+    "discovery": {
+      "year": 2015,
+      "method": "transit"
+    },
+    "orbital_parameters": {
+      "semi_major_axis": 0.25,
+      "eccentricity": 0.05,
+      "inclination": 89.5
+    },
+    "atmosphere": {
+      "composition": {
+        "primary_gas": "hydrogen",
+        "trace_gases": [
+          "methane",
+          "ammonia",
+          "water vapor"
+        ]
+      },
+      "pressure": 1.2
+    },
+    "moons": [
+      {
+        "name": "Luna",
+        "diameter_km": 3000,
+        "orbit": {
+          "period_days": 3.5,
+          "distance_km": 200000
+        }
+      }
+    ],
+    "rings": [
+      {
+        "name": "Aster Ring",
+        "radius_inner_km": 50000,
+        "radius_outer_km": 70000
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+creature:
+  name: Zorblax-7
+  species: Xylothorppic
+  origin:
+    planet: Virellion-9
+    galaxy: Trion
+  stats:
+    height: 213
+    weight: 145
+    age: 123
+  abilities:
+    ability[2]:
+      - name: "Luminous Symbiosis"
+        power_level: 95
+        type: "bioluminescence"
+      - name: "Vibrational Tactile"
+        power_level: 72
+        type: "sensory"
+  companions:
+    companion[1]:
+      - name: "Kryx-11"
+        species: "Gelidith"
+        role: "biomechanic"

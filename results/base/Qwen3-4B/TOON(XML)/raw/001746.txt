@@ -1,0 +1,19 @@
+recipe:
+  name: "Spaghetti Bolognese"
+  author: "Marina Rossi"
+  cuisine: "Italian"
+  prepTime: "PT15M"
+  cookTime: "PT45M"
+  servings: 4
+  ingredients[1]:
+    name: "Spaghetti"
+    quantity: 250
+    unit: "grams"
+  instructions[1]:
+    order: 1
+    description: "Boil the spaghetti in salted water until al dente, about 1 minute."
+    duration: "PT1M"
+  nutrition:
+    calories: 350
+    protein: 15
+    fat: 10

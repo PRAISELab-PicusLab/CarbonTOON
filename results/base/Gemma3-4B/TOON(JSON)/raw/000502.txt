@@ -1,0 +1,25 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  civilization: "Aztec"
+  estimated_age: 1475
+  materials {
+    primary: "Jade"
+    secondary: null
+    composition_percentage: 98
+  }
+  dimensions {
+    height_cm: 7.2
+    width_cm: 5.1
+    depth_cm: 2.5
+  }
+  features {
+    type: "Engraving"
+    description: "Intricate serpent motif"
+    preservation_state: "Intact"
+  }
+  features {
+    type: "Inlay"
+    description: "Gold inlay around the serpent's eyes"
+    preservation_state: "Worn"
+  }
+}

@@ -1,0 +1,37 @@
+brewery:
+  name: "Riverbend Brewing Co."
+  founded_year: 2012
+  owner: "Riverbend Holdings LLC"
+  location:
+    city: "Portland"
+    country: "USA"
+  beers:
+    - name: "Cascade IPA"
+      style: "IPA"
+      abv: 6.5
+      awards:
+        - title: "Gold Medal - World Beer Cup"
+          year: 2018
+        - title: "Best New IPA - Craft Beer Awards"
+          year: 2019
+      ingredients:
+        hops:
+          - "Cascade"
+          - "Centennial"
+          - "Simcoe"
+        malts:
+          - "Pale Ale Malt"
+          - "Munich Malt"
+        yeast: "American Ale Yeast"
+    - name: "Midnight Stout"
+      style: "Stout"
+      abv: 8.2
+  tours:
+    available: true
+    schedule:
+      - day: "Saturday"
+        start_time: "14:00"
+        duration_minutes: 90
+      - day: "Wednesday"
+        start_time: "16:30"
+        duration_minutes: 75

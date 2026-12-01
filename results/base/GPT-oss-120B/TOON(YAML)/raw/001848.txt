@@ -1,0 +1,22 @@
+museum:
+  name: Imaginary Art Museum
+  location:
+    city: Fictionopolis
+    country: Utopia
+  founded_year: 1920
+  director:
+    name: Alexandra Vale
+    tenure_years: 5
+  exhibitions[1]:
+    - title: Dreamscapes
+      year: 2025
+      artworks[1]:
+        - title: Ethereal Dawn
+          artist: Luna Selene
+          medium: Oil on canvas
+          dimensions:
+            height_cm: 120.5
+            width_cm: 80
+          on_loan: false
+  visitor_statistics:
+    annual_visitors: 250000

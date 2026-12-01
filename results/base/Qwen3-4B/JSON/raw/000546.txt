@@ -1,0 +1,40 @@
+{
+  "ecosystem": {
+    "name": "Coral Reefs of the Great Barrier Reef",
+    "location": {
+      "latitude": -18.2825,
+      "longitude": 142.9322
+    },
+    "climate": {
+      "type": "tropical",
+      "average_temperature_celsius": 28.5
+    },
+    "flora": [
+      {
+        "species": "Caulerpa taxifolia",
+        "population_estimate": 1200,
+        "is_endangered": true
+      }
+    ],
+    "fauna": [
+      {
+        "species": "Giant Clam",
+        "population_estimate": 5000,
+        "is_nocturnal": false
+      }
+    ],
+    "researchers": [
+      {
+        "name": "Dr. Jane Smith",
+        "field_of_study": "Marine Biology",
+        "years_active": 15
+      }
+    ],
+    "historical_events": [
+      {
+        "year": 1980,
+        "description": "Discovery of a new species of coral in the region."
+      }
+    ]
+  }
+}

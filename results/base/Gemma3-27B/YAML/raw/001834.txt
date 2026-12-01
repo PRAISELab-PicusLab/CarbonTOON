@@ -1,0 +1,23 @@
+creature:
+  name: "Xylar'thos the Nebulous"
+  species: "Zz'glorgian"
+  origin:
+    planet: "Ky'than Prime"
+    galaxy: "Andromeda"
+  abilities:
+    - type: "Energy Manipulation"
+      strength: 95
+    - type: "Telekinetic Projection"
+      strength: 78
+  companions:
+    - name: "Fleep"
+      species: "Glimmerwing"
+      bond_level: 8
+    - name: "Groknar"
+      species: "Rockhide Brute"
+      bond_level: 5
+  artifacts:
+    - name: "The Orb of Xylos"
+      power_level: 120
+    - name: "Amulet of Vor'thos"
+      power_level: 65

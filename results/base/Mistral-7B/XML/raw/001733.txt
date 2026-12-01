@@ -1,0 +1,43 @@
+<book>
+  <title>Echoes of the Forgotten</title>
+  <author>
+    <name>Isabella Montclair</name>
+    <nationality>British</nationality>
+  </author>
+  <publication>
+    <year>2023</year>
+    <publisher>Arbor Publishing House</publisher>
+  </publication>
+  <chapters>
+    <chapter>
+      <title>Origins of the Lost</title>
+      <pageCount>32</pageCount>
+      <summary>A journey through the forgotten history of ancient civilizations and their mysterious disappearances.</summary>
+      <sections>
+        <section>
+          <heading>First Encounters</heading>
+          <paragraphCount>8</paragraphCount>
+          <keyConcepts>
+            <concept>Ancient civilizations</concept>
+            <concept>Mysterious disappearances</concept>
+            <concept>Archaeological evidence</concept>
+          </keyConcepts>
+        </section>
+      </sections>
+    </chapter>
+  </chapters>
+  <appendices>
+    <appendix>
+      <topic>Timeline of Key Events</topic>
+      <pageStart>210</pageStart>
+    </appendix>
+  </appendices>
+  <metadata>
+    <isbn>978-3-16-148410-0</isbn>
+    <genres>
+      <genre>History</genre>
+      <genre>Mystery</genre>
+      <genre>Non-fiction</genre>
+    </genres>
+  </metadata>
+</book>

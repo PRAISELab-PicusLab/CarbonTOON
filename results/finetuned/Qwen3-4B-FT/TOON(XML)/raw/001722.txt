@@ -1,0 +1,21 @@
+recipe:
+  title: "Cinnamon Sugar Banana Oat Bars"
+  author:
+    name: "Jane Doe"
+    contact:
+      email: jane.doe@example.com
+  ingredients[2]:
+    - name: "Banana"
+      quantity: 2
+      unit: "mature bananas"
+    - name: "Oats"
+      quantity: 1.5
+      unit: "cups"
+  instructions[2]:
+    - order: 1
+      description: "Mash banana with a fork and set aside."
+    - order: 2
+      description: "Combine oats, mashed banana, and cinnamon in a bowl."
+  metadata:
+    cuisine: "American-Canadian"
+    prepTime: PT15M

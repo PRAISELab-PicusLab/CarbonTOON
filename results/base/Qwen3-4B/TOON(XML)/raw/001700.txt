@@ -1,0 +1,33 @@
+recipe:
+  title: "Veggie Quinoa Bowls"
+  author:
+    name: "Lena Martineau"
+    contact:
+      email: "lena.martineau@cooking.com"
+  ingredients[3]{name,quantity,unit}:
+    "Hemp seeds",0.5,"grams"
+    "Chard",100,"grams"
+    "Cilantro",20,"grams"
+  steps[3]{order,instruction,duration}:
+    - order: 1
+      instruction: "Blanch the chard and set aside"
+      duration: 2
+    - order: 2
+      instruction: "Toast the quinoa in a pan"
+      duration: 5
+    - order: 3
+      instruction: "Assemble the bowls with all ingredients"
+      duration: 0
+  nutrition:
+    calories: 220
+    fat:
+      grams: 3
+    protein:
+      grams: 12
+    carbohydrates:
+      grams: 25
+  tags[2]:
+    "vegan"
+    "light"
+  metadata:
+    created_at: "2026-01-10T12:00:00Z"

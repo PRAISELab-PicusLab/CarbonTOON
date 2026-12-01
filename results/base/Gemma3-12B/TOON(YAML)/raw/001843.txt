@@ -1,0 +1,23 @@
+festival:
+  name: "Echo Bloom Music Festival"
+  location:
+    city: "Harmony Springs"
+    venue: "Willow Creek Amphitheater"
+  dates:
+    start: "2024-07-12"
+    end: "2024-07-15"
+  lineup[2]:
+    - artist: "Aurora Skies"
+      set_time: "19:00"
+      stage: "Main Stage"
+      special_guests: []
+    - artist: "Lunar Echoes"
+      set_time: "21:30"
+      stage: "Starlight Stage"
+      special_guests: ["Cosmic Drifters", "Nebula Bloom"]
+  tickets:
+    types[1]{category,price,availability}:
+      General Admission,75,500
+  sponsors:
+    main: "Harmony Sounds Inc."
+    secondary: ["Bloom Beverages", "Willow Creek Outfitters"]

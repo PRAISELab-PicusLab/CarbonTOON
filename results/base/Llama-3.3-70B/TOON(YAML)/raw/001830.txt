@@ -1,0 +1,25 @@
+artifact:
+  name: 
+  origin:
+    culture: 
+    period: 
+  materials:
+    primary: 
+    secondary[0]: 
+  dimensions:
+    height_cm: 0
+    width_cm: 0
+    depth_cm: 0
+  current_location:
+    museum: 
+    room: 
+    display_case: 
+  inscriptions[1]:
+    - language: 
+      text: 
+      translation: 
+  provenance:
+    history[1]:
+      - owner: 
+        date_acquired: 
+        method_of_acquisition:

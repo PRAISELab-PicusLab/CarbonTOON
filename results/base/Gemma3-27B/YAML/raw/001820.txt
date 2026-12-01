@@ -1,0 +1,59 @@
+ecosystem:
+  name: "The Emerald Canopy"
+  location:
+    region: "Amazon Rainforest, Brazil"
+    latitude: -3.4372
+    longitude: -62.2029
+  climate:
+    type: "Tropical Rainforest"
+    average_temperature_celsius: 26.5
+    rainfall_mm_per_year: 2300
+  species:
+    - common_name: "Jaguar"
+      scientific_name: "Panthera onca"
+      population_estimate: 800
+      conservation_status: "Near Threatened"
+      diet: "Large mammals, reptiles, fish"
+      notable_adaptations:
+        - "Powerful jaws"
+        - "Camouflage coat"
+        - "Nocturnal hunting"
+      sightings:
+        - date: "2024-03-15"
+          location_description: "Near the Rio Negro riverbank"
+    - common_name: "Scarlet Macaw"
+      scientific_name: "Ara macao"
+      population_estimate: 5000
+      conservation_status: "Least Concern"
+      diet: "Fruits, nuts, seeds"
+      notable_adaptations:
+        - "Strong beak for cracking nuts"
+        - "Bright plumage for communication"
+        - "Zygodactyl feet for climbing"
+      sightings:
+        - date: "2024-04-01"
+          location_description: "High in the canopy near a clay lick"
+    - common_name: "Giant River Otter"
+      scientific_name: "Pteronura brasiliensis"
+      population_estimate: 300
+      conservation_status: "Endangered"
+      diet: "Fish, crustaceans"
+      notable_adaptations:
+        - "Webbed feet for swimming"
+        - "Dense fur for insulation"
+        - "Social hunting behavior"
+      sightings:
+        - date: "2024-02-28"
+          location_description: "In the main channel of the Amazon River"
+    - common_name: "Poison Dart Frog"
+      scientific_name: "Dendrobates tinctorius"
+      population_estimate: 10000
+      conservation_status: "Least Concern"
+      diet: "Insects, arthropods"
+      notable_adaptations:
+        - "Bright warning coloration"
+        - "Toxic skin secretions"
+        - "Parental care of tadpoles"
+      sightings:
+        - date: "2024-03-22"
+          location_description: "On a bromeliad leaf in the understory"

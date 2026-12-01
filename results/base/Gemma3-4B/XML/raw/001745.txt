@@ -1,0 +1,118 @@
+<recipe>
+  <metadata>
+    <dateCreated>2024-02-29</dateCreated>
+    <lastModified>2024-02-29</lastModified>
+  </metadata>
+  <title>Spicy Shrimp Tacos with Mango Salsa</title>
+  <author>
+    <name>Jane Doe</name>
+    <profileUrl>https://example.com/jane-doe-profile</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Shrimp</name>
+      <quantity>1</quantity>
+      <unit>lb</unit>
+    </ingredient>
+    <ingredient>
+      <name>Corn Tortillas</name>
+      <quantity>8</quantity>
+      <unit/>
+    </ingredient>
+    <ingredient>
+      <name>Mango</name>
+      <quantity>1</quantity>
+      <unit>large</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red Onion</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cilantro</name>
+      <quantity>1/4</quantity>
+      <unit>cup</unit>
+    </ingredient>
+    <ingredient>
+      <name>Lime Juice</name>
+      <quantity>2</quantity>
+      <unit>tbsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chili Powder</name>
+      <quantity>1</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Cumin</name>
+      <quantity>1/2</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Salt</name>
+      <quantity>1/4</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pepper</name>
+      <quantity>1/4</quantity>
+      <unit>tsp</unit>
+    </ingredient>
+  </ingredients>
+  <instructions>
+    <instruction>
+      <stepNumber>1</stepNumber>
+      <description>Season shrimp with chili powder, cumin, salt, and pepper.</description>
+      <timer>
+        <durationMinutes>8</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>2</stepNumber>
+      <description>Cook shrimp in a skillet over medium heat until pink and opaque.</description>
+      <timer>
+        <durationMinutes>5</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>3</stepNumber>
+      <description>Dice mango, red onion, and cilantro. Combine in a bowl with lime juice.</description>
+      <timer>
+        <durationMinutes>3</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>4</stepNumber>
+      <description>Warm tortillas.</description>
+      <timer>
+        <durationMinutes>2</durationMinutes>
+        <optional>true</optional>
+      </timer>
+    </instruction>
+    <instruction>
+      <stepNumber>5</stepNumber>
+      <description>Fill tortillas with shrimp and mango salsa.</description>
+      <timer>
+        <durationMinutes>0</durationMinutes>
+        <optional>false</optional>
+      </timer>
+    </instruction>
+  </instructions>
+  <nutrition>
+    <calories>350</calories>
+    <fat>15g</fat>
+    <carbohydrates>40g</carbohydrates>
+    <protein>25g</protein>
+  </nutrition>
+  <tags>
+    <tag>tacos</tag>
+    <tag>shrimp</tag>
+    <tag>mexican</tag>
+    <tag>spicy</tag>
+    <tag>summer</tag>
+  </tags>
+</recipe>

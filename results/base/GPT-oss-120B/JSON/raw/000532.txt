@@ -1,0 +1,59 @@
+{
+  "museum": {
+    "name": "Arcane Arts Museum of Luminara",
+    "location": {
+      "city": "Luminara",
+      "country": "Eldoria"
+    },
+    "founded_year": 1894,
+    "director": {
+      "name": "Dr. Selene Valtor",
+      "tenure_years": 7
+    },
+    "collections": [
+      {
+        "title": "Celestial Navigations",
+        "era": "Renaissance",
+        "items": [
+          {
+            "name": "Astrolabe of the Dawn",
+            "type": "Instrument",
+            "origin_country": "Venoria",
+            "year_acquired": 1923,
+            "on_display": true
+          }
+        ]
+      },
+      {
+        "title": "Mythic Sculptures",
+        "era": "Classical Antiquity",
+        "items": [
+          {
+            "name": "Bronze Griffin",
+            "type": "Sculpture",
+            "origin_country": "Aurelia",
+            "year_acquired": 1950,
+            "on_display": false
+          }
+        ]
+      },
+      {
+        "title": "Industrial Revolution Machinery",
+        "era": "Industrial Age",
+        "items": [
+          {
+            "name": "Steam Engine Model No. 7",
+            "type": "Machinery",
+            "origin_country": "Galdor",
+            "year_acquired": 1980,
+            "on_display": true
+          }
+        ]
+      }
+    ],
+    "visitor_stats": {
+      "annual_visitors": 342857,
+      "most_popular_collection": "Celestial Navigations"
+    }
+  }
+}

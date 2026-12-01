@@ -1,0 +1,74 @@
+<recipe>
+  <title>Chicken Fettuccine Alfredo</title>
+  <author>
+    <name>Emma Taylor</name>
+    <contact>emmataylor@gmail.com</contact>
+  </author>
+  <ingredients>
+    <item>
+      <name>Fettuccine Pasta</name>
+      <quantity>250</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Chicken Breast</name>
+      <quantity>500</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Butter</name>
+      <quantity>50</quantity>
+      <unit>grams</unit>
+    </item>
+    <item>
+      <name>Heavy Cream</name>
+      <quantity>200</quantity>
+      <unit>milliliters</unit>
+    </item>
+    <item>
+      <name>Paresan Cheese</name>
+      <quantity>100</quantity>
+      <unit>grams</unit>
+    </item>
+  </ingredients>
+  <instructions>
+    <step>
+      <stepNumber>1</stepNumber>
+      <description>Cook the fettuccine pasta according to the package instructions until al dente.</description>
+      <timer>
+        <seconds>480</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>2</stepNumber>
+      <description>Sauté the chicken breast in butter until cooked through.</description>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>3</stepNumber>
+      <description>Combine the heavy cream and parmesan cheese in a saucepan and stir until the cheese is melted and the sauce is smooth.</description>
+      <timer>
+        <seconds>180</seconds>
+      </timer>
+    </step>
+    <step>
+      <stepNumber>4</stepNumber>
+      <description>Mix the cooked pasta, chicken, and cheese sauce together and serve hot.</description>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+    </step>
+  </instructions>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <servings>4</servings>
+  </metadata>
+  <nutrition>
+    <calories>550</calories>
+    <fat>35</fat>
+    <carbohydrates>40</carbohydrates>
+  </nutrition>
+</recipe>

@@ -1,0 +1,42 @@
+{
+  "artifact": {
+    "name": "Crescent of the Sun",
+    "origin": {
+      "civilization": "Minoan",
+      "era": "Cycladic Period"
+    },
+    "description": "A large, circular disk with concentric ridges and a central incised symbol",
+    "discovery": {
+      "date": "2026-01-09",
+      "location": {
+        "latitude": 34.082,
+        "longitude": -118.431
+      },
+      "team": [
+        {
+          "member_name": "Dr. Elena Maris",
+          "role": "archaeologist"
+        },
+        {
+          "member_name": "Lars O'Conner",
+          "role": "field technician"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "percentage": 75
+      },
+      {
+        "type": "copper",
+        "percentage": 25
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 100,
+      "depth_cm": 30
+    }
+  }
+}

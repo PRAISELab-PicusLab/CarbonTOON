@@ -1,0 +1,16 @@
+recipe:
+  title: Spicy Tomato Soup
+  author:
+    id: 42
+    name: Jane Doe
+  ingredients[2]{name,quantity,unit,optional}:
+    Tomato,500,grams,false
+    Basil,5,grams,true
+  instructions[2]{description,duration_minutes}:
+    Chop tomatoes and sauté with spices,10
+    Simmer the mixture until flavors meld,20
+  nutrition:
+    calories: 250
+    fat_grams: 5.5
+    protein_grams: 8
+  tags[2]: soup,vegetarian

@@ -1,0 +1,77 @@
+<recipe>
+  <title>Spicy Truffle Risotto</title>
+  <author>
+    <name>Dr. Elena Voss</name>
+    <contact>
+      <email>elena.voss@truffleart.com</email>
+    </contact>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Arborio rice</name>
+      <quantity>1.5</quantity>
+      <unit>kg</unit>
+    </ingredient>
+    <ingredient>
+      <name>Pressed truffle</name>
+      <quantity>0.2</quantity>
+      <unit>kg</unit>
+    </ingredient>
+    <ingredient>
+      <name>Red wine</name>
+      <quantity>1.25</quantity>
+      <unit>liters</unit>
+    </ingredient>
+    <ingredient>
+      <name>Chorizo</name>
+      <quantity>0.3</quantity>
+      <unit>kg</unit>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <description>Toast the truffle in a hot pan with 1 tbsp olive oil.</description>
+      <duration>10</duration>
+      <tools>
+        <tool>
+          <toolName>Non-stick pan</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Whisk</toolName>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+    <step>
+      <description>Blanch the rice in a large pot with 1.5 cups water.</description>
+      <duration>15</duration>
+      <tools>
+        <tool>
+          <toolName>Blanching pot</toolName>
+          <required>true</required>
+        </tool>
+        <tool>
+          <toolName>Immersion blender</toolName>
+          <required>false</required>
+        </tool>
+      </tools>
+    </step>
+  </steps>
+  <nutrition>
+    <calories>420</calories>
+    <fat>
+      <grams>12.3</grams>
+    </fat>
+    <protein>
+      <grams>14.6</grams>
+    </protein>
+  </nutrition>
+  <metadata>
+    <cuisine>Italian</cuisine>
+    <difficulty>medium</difficulty>
+    <published>
+      <date>2026-01-10T00:00:00Z</date>
+    </published>
+  </metadata>
+</recipe>

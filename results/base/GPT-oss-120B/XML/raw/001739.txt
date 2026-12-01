@@ -1,0 +1,64 @@
+<recipe>
+  <title>Spicy Coconut Curry</title>
+  <author>
+    <name>Aisha Patel</name>
+    <profileUrl>https://culinaryworld.com/authors/aisha-patel</profileUrl>
+  </author>
+  <ingredients>
+    <ingredient>
+      <name>Coconut Milk</name>
+      <quantity>400</quantity>
+      <unit>ml</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Red Curry Paste</name>
+      <quantity>2</quantity>
+      <unit>tablespoons</unit>
+      <optional>false</optional>
+    </ingredient>
+    <ingredient>
+      <name>Bell Pepper</name>
+      <quantity>1</quantity>
+      <unit>large</unit>
+      <optional>true</optional>
+    </ingredient>
+  </ingredients>
+  <steps>
+    <step>
+      <order>1</order>
+      <instruction>Heat the oil and sauté onions until translucent.</instruction>
+      <timer>
+        <seconds>120</seconds>
+      </timer>
+      <notes>Stir frequently to avoid burning.</notes>
+    </step>
+    <step>
+      <order>2</order>
+      <instruction>Add red curry paste and cook for 1 minute.</instruction>
+      <timer>
+        <seconds>60</seconds>
+      </timer>
+      <notes>Adjust spice level to taste.</notes>
+    </step>
+    <step>
+      <order>3</order>
+      <instruction>Stir in coconut milk and bring to a gentle simmer.</instruction>
+      <timer>
+        <seconds>300</seconds>
+      </timer>
+      <notes>Simmer until sauce thickens slightly.</notes>
+    </step>
+  </steps>
+  <metadata>
+    <cuisine>Thai</cuisine>
+    <prepTimeMinutes>30</prepTimeMinutes>
+    <tags>
+      <tag>vegetarian</tag>
+      <tag>quick</tag>
+    </tags>
+  </metadata>
+  <nutrition>
+    <calories>550</calories>
+  </nutrition>
+</recipe>

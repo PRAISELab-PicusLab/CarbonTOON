@@ -1,0 +1,24 @@
+artifact:
+  name: Serpent's Eye Amulet
+  discovery_date: "2024-10-27T14:32:00Z"
+  origin:
+    civilization: Xylosian
+    location: Mount Cinder, Volcanic Plateau
+  materials[2]:
+    - name: Obsidian
+      purity: 92.5
+    - name: Gold
+      purity: 75.2
+  description: A finely crafted amulet depicting a stylized representation of a serpent's eye, inlaid with obsidian and gold.
+  dimensions:
+    height_cm: 7.3
+    width_cm: 4.8
+    depth_cm: 1.9
+  current_location:
+    museum: The Volcanic Heritage Museum
+    display_case: Case 12A, Section Gamma
+  historical_significance:
+    summary: "The Serpent's Eye Amulet is believed to have been a central component of Xylosian religious practices, potentially used in divination rituals and burial ceremonies. It offers crucial insights into their understanding of the cosmos and their relationship with volcanic deities."
+    references[2]:
+      - "Journal of Xylosian Archaeology, Vol. 12, Issue 4, p. 102-125"
+      - "The Volcanic Pantheon: Religious Beliefs of the Xylosian Civilization, Dr. Elara Vance, 2023"

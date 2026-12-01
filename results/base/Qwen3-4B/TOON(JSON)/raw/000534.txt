@@ -1,0 +1,25 @@
+artifact:
+  name: "Cassell's Vase"
+  origin:
+    culture: "Mycenacian"
+    estimated_period: "Late Bronze Age"
+  materials:
+    - "clay"
+    - "garnet inlay"
+  dimensions:
+    height_cm: 34.2
+    width_cm: 22.5
+    depth_cm: 14.7
+  provenance:
+    previous_owners:
+      - name: "H. C. Lequeu"
+        acquisition_year: 1892
+      - name: "J. P. C. C. de Páis"
+        acquisition_year: 1927
+  restoration_history:
+    - date: "1983-04-15"
+      description: "Stabilization of the base and reattachment of the inlay"
+      restorer: "C. A. M. M. de Azevedo"
+  exhibition_records:
+    - venue: "Museum of Fine Arts, Boston"
+    - venue: "British Museum, London"

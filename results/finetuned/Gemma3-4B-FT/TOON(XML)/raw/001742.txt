@@ -1,0 +1,25 @@
+planet:
+  name: Xylos
+  type: Terrestrial
+  orbitalPeriod: 420
+  diameter: 12000
+  rotationPeriod: 28
+  gravity: 0.95
+  magneticFieldStrength: 0.7
+  surfaceArea: 2500000
+  oceanCoverage: 0.75
+  climate: Temperate
+  geology: Volcanic
+  atmosphericComposition:
+    oxygen: 0.25
+    nitrogen: 0.75
+    argon: 0.01
+    carbonDioxide: 0.03
+  atmospherePressure: 1.05
+  averageTemperature: 285
+  moons[3]{name,diameter,hasWater,year,method}:
+    Luna Prime,3200,true,2142,SpacecraftImaging
+    Aether Minor,1500,false,2188,RadarMapping
+    Echo Beta,800,true,2210,SpectroscopicAnalysis
+  lifeforms[1]{species,population,intelligenceLevel,firstObserved}:
+    Sylvans,12000000,Sentient,"2175-05-10T00:00:00Z"

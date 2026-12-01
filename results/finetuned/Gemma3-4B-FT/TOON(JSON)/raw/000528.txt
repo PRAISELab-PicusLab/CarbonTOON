@@ -1,0 +1,31 @@
+{
+  artifact:
+    name: "The Serpent's Eye Amulet,"
+    origin:
+      culture: Olmec Civilization
+      period: Early Classic Period
+    materials:
+      primary: Jadeite
+      secondary: Gold
+    dimensions:
+      height_cm: 10.5
+      width_cm: 6.2
+      depth_cm: 0
+    location:
+      current_museum: La Venta Archaeological Park, Tabasco, Mexico
+      room: Gallery 3 - Preclassic Artifacts
+    provenance_history[3]:
+      - event: Discovered by Francisco Coronado in 1541
+        date: "1541-03-10"
+        location: Tabasco, Mexico
+      - event: Acquired by Count Esteban Carlos de Pereira in 1898
+        date: "1898-07-01"
+        location: Oaxaca, Mexico
+      - event: Auctioned at Christie’s in 2016
+        date: "2016-11-15"
+        location: London, United Kingdom
+    images[2]:
+      - url: "https://example.com/images/serpentseye_full.jpg"
+        description: Full view of the Serpent's Eye Amulet with intricate detailing.
+      - url: "https://example.com/images/serpentseye_detail.jpg"
+        description: Close-up of the serpent's gaze and inlaid gold accents.

@@ -1,0 +1,38 @@
+exhibit:
+  title: "Echoes of Color"
+  curator:
+    name: "Dr. Elena Martinez"
+    contact_email: "elena.martinez@artgallery.org"
+  artworks:
+    - artist: "Vincent van Gogh"
+      title: "Starry Night"
+      year_created: 1889
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 73.7
+        width_cm: 92.1
+      provenance:
+        previous_owners:
+          - "Museum of Modern Art, New York"
+          - "Private Collector, Paris"
+        acquisition_date: "2021-06-15"
+      awards:
+        - name: "National Art Award"
+          year: 1890
+        - name: "International Exhibition Prize"
+          year: 1891
+    - artist: "Pablo Picasso"
+      title: "Les Demoiselles d'Avignon"
+      year_created: 1907
+      medium: "Oil on canvas"
+      dimensions:
+        height_cm: 94.0
+        width_cm: 119.0
+      provenance:
+        previous_owners:
+          - "Private Collector, Madrid"
+        acquisition_date: "2019-09-01"
+      awards: []
+  schedule:
+    opening_date: "2024-03-01"
+    closing_date: "2024-06-30"

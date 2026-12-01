@@ -1,0 +1,58 @@
+{
+  "novel": {
+    "title": "The Shadow of the Wind",
+    "author": {
+      "name": "Carlos Ruiz Zafón",
+      "birth_year": 1964
+    },
+    "publication": {
+      "year": 2001,
+      "publisher": "Planeta"
+    },
+    "genres": [
+      "Gothic",
+      "Mystery",
+      "Historical Fiction"
+    ],
+    "characters": [
+      {
+        "name": "Daniel Sempere",
+        "role": "protagonist",
+        "traits": [
+          "Curious",
+          "Determined",
+          "Empathetic"
+        ]
+      },
+      {
+        "name": "Fermín Romero de Torres",
+        "role": "mentor",
+        "traits": [
+          "Witty",
+          "Resourceful",
+          "Mysterious"
+        ]
+      }
+    ],
+    "chapters": [
+      {
+        "title": "The Cemetery of Forgotten Books",
+        "word_count": 5200,
+        "events": [
+          "Daniel is taken to the Cemetery of Forgotten Books",
+          "He chooses a book titled 'The Shadow of the Wind'",
+          "He meets Fermín for the first time"
+        ]
+      },
+      {
+        "title": "The Angel of Mist",
+        "word_count": 4800,
+        "events": [
+          "Daniel learns about the mysterious author Julián Carax",
+          "He discovers someone is trying to destroy all copies of Carax's books",
+          "Fermín reveals his past connections to the mystery"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+ecosystem:
+  name: "Aurelia Verdant Basin"
+  location:
+    planet: "Xylophia"
+    region: "Southern Crimson Highlands"
+  climate:
+    average_temperature_c: 22.5
+    seasonal_patterns:
+      - "Biannual Monsoon"
+      - "Dry Crystal Season"
+  flora:
+    - species: "Luminara rubra"
+      population_estimate: 842000
+      dominant_color: "Crimson"
+    - species: "Silvershade fern"
+      population_estimate: 2150000
+      dominant_color: "Silver"
+    - species: "Glowing moss (Biolumina lumina)"
+      population_estimate: 5300000
+      dominant_color: "Neon teal"
+  fauna:
+    - species: "Skyward talonhawk"
+      population_estimate: 12400
+      diet_type: "Carnivore"
+      notable_behavior: "Soars at extreme altitudes to hunt airborne insects"
+    - species: "Crimson grazing beetle"
+      population_estimate: 870000
+      diet_type: "Herbivore"
+      notable_behavior: "Forms massive migratory swarms during the monsoon"
+    - species: "Aurelia river otter"
+      population_estimate: 5600
+      diet_type: "Omnivore"
+      notable_behavior: "Builds intricate stone dams to create freshwater pools"
+  human_impact:
+    pollution_level: 3.7
+    conservation_status: "Vulnerable"
+    projects:
+      - project_name: "Crimson Highlands Restoration Initiative"
+        start_year: 2124
+      - project_name: "Bioluminescent Moss Preservation Program"
+        start_year: 2128

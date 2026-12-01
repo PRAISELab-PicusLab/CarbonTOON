@@ -1,0 +1,31 @@
+museum:
+  name: "The Grand Art Museum"
+  location:
+    city: Metropolis
+    country: Freedonia
+  established_year: 1890
+  director:
+    full_name: "Dr. Amelia Hawthorne"
+    tenure_years: 5
+  collections[2]:
+    - title: "Renaissance Paintings"
+      category: Art
+      items_count: 1200
+      curator: "Luca Rossi"
+      highlighted_items[1]:
+        - name: "Mona Lisa"
+          origin: Italy
+          year: 1503
+          description: "A portrait by Leonardo da Vinci."
+    - title: "Modern Sculptures"
+      category: Sculpture
+      items_count: 300
+      curator: "Sofia Martinez"
+      highlighted_items[1]:
+        - name: "The Thinker"
+          origin: France
+          year: 1904
+          description: "A bronze sculpture by Auguste Rodin."
+  visitor_statistics:
+    annual_visitors: 500000
+    last_updated: "2025-12-31T00:00:00Z"

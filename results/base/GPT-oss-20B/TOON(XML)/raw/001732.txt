@@ -1,0 +1,16 @@
+title: "Chocolate Cake"
+author:
+  name: "Jane Doe"
+  contact:
+    email: "jane.doe@example.com"
+    phone: "+1-555-123-4567"
+ingredients[2]{name,quantity,unit}:
+  "Flour",2,grams
+  "Sugar",1.5,cups
+instructions[2]{description,duration}:
+  "Preheat the oven to 350°F.",PT15M
+  "Bake for 30 minutes.",PT30M
+nutrition:
+  calories: 500
+  fat: 20
+  protein: 8

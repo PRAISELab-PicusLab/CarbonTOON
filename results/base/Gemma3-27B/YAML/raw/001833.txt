@@ -1,0 +1,56 @@
+planet:
+  name: "Aethelgard"
+  type: "terrestrial"
+  mass_earth_units: 0.85
+  radius_km: 5800
+  gravity_ms2: 9.2
+  day_length_hours: 26
+  year_length_days: 310
+  discovery:
+    year: 2342
+    method: "space telescope"
+    discoverer: "Dr. Aris Thorne"
+  atmosphere:
+    composition:
+      - "nitrogen"
+      - "oxygen"
+      - "argon"
+      - "carbon dioxide"
+      - "methane"
+    pressure: 110.5
+    temperature: 295
+    cloud_cover_percentage: 35
+    weather_patterns:
+      - "polar vortex"
+      - "equatorial storms"
+  surface:
+    water_coverage_percentage: 70
+    dominant_terrain: "oceanic plains"
+    tectonic_activity: true
+    average_elevation_km: 1.2
+  moons:
+    - name: "Lysandra"
+      diameter_km: 1600
+      orbital_period_days: 12.5
+      synchronous_rotation: true
+      surface_features:
+        - feature_type: "crater"
+          name: "The Obsidian Scar"
+          diameter_km: 250
+          depth_km: 50
+          description: "A massive impact crater filled with dark, volcanic rock."
+          coordinates: "45.2N, 12.8W"
+        - feature_type: "mountain range"
+          name: "The Silver Peaks"
+          height_km: 8
+          description: "A jagged range of mountains composed of metallic ores."
+          coordinates: "10.5S, 78.1E"
+    - name: "Erebus"
+      diameter_km: 800
+      orbital_period_days: 5.2
+      atmosphere:
+        composition:
+          - "carbon dioxide"
+          - "nitrogen"
+        pressure: 5
+      volcanic_activity: true

@@ -1,0 +1,44 @@
+<creature>
+  <name>Vor'Kara Xel'Naga</name>
+  <species>Quintarian</species>
+  <origin>
+    <planet>Thalassa Prime</planet>
+    <galaxy>Andromeda</galaxy>
+  </origin>
+  <abilities>
+    <ability>
+      <type>Telepathy</type>
+      <description>Can read and influence thoughts of other beings.</description>
+      <level>8</level>
+    </ability>
+    <ability>
+      <type>Phase Shift</type>
+      <description>Can phase through solid matter.</description>
+      <level>7</level>
+    </ability>
+  </abilities>
+  <physical_traits>
+    <height>215</height>
+    <weight>98.5</weight>
+    <eye_color>emerald</eye_color>
+    <limbs>
+      <count>6</count>
+      <type>tentacle</type>
+    </limbs>
+  </physical_traits>
+  <history>
+    <birth_date>2145-07-12</birth_date>
+    <events>
+      <event>
+        <title>First Contact</title>
+        <year>2160</year>
+        <impact>Established diplomatic relations with the Galactic Council.</impact>
+      </event>
+      <event>
+        <title>Ascension</title>
+        <year>2183</year>
+        <impact>Reached a new level of consciousness, becoming a guardian of the galaxy.</impact>
+      </event>
+    </events>
+  </history>
+</creature>

@@ -1,0 +1,31 @@
+{
+  "name": "Xyphorax",
+  "type": "Plasmoid",
+  "origin": {
+    "planet": "Zorvath",
+    "galaxy": "Andromeda"
+  },
+  "abilities": [
+    {
+      "name": "Plasma Absorption",
+      "power_level": 8
+    },
+    {
+      "name": "Electromagnetic Pulse",
+      "power_level": 6
+    }
+  ],
+  "habitat": {
+    "environment": "Volcanic Wasteland",
+    "temperature_range": "-100C to 500C",
+    "resources": [
+      "Plasma Crystals",
+      "Rare Metals"
+    ]
+  },
+  "appearance": {
+    "color": "Iridescent Blue",
+    "size": "3 meters",
+    "distinctive_feature": "Floating Plasma Tendrils"
+  }
+}

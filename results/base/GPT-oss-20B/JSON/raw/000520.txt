@@ -1,0 +1,50 @@
+{
+  "artifact": {
+    "name": "Golden Scepter of Nefertari",
+    "origin": {
+      "civilization": "Ancient Egypt",
+      "era": "New Kingdom"
+    },
+    "description": "A gilded scepter adorned with lapis lazuli and carnelian, symbolizing royal authority.",
+    "discovery": {
+      "date": "2023-07-15",
+      "location": {
+        "latitude": 29.9792,
+        "longitude": 31.1342
+      },
+      "team": [
+        {
+          "member_name": "Dr. Amelia Hart",
+          "role": "Lead Archaeologist"
+        },
+        {
+          "member_name": "Prof. Li Wei",
+          "role": "Egyptology Specialist"
+        }
+      ]
+    },
+    "materials": [
+      {
+        "type": "gold",
+        "percentage": 70
+      },
+      {
+        "type": "lapis lazuli",
+        "percentage": 15
+      },
+      {
+        "type": "carnelian",
+        "percentage": 10
+      },
+      {
+        "type": "quartz",
+        "percentage": 5
+      }
+    ],
+    "dimensions": {
+      "height_cm": 120,
+      "width_cm": 5,
+      "depth_cm": 3
+    }
+  }
+}

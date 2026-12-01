@@ -1,0 +1,29 @@
+ecosystem:
+  name: Verdant Crescent Reserve
+  location:
+    region: Southern Archipelago
+    latitude: -12.3456
+    longitude: 45.6789
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.3
+    rainfall_mm_per_year: 2100
+  species[2]:
+    - common_name: Azure Treefrog
+      scientific_name: Hyla caerulea
+      population_estimate: 1200
+      conservation_status: vulnerable
+      diet: insects
+      notable_adaptations[2]: adhesive toe pads,bright blue skin
+      sightings[1]:
+        - date: 2025-06-15
+          location_description: near the western marshes
+    - common_name: Golden Pygmy Elephant
+      scientific_name: Elephas aurum
+      population_estimate: 85
+      conservation_status: endangered
+      diet: bark and fruits
+      notable_adaptations[2]: dense tusk armor,heat-resistant skin
+      sightings[1]:
+        - date: 2025-07-02
+          location_description: central savanna ridge

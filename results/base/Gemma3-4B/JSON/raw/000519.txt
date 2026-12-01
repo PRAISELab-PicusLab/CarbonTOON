@@ -1,0 +1,38 @@
+{
+  "name": "Xylar-7",
+  "species": "Silicate Sentient",
+  "origin": {
+    "planet": "Kryllos",
+    "galaxy": "Andromeda-Theta"
+  },
+  "abilities": [
+    {
+      "type": "Geokinetic Manipulation",
+      "description": "Capable of manipulating earth and stone with precise control.",
+      "power_level": 85
+    },
+    {
+      "type": "Energy Projection",
+      "description": "Can emit focused beams of thermal energy.",
+      "power_level": 62
+    }
+  ],
+  "appearance": {
+    "height_cm": 210,
+    "skin_color": "Obsidian",
+    "eye_count": 4
+  },
+  "history": {
+    "first_sighting": "2024-07-26T14:32:00Z",
+    "known_encounters": [
+      {
+        "date": "2024-07-26T14:32:00Z",
+        "location": "Canyon Xylos"
+      },
+      {
+        "date": "2024-07-27T08:15:00Z",
+        "location": "Crystal Caves"
+      }
+    ]
+  }
+}

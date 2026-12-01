@@ -1,0 +1,17 @@
+ecosystem:
+  name: "Aurora Basin"
+  location:
+    latitude: 45.1234
+    longitude: -122.5678
+  climate:
+    type: temperate
+    average_temperature_celsius: 12.5
+  flora[1]{species,population_estimate,is_endangered}:
+    "Quercus aurora",1500,false
+  fauna[1]{species,population_estimate,is_nocturnal}:
+    "Lynx aurora",300,true
+  researchers[2]{name,field_of_study,years_active}:
+    "Dr. Elena Ruiz",ecology,12
+    "Prof. Kai Nakamura",botany,8
+  historical_events[1]{year,description}:
+    1998,"Discovery of the Aurora River underground springs"

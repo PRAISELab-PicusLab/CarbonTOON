@@ -1,0 +1,26 @@
+planet:
+  name: Xylos
+  mass: 2.5
+  orbital_period: 420
+  distance_from_star: 1.8
+  atmosphere:
+    composition: Nitrogen,Oxygen,Argon
+    pressure: 1.2
+    layers[1]:
+      name: Troposphere
+      altitude_range: 0-12
+      temperature: 25.0
+  moons[2]:
+    - name: Luna-X
+      diameter: 3475
+      discovered_by: Dr. Aris Thorne
+      discovery_date: 2342-07-15
+      orbital_period: 15.2
+    - name: Selene-X
+      diameter: 2600
+      discovered_by: Dr. Lena Hanson
+      discovery_date: 2345-03-01
+      orbital_period: 28.5
+  rings[1]:
+    composition: Ice particles
+    radius: 75000

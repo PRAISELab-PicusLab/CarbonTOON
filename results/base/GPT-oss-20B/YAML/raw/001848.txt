@@ -1,0 +1,22 @@
+museum:
+  name: "The Grand Art Museum"
+  founded_year: 1923
+  location:
+    city: "Veridian"
+    country: "Freedonia"
+  director:
+    name: "Dr. Elena Marquez"
+    tenure_years: 7
+  exhibitions:
+    - title: "Echoes of the Renaissance"
+      year: 2021
+      artworks:
+        - title: "The Dawn of Light"
+          artist: "Luca Vitale"
+          medium: "Oil on canvas"
+          dimensions:
+            height_cm: 120
+            width_cm: 90
+          on_loan: true
+  visitor_statistics:
+    annual_visitors: 350000

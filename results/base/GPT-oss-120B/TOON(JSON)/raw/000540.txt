@@ -1,0 +1,31 @@
+museum:
+  name: "Grand Museum of Art"
+  established_year: 1920
+  location:
+    city: Metropolis
+    country: Utopia
+  director:
+    full_name: "Dr. Ada Curator"
+    tenure_years: 5
+  collections[2]:
+    - title: "Renaissance Paintings"
+      category: Painting
+      items_count: 1500
+      curator: "Leonardo Guide"
+      highlighted_items[1]:
+        - name: "Mona Lisa"
+          origin: Italy
+          year: 1503
+          description: "Portrait of Lisa Gherardini"
+    - title: "Ancient Sculptures"
+      category: Sculpture
+      items_count: 800
+      curator: "Sofia Stone"
+      highlighted_items[1]:
+        - name: "Venus de Milo"
+          origin: Greece
+          year: -130
+          description: "Famous Hellenistic sculpture"
+  visitor_statistics:
+    annual_visitors: 250000
+    last_updated: "2023-12-01T00:00:00Z"

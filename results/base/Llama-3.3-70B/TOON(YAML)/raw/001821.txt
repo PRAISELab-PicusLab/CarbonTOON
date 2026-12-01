@@ -1,0 +1,23 @@
+expedition:
+  mission_name: Deep-Sea Research Expedition
+  launch_date: 2024-03-15
+  duration_days: 30
+  crew[2]:
+    - name: Captain James Wilson
+      role: Expedition Leader
+      age: 42
+      skills[3]: 
+        - Navigation
+        - Underwater Exploration
+        - Team Management
+    - name: Dr. Maria Rodriguez
+      role: Chief Scientist
+      age: 35
+      skills[2]: 
+        - Marine Biology
+        - Data Analysis
+  cargo:
+    manifest_id: DSE-001
+    items[2]{item_name,quantity,weight_kg}:
+      Item A,10,50.0
+      Item B,5,20.0

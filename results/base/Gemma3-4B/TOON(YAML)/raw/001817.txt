@@ -1,0 +1,37 @@
+artifact {
+  name: "Serpent's Eye Amulet"
+  origin {
+    civilization: "Aztec"
+    era: "Post-Classic"
+  }
+  composition {
+    materials[0]{
+      type: "Jade"
+      percentage: 75
+    }
+    materials[1]{
+      type: "Gold"
+      percentage: 25
+    }
+  }
+  dimensions {
+    height_cm: 12
+    width_cm: 8
+    depth_cm: 5
+  }
+  discovery {
+    country: "Mexico"
+    site: "Teotihuacan Pyramid"
+    date: "1487-07-15T00:00:00.000Z"
+  }
+  features {
+    - {
+      description: "Intricate serpent motif carved into the jade."
+      is_unique: true
+    }
+    - {
+      description: "Small gold inlay depicting a feathered serpent."
+      is_unique: false
+    }
+  }
+}

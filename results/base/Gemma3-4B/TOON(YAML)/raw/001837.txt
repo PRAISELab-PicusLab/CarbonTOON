@@ -1,0 +1,29 @@
+ecosystem {
+  name: "Verdant Valley"
+  region: "Amazon Basin"
+  country: "Brazil"
+  type: "Tropical Rainforest"
+  average_temperature_celsius: 28
+  flora[1] {
+    species: "Heliconia psittacorum"
+    population_estimate: 15000
+    conservation_status: "Least Concern"
+  }
+  fauna[1] {
+    species: "Jaguar"
+    population_estimate: 250
+    diet: "Carnivore"
+    notable_behaviors[0]: "Crepuscular activity"
+    notable_behaviors[1]: "Ambush predator"
+  }
+  research_projects[1] {
+    title: "Biodiversity Assessment"
+    lead_scientist: "Dr. Isabella Rodriguez"
+    start_year: 2020
+  }
+  research_projects[2] {
+    title: "Deforestation Monitoring"
+    lead_scientist: "Dr. Marcus Silva"
+    start_year: 2022
+  }
+}

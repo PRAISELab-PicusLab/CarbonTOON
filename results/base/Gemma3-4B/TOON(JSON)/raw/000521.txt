@@ -1,0 +1,45 @@
+museum {
+  name: "The Grand Historical Museum"
+  location {
+    city: "London"
+    country: "United Kingdom"
+  }
+  established_year: 1888
+  director {
+    name: "Eleanor Vance"
+    tenure_years: 15
+  }
+  departments {
+    0 {
+      name: "Ancient Civilizations"
+      head: "Dr. Alistair Finch"
+      collections {
+        0 {
+          title: "Egyptian Treasures"
+          year_acquired: 1922
+          artist: "Unknown"
+          medium: "Stone, Gold, Lapis Lazuli"
+          on_display: true
+        }
+        1 {
+          title: "Roman Artifacts"
+          year_acquired: 1895
+          artist: "Various"
+          medium: "Bronze, Pottery, Marble"
+          on_display: false
+        }
+        2 {
+          title: "Greek Sculptures"
+          year_acquired: 2001
+          artist: "Phidias"
+          medium: "Marble"
+          on_display: true
+        }
+      }
+    }
+  }
+  opening_hours {
+    weekdays: "10:00 - 17:00"
+    weekends: "11:00 - 18:00"
+  }
+}

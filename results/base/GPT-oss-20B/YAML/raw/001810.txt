@@ -1,0 +1,37 @@
+exhibit:
+  title: "Echoes of the Void"
+  curator:
+    name: "Dr. Elena Marquez"
+    contact:
+      email: "elena.marquez@artcurators.org"
+      phone: "+1-555-123-4567"
+  opening_date: "2024-09-01"
+  closing_date: "2024-12-15"
+  rooms:
+    - name: "Room A: The Abyss"
+      theme: "Exploration of emptiness and perception"
+      artworks:
+        - artist: "Alicia Torres"
+          title: "Silent Depths"
+          year: 2021
+          medium: "Mixed media on canvas"
+          dimensions:
+            height_cm: 120
+            width_cm: 90
+          provenance: "Private collection, donated by the artist"
+        - artist: "Jin Park"
+          title: "Negative Space"
+          year: 2019
+          medium: "Oil on linen"
+          dimensions:
+            height_cm: 150
+            width_cm: 100
+          provenance: "Acquired from Gallery Seoul, 2020"
+        - artist: "Marta Silva"
+          title: "Void Resonance"
+          year: 2022
+          medium: "Digital print on canvas"
+          dimensions:
+            height_cm: 110
+            width_cm: 80
+          provenance: "Commissioned by the museum, 2022"

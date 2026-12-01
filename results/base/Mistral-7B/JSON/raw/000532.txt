@@ -1,0 +1,59 @@
+{
+  "museum": {
+    "name": "The Grand Artis Museum of Antiquities",
+    "location": {
+      "city": "Athens",
+      "country": "Greece"
+    },
+    "founded_year": 1892,
+    "director": {
+      "name": "Dr. Sophia Petrakis",
+      "tenure_years": 5
+    },
+    "collections": [
+      {
+        "title": "Ancient Greek Sculptures",
+        "era": "Classical",
+        "items": [
+          {
+            "name": "The Discus Thrower",
+            "type": "Marble Statue",
+            "origin_country": "Greece",
+            "year_acquired": 1923,
+            "on_display": true
+          }
+        ]
+      },
+      {
+        "title": "Egyptian Relics",
+        "era": "Ptolemaic",
+        "items": [
+          {
+            "name": "The Golden Scarab",
+            "type": "Jewelry",
+            "origin_country": "Egypt",
+            "year_acquired": 1901,
+            "on_display": false
+          }
+        ]
+      },
+      {
+        "title": "Medieval Manuscripts",
+        "era": "Renaissance",
+        "items": [
+          {
+            "name": "The Illuminated Bible",
+            "type": "Handwritten Book",
+            "origin_country": "Italy",
+            "year_acquired": 1895,
+            "on_display": true
+          }
+        ]
+      }
+    ],
+    "visitor_stats": {
+      "annual_visitors": 1250000,
+      "most_popular_collection": "Ancient Greek Sculptures"
+    }
+  }
+}

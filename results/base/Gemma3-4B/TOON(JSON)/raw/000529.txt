@@ -1,0 +1,36 @@
+creature {
+  name: Xylar7
+  species: Kryllian Hunter
+  origin {
+    planet: Cygnus Prime
+    galaxy: Andromeda
+  }
+  abilities {
+    type: Energy Blast
+    strength: 75
+    cooldown_seconds: 5
+  }
+  abilities {
+    type: Camouflage
+    strength: 60
+    cooldown_seconds: 10
+  }
+  appearance {
+    color: Cerulean
+    size_meters: 2.1
+    features {
+      "Bio-luminescent markings"
+      "Sharp retractable claws"
+    }
+  }
+  companions {
+    name: Zorgon
+    species: Rock Dweller
+    role: Scout
+  }
+  companions {
+    name: Lyra
+    species: Sylvani
+    role: Medic
+  }
+}

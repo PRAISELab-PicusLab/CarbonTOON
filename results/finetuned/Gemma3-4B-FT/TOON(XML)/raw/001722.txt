@@ -1,0 +1,32 @@
+recipe:
+  title: "Spicy Thai Green Curry with Tofu and Vegetables"
+  author:
+    name: "Anya Sharma"
+    email: anya.sharma@example.com
+  ingredients[5]:
+    - name: Tofu
+      quantity: 250
+      unit: grams
+    - name: Coconut Milk
+      quantity: 400
+      unit: milliliters
+    - name: Green Curry Paste
+      quantity: 2
+      unit: tablespoons
+    - name: Vegetables (Broccoli, Peppers, Peas)
+      quantity: 300
+      unit: grams
+    - name: Rice Noodles
+      quantity: 200
+      unit: grams
+  instructions[3]:
+    - order: 1
+      description: "Combine green curry paste and coconut milk in a pot. Bring to a simmer. Cook for 5 minutes on low heat."
+    - order: 2
+      description: "Add tofu and vegetables to the pot. Cook for another 10 minutes, or until vegetables are tender."
+    - order: 3
+      description: "Mix in rice noodles and cook for 2 minutes until softened."
+  metadata:
+    cuisine: Thai
+    prepTime: "PT20M"
+    cookTime: "PT25M"

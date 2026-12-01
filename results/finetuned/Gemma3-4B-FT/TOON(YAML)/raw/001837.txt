@@ -1,0 +1,45 @@
+ecosystem:
+  name: Whispering Peaks Bioreserve
+  location: Andes Mountains
+  country: Peru
+  type: Temperate
+  average_temperature_celsius: 12.5
+  flora[3]:
+    - scientific_name: Araucaria araucana 'Aurea'
+      common_name: Golden Araucaria
+      population_estimate: 1500
+      conservation_status: Vulnerable
+    - native_name: Quena
+      common_name: Andean Lily
+      population_estimate: 700
+      conservation_status: Least Concern
+    - scientific_name: Puya raimondii
+      common_name: Imbopaquena
+      population_estimate: 250
+      conservation_status: Endangered
+  fauna[3]:
+    - scientific_name: Andean Condor
+      common_name: Cóndor Andino
+      population_estimate: 350
+      diet: scavenger
+      notable_behaviors[3]: Soaring on thermals, cooperative breeding, complex social interactions
+    - scientific_name: Spectacled Bear
+      common_name: Oso Viejo
+      population_estimate: 400
+      diet: omnivore
+      notable_behaviors[3]: Crepuscular activity, habitat specialization, tool use (rarely)
+    - scientific_name: Vicuña
+      common_name: Vicuña
+      population_estimate: 3000
+      diet: herbivore
+      notable_behaviors[3]: High-altitude adaptation, social bonding, wool production
+  research_projects[3]:
+    - title: Genetic Diversity of Andean Flora
+      lead_scientist: Maria Rodriguez
+      start_year: 2018
+    - title: Predatory Behavior of Andean Foxes
+      lead_scientist: Juan Perez
+      start_year: 2020
+    - title: Andean Condor Migration Patterns
+      lead_scientist: Sofia Gomez
+      start_year: 2016

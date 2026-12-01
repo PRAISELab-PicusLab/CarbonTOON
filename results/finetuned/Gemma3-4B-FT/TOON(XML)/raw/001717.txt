@@ -1,0 +1,24 @@
+recipe:
+  title: Spicy Thai Green Curry
+  description: A fragrant and flavorful Thai green curry with coconut milk, vegetables, and your choice of protein.
+  cuisine: Thai
+  servings: 4
+  prepTime: PT20M
+  cookTime: PT30M
+  ingredients[6]{name,quantity,unit,optional}:
+    Coconut Milk,2,"cups",false
+    Green Curry Paste,20,"grams",false
+    Fish Sauce,2,"tablespoons",true
+    Bamboo Shoots,1,"cup",false
+    Eggplant,2,"pieces",true
+    Peppers,3,"pieces",false
+  steps[4]{order,instruction,duration}:
+    1,Heat coconut milk and curry paste in a pot,PT5M.
+    2,Add bamboo shoots and eggplants,PT2M.
+    3,Stir in fish sauce and simmer until cooked,PT10M.
+    4,"Serve hot with rice,"
+  nutrition:
+    calories: 450
+    protein: 25
+    fat: 30
+    carbohydrates: 40

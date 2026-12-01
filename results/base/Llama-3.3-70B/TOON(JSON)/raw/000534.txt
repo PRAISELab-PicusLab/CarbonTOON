@@ -1,0 +1,23 @@
+artifact:
+  name: Artifact Title
+  origin:
+    culture: Ancient Civilization
+    estimated_period: Late Bronze Age
+  materials[3]: wood,stone,metal
+  dimensions:
+    height_cm: 50
+    width_cm: 30
+    depth_cm: 10
+  provenance:
+    previous_owners[2]:
+      - name: John Doe
+        acquisition_year: 2010
+      - name: Jane Smith
+        acquisition_year: 2015
+  restoration_history[1]:
+    - date: 2020-01-01
+      description: Minor repairs and cleaning
+      restorer: Restoration Inc.
+  exhibition_records[2]:
+    - venue: Museum of History
+    - venue: Art Gallery

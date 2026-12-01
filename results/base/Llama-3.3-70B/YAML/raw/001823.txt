@@ -1,0 +1,23 @@
+artifact:
+  name: Official Artifact Designation
+  origin:
+    culture: Associated Civilization
+    period: Historical Era
+  materials:
+    primary: Main Material
+    secondary: Additional Materials
+  dimensions:
+    height_cm: 10
+    width_cm: 20
+    depth_cm: 5
+  condition:
+    status: Excellent
+    notes: Additional Remarks
+  exhibitions:
+    - title: Exhibition Name
+      date_range:
+        start: 2022-01-01
+        end: 2022-12-31
+      location:
+        museum: Hosting Museum
+        city: Exhibition City

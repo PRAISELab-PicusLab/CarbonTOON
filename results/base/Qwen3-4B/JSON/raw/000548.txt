@@ -1,0 +1,38 @@
+{
+  "artifact": {
+    "name": "Ceramic Vase",
+    "origin": {
+      "culture": "Minoan",
+      "period": "Mycenaean",
+      "discovery_date": "2023-04-15T08:30:00Z"
+    },
+    "materials": {
+      "primary": "clay",
+      "secondary": "slip"
+    },
+    "dimensions": {
+      "height_cm": 32.5,
+      "width_cm": 24.7,
+      "depth_cm": 18.2
+    },
+    "features": [
+      {
+        "description": "Smooth, glossy surface with incised patterns",
+        "estimated_age_years": 3400,
+        "condition": "intact"
+      },
+      {
+        "description": "Base shows signs of reattachment",
+        "estimated_age_years": 3300,
+        "condition": "fragmented"
+      }
+    ],
+    "exhibition_history": [
+      {
+        "location": "Museum of Ancient Art, London",
+        "start_date": "2024-01-12T09:00:00Z",
+        "end_date": "2024-03-24T17:00:00Z"
+      }
+    ]
+  }
+}

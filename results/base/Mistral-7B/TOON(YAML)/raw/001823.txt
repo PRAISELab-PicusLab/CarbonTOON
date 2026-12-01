@@ -1,0 +1,23 @@
+<s>artifact:
+  name: "The Serpent's Crown"
+  origin:
+    culture: "Minoan"
+    period: "Late Minoan II"
+  materials:
+    primary: "Gold"
+    secondary: "Lapis Lazuli, Carnelian"
+  dimensions:
+    height_cm: 18.5
+    width_cm: 12.3
+    depth_cm: 5.7
+  condition:
+    status: "Excellent"
+    notes: "Minor tarnishing on the gold surface"
+  exhibitions[1]:
+    - title: "Lost Kingdoms of the Aegean"
+      date_range:
+        start: "2023-05-15"
+        end: "2023-10-31"
+      location:
+        museum: "National Archaeological Museum"
+        city: "Athens"

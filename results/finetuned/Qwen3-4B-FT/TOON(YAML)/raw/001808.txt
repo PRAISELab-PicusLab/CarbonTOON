@@ -1,0 +1,20 @@
+creature:
+  name: Zyrathis
+  species: Celestial Lurker
+  age: 275
+  habitat:
+    region: Northern Sky Peaks
+    climate: Harsh, freezing with frequent auroras
+  abilities[2]:
+    - type: Starweave
+      description: Manipulates light and creates shimmering illusions
+      power_level: 9
+    - type: Void Echolocation
+      description: Detects disturbances in nearby spatial fields
+      power_level: 7
+  appearance:
+    color: iridescent silver
+    size:
+      height_cm: 310
+      weight_kg: 1500
+  behavior[3]: curiosity,territorial patrols,energy absorption

@@ -1,0 +1,19 @@
+artifact:
+  name: Statue of the Sun King
+  type: statue
+  discovery_date: "2023-07-15T00:00:00Z"
+  origin:
+    civilization: Ancient Nubia
+    era: Bronze Age
+    location:
+      latitude: 19.8611
+      longitude: 32.4567
+  materials[2]{name,percentage}:
+    Gold,80
+    Bronze,20
+  dimensions:
+    height_cm: 250
+    width_cm: 120
+  features[2]{description,significance}:
+    Base design,Symbolic foundation
+    Inscriptions,Historical record

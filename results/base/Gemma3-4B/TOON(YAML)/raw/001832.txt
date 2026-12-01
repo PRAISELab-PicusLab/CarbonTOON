@@ -1,0 +1,40 @@
+exhibit {
+  title: "Ancient Civilizations: Echoes of the Past"
+  curator {
+    name: "Dr. Evelyn Reed"
+    contact {
+      email: "evelyn.reed@museum.edu"
+      phone: "+1-555-123-4567"
+    }
+  }
+  artifacts[2]{
+    name: "Terracotta Warrior"
+    origin: "China, Qin Dynasty"
+    year: 210
+    materials: ["Terracotta", "Clay", "Pigments"]
+    dimensions {
+      height_cm: 180
+      width_cm: 60
+      depth_cm: 45
+    }
+    on_loan: false
+  }
+  artifacts[2]{
+    name: "Egyptian Sarcophagus"
+    origin: "Egypt, Ptolemaic Period"
+    year: 195
+    materials: ["Wood", "Gold", "Lapis Lazuli"]
+    dimensions {
+      height_cm: 220
+      width_cm: 80
+      depth_cm: 50
+    }
+    on_loan: true
+    loan_info {
+      institution: "The Metropolitan Museum of Art"
+      return_date: "2024-12-31"
+    }
+  }
+  opening_date: "2024-03-15"
+  closing_date: "2025-06-30"
+}

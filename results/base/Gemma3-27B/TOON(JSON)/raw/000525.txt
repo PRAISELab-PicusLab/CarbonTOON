@@ -1,0 +1,23 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    period: Ptolemaic Period
+    region: Egypt
+  materials[2]:
+    - type: Granodiorite
+      provenance: Aswan
+    - type: Pigment
+      provenance: Unknown
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  features[2]:
+    - description: Hieroglyphic, Demotic and Ancient Greek inscriptions
+      condition: Good
+    - description: Fragmentary, upper right corner broken
+      condition: Fair
+  discovery:
+    latitude: 31.6993
+    longitude: 32.5762
+    date_found: 1799-07-15

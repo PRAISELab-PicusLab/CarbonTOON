@@ -1,0 +1,20 @@
+ecosystem:
+  name: Verdant Basin
+  location:
+    latitude: -12.3456
+    longitude: 98.7654
+  climate:
+    type: tropical
+    average_temperature_celsius: 27.3
+  flora[1]:
+    - species: Crimson Fern
+      population_estimate: 1200
+      notable_features[3]: bright red fronds,high drought tolerance,symbiotic with soil fungi
+  fauna[1]:
+    - species: Sapphire Quoll
+      diet: carnivore
+      population_estimate: 85
+      conservation_status: endangered
+  events[2]{event_name,date,impact_summary}:
+    Monsoon Surge,2023-07-15,Massive flooding reshaped riverbanks and expanded wetland areas
+    Firebreak Initiative,2024-03-02,Controlled burns reduced invasive grass spread and promoted native seed germination

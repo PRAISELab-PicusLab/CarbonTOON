@@ -1,0 +1,22 @@
+recipe:
+  title: Spaghetti Carbonara
+  author:
+    name: Maria Rossi
+    contact:
+      email: maria.rossi@example.com
+      phone: +39 333 1234567
+  metadata:
+    cuisine: Italian
+    difficulty: medium
+    prep_time_minutes: 20
+    tags: pasta, Italian, dinner, quick
+  ingredients[3]{name,quantity,unit,optional}:
+    Eggs,2,units,false
+    Guanciale,100,grams,false
+    Pecorino Romano,50,grams,false
+  steps[4]{description,duration_minutes,tools}:
+    Cook the spaghetti in salted boiling water until al dente.,10,pot,colander
+    In a bowl, whisk the eggs and grated Pecorino Romano.,5,whisk,bowl
+    Fry the guanciale in a pan until crispy.,8,pan,spatula
+    Drain the spaghetti, mix with the egg and cheese mixture, and add the crispy guanciale.,5,colander,spoon
+[/INST]

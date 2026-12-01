@@ -1,0 +1,13 @@
+museum:
+  name: The Metropolitan Museum of Art
+  location:
+    city: New York
+    country: United States
+  founded_year: 1870
+  director:
+    name: Susan Vogel
+    tenure_years: 4
+  exhibits[3]{title,artist,year,medium,dimensions,on_loan,provenance}:
+    The Starry Night,Vincent van Gogh,1889,Oil on canvas,height_cm:73.7,width_cm:88.9,true[owner1,owner2],1890-01-01T00:00:00Z
+    Mona Lisa,Leonardo da Vinci,1503,Oil on poplar panel,height_cm:77,width_cm:53,false;previous_owner_1,previous_owner_2,"1517-02-21T12:00:00Z"
+    The Scream,Edvard Munch,1893,Oil,canvas,height_cm:74.2,width_cm:91,true[owner1,owner2];1894-05-08T18:30:00Z

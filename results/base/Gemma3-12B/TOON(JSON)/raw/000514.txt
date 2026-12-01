@@ -1,0 +1,19 @@
+ecosystem:
+  name: Xylos Biome
+  location:
+    planet: Aethel
+    region: Whispering Canyons
+  climate:
+    average_temperature_celsius: 28.5
+    rainfall_mm_per_year: 850
+  flora[2]{species,population_estimate,conservation_status}:
+    - Lumina Bloom,125000,least concern
+    - Shadow Vine,58000,vulnerable
+    - Crystal Moss,72000,near threatened
+  fauna[2]{species,average_weight_kg,diet_type,conservation_status}:
+    - Sky Serpent,12.7,carnivore,endangered
+    - Ground Strider,3.2,herbivore,least concern
+  researchers[3]{name,specialization,years_active}:
+    - Dr. Aris Thorne,Xenolinguistics,15
+    - Lena Reyes,Ecosystem Dynamics,8
+    - Jian Li,Geobotany,22

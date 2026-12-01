@@ -1,0 +1,29 @@
+artifact:
+  name: Rosetta Stone
+  origin:
+    culture: Ancient Egyptian
+    period: Ptolemaic Period
+  materials:
+    primary: Granodiorite
+    secondary: null
+  dimensions:
+    height_cm: 112.3
+    width_cm: 75.7
+    depth_cm: 28.4
+  location:
+    current_museum: British Museum
+    room: Room 4
+  provenance:
+    history[2]:
+      - event: Discovered
+        date: 1799-07-15
+        location: Rosetta, Egypt
+      - event: Captured by British forces
+        date: 1801-08-30
+        location: Alexandria, Egypt
+      - event: Presented to the British Museum
+        date: 1802-02-11
+        location: London, England
+  images:
+    - url: https://www.britishmuseum.org/sites/default/files/styles/card/public/asset/images/collection_images/object_308378_w1.jpg?itok=fO-_WJ1d
+      description: Front view of the Rosetta Stone, showcasing the three scripts.
